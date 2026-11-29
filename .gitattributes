@@ -3,3 +3,5 @@ cursos/**/*.mp3 filter=lfs diff=lfs merge=lfs -text
 cursos/**/*.wav filter=lfs diff=lfs merge=lfs -text
 cursos/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
 cursos/**/*.mov filter=lfs diff=lfs merge=lfs -text
+# Clips de grabación de pantalla (<1.5 MB c/u): normales, sin LFS, porque el proxy de las sesiones de Claude bloquea lfs.github.com.
+cursos/*/clips/** -filter -diff -merge text
