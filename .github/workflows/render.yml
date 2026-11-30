@@ -19,9 +19,9 @@ on:
         default: "23"
         type: string
       enviar_al_vps:
-        description: "Mandar los MP4 al servidor (/srv/fdc). Requiere los secretos VPS_*"
+        description: "Mandar los MP4 al servidor (/srv/fdc/render-actions). Requiere los secretos FDC_SSH_*"
         required: false
-        default: false
+        default: true
         type: boolean
 
 jobs:
@@ -81,7 +81,8 @@ jobs:
 
   enviar_al_vps:
     needs: renderizar
-    if: ${{ inputs.enviar_al_vps }}
+    # always(): envía lo que sí terminó aunque alguna lección haya fallado.
+    if: ${{ always() && inputs.enviar_al_vps && needs.renderizar.result != 'cancelled' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
@@ -89,14 +90,19 @@ jobs:
           path: entrega
           pattern: ${{ inputs.curso }}-*
           merge-multiple: true
-      - name: Enviar a /srv/fdc
+      - name: Enviar a /srv/fdc/render-actions (sin borrar nada en destino)
         env:
-          VPS_HOST: ${{ secrets.VPS_HOST }}
-          VPS_USER: ${{ secrets.VPS_USER }}
-          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          FDC_SSH_HOST: ${{ secrets.FDC_SSH_HOST }}
+          FDC_SSH_USER: ${{ secrets.FDC_SSH_USER }}
+          FDC_SSH_KEY: ${{ secrets.FDC_SSH_KEY }}
+          CURSO: ${{ inputs.curso }}
         run: |
-          [ -n "$VPS_SSH_KEY" ] && [ -n "$VPS_HOST" ] || { echo "Faltan los secretos VPS_HOST / VPS_USER / VPS_SSH_KEY"; exit 1; }
-          install -m 600 /dev/null key; printf '%s\n' "$VPS_SSH_KEY" > key
-          DEST="/srv/fdc/render-actions/${{ inputs.curso }}/"
-          ssh -i key -o StrictHostKeyChecking=accept-new "$VPS_USER@$VPS_HOST" "mkdir -p $DEST"
-          rsync -av -e "ssh -i key" entrega/ "$VPS_USER@$VPS_HOST:$DEST"
+          set -e
+          [ -n "$FDC_SSH_KEY" ] && [ -n "$FDC_SSH_HOST" ] && [ -n "$FDC_SSH_USER" ] || { echo "Faltan los secretos FDC_SSH_HOST / FDC_SSH_USER / FDC_SSH_KEY"; exit 1; }
+          install -m 600 /dev/null key; printf '%s\n' "$FDC_SSH_KEY" > key
+          SSH="ssh -i key -o StrictHostKeyChecking=accept-new -o ConnectTimeout=20"
+          # La llave del servidor está limitada con rrsync a /srv/fdc/render-actions: la ruta es relativa a esa carpeta.
+          DEST="$CURSO/"
+          # Sin --delete: nunca se borra nada en el servidor. --ignore-existing: no pisa lo ya entregado.
+          rsync -av --mkpath --ignore-existing --partial -e "$SSH" entrega/ "$FDC_SSH_USER@$FDC_SSH_HOST:$DEST"
+          rm -f key
