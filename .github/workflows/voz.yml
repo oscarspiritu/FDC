@@ -1,0 +1,75 @@
+name: Voz en Modal
+
+# Un solo workflow de voz para SAP, Excel y cualquier curso (voz H3 de SAR, clon Qwen3 en Modal).
+# Lanzar a mano: Actions → "Voz en Modal" → Run workflow.
+# Lee los guiones cursos/<curso>/guiones/<M03-L06>-*.md (líneas «**Narración:** …», en texto fonético),
+# genera cursos/<curso>/public/<lección>/audio/takes/NN_v1.mp3 y los guarda con un commit en la misma rama.
+# Topes de gasto: los aplica scripts/modal_guard.py leyendo la facturación real de Modal (3 USD/día, 23 USD/mes).
+# Secretos necesarios: MODAL_TOKEN_ID, MODAL_TOKEN_SECRET y MODAL_QWEN3_TTS_ENDPOINT_URL (URL de la app de voz ya desplegada).
+on:
+  workflow_dispatch:
+    inputs:
+      curso:
+        description: "Carpeta del curso en cursos/ (ej. cfdi-40-complemento-pago-sap)"
+        required: true
+        type: string
+      lecciones:
+        description: "Lecciones separadas por coma (ej. M03-L06)"
+        required: true
+        type: string
+      confirmar_gasto:
+        description: "Escribe SI para autorizar el gasto de esta corrida"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      MODAL_QWEN3_TTS_ENDPOINT_URL: ${{ secrets.MODAL_QWEN3_TTS_ENDPOINT_URL }}
+      MODAL_TOPE_DIA: "3"
+      MODAL_TOPE_MES: "23"
+    steps:
+      - name: Revisar autorización y secretos
+        run: |
+          [ "${{ inputs.confirmar_gasto }}" = "SI" ] || { echo "Falta escribir SI en confirmar_gasto"; exit 1; }
+          [ -n "$MODAL_TOKEN_ID" ] && [ -n "$MODAL_TOKEN_SECRET" ] || { echo "Faltan MODAL_TOKEN_ID / MODAL_TOKEN_SECRET"; exit 1; }
+          [ -n "$MODAL_QWEN3_TTS_ENDPOINT_URL" ] || { echo "Falta el secreto MODAL_QWEN3_TTS_ENDPOINT_URL (URL de la app de voz en Modal)"; exit 1; }
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: astral-sh/setup-uv@v5
+      - name: Armar el "toolkit" a partir de scripts/
+        run: |
+          set -e
+          mkdir -p tk/tools tk/_internal
+          cp scripts/qwen3_tts.py scripts/win_encoding.py scripts/file_transfer.py scripts/cloud_gpu.py scripts/config.py scripts/modal_guard.py tk/tools/
+          cat > tk/pyproject.toml <<'PY'
+          [project]
+          name = "tk"
+          version = "0"
+          requires-python = ">=3.10"
+          dependencies = ["requests", "python-dotenv", "modal"]
+          PY
+          # AJUSTAR si qwen3_tts/cloud_gpu piden más librerías (el primer fallo lo dirá en el log).
+      - name: Revisar gasto de Modal antes de empezar
+        working-directory: tk
+        run: uv run tools/modal_guard.py
+      - name: Generar voz
+        run: |
+          set -e
+          uv run --project tk python scripts/tts_batch.py --curso "cursos/${{ inputs.curso }}" \
+            --guiones "cursos/${{ inputs.curso }}/guiones" --toolkit tk --only "${{ inputs.lecciones }}" --jobs 2
+      - name: Guardar audios en la rama
+        run: |
+          git config user.name "fdc-actions"; git config user.email "noreply@anthropic.com"
+          git add "cursos/${{ inputs.curso }}/public"
+          git reset -q -- '*.log' || true
+          git commit -m "Voz ${{ inputs.curso }} ${{ inputs.lecciones }} (Modal)" || echo "nada que guardar"
+          git push

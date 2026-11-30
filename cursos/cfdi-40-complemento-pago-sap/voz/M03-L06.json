@@ -1,0 +1,90 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a esta práctica de SAR Solutions. Vas a recorrer, de principio a fin, el ciclo de una venta en SAP: el pedido, la entrega con salida de mercancías y la factura. Esa factura es la que después se timbra como CFDI de ingreso."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Entramos a VA01 y capturamos un pedido estándar: clase TA, organización de ventas DLM1, canal 10 y sector 00. El cliente es el 139504, Minisuper Las Palmas, en Puebla. Fíjate que SAP trae solo la condición de pago DL30: crédito a treinta días, es decir, pago en parcialidades o diferido, PPD. Esto importa, porque más adelante define el método de pago del CFDI."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Agregamos el material DLM-COM-08, detergente en polvo de un kilo, seis piezas. SAP nos avisa que falta la condición obligatoria PR00, que es el precio."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "En este sistema de prácticas el precio no se propone solo, así que lo escribimos a mano: cuarenta y cinco pesos por pieza. El valor neto del pedido es de doscientos setenta pesos."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 57,
+  "text": "Grabamos. Si aparece la pantalla de Remote Logon, solo cierra sesión. SAP confirma: pedido estándar 20920 grabado."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Segundo paso: la entrega. En VL01N escribimos el puesto de expedición DLM1, la fecha de selección y el pedido 20920, y damos Enter."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "En la pestaña Picking confirmamos la cantidad: seis piezas, del almacén 0001."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 115,
+  "text": "Contabilizamos la salida de mercancías y SAP responde: entrega 80019900 grabada. La mercancía ya salió del almacén."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 130,
+  "text": "Tercer paso: la factura, en VF01. SAP propone la entrega 80019900; damos Enter."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 145,
+  "text": "El resumen muestra una factura F2, seis piezas, valor neto de doscientos setenta pesos e impuesto de cuarenta y tres pesos con veinte centavos. Una aclaración: en el esquema el impuesto aparece con el nombre heredado «I.E.P.S. México», pero el importe, el dieciséis por ciento, es el IVA."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 165,
+  "text": "Grabamos, y la barra de estado dice: documento 90041254 grabado. Con esto termina la parte de SAP; el timbrado de esta factura lo vemos en la lección siguiente. Esto fue SAR Solutions."
+ }
+]
