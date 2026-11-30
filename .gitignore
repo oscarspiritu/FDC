@@ -8,3 +8,4 @@ out/
 *.log
 audio/takes/
 clips-pexels/
+_internal/
