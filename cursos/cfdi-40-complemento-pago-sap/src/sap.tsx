@@ -5,9 +5,9 @@
  */
 import React from "react";
 import { AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile } from "remotion";
-import { C, sans, s } from "../../../kit/src/theme";
-import { Captions, Cap, Cierre, LogoReveal, Soundtrack, VO } from "../../../kit/src/course";
-import { Headline, InkBackdrop, MaskLine, Reveal, Rule } from "../../../kit/src/ui";
+import { C, sans, s } from "./theme";
+import { Captions, Cap, Cierre, LogoReveal, Soundtrack, VO } from "./course";
+import { Headline, InkBackdrop, MaskLine, Reveal, Rule } from "./ui";
 
 export type SapSeg = { start: number; dur?: number; texto: string; file: string };
 export type SapLesson = {
