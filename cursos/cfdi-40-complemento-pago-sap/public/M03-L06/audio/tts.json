@@ -1,0 +1,13 @@
+{
+ "01": "Bienvenido a esta práctica de Sar Solutions. Vas a recorrer, de principio a fin, el ciclo de una venta en sap: el pedido, la entrega con salida de mercancías y la factura. Esa factura es la que después se timbra como ce, efe, de, i de ingreso.",
+ "02": "Entramos a uve a cero uno y capturamos un pedido estándar: clase te a, organización de ventas de ele eme uno, canal diez y sector cero cero. El cliente es el ciento treinta y nueve mil quinientos cuatro, Minisuper Las Palmas, en Puebla. Fíjate que sap trae solo la condición de pago de ele treinta: crédito a treinta días, es decir, pago en parcialidades o diferido, pe, pe, de. Esto importa, porque más adelante define el método de pago del ce, efe, de, i.",
+ "03": "Agregamos el material de ele eme, com, cero ocho, detergente en polvo de un kilo, seis piezas. sap nos avisa que falta la condición obligatoria pe erre cero cero, que es el precio.",
+ "04": "En este sistema de prácticas el precio no se propone solo, así que lo escribimos a mano: cuarenta y cinco pesos por pieza. El valor neto del pedido es de doscientos setenta pesos.",
+ "05": "Grabamos. Si aparece la pantalla de Remote Logon, solo cierra sesión. sap confirma: pedido estándar veinte mil novecientos veinte grabado.",
+ "06": "Segundo paso: la entrega. En uve ele cero uno ene escribimos el puesto de expedición de ele eme uno, la fecha de selección y el pedido veinte mil novecientos veinte, y damos Enter.",
+ "07": "En la pestaña Picking confirmamos la cantidad: seis piezas, del almacén cero cero cero uno.",
+ "08": "Contabilizamos la salida de mercancías y sap responde: entrega ochenta millones diecinueve mil novecientos grabada. La mercancía ya salió del almacén.",
+ "09": "Tercer paso: la factura, en uve efe cero uno. sap propone la entrega ochenta millones diecinueve mil novecientos; damos Enter.",
+ "10": "El resumen muestra una factura efe dos, seis piezas, valor neto de doscientos setenta pesos e impuesto de cuarenta y tres pesos con veinte centavos. Una aclaración: en el esquema el impuesto aparece con el nombre heredado i, e, pe, ese México, pero el importe, el dieciséis por ciento, es el iva.",
+ "11": "Grabamos, y la barra de estado dice: documento noventa millones cuarenta y un mil doscientos cincuenta y cuatro grabado. Con esto termina la parte de sap; el timbrado de esta factura lo vemos en la lección siguiente. Esto fue Sar Solutions."
+}
