@@ -1,0 +1,86 @@
+name: Voz en Modal
+
+# Un solo workflow de voz para SAP y Excel (y cualquier curso).
+# Se lanza a mano: Actions → "Voz en Modal" → Run workflow.
+# Lee una lista de frases (JSON) dentro del repo, genera los audios con scripts/tts_batch.py (Modal)
+# y los guarda en cursos/<curso>/public/<lección>/audio/ con un commit en la misma rama.
+# Topes de gasto (estimados): 3 USD/día y 23 USD/mes. Costo por pieza = COSTO_PIEZA (estimado de NOM-051, ajustar con datos reales).
+on:
+  workflow_dispatch:
+    inputs:
+      curso:
+        description: "Carpeta del curso en cursos/ (ej. cfdi-40-complemento-pago-sap)"
+        required: true
+        type: string
+      lista:
+        description: "Ruta del JSON de frases dentro del repo (id, file, text, voz)"
+        required: true
+        type: string
+      leccion:
+        description: "Lección (ej. M03-L06): los audios van a cursos/<curso>/public/<lección>/audio/"
+        required: true
+        type: string
+      confirmar_gasto:
+        description: "Escribe SI para autorizar el gasto de esta corrida"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+env:
+  COSTO_PIEZA: "0.0078"   # USD por pieza, ESTIMADO (0.5 USD / 64 piezas de NOM-051)
+  TOPE_DIA: "3.0"
+  TOPE_MES: "23.0"
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Revisar autorización y topes de gasto
+        id: tope
+        run: |
+          set -e
+          [ "${{ inputs.confirmar_gasto }}" = "SI" ] || { echo "Falta escribir SI en confirmar_gasto"; exit 1; }
+          [ -f "${{ inputs.lista }}" ] || { echo "No existe ${{ inputs.lista }}"; exit 1; }
+          [ -f scripts/tts_batch.py ] || { echo "Falta scripts/tts_batch.py (lo sube Os desde su Mac)"; exit 1; }
+          python3 - <<'PY'
+          import json, os, datetime
+          lista = json.load(open("${{ inputs.lista }}", encoding="utf-8"))
+          n = len(lista)
+          costo = n * float(os.environ["COSTO_PIEZA"])
+          hoy = datetime.date.today().isoformat(); mes = hoy[:7]
+          led = json.load(open("scripts/voz-gasto.json")) if os.path.exists("scripts/voz-gasto.json") else {}
+          dia = sum(v for k, v in led.items() if k == hoy)
+          mesu = sum(v for k, v in led.items() if k.startswith(mes))
+          print(f"piezas={n} costo_est={costo:.2f} USD  día={dia:.2f}  mes={mesu:.2f}")
+          if dia + costo > float(os.environ["TOPE_DIA"]) or mesu + costo > float(os.environ["TOPE_MES"]):
+              raise SystemExit("Se pasaría del tope de gasto (3 USD/día o 23 USD/mes). No se genera nada.")
+          led[hoy] = round(led.get(hoy, 0) + costo, 4)
+          json.dump(led, open("scripts/voz-gasto.json", "w"), indent=1)
+          PY
+      - name: Generar voz en Modal
+        env:
+          MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+          MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+        run: |
+          set -e
+          pip install -q modal
+          OUT="cursos/${{ inputs.curso }}/public/${{ inputs.leccion }}/audio"
+          mkdir -p "$OUT"
+          # AJUSTAR a los argumentos reales de scripts/tts_batch.py al leerlo (aún no está en el repo).
+          python scripts/tts_batch.py --jobs 1 --lista "${{ inputs.lista }}" --out-dir "$OUT"
+          ls -l "$OUT"
+      - name: Guardar audios y registro de gasto en la rama
+        run: |
+          git config user.name "fdc-actions"; git config user.email "noreply@anthropic.com"
+          git add cursos scripts/voz-gasto.json
+          git commit -m "Voz ${{ inputs.curso }} ${{ inputs.leccion }} (Modal)" || echo "nada que guardar"
+          git push
