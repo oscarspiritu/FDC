@@ -8,57 +8,68 @@
   {
    "start": 0,
    "file": "M03-L06/audio/takes/01_v1.mp3",
-   "texto": "Bienvenido a esta práctica de SAR Solutions. Vas a recorrer, de principio a fin, el ciclo de una venta en SAP: el pedido, la entrega con salida de mercancías y la factura. Esa factura es la que después se timbra como CFDI de ingreso."
+   "texto": "Bienvenido a esta práctica de SAR Solutions. Vas a recorrer, de principio a fin, el ciclo de una venta en SAP: el pedido, la entrega con salida de mercancías y la factura. Esa factura es la que después se timbra como CFDI de ingreso.",
+   "dur": 14.54
   },
   {
    "start": 25,
    "file": "M03-L06/audio/takes/02_v1.mp3",
-   "texto": "Entramos a VA01 y capturamos un pedido estándar: clase TA, organización de ventas DLM1, canal 10 y sector 00. El cliente es el 139504, Minisuper Las Palmas, en Puebla. Fíjate que SAP trae solo la condición de pago DL30: crédito a treinta días, es decir, pago en parcialidades o diferido, PPD. Esto importa, porque más adelante define el método de pago del CFDI."
+   "texto": "Entramos a VA01 y capturamos un pedido estándar: clase TA, organización de ventas DLM1, canal 10 y sector 00. El cliente es el 139504, Minisuper Las Palmas, en Puebla. Fíjate que SAP trae solo la condición de pago DL30: crédito a treinta días, es decir, pago en parcialidades o diferido, PPD. Esto importa, porque más adelante define el método de pago del CFDI.",
+   "dur": 31.1
   },
   {
-   "start": 40,
+   "start": 56.5,
    "file": "M03-L06/audio/takes/03_v1.mp3",
-   "texto": "Agregamos el material DLM-COM-08, detergente en polvo de un kilo, seis piezas. SAP nos avisa que falta la condición obligatoria PR00, que es el precio."
+   "texto": "Agregamos el material DLM-COM-08, detergente en polvo de un kilo, seis piezas. SAP nos avisa que falta la condición obligatoria PR00, que es el precio.",
+   "dur": 11.81
   },
   {
-   "start": 50,
+   "start": 68.7,
    "file": "M03-L06/audio/takes/04_v1.mp3",
-   "texto": "En este sistema de prácticas el precio no se propone solo, así que lo escribimos a mano: cuarenta y cinco pesos por pieza. El valor neto del pedido es de doscientos setenta pesos."
+   "texto": "En este sistema de prácticas el precio no se propone solo, así que lo escribimos a mano: cuarenta y cinco pesos por pieza. El valor neto del pedido es de doscientos setenta pesos.",
+   "dur": 10.85
   },
   {
-   "start": 57,
+   "start": 80.0,
    "file": "M03-L06/audio/takes/05_v1.mp3",
-   "texto": "Grabamos. Si aparece la pantalla de Remote Logon, solo cierra sesión. SAP confirma: pedido estándar 20920 grabado."
+   "texto": "Grabamos. Si aparece la pantalla de Remote Logon, solo cierra sesión. SAP confirma: pedido estándar 20920 grabado.",
+   "dur": 9.58
   },
   {
-   "start": 75,
+   "start": 90.0,
    "file": "M03-L06/audio/takes/06_v1.mp3",
-   "texto": "Segundo paso: la entrega. En VL01N escribimos el puesto de expedición DLM1, la fecha de selección y el pedido 20920, y damos Enter."
+   "texto": "Segundo paso: la entrega. En VL01N escribimos el puesto de expedición DLM1, la fecha de selección y el pedido 20920, y damos Enter.",
+   "dur": 11.74
   },
   {
-   "start": 95,
+   "start": 102.1,
    "file": "M03-L06/audio/takes/07_v1.mp3",
-   "texto": "En la pestaña Picking confirmamos la cantidad: seis piezas, del almacén 0001."
+   "texto": "En la pestaña Picking confirmamos la cantidad: seis piezas, del almacén 0001.",
+   "dur": 6.53
   },
   {
    "start": 115,
    "file": "M03-L06/audio/takes/08_v1.mp3",
-   "texto": "Contabilizamos la salida de mercancías y SAP responde: entrega 80019900 grabada. La mercancía ya salió del almacén."
+   "texto": "Contabilizamos la salida de mercancías y SAP responde: entrega 80019900 grabada. La mercancía ya salió del almacén.",
+   "dur": 10.37
   },
   {
    "start": 130,
    "file": "M03-L06/audio/takes/09_v1.mp3",
-   "texto": "Tercer paso: la factura, en VF01. SAP propone la entrega 80019900; damos Enter."
+   "texto": "Tercer paso: la factura, en VF01. SAP propone la entrega 80019900; damos Enter.",
+   "dur": 9.41
   },
   {
    "start": 145,
    "file": "M03-L06/audio/takes/10_v1.mp3",
-   "texto": "El resumen muestra una factura F2, seis piezas, valor neto de doscientos setenta pesos e impuesto de cuarenta y tres pesos con veinte centavos. Una aclaración: en el esquema el impuesto aparece con el nombre heredado I.E.P.S. México, pero el importe, el dieciséis por ciento, es el IVA."
+   "texto": "El resumen muestra una factura F2, seis piezas, valor neto de doscientos setenta pesos e impuesto de cuarenta y tres pesos con veinte centavos. Una aclaración: en el esquema el impuesto aparece con el nombre heredado I.E.P.S. México, pero el importe, el dieciséis por ciento, es el IVA.",
+   "dur": 18.94
   },
   {
    "start": 165,
    "file": "M03-L06/audio/takes/11_v1.mp3",
-   "texto": "Grabamos, y la barra de estado dice: documento 90041254 grabado. Con esto termina la parte de SAP; el timbrado de esta factura lo vemos en la lección siguiente. Esto fue SAR Solutions."
+   "texto": "Grabamos, y la barra de estado dice: documento 90041254 grabado. Con esto termina la parte de SAP; el timbrado de esta factura lo vemos en la lección siguiente. Esto fue SAR Solutions.",
+   "dur": 14.45
   }
  ]
 }
