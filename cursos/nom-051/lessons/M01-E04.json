@@ -10,20 +10,20 @@
  "scenes": [
   {
    "n": 1,
-   "texto": "Una empacadora de cereales de Irapuato seguía calculando sus sellos con los criterios de la segunda fase.",
+   "texto": "Una empacadora de cereales de Irapuato no sabía con qué criterios calcular sus sellos: si los de la segunda fase o los de la tercera.",
    "visual": {
     "type": "hero",
     "theme": "dark",
     "kicker": "IRAPUATO · CEREALES",
     "title": "La tabla\nque *cambia*",
-    "body": "Calculaba sellos con criterios de la 2.ª fase",
+    "body": "Dudaba entre los criterios de la 2.ª y la 3.ª fase",
     "icon": "Table",
     "titleAt": 0.15
    }
   },
   {
    "n": 2,
-   "texto": "Su abogada revisó el Diario Oficial y vio que, según el acuerdo de dos mil veinticinco, desde el primero de enero de dos mil veintiséis se aplica íntegramente la Tabla seis. Recalculó, documentó la fecha de revisión y rediseñó antes de imprimir.",
+   "texto": "Su abogada revisó el Diario Oficial y vio que, según el acuerdo publicado el treinta y uno de julio de dos mil veinticinco, la segunda fase llega hasta el treinta y uno de diciembre de dos mil veintisiete, y la Tabla seis se aplica íntegramente desde el primero de enero de dos mil veintiocho. Calculó con los criterios vigentes, documentó la fecha de revisión y programó un recálculo antes de esa fecha.",
    "visual": {
     "type": "steps",
     "theme": "light",
@@ -33,21 +33,21 @@
      {
       "icon": "Eye",
       "text": "Situación",
-      "sub": "Calculaba sellos con criterios de la 2.ª fase",
+      "sub": "Dudaba entre los criterios de la 2.ª y la 3.ª fase",
       "at": "abogada",
       "cueFrac": 0.024
      },
      {
       "icon": "AlertTriangle",
       "text": "Qué pasó",
-      "sub": "Desde el 1 de enero de 2026 aplica la Tabla 6",
+      "sub": "2.ª fase hasta 31 dic 2027; Tabla 6 desde 1 ene 2028",
       "at": "veinticinco",
       "cueFrac": 0.357
      },
      {
       "icon": "CheckCircle2",
       "text": "Cómo se resolvió",
-      "sub": "Recalculó, documentó la fecha y rediseñó",
+      "sub": "Calculó con lo vigente y programó recálculo",
       "at": "Tabla",
       "cueFrac": 0.69
      }

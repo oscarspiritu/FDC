@@ -22,7 +22,7 @@
   },
   {
    "n": 2,
-   "texto": "El cinco de abril de dos mil diez se publicó en el Diario Oficial de la Federación la NOM cero cincuenta y uno original. El veintisiete de marzo de dos mil veinte se publicó su modificación, la que trajo los sellos de advertencia y las leyendas. Y en dos mil veinticinco, un acuerdo de la Secretaría de Economía, firmado el treinta de abril y publicado el nueve de mayo, ajustó los plazos de las fases del Transitorio Segundo.",
+   "texto": "El cinco de abril de dos mil diez se publicó en el Diario Oficial de la Federación la NOM cero cincuenta y uno original. El veintisiete de marzo de dos mil veinte se publicó su modificación, la que trajo los sellos de advertencia y las leyendas. Y en dos mil veinticinco, la Secretaría de Economía y la Cofepris publicaron en el Diario Oficial dos acuerdos que ajustaron los plazos de las fases del Transitorio Segundo: el del nueve de mayo, y el del treinta y uno de julio, que dejó sin efectos al anterior y es el que rige.",
    "visual": {
     "type": "steps",
     "theme": "light",
@@ -46,8 +46,8 @@
      {
       "icon": "CalendarCheck",
       "text": "2025",
-      "sub": "Acuerdo que ajusta plazos de fases",
-      "at": "acuerdo",
+      "sub": "Acuerdos de plazos (9 may y 31 jul); rige el 31 de julio",
+      "at": "acuerdos",
       "cueFrac": 0.649
      }
     ],
