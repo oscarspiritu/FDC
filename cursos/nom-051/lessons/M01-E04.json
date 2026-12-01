@@ -10,7 +10,7 @@
  "scenes": [
   {
    "n": 1,
-   "texto": "Una empacadora de cereales de Irapuato seguía calculando sus sellos con los criterios de la segunda fase.",
+   "texto": "Una empacadora de cereales de Irapuato no sabía con qué criterios calcular sus sellos: si los de la segunda fase o los de la tercera.",
    "visual": {
     "type": "hero",
     "theme": "dark",
@@ -23,7 +23,7 @@
   },
   {
    "n": 2,
-   "texto": "Su abogada revisó el Diario Oficial y vio que, según el acuerdo de dos mil veinticinco, desde el primero de enero de dos mil veintiséis se aplica íntegramente la Tabla seis. Recalculó, documentó la fecha de revisión y rediseñó antes de imprimir.",
+   "texto": "Su abogada revisó el Diario Oficial y vio que, según el acuerdo publicado el treinta y uno de julio de dos mil veinticinco, la segunda fase llega hasta el treinta y uno de diciembre de dos mil veintisiete, y la Tabla seis se aplica íntegramente desde el primero de enero de dos mil veintiocho. Calculó con los criterios vigentes, documentó la fecha de revisión y programó un recálculo antes de esa fecha.",
    "visual": {
     "type": "steps",
     "theme": "light",
