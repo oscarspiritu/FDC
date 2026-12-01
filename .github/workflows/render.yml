@@ -18,6 +18,11 @@ on:
         required: false
         default: "23"
         type: string
+      publicar_en_rama:
+        description: "Guardar el MP4 en pilotos/ de la rama (para verlo en GitHub sin descargar)"
+        required: false
+        default: false
+        type: boolean
       enviar_al_vps:
         description: "Mandar los MP4 al servidor (/srv/fdc/render-actions). Requiere los secretos FDC_SSH_*"
         required: false
@@ -106,3 +111,23 @@ jobs:
           # Sin --delete: nunca se borra nada en el servidor. --ignore-existing: no pisa lo ya entregado.
           rsync -av --mkpath --ignore-existing --partial -e "$SSH" entrega/ "$FDC_SSH_USER@$FDC_SSH_HOST:$DEST"
           rm -f key
+
+  publicar_en_rama:
+    needs: renderizar
+    if: ${{ inputs.publicar_en_rama }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: pilotos
+          pattern: ${{ inputs.curso }}-*
+          merge-multiple: true
+      - name: Guardar en la rama
+        run: |
+          git config user.name "fdc-actions"; git config user.email "noreply@anthropic.com"
+          git add -f pilotos
+          git commit -m "Pilotos renderizados ${{ inputs.curso }}" || echo "nada que guardar"
+          git push
