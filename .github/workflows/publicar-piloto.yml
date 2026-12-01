@@ -1,0 +1,36 @@
+name: Publicar piloto en el repo
+
+# Toma el MP4/SRT de una ejecución de "Renderizar curso" y lo guarda en pilotos/ de la rama para verlo en GitHub sin descargar.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "ID de la ejecución de Renderizar curso"
+        required: true
+        type: string
+      artefacto:
+        description: "Nombre del artefacto (ej. cfdi-40-complemento-pago-sap-M03-L06)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ inputs.artefacto }}
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: pilotos
+      - name: Guardar en la rama
+        run: |
+          git config user.name "fdc-actions"; git config user.email "noreply@anthropic.com"
+          git add -f pilotos
+          git commit -m "Piloto ${{ inputs.artefacto }} (run ${{ inputs.run_id }})" || echo "nada que guardar"
+          git push
