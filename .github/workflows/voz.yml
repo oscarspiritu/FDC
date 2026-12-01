@@ -17,6 +17,11 @@ on:
         description: "Lecciones separadas por coma (ej. M03-L06)"
         required: true
         type: string
+      toma:
+        description: "Número de toma (1 = NN_v1.mp3; usa 2 para regenerar sin borrar las anteriores)"
+        required: false
+        default: "1"
+        type: string
       confirmar_gasto:
         description: "Escribe SI para autorizar el gasto de esta corrida"
         required: true
@@ -49,7 +54,7 @@ jobs:
         run: |
           set -e
           mkdir -p tk/tools tk/_internal
-          cp scripts/qwen3_tts.py scripts/win_encoding.py scripts/file_transfer.py scripts/cloud_gpu.py scripts/config.py scripts/modal_guard.py tk/tools/
+          cp scripts/qwen3_tts.py scripts/win_encoding.py scripts/file_transfer.py scripts/cloud_gpu.py scripts/config.py scripts/modal_guard.py scripts/pacing.py tk/tools/
           cat > tk/pyproject.toml <<'PY'
           [project]
           name = "tk"
@@ -65,7 +70,7 @@ jobs:
         run: |
           set -e
           uv run --project tk python scripts/tts_batch.py --curso "cursos/${{ inputs.curso }}" \
-            --guiones "cursos/${{ inputs.curso }}/guiones" --toolkit tk --only "${{ inputs.lecciones }}" --jobs 2
+            --guiones "cursos/${{ inputs.curso }}/guiones" --toolkit tk --only "${{ inputs.lecciones }}" --take "${{ inputs.toma }}" --jobs 2
       - name: Guardar audios en la rama
         run: |
           git config user.name "fdc-actions"; git config user.email "noreply@anthropic.com"

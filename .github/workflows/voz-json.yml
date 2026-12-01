@@ -1,0 +1,59 @@
+name: Voz desde voz-json
+
+# Genera solo las tomas "cambia": true de cursos/<curso>/voz/<lección>.json (p. ej. correcciones de NOM-051).
+# Mismos topes y secretos que «Voz en Modal». Guarda los mp3 en cursos/<curso>/audio/<lección>/ en la rama desde la que se lance.
+on:
+  workflow_dispatch:
+    inputs:
+      curso: {description: "Carpeta en cursos/ (ej. nom-051)", required: true, type: string}
+      lecciones: {description: "Lecciones separadas por coma", required: true, type: string}
+      confirmar_gasto: {description: "Escribe SI para autorizar el gasto", required: true, type: string}
+
+permissions:
+  contents: write
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      MODAL_QWEN3_TTS_ENDPOINT_URL: ${{ secrets.MODAL_QWEN3_TTS_ENDPOINT_URL }}
+      MODAL_TOPE_DIA: "3"
+      MODAL_TOPE_MES: "23"
+    steps:
+      - name: Revisar autorización y secretos
+        run: |
+          [ "${{ inputs.confirmar_gasto }}" = "SI" ] || { echo "Falta escribir SI"; exit 1; }
+          [ -n "$MODAL_TOKEN_ID" ] && [ -n "$MODAL_TOKEN_SECRET" ] && [ -n "$MODAL_QWEN3_TTS_ENDPOINT_URL" ] || { echo "Faltan secretos de Modal"; exit 1; }
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: astral-sh/setup-uv@v5
+      - name: ffmpeg (para el tope de palabras por minuto)
+        run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Armar el "toolkit" a partir de scripts/
+        run: |
+          set -e
+          mkdir -p tk/tools tk/_internal
+          cp scripts/qwen3_tts.py scripts/win_encoding.py scripts/file_transfer.py scripts/cloud_gpu.py scripts/config.py scripts/modal_guard.py scripts/pacing.py tk/tools/
+          cat > tk/pyproject.toml <<'PY'
+          [project]
+          name = "tk"
+          version = "0"
+          requires-python = ">=3.10"
+          dependencies = ["requests", "python-dotenv", "modal"]
+          PY
+      - name: Revisar gasto de Modal antes de empezar
+        working-directory: tk
+        run: uv run tools/modal_guard.py
+      - name: Generar voz
+        run: uv run --project tk python scripts/tts_voz.py --curso "${{ inputs.curso }}" --toolkit tk --only "${{ inputs.lecciones }}" --jobs 2
+      - name: Guardar audios en la rama
+        run: |
+          git config user.name "fdc-actions"; git config user.email "noreply@anthropic.com"
+          git add "cursos/${{ inputs.curso }}/audio"
+          git reset -q -- '*.nuevo.mp3' || true
+          git commit -m "Voz ${{ inputs.curso }} ${{ inputs.lecciones }} (Modal, voz-json)" || echo "nada que guardar"
+          git push

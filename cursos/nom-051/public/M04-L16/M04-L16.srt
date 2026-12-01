@@ -1,0 +1,100 @@
+1
+00:00:04,200 --> 00:00:07,040
+La tabla 6 fija los umbrales de la
+
+2
+00:00:07,040 --> 00:00:10,360
+tercera fase, que se aplica íntegramente a partir
+
+3
+00:00:10,360 --> 00:00:12,950
+del 1 de enero de 2028.
+
+4
+00:00:14,334 --> 00:00:18,054
+Para productos sólidos por cada 100 gramos, el
+
+5
+00:00:18,054 --> 00:00:22,354
+sello de energía aplica cuando hay 275 kilocalorías
+
+6
+00:00:22,354 --> 00:00:22,944
+o más.
+
+7
+00:00:23,694 --> 00:00:26,254
+El de azúcares, cuando el 10 % o
+
+8
+00:00:26,254 --> 00:00:29,144
+más de la energía proviene de azúcares libres.
+
+9
+00:00:29,774 --> 00:00:32,454
+El de grasas saturadas, cuando el 10 %
+
+10
+00:00:32,454 --> 00:00:34,974
+o más de la energía proviene de grasas
+
+11
+00:00:34,974 --> 00:00:35,764
+saturadas.
+
+12
+00:00:36,094 --> 00:00:38,414
+El de grasas trans, cuando el 1 %
+
+13
+00:00:38,414 --> 00:00:39,224
+o más.
+
+14
+00:00:40,651 --> 00:00:43,371
+Y el desodio, cuando hay un miligramos o
+
+15
+00:00:43,371 --> 00:00:46,521
+más por kilocaloría, o 300 miligramos o más,
+
+16
+00:00:46,851 --> 00:00:50,001
+en bebidas sin calorías, 45 miligramos o más.
+
+17
+00:00:50,651 --> 00:00:54,291
+Para líquidos, por cada 100 mililitros, 70 kilocalorías
+
+18
+00:00:54,291 --> 00:00:57,191
+totales o más, u 8 kilocalorías de azúcares
+
+19
+00:00:57,191 --> 00:00:57,721
+libres.
+
+20
+00:00:58,171 --> 00:01:00,771
+Mientras llega esa fecha, rigen los criterios de
+
+21
+00:01:00,771 --> 00:01:01,621
+la segunda fase.
+
+22
+00:01:01,931 --> 00:01:04,411
+Verifica siempre la fase vigente en el diario
+
+23
+00:01:04,411 --> 00:01:04,981
+oficial.
+
+24
+00:01:05,531 --> 00:01:07,611
+Sarsolutions te da una hoja de cálculo para
+
+25
+00:01:07,611 --> 00:01:08,321
+evaluarlo.
+

@@ -18,8 +18,8 @@ on:
         required: false
         default: "23"
         type: string
-      publicar_en_rama:
-        description: "Guardar el MP4 en pilotos/ de la rama (para verlo en GitHub sin descargar)"
+      sobrescribir:
+        description: "Reemplazar en el servidor los videos que ya existen (conserva el anterior como .anterior-FECHA)"
         required: false
         default: false
         type: boolean
@@ -44,9 +44,9 @@ jobs:
           set -e
           [ -d "cursos/$CURSO" ] || { echo "No existe cursos/$CURSO"; exit 1; }
           if [ "$LECCIONES" = "todas" ]; then
-            LISTA=$(ls "cursos/$CURSO/public" 2>/dev/null | grep -E '^M[0-9]+-L[0-9]+$' || true)
+            LISTA=$(ls "cursos/$CURSO/public" 2>/dev/null | grep -E '^(M[0-9]+-)?[LE][0-9]+$' || true)
           else
-            LISTA=$(echo "$LECCIONES" | tr ' ,' '\n\n' | grep -E '^M[0-9]+-L[0-9]+$' || true)
+            LISTA=$(echo "$LECCIONES" | tr ' ,' '\n\n' | grep -E '^(M[0-9]+-)?[LE][0-9]+$' || true)
           fi
           [ -n "$LISTA" ] || { echo "No hay lecciones para renderizar"; exit 1; }
           echo "matriz=$(echo "$LISTA" | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
@@ -101,6 +101,7 @@ jobs:
           FDC_SSH_USER: ${{ secrets.FDC_SSH_USER }}
           FDC_SSH_KEY: ${{ secrets.FDC_SSH_KEY }}
           CURSO: ${{ inputs.curso }}
+          SOBRESCRIBIR: ${{ inputs.sobrescribir }}
         run: |
           set -e
           [ -n "$FDC_SSH_KEY" ] && [ -n "$FDC_SSH_HOST" ] && [ -n "$FDC_SSH_USER" ] || { echo "Faltan los secretos FDC_SSH_HOST / FDC_SSH_USER / FDC_SSH_KEY"; exit 1; }
@@ -109,7 +110,12 @@ jobs:
           # La llave del servidor está limitada con rrsync a /srv/fdc/render-actions: la ruta es relativa a esa carpeta.
           DEST="$CURSO/"
           # Sin --delete: nunca se borra nada en el servidor. --ignore-existing: no pisa lo ya entregado.
-          rsync -av --mkpath --ignore-existing --partial -e "$SSH" entrega/ "$FDC_SSH_USER@$FDC_SSH_HOST:$DEST"
+          if [ "$SOBRESCRIBIR" = "true" ]; then
+            # Reemplaza lo existente (por contenido) y deja la copia anterior como <archivo>.anterior-FECHA en el mismo lugar.
+            rsync -av --mkpath --checksum --backup --suffix=".anterior-$(date +%Y%m%d-%H%M)" --partial -e "$SSH" entrega/ "$FDC_SSH_USER@$FDC_SSH_HOST:$DEST"
+          else
+            rsync -av --mkpath --ignore-existing --partial -e "$SSH" entrega/ "$FDC_SSH_USER@$FDC_SSH_HOST:$DEST"
+          fi
           rm -f key
 
   publicar_en_rama:

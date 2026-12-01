@@ -1,0 +1,26 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": true,
+  "text": "La Tabla seis fija los umbrales de la tercera fase, que se aplica íntegramente a partir del primero de enero de dos mil veintiocho."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": false,
+  "text": "Para productos sólidos, por cada cien gramos, el sello de energía aplica cuando hay doscientas setenta y cinco kilocalorías o más. El de azúcares, cuando el diez por ciento o más de la energía proviene de azúcares libres. El de grasas saturadas, cuando el diez por ciento o más de la energía proviene de grasas saturadas. El de grasas trans, cuando el uno por ciento o más."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": true,
+  "text": "Y el de sodio, cuando hay un miligramo o más por kilocaloría, o trescientos miligramos o más; en bebidas sin calorías, cuarenta y cinco miligramos o más. Para líquidos, por cada cien mililitros, setenta kilocalorías totales o más, u ocho kilocalorías de azúcares libres. Mientras llega esa fecha, rigen los criterios de la segunda fase; verifica siempre la fase vigente en el Diario Oficial. Sar Solutions te da una hoja de cálculo para evaluarlo."
+ }
+]

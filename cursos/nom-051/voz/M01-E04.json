@@ -1,0 +1,26 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions-mujer",
+  "voz": "F2",
+  "cambia": true,
+  "text": "Una empacadora de cereales de Irapuato no sabía con qué criterios calcular sus sellos: si los de la segunda fase o los de la tercera."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions-mujer",
+  "voz": "F2",
+  "cambia": true,
+  "text": "Su abogada revisó el Diario Oficial y vio que, según el acuerdo publicado el treinta y uno de julio de dos mil veinticinco, la segunda fase llega hasta el treinta y uno de diciembre de dos mil veintisiete, y la Tabla seis se aplica íntegramente desde el primero de enero de dos mil veintiocho. Calculó con los criterios vigentes, documentó la fecha de revisión y programó un recálculo antes de esa fecha."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions-mujer",
+  "voz": "F2",
+  "cambia": false,
+  "text": "Lo que pide el punto: dejar por escrito la versión y la fecha con la que calculas."
+ }
+]
