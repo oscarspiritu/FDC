@@ -23,6 +23,11 @@ on:
         required: false
         default: false
         type: boolean
+      publicar_en_rama:
+        description: "Guardar el MP4 en pilotos/ de la rama (para verlo en GitHub sin descargar)"
+        required: false
+        default: false
+        type: boolean
       enviar_al_vps:
         description: "Mandar los MP4 al servidor (/srv/fdc/render-actions). Requiere los secretos FDC_SSH_*"
         required: false
