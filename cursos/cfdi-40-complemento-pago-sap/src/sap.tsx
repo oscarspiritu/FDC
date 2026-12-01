@@ -4,16 +4,17 @@
  * Estado: SIN PROBAR (se prueba con el piloto M03-L06).
  */
 import React from "react";
-import { AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile } from "remotion";
+import { AbsoluteFill, Freeze, Img, OffthreadVideo, Sequence, staticFile } from "remotion";
 import { C, sans, s } from "./theme";
 import { Captions, Cap, Cierre, LogoReveal, Soundtrack, VO } from "./course";
 import { Headline, InkBackdrop, MaskLine, Reveal, Rule } from "./ui";
 
-export type SapSeg = { start: number; dur?: number; texto: string; file: string };
+export type SapSeg = { start: number; dur: number; texto: string; file: string; ancla: number; play: number; slot: number };
 export type SapLesson = {
   id: string; curso: string; modulo: string; titulo: string;
   videoSeg: number; // duración de la grabación en segundos
   segs: SapSeg[];
+  caps: Cap[]; // relativos al inicio de la grabación
 };
 
 export const ENTRADA = 3.6;
@@ -21,22 +22,11 @@ export const CIERRE = 4.5;
 export const total = (l: SapLesson) => ENTRADA + l.videoSeg + CIERRE;
 
 // Duración estimada (150 ppm) mientras no haya audio real medido.
-const durDe = (g: SapSeg) => g.dur ?? Math.max(2, g.texto.split(/\s+/).length / 2.5);
+const durDe = (g: SapSeg) => g.dur;
 
 // Subtítulos provisionales: trozos de ~9 palabras repartidos en la duración del tramo.
 // Se reemplazan por los tiempos de Whisper cuando haya voz real.
-export const capsDe = (l: SapLesson): Cap[] => {
-  const out: Cap[] = [];
-  for (const g of l.segs) {
-    const w = g.texto.split(/\s+/);
-    const n = Math.ceil(w.length / 9);
-    const d = durDe(g) / n;
-    for (let i = 0; i < n; i++) {
-      out.push({ text: w.slice(i * 9, i * 9 + 9).join(" "), s: ENTRADA + g.start + i * d, e: ENTRADA + g.start + (i + 1) * d });
-    }
-  }
-  return out;
-};
+export const capsDe = (l: SapLesson): Cap[] => l.caps.map((c) => ({ ...c, s: c.s + ENTRADA, e: c.e + ENTRADA }));
 
 const Entrada: React.FC<{ l: SapLesson }> = ({ l }) => (
   <AbsoluteFill>
@@ -70,7 +60,20 @@ export const SapVideo: React.FC<{ l: SapLesson }> = ({ l }) => {
     <AbsoluteFill style={{ background: C.ink }}>
       <Sequence from={0} durationInFrames={s(ENTRADA)}><Entrada l={l} /></Sequence>
       <Sequence from={s(ENTRADA)} durationInFrames={s(l.videoSeg)}>
-        <OffthreadVideo src={staticFile(`${l.id}/grabacion.mp4`)} muted style={{ width: "100%", height: "100%", objectFit: "contain" }} />
+        {l.segs.map((g) => (
+          <Sequence key={g.file} from={s(g.start)} durationInFrames={s(g.slot)}>
+            <Sequence from={0} durationInFrames={s(g.play)}>
+              <OffthreadVideo src={staticFile(`${l.id}/grabacion.mp4`)} startFrom={s(g.ancla)} muted style={{ width: "100%", height: "100%", objectFit: "contain" }} />
+            </Sequence>
+            {g.slot > g.play ? (
+              <Sequence from={s(g.play)} durationInFrames={s(g.slot - g.play)}>
+                <Freeze frame={0}>
+                  <OffthreadVideo src={staticFile(`${l.id}/grabacion.mp4`)} startFrom={Math.max(0, s(g.ancla + g.play) - 1)} muted style={{ width: "100%", height: "100%", objectFit: "contain" }} />
+                </Freeze>
+              </Sequence>
+            ) : null}
+          </Sequence>
+        ))}
         <Marca />
       </Sequence>
       <Sequence from={s(ENTRADA + l.videoSeg)} durationInFrames={s(CIERRE)}><Cierre /></Sequence>

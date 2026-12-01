@@ -1,0 +1,160 @@
+1
+00:00:03,600 --> 00:00:06,770
+Bienvenido a esta práctica de SAR Solutions. Vas a
+
+2
+00:00:06,770 --> 00:00:09,630
+recorrer, de principio a fin, el ciclo de una
+
+3
+00:00:09,630 --> 00:00:12,550
+venta en SAP: el pedido, la entrega con salida
+
+4
+00:00:12,550 --> 00:00:15,410
+de mercancías y la factura. Esa factura es la
+
+5
+00:00:15,410 --> 00:00:18,140
+que después se timbra como CFDI de ingreso.
+
+6
+00:00:28,600 --> 00:00:33,330
+Entramos a VA01 y capturamos un pedido estándar: clase
+
+7
+00:00:33,330 --> 00:00:37,710
+TA, organización de ventas DLM1, canal 10 y sector
+
+8
+00:00:37,710 --> 00:00:42,090
+00. El cliente es el 139504, Minisuper Las Palmas,
+
+9
+00:00:42,090 --> 00:00:46,300
+en Puebla. Fíjate que SAP trae solo la condición
+
+10
+00:00:46,300 --> 00:00:50,410
+de pago DL30: crédito a treinta días, es decir,
+
+11
+00:00:50,410 --> 00:00:55,580
+pago en parcialidades o diferido, PPD. Esto importa, porque
+
+12
+00:00:55,580 --> 00:00:59,700
+más adelante define el método de pago del CFDI.
+
+13
+00:01:00,200 --> 00:01:04,880
+Agregamos el material DLM-COM-08, detergente en polvo de un
+
+14
+00:01:04,880 --> 00:01:08,440
+kilo, seis piezas. SAP nos avisa que falta la
+
+15
+00:01:08,440 --> 00:01:12,010
+condición obligatoria PR00, que es el precio.
+
+16
+00:01:12,510 --> 00:01:15,220
+En este sistema de prácticas el precio no se
+
+17
+00:01:15,220 --> 00:01:18,430
+propone solo, así que lo escribimos a mano: cuarenta
+
+18
+00:01:18,430 --> 00:01:21,020
+y cinco pesos por pieza. El valor neto del
+
+19
+00:01:21,020 --> 00:01:23,360
+pedido es de doscientos setenta pesos.
+
+20
+00:01:23,860 --> 00:01:28,440
+Grabamos. Si aparece la pantalla de Remote Logon, solo
+
+21
+00:01:28,440 --> 00:01:33,440
+cierra sesión. SAP confirma: pedido estándar 20920 grabado.
+
+22
+00:01:41,860 --> 00:01:46,870
+Segundo paso: la entrega. En VL01N escribimos el puesto
+
+23
+00:01:46,870 --> 00:01:51,050
+de expedición DLM1, la fecha de selección y el
+
+24
+00:01:51,050 --> 00:01:53,600
+pedido 20920, y damos Enter.
+
+25
+00:02:01,860 --> 00:02:06,930
+En la pestaña Picking confirmamos la cantidad: seis piezas,
+
+26
+00:02:06,930 --> 00:02:08,390
+del almacén 0001.
+
+27
+00:02:21,860 --> 00:02:27,500
+Contabilizamos la salida de mercancías y SAP responde: entrega
+
+28
+00:02:27,500 --> 00:02:32,230
+80019900 grabada. La mercancía ya salió del almacén.
+
+29
+00:02:36,860 --> 00:02:42,650
+Tercer paso: la factura, en VF01. SAP propone la
+
+30
+00:02:42,650 --> 00:02:46,270
+entrega 80019900; damos Enter.
+
+31
+00:02:51,860 --> 00:02:55,430
+El resumen muestra una factura F2, seis piezas, valor
+
+32
+00:02:55,430 --> 00:02:59,140
+neto de doscientos setenta pesos e impuesto de cuarenta
+
+33
+00:02:59,140 --> 00:03:02,640
+y tres pesos con veinte centavos. Una aclaración: en
+
+34
+00:03:02,640 --> 00:03:06,220
+el esquema el impuesto aparece con el nombre heredado
+
+35
+00:03:06,220 --> 00:03:10,130
+I.E.P.S. México, pero el importe, el dieciséis por ciento,
+
+36
+00:03:10,130 --> 00:03:10,800
+es el IVA.
+
+37
+00:03:11,860 --> 00:03:16,250
+Grabamos, y la barra de estado dice: documento 90041254
+
+38
+00:03:16,250 --> 00:03:19,840
+grabado. Con esto termina la parte de SAP; el
+
+39
+00:03:19,840 --> 00:03:23,600
+timbrado de esta factura lo vemos en la lección
+
+40
+00:03:23,600 --> 00:03:26,310
+siguiente. Esto fue SAR Solutions.
+
