@@ -49,7 +49,7 @@ jobs:
         run: |
           set -e
           mkdir -p tk/tools tk/_internal
-          cp scripts/qwen3_tts.py scripts/win_encoding.py scripts/file_transfer.py scripts/cloud_gpu.py scripts/config.py scripts/modal_guard.py tk/tools/
+          cp scripts/qwen3_tts.py scripts/win_encoding.py scripts/file_transfer.py scripts/cloud_gpu.py scripts/config.py scripts/modal_guard.py scripts/pacing.py tk/tools/
           cat > tk/pyproject.toml <<'PY'
           [project]
           name = "tk"
