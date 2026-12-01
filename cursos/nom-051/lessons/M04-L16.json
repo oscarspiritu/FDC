@@ -15,7 +15,7 @@
     "theme": "dark",
     "kicker": "SELLOS DE ADVERTENCIA",
     "title": "Perfiles\n*nutrimentales*",
-    "body": "Tabla 6",
+    "body": "Tabla 6 · 3.ª fase (desde 1 ene 2028)",
     "icon": "Table",
     "titleAt": 0.15
    }
@@ -88,7 +88,7 @@
       "cueFrac": 0.661
      }
     ],
-    "body": "Verifica siempre la fase vigente",
+    "body": "Hasta el 31 dic 2027 rigen los criterios de la 2.ª fase; verifica la fase vigente",
     "titleAt": 0.15
    }
   }

@@ -40,14 +40,14 @@
      {
       "icon": "Flag",
       "text": "2.ª fase",
-      "sub": "Desde 1 oct 2023; ampliada al 31 dic 2025",
+      "sub": "Desde 1 oct 2023; ampliada al 31 dic 2027",
       "at": "veintitrés",
       "cueFrac": 0.326
      },
      {
       "icon": "Flag",
       "text": "3.ª fase",
-      "sub": "Desde 1 ene 2026: 4.5.3 y Tabla 6 completos",
+      "sub": "Desde 1 ene 2028: 4.5.3 y Tabla 6 completos",
       "at": "comienza",
       "cueFrac": 0.652
      }
@@ -64,7 +64,7 @@
     "theme": "dark",
     "kicker": "SITUACIÓN VIGENTE",
     "title": "Revisa el DOF\nantes de *imprimir*",
-    "body": "El 4.5.3 está en proceso de modificación",
+    "body": "Acuerdo DOF 31-jul-2025; el 4.5.3 está en proceso de modificación",
     "icon": "Search",
     "titleAt": 0.15
    }
