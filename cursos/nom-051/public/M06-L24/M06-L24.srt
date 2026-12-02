@@ -1,10 +1,10 @@
 1
-00:00:04,200 --> 00:00:08,080
-El número 6 .2 regula declaraciones de propiedades
+00:00:04,200 --> 00:00:09,160
+El número 6.2 regula declaraciones de propiedades condicionales
 
 2
-00:00:08,080 --> 00:00:10,330
-condicionales y el 6 .3.
+00:00:09,160 --> 00:00:10,330
+y el 6.3.
 
 3
 00:00:10,640 --> 00:00:13,030
@@ -19,20 +19,20 @@ Condicional significa que solo se permiten si se
 cumplen condiciones específicas, por ejemplo, un perfil nutrimental.
 
 6
-00:00:21,760 --> 00:00:24,460
-Según el numeral 6 .3, si el producto
+00:00:21,760 --> 00:00:24,760
+Según el numeral 6.3, si el producto lleva
 
 7
-00:00:24,460 --> 00:00:27,300
-lleva sello o leyendas precautorias, no puede hacer
+00:00:24,760 --> 00:00:28,020
+sello o leyendas precautorias, no puede hacer declaraciones
 
 8
-00:00:27,300 --> 00:00:31,170
-declaraciones saludables ni declaraciones nutrimentales ligadas al sello.
+00:00:28,020 --> 00:00:31,170
+saludables ni declaraciones nutrimentales ligadas al sello.
 
 9
 00:00:32,400 --> 00:00:35,600
-Sar Solutions te enseña a revisar compatibilidad antes
+SAR Solutions te enseña a revisar compatibilidad antes
 
 10
 00:00:35,600 --> 00:00:36,390

@@ -1,52 +1,44 @@
 1
-00:00:04,200 --> 00:00:08,400
-El numeral 7 .1 .4 establece que, si
+00:00:04,200 --> 00:00:08,740
+El numeral 7.1.4 establece que, si la lista
 
 2
-00:00:08,400 --> 00:00:11,610
-la lista incluye cafeína añadida en cualquier cantidad,
+00:00:08,740 --> 00:00:12,700
+incluye cafeína añadida en cualquier cantidad, la etiqueta
 
 3
-00:00:12,080 --> 00:00:17,060
-la etiqueta debe decir Contiene cafeína, evitar en
+00:00:12,700 --> 00:00:17,450
+debe decir Contiene cafeína, evitar en niños.
 
 4
-00:00:17,060 --> 00:00:17,450
-niños.
+00:00:18,880 --> 00:00:24,600
+Según el numeral 4.5.3.4.7, va en la parte
 
 5
-00:00:18,880 --> 00:00:23,610
-Según el numeral 4 .5 .3 .4 .7,
+00:00:24,600 --> 00:00:27,640
+superior derecha de la superficie principal, y si
 
 6
-00:00:23,960 --> 00:00:25,720
-va en la parte superior derecha de la
+00:00:27,640 --> 00:00:29,370
+hay sellos debajo de ellos.
 
 7
-00:00:25,720 --> 00:00:28,940
-superficie principal, y si hay sellos debajo de
-
-8
-00:00:28,940 --> 00:00:29,370
-ellos.
-
-9
 00:00:30,160 --> 00:00:33,100
 En productos de superficie principal de 20 cm²
 
-10
+8
 00:00:33,100 --> 00:00:35,960
 o menos pueden ir sin recuadro, con las
 
-11
+9
 00:00:35,960 --> 00:00:38,530
-condiciones del numeral A .3 .2.
+condiciones del numeral A.3.2.
 
-12
-00:00:39,540 --> 00:00:42,340
-Sarsolutions te recomienda revisar la cafeína también en
+10
+00:00:39,540 --> 00:00:42,100
+SAR Solutions te recomienda revisar la cafeína también
 
-13
-00:00:42,340 --> 00:00:43,650
-extractos como guarana.
+11
+00:00:42,100 --> 00:00:43,650
+en extractos como guaraná.
 

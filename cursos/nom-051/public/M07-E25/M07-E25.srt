@@ -16,7 +16,7 @@ correspondía a un solo sello con el número
 
 5
 00:00:15,960 --> 00:00:17,690
-de nutrimientos en exceso.
+de nutrimentos en exceso.
 
 6
 00:00:18,060 --> 00:00:20,750
@@ -32,5 +32,5 @@ Lo que pide el punto, usar la regla
 
 9
 00:00:26,060 --> 00:00:27,270
-de embases pequeños.
+de envases pequeños.
 

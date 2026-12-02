@@ -1,18 +1,18 @@
 1
-00:00:04,200 --> 00:00:07,770
-El número al 7 .1 .3 exige que,
+00:00:04,200 --> 00:00:08,500
+El numeral 7.1.3 exige que, si la lista
 
 2
-00:00:08,040 --> 00:00:10,940
-si la lista de ingredientes incluye edulcorantes, la
+00:00:08,500 --> 00:00:11,840
+de ingredientes incluye edulcorantes, la etiqueta lleve la
 
 3
-00:00:10,940 --> 00:00:12,370
-etiqueta lleve la leyenda.
+00:00:11,840 --> 00:00:12,370
+leyenda.
 
 4
 00:00:13,820 --> 00:00:17,350
-Contiene dulcorantes, no recomendable niños.
+Contiene edulcorantes, no recomendable niños.
 
 5
 00:00:19,040 --> 00:00:21,700
@@ -31,10 +31,10 @@ Si la lista tiene sucralosa, aspartame o similares,
 la leyenda va.
 
 9
-00:00:28,200 --> 00:00:30,400
-Sarsolutions te enseña a revisar la lista línea
+00:00:28,200 --> 00:00:30,140
+SAR Solutions te enseña a revisar la lista
 
 10
-00:00:30,400 --> 00:00:31,050
-por línea.
+00:00:30,140 --> 00:00:31,050
+línea por línea.
 

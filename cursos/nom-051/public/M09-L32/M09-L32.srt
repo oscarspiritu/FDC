@@ -12,7 +12,7 @@ una empresa ficticia de Yucatán.
 
 4
 00:00:12,920 --> 00:00:15,170
-Tienes ellos en el orden incorrecto.
+Tiene sellos en el orden incorrecto.
 
 5
 00:00:15,340 --> 00:00:17,230
@@ -28,21 +28,21 @@ con tinta que se borra.
 
 8
 00:00:22,662 --> 00:00:26,142
-Con la lista del vídeo anterior, localiza cada
+Con la lista del video anterior, localiza cada
 
 9
 00:00:26,142 --> 00:00:28,412
-error, pausa el vídeo y hazlo.
+error, pausa el video y hazlo.
 
 10
 00:00:28,862 --> 00:00:29,952
 Luego comparamos.
 
 11
-00:00:30,542 --> 00:00:33,242
-Sarsolutions te enseña que corregir una etiqueta es
+00:00:30,542 --> 00:00:32,962
+SAR Solutions te enseña que corregir una etiqueta
 
 12
-00:00:33,242 --> 00:00:35,072
-un proceso, no un juicio.
+00:00:32,962 --> 00:00:35,072
+es un proceso, no un juicio.
 

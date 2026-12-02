@@ -16,7 +16,7 @@ Profeco lo detectó en una revisión en tiendas.
 
 5
 00:00:16,035 --> 00:00:18,165
-Corrigieron la etiqueta con más adrenada.
+Corrigieron la etiqueta con masa drenada.
 
 6
 00:00:19,475 --> 00:00:22,635
@@ -24,5 +24,5 @@ Lo que pide el punto, declarar contenido neto
 
 7
 00:00:22,635 --> 00:00:24,525
-y se aplica más adrenada.
+y si aplica, masa drenada.
 

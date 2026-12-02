@@ -4,7 +4,7 @@ Un cereal de caja de una empresa de
 
 2
 00:00:06,400 --> 00:00:09,670
-hermosillo se vendía como saludables sin sellos.
+hermosillo se vendía como saludable sin sellos.
 
 3
 00:00:11,108 --> 00:00:14,328
@@ -24,7 +24,7 @@ Rediseñaron la caja.
 
 7
 00:00:19,848 --> 00:00:22,528
-Lo que pide el punto, evalúar el perfil
+Lo que pide el punto, evaluar el perfil
 
 8
 00:00:22,528 --> 00:00:24,478

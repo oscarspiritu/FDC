@@ -51,12 +51,12 @@ enero de 2028.
 A partir de esa fecha se aplica íntegramente
 
 14
-00:00:42,720 --> 00:00:46,600
-el número 4 .5 .3 y la tabla
+00:00:42,720 --> 00:00:47,140
+el numeral 4.5.3 y la tabla 6 de
 
 15
-00:00:46,600 --> 00:00:48,670
-6 de perfiles nutrimentales.
+00:00:47,140 --> 00:00:48,670
+perfiles nutrimentales.
 
 16
 00:00:50,076 --> 00:00:52,156
@@ -71,22 +71,18 @@ enero de 2026.
 Además, el Programa Nacional de Infraestructura de la
 
 19
-00:00:57,096 --> 00:01:00,876
-Calidad 2025 prevé una modificación al numeral 4
+00:00:57,096 --> 00:01:02,646
+Calidad 2025 prevé una modificación al numeral 4.5.3.
 
 20
-00:01:00,876 --> 00:01:02,646
-.5 .3.
-
-21
 00:01:03,256 --> 00:01:05,996
 Por eso, antes de imprimir, revisa en el
 
-22
+21
 00:01:05,996 --> 00:01:08,826
 diario oficial si ya se publicó otra modificación.
 
-23
+22
 00:01:09,416 --> 00:01:11,566
-Sar Solutions te enseña a ubicarla.
+SAR Solutions te enseña a ubicarla.
 

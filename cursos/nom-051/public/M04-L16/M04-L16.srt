@@ -51,50 +51,54 @@ El de grasas trans, cuando el 1 %
 o más.
 
 14
-00:00:40,651 --> 00:00:43,371
-Y el desodio, cuando hay un miligramos o
+00:00:40,651 --> 00:00:43,131
+Y el de sodio, cuando hay un miligramo
 
 15
-00:00:43,371 --> 00:00:46,521
-más por kilocaloría, o 300 miligramos o más,
+00:00:43,131 --> 00:00:46,151
+o más por kilocaloría, o 300 miligramos o
 
 16
-00:00:46,851 --> 00:00:50,001
-en bebidas sin calorías, 45 miligramos o más.
+00:00:46,151 --> 00:00:49,631
+más, en bebidas sin calorías, 45 miligramos o
 
 17
+00:00:49,631 --> 00:00:50,001
+más.
+
+18
 00:00:50,651 --> 00:00:54,291
 Para líquidos, por cada 100 mililitros, 70 kilocalorías
 
-18
+19
 00:00:54,291 --> 00:00:57,191
 totales o más, u 8 kilocalorías de azúcares
 
-19
+20
 00:00:57,191 --> 00:00:57,721
 libres.
 
-20
+21
 00:00:58,171 --> 00:01:00,771
 Mientras llega esa fecha, rigen los criterios de
 
-21
+22
 00:01:00,771 --> 00:01:01,621
 la segunda fase.
 
-22
+23
 00:01:01,931 --> 00:01:04,411
 Verifica siempre la fase vigente en el diario
 
-23
+24
 00:01:04,411 --> 00:01:04,981
 oficial.
 
-24
-00:01:05,531 --> 00:01:07,611
-Sarsolutions te da una hoja de cálculo para
-
 25
-00:01:07,611 --> 00:01:08,321
-evaluarlo.
+00:01:05,531 --> 00:01:07,391
+SAR Solutions te da una hoja de cálculo
+
+26
+00:01:07,391 --> 00:01:08,321
+para evaluarlo.
 

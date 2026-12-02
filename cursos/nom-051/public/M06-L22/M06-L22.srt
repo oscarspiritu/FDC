@@ -1,14 +1,14 @@
 1
-00:00:04,200 --> 00:00:08,260
-El numeral 4 .1 .5 aplica a productos
+00:00:04,200 --> 00:00:08,920
+El numeral 4.1.5 aplica a productos con uno
 
 2
-00:00:08,260 --> 00:00:10,960
-con uno o más sellos de advertencia o
+00:00:08,920 --> 00:00:11,260
+o más sellos de advertencia o con la
 
 3
-00:00:10,960 --> 00:00:12,710
-con la leyenda de edulcorantes.
+00:00:11,260 --> 00:00:12,710
+leyenda de edulcorantes.
 
 4
 00:00:14,111 --> 00:00:16,831
@@ -19,24 +19,24 @@ Estos productos no deben incluir en la etiqueta
 personajes infantiles, animaciones, dibujos animados, celebridades, deportistas o
 
 6
-00:00:21,991 --> 00:00:26,111
-mascotas, ni elementos interactivos como juegos visuales espaciales
+00:00:21,991 --> 00:00:26,191
+mascotas, ni elementos interactivos como juegos visual-espaciales o
 
 7
-00:00:26,111 --> 00:00:30,181
-o descargas digitales, que, dirigidos a niños, inciten,
+00:00:26,191 --> 00:00:30,951
+descargas digitales, que, dirigidos a niños, inciten, promuevan
 
 8
-00:00:30,431 --> 00:00:33,271
-promuevan o fomenten el consumo, la compra o
+00:00:30,951 --> 00:00:33,371
+o fomenten el consumo, la compra o la
 
 9
-00:00:33,271 --> 00:00:35,551
-la elección de productos con exceso de nutrimientos
+00:00:33,371 --> 00:00:36,191
+elección de productos con exceso de nutrimentos críticos
 
 10
-00:00:35,551 --> 00:00:37,361
-críticos o con edulcorantes.
+00:00:36,191 --> 00:00:37,361
+o con edulcorantes.
 
 11
 00:00:38,851 --> 00:00:41,851
@@ -47,10 +47,10 @@ Tampoco se pueden hacer referencias a elementos ajenos
 con esas mismas finalidades.
 
 13
-00:00:44,371 --> 00:00:47,971
-Sarsolutions te recomienda revisar el arte completo, incluyendo
+00:00:44,371 --> 00:00:47,261
+SAR Solutions te recomienda revisar el arte completo,
 
 14
-00:00:47,971 --> 00:00:49,921
-códigos QR y pestañas.
+00:00:47,471 --> 00:00:49,921
+incluyendo códigos QR y pestañas.
 

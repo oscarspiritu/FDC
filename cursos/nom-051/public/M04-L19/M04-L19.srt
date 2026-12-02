@@ -27,6 +27,10 @@ La norma incluye figuras con las proporciones, y
 es importante usar los archivos de referencia oficiales.
 
 8
-00:00:27,740 --> 00:00:31,370
-Sarsolutions te recomienda guardar los archivos vectoriales aprobados.
+00:00:27,740 --> 00:00:30,760
+SAR Solutions te recomienda guardar los archivos vectoriales
+
+9
+00:00:30,760 --> 00:00:31,370
+aprobados.
 

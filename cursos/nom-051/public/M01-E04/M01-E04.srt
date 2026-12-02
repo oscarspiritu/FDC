@@ -1,18 +1,18 @@
 1
-00:00:04,200 --> 00:00:07,080
-Una empacadora de cereales de ira puato no
+00:00:04,200 --> 00:00:07,520
+Una empacadora de cereales de Irapuato no sabía
 
 2
-00:00:07,080 --> 00:00:10,420
-sabía con qué criterios calcular sus sellos, si
+00:00:07,520 --> 00:00:10,620
+con qué criterios calcular sus sellos, si los
 
 3
-00:00:10,420 --> 00:00:12,480
-los de la segunda fase o los de
+00:00:10,620 --> 00:00:12,620
+de la segunda fase o los de la
 
 4
-00:00:12,480 --> 00:00:13,210
-la tercera.
+00:00:12,620 --> 00:00:13,210
+tercera.
 
 5
 00:00:14,704 --> 00:00:18,004
@@ -44,7 +44,7 @@ Calculó con los criterios vigentes, documentó la fecha
 
 12
 00:00:36,944 --> 00:00:39,684
-de revisión y programó un recalculo antes de
+de revisión y programó un recálculo antes de
 
 13
 00:00:39,684 --> 00:00:40,434

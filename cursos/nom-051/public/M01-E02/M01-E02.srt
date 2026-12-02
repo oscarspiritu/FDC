@@ -3,16 +3,16 @@
 En una embotelladora de jugos de Guadalajara, el
 
 2
-00:00:07,360 --> 00:00:10,220
-diseñador puso los sellos en la contra etiqueta,
+00:00:07,360 --> 00:00:10,480
+diseñador puso los sellos en la contraetiqueta, junto
 
 3
-00:00:10,220 --> 00:00:12,740
-junto al código de barras, porque se veía
+00:00:10,480 --> 00:00:13,020
+al código de barras, porque se veía más
 
 4
-00:00:12,740 --> 00:00:13,650
-más limpio.
+00:00:13,020 --> 00:00:13,650
+limpio.
 
 5
 00:00:14,867 --> 00:00:17,567
@@ -28,7 +28,7 @@ Era la cara que ve el cliente en
 
 8
 00:00:21,807 --> 00:00:22,477
-el anacel.
+el anaquel.
 
 9
 00:00:22,767 --> 00:00:25,137

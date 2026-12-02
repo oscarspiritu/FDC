@@ -1,6 +1,6 @@
 1
 00:00:04,200 --> 00:00:08,410
-El numeral 4 .5 trata el etiquetado nutrimental.
+El numeral 4.5 trata el etiquetado nutrimental.
 
 2
 00:00:09,820 --> 00:00:13,280
@@ -15,12 +15,12 @@ obligatoria y la información nutrimental complementaria que incluye
 los sellos.
 
 5
-00:00:18,100 --> 00:00:21,300
-En el numeral 4 .5 .1 se establecen
+00:00:18,100 --> 00:00:22,040
+En el numeral 4.5.1 se establecen los componentes
 
 6
-00:00:21,300 --> 00:00:24,050
-los componentes que forman parte de ese etiquetado.
+00:00:22,040 --> 00:00:24,050
+que forman parte de ese etiquetado.
 
 7
 00:00:26,240 --> 00:00:29,060
@@ -35,6 +35,10 @@ técnica del producto y en los sellos como
 el aviso de advertencia.
 
 10
-00:00:33,860 --> 00:00:36,850
-Sarsolutions te enseña a prepararlas en ese orden.
+00:00:33,860 --> 00:00:36,360
+SAR Solutions te enseña a prepararlas en ese
+
+11
+00:00:36,360 --> 00:00:36,850
+orden.
 

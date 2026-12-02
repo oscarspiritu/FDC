@@ -8,11 +8,11 @@ sello a un centímetro de ancho, cuando su
 
 3
 00:00:09,580 --> 00:00:11,770
-superficie pedía 2 .5.
+superficie pedía 2.5.
 
 4
 00:00:13,359 --> 00:00:14,909
-Una revisión no detectó.
+Una revisión lo detectó.
 
 5
 00:00:15,139 --> 00:00:16,169

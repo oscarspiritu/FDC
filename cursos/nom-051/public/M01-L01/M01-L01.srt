@@ -1,34 +1,34 @@
 1
-00:00:04,200 --> 00:00:07,060
-Bienvenido a este curso de Sarsolution sobre el
+00:00:04,200 --> 00:00:06,900
+Bienvenido a este curso de SAR Solutions sobre
 
 2
-00:00:07,060 --> 00:00:08,990
-etiquetado de alimentos y bebidas.
+00:00:06,900 --> 00:00:08,990
+el etiquetado de alimentos y bebidas.
 
 3
-00:00:09,620 --> 00:00:13,480
-La norma oficial mexicana NOM -051 establece la
+00:00:09,620 --> 00:00:13,700
+La norma oficial mexicana NOM-051 establece la información
 
 4
-00:00:13,480 --> 00:00:16,020
-información comercial y sanitaria que debe llevar la
+00:00:13,700 --> 00:00:16,480
+comercial y sanitaria que debe llevar la etiqueta
 
 5
-00:00:16,020 --> 00:00:18,640
-etiqueta de los alimentos y bebidas no alcohólicas
+00:00:16,480 --> 00:00:19,470
+de los alimentos y bebidas no alcohólicas preenvasados,
 
 6
-00:00:18,640 --> 00:00:22,110
-pre -embasados, sean de fabricación nacional o extranjera.
+00:00:19,740 --> 00:00:22,110
+sean de fabricación nacional o extranjera.
 
 7
-00:00:23,491 --> 00:00:25,911
-Pre -embasado quiere decir que el producto ya
+00:00:23,491 --> 00:00:26,071
+Pre-embasado quiere decir que el producto ya viene
 
 8
-00:00:25,911 --> 00:00:28,021
-viene embasado cuando llega al consumidor.
+00:00:26,071 --> 00:00:28,021
+envasado cuando llega al consumidor.
 
 9
 00:00:28,271 --> 00:00:30,821
@@ -56,7 +56,7 @@ esa norma no tome como referencia a la
 
 15
 00:00:44,411 --> 00:00:45,981
-NOM -051.
+NOM-051.
 
 16
 00:00:46,511 --> 00:00:48,991
@@ -64,7 +64,7 @@ Tampoco a los productos a granel ni a
 
 17
 00:00:48,991 --> 00:00:50,571
-los que se embasan en el punto de
+los que se envasan en el punto de
 
 18
 00:00:50,571 --> 00:00:51,121
@@ -91,26 +91,22 @@ Antes de cada etiqueta, la pregunta es la
 misma.
 
 24
-00:01:03,851 --> 00:01:06,091
-Mi producto está pre -embasado y no está
+00:01:03,851 --> 00:01:06,881
+Mi producto está preenvasado y no está excluido?
 
 25
-00:01:06,091 --> 00:01:06,881
-excluido?
-
-26
 00:01:07,231 --> 00:01:09,491
 Si la respuesta es sí, la norma te
 
-27
+26
 00:01:09,491 --> 00:01:10,101
 aplica.
 
-28
-00:01:10,531 --> 00:01:13,491
-En Sarsolutions te enseñamos a revisarlo paso a
+27
+00:01:10,531 --> 00:01:13,311
+En SAR Solutions te enseñamos a revisarlo paso
 
-29
-00:01:13,491 --> 00:01:13,921
-paso.
+28
+00:01:13,311 --> 00:01:13,921
+a paso.
 

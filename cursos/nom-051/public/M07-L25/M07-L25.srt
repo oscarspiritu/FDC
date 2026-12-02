@@ -7,50 +7,46 @@ Cuando el envase es chico, la norma da
 reglas especiales.
 
 3
-00:00:09,260 --> 00:00:12,460
-Si la superficie principal de exhibiciones de 40
+00:00:09,260 --> 00:00:12,120
+Si la superficie principal de exhibición es de
 
 4
-00:00:12,460 --> 00:00:16,060
-cm² o menos, el producto incluye un solo
+00:00:12,120 --> 00:00:15,800
+40 cm² o menos, el producto incluye un
 
 5
-00:00:16,060 --> 00:00:18,560
-sello, con el número de nutrimientos que cumplen
+00:00:15,800 --> 00:00:18,220
+solo sello, con el número de nutrimentos que
 
 6
-00:00:18,560 --> 00:00:19,250
-el perfil.
+00:00:18,220 --> 00:00:19,250
+cumplen el perfil.
 
 7
 00:00:19,580 --> 00:00:23,350
-Numeral 4 .5 .3 .4 .2.
+Numeral 4.5.3.4.2.
 
 8
 00:00:23,820 --> 00:00:27,560
-En embases de 5 cm² o menos, aplica
+En envases de 5 cm² o menos, aplica
 
 9
-00:00:27,560 --> 00:00:31,160
-además el numeral A .4 .5, y el
+00:00:27,560 --> 00:00:31,940
+además el numeral A.4.5, y el sello ocupa
 
 10
-00:00:31,160 --> 00:00:33,420
-sello ocupa al menos el 15 % de
+00:00:31,940 --> 00:00:34,270
+al menos el 15 % de la superficie.
 
 11
-00:00:33,420 --> 00:00:34,270
-la superficie.
-
-12
 00:00:34,800 --> 00:00:37,420
 Las leyendas, cuando la superficie es de 20
 
-13
+12
 00:00:37,420 --> 00:00:40,730
 cm² o menos, pueden ir sin recuadro.
 
-14
+13
 00:00:42,054 --> 00:00:45,584
-Sarsolutions te recomienda medir antes de diseñar.
+SAR Solutions te recomienda medir antes de diseñar.
 

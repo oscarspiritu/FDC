@@ -7,16 +7,16 @@ Antes de etiquetar, hay que hablar el mismo
 idioma que la norma.
 
 3
-00:00:09,717 --> 00:00:13,397
-Etiqueta es cualquier marvete, rótulo o inscripción que
+00:00:09,717 --> 00:00:13,507
+Etiqueta es cualquier marbete, rótulo o inscripción que
 
 4
-00:00:13,397 --> 00:00:14,527
+00:00:13,507 --> 00:00:14,527
 acompaña el producto.
 
 5
 00:00:15,417 --> 00:00:17,877
-Producto preembasado es el que se embasa antes
+Producto preenvasado es el que se envasa antes
 
 6
 00:00:17,877 --> 00:00:19,507
@@ -35,32 +35,32 @@ de la etiqueta que el consumidor ve primero.
 En ella van los sellos.
 
 10
-00:00:27,217 --> 00:00:30,167
-Y el sello, según el numeral 3 .45,
+00:00:27,217 --> 00:00:30,817
+Y el sello, según el numeral 3.45, es
 
 11
-00:00:30,657 --> 00:00:32,877
-es un elemento gráfico en forma de octácono
+00:00:30,817 --> 00:00:33,217
+un elemento gráfico en forma de octágono negro
 
 12
-00:00:32,877 --> 00:00:36,257
-negro con un contorno blanco, con las especificaciones
+00:00:33,217 --> 00:00:36,527
+con un contorno blanco, con las especificaciones del
 
 13
-00:00:36,257 --> 00:00:37,207
-de la PEND -CA.
+00:00:36,527 --> 00:00:37,207
+Apéndice A.
 
 14
 00:00:38,754 --> 00:00:41,994
 El sistema de etiquetado frontal comprende los sellos
 
 15
-00:00:41,994 --> 00:00:44,834
-y las leyendas de los numerales 7 .1
+00:00:41,994 --> 00:00:45,934
+y las leyendas de los numerales 7.1.3 y
 
 16
-00:00:44,834 --> 00:00:47,764
-.3 y 7 .1 .4.
+00:00:45,934 --> 00:00:47,764
+7.1.4.
 
 17
 00:00:48,214 --> 00:00:51,414
@@ -72,5 +72,5 @@ módulos los vamos a usar todo el tiempo.
 
 19
 00:00:54,174 --> 00:00:56,164
-Así lo trabajamos en Sarsolutions.
+Así lo trabajamos en SAR Solutions.
 

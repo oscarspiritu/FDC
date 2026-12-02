@@ -12,7 +12,7 @@ en el Diario Oficial de la Federación la
 
 4
 00:00:13,260 --> 00:00:15,270
-NOM -051 original.
+NOM-051 original.
 
 5
 00:00:15,920 --> 00:00:18,840
@@ -32,7 +32,7 @@ Y en 2025, la Secretaría de Economía y
 
 9
 00:00:27,660 --> 00:00:30,240
-la COFEPRIS publicaron en el Diario Oficial dos
+la Cofepris publicaron en el Diario Oficial dos
 
 10
 00:00:30,240 --> 00:00:32,580
@@ -83,10 +83,10 @@ Por eso, cuando alguien te diga la norma
 cambió, pregunta cuál documento y qué fecha.
 
 22
-00:01:00,163 --> 00:01:02,944
-En Sarsolutions siempre revisamos la fuente en el
+00:01:00,163 --> 00:01:02,843
+En SAR Solutions siempre revisamos la fuente en
 
 23
-00:01:02,944 --> 00:01:03,714
-diario oficial.
+00:01:02,843 --> 00:01:03,714
+el diario oficial.
 

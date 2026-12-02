@@ -16,7 +16,7 @@ Agregaron razón social y domicilio fiscal en un
 
 5
 00:00:17,710 --> 00:00:19,800
-sobre etiqueta antes de distribuir.
+sobreetiqueta antes de distribuir.
 
 6
 00:00:21,110 --> 00:00:23,770
