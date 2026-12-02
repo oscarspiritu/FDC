@@ -1,44 +1,56 @@
 1
-00:00:04,200 --> 00:00:07,120
+00:00:04,200 --> 00:00:07,100
 El capítulo 8 establece que la verificación y
 
 2
-00:00:07,120 --> 00:00:10,420
+00:00:07,100 --> 00:00:10,380
 vigilancia de la NOM -051 las realiza en
 
 3
-00:00:10,420 --> 00:00:13,540
+00:00:10,380 --> 00:00:13,740
 la Procuraduría Federal del Consumidor, Profeco y la
 
 4
-00:00:13,540 --> 00:00:17,650
-Comisión Federal para la Protección Contrarriesgos Sanitarios, COFEPRIS,
+00:00:13,740 --> 00:00:17,130
+Comisión Federal para la Protección Contra Riesgos Sanitarios,
 
 5
-00:00:17,900 --> 00:00:21,190
-además de las dependencias competentes, según sus atribuciones,
+00:00:17,240 --> 00:00:20,310
+Cofepris, además de las dependencias competentes.
 
 6
-00:00:21,520 --> 00:00:23,440
-conforme a la Ley Federal de Protección al
+00:00:20,780 --> 00:00:22,960
+La norma cita la Ley Federal de Protección
 
 7
-00:00:23,440 --> 00:00:25,920
-Consumidor, la Ley General de Salud y la
+00:00:22,960 --> 00:00:25,660
+al Consumidor, la Ley General de Salud y
 
 8
-00:00:25,920 --> 00:00:28,510
-Ley Federal sobre Metrología y Normalización.
+00:00:25,660 --> 00:00:28,410
+la Ley Federal sobre Metrología y Normalización.
 
 9
-00:00:29,870 --> 00:00:33,070
-En la práctica, pueden revisar tu etiqueta en
+00:00:29,040 --> 00:00:31,310
+Esta última fue abrogada en 2020.
 
 10
-00:00:33,070 --> 00:00:35,100
-el punto de venta o en tu fábrica.
+00:00:31,820 --> 00:00:33,960
+En su lugar está la Ley de Infraestructura
 
 11
-00:00:35,650 --> 00:00:38,660
+00:00:33,960 --> 00:00:34,730
+de la Calidad.
+
+12
+00:00:36,243 --> 00:00:39,443
+En la práctica, pueden revisar tu etiqueta en
+
+13
+00:00:39,443 --> 00:00:41,473
+el punto de venta o en tu fábrica.
+
+14
+00:00:42,023 --> 00:00:45,033
 SAR Solutions te recomienda tener tu expediente listo.
 

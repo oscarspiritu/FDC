@@ -1,32 +1,32 @@
 1
-00:00:04,200 --> 00:00:07,840
+00:00:04,200 --> 00:00:07,480
 Una fábrica de sopas instantáneas de Querétaro redondeaba
 
 2
-00:00:07,840 --> 00:00:09,720
-el sodio al múltiplo de 10 que le
+00:00:07,480 --> 00:00:10,170
+el sodio de forma distinta en cada presentación.
 
 3
-00:00:09,720 --> 00:00:10,390
-parecía.
+00:00:11,580 --> 00:00:14,820
+Una revisión interna encontró cifras que no coincidían
 
 4
-00:00:11,863 --> 00:00:15,003
-Una verificación mostró que la cifra rebasaba la
+00:00:14,820 --> 00:00:15,450
+entre sí.
 
 5
-00:00:15,003 --> 00:00:15,793
-tolerancia.
+00:00:15,900 --> 00:00:18,360
+Tomaron los parámetros de la tabla 5 como
 
 6
-00:00:16,263 --> 00:00:18,873
-Aplicaron la tabla 5 y documentaron.
+00:00:18,360 --> 00:00:20,450
+criterio único y lo documentaron.
 
 7
-00:00:20,443 --> 00:00:23,103
-lo que pide el punto Redondear con la
+00:00:21,760 --> 00:00:25,100
+La lección, un solo criterio de redondeo y
 
 8
-00:00:23,103 --> 00:00:23,653
-tabla.
+00:00:25,100 --> 00:00:25,670
+por escrito.
 

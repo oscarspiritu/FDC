@@ -1,60 +1,76 @@
 1
-00:00:04,200 --> 00:00:07,390
-La NOM -051 no es certificable.
+00:00:04,200 --> 00:00:06,580
+La evaluación de la conformidad de la NOM
 
 2
-00:00:08,000 --> 00:00:10,640
-La evaluación de la conformidad es voluntaria y
+00:00:06,580 --> 00:00:09,070
+-051 es voluntaria.
 
 3
-00:00:10,640 --> 00:00:13,400
-la hacen personas acreditadas y aprobadas conforme a
+00:00:09,600 --> 00:00:12,200
+La norma indica que la hacen personas acreditadas
 
 4
-00:00:13,400 --> 00:00:16,110
-la Ley Federal sobre Metrología y Normalización.
+00:00:12,200 --> 00:00:13,210
+y aprobadas.
 
 5
-00:00:16,680 --> 00:00:19,880
-El NUMERAL 9 .5 habla de la constancia
+00:00:13,660 --> 00:00:16,340
+Cita para ello la Ley Federal sobre Metrología
 
 6
-00:00:19,880 --> 00:00:22,330
-o dictamen de cumplimiento de información comercial.
+00:00:16,340 --> 00:00:19,880
+y Normalización, abrogada en 2020 y sustituida por
 
 7
-00:00:22,940 --> 00:00:25,300
-La unidad de verificación debe constatar de forma
+00:00:19,880 --> 00:00:22,050
+la Ley de Infraestructura de la Calidad.
 
 8
-00:00:25,300 --> 00:00:28,170
-ocular la información comercial de los capítulos 4,
+00:00:22,460 --> 00:00:22,760
+El N.
 
 9
-00:00:28,380 --> 00:00:29,730
-5, 6 y 7.
+00:00:22,760 --> 00:00:25,740
+9 .5 habla de la constancia o dictamen
 
 10
-00:00:30,981 --> 00:00:33,801
-Para el dictamen se hace muestreo y para
+00:00:25,740 --> 00:00:27,750
+de cumplimiento de información comercial.
 
 11
-00:00:33,801 --> 00:00:36,251
-la constancia, constatación ocular.
+00:00:28,220 --> 00:00:30,780
+La unidad de verificación debe constatar de forma
 
 12
-00:00:36,741 --> 00:00:38,761
-Sólo se emite si se cumplen los capítulos
+00:00:30,780 --> 00:00:33,770
+ocular la información comercial de los capítulos 4,
 
 13
-00:00:38,761 --> 00:00:40,991
-4, 5, 6 y 7.
+00:00:33,920 --> 00:00:36,090
+5, 6 y 7.
 
 14
-00:00:41,521 --> 00:00:43,841
-Sar Solutions te enseña a prepararte para ese
+00:00:37,363 --> 00:00:40,183
+Para el dictamen se hace muestreo y para
 
 15
-00:00:43,841 --> 00:00:44,311
+00:00:40,183 --> 00:00:42,633
+la constancia, constatación ocular.
+
+16
+00:00:43,123 --> 00:00:45,143
+Sólo se emite si se cumplen los capítulos
+
+17
+00:00:45,143 --> 00:00:47,373
+4, 5, 6 y 7.
+
+18
+00:00:47,903 --> 00:00:50,223
+Sar Solutions te enseña a prepararte para ese
+
+19
+00:00:50,223 --> 00:00:50,693
 proceso.
 

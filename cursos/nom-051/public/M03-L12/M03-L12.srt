@@ -1,40 +1,48 @@
 1
-00:00:04,200 --> 00:00:08,220
+00:00:04,200 --> 00:00:08,500
 El numeral 4 .5 .2 regula la declaración
 
 2
-00:00:08,220 --> 00:00:09,010
+00:00:08,500 --> 00:00:09,250
 nutrimental.
 
 3
-00:00:09,480 --> 00:00:11,930
-¿Qué nutrimento se declaran y por qué base?
+00:00:10,040 --> 00:00:12,530
+¿Qué nutrimento se declaran y sobre qué base?
 
 4
-00:00:12,260 --> 00:00:14,980
-Por ejemplo, por 100 gramos, por 100 mililitros
+00:00:13,240 --> 00:00:15,460
+Los nutrimentos van por 100 gramos o por
 
 5
-00:00:14,980 --> 00:00:15,870
-o por porción.
+00:00:15,460 --> 00:00:17,960
+100 mililitros, y la energía además por el
 
 6
-00:00:17,180 --> 00:00:20,360
-Se apoya en análisis del producto o en
+00:00:17,960 --> 00:00:19,530
+contenido total del envase.
 
 7
-00:00:20,360 --> 00:00:22,370
-cálculo a partir de la receta.
+00:00:20,140 --> 00:00:21,870
+La porción es un dato adicional.
 
 8
-00:00:23,723 --> 00:00:27,233
-Debes poder respaldar cada cifra con un documento,
+00:00:23,260 --> 00:00:26,440
+Se apoya en análisis del producto o en
 
 9
-00:00:27,403 --> 00:00:29,943
-un reporte de laboratorio o una memoria de
+00:00:26,440 --> 00:00:28,450
+cálculo a partir de la receta.
 
 10
-00:00:29,943 --> 00:00:30,513
+00:00:29,803 --> 00:00:33,313
+Debes poder respaldar cada cifra con un documento,
+
+11
+00:00:33,483 --> 00:00:36,023
+un reporte de laboratorio o una memoria de
+
+12
+00:00:36,023 --> 00:00:36,593
 cálculo.
 

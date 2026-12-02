@@ -19,54 +19,58 @@ personajes dirigidos a niños con sellos.
 ¿Qué puede pasar?
 
 6
-00:00:18,246 --> 00:00:21,196
+00:00:18,246 --> 00:00:20,936
 Según la Ley Federal de Protección al Consumidor,
 
 7
-00:00:21,546 --> 00:00:23,566
+00:00:21,246 --> 00:00:23,306
 la profeco vigila el cumplimiento de las normas
 
 8
-00:00:23,566 --> 00:00:26,806
-oficiales mexicanas y puede ordenar suspender o corregir
+00:00:23,306 --> 00:00:25,596
+oficiales mexicanas, artículo 24.
 
 9
-00:00:26,806 --> 00:00:28,956
-la información, artículo 35.
+00:00:26,506 --> 00:00:28,486
+Puede ordenar que se suspenda o corrija la
 
 10
-00:00:30,046 --> 00:00:32,886
-Cuando se afecta a una colectividad, puede dictar
+00:00:28,486 --> 00:00:31,346
+información o publicidad que viole esa ley, artículo
 
 11
-00:00:32,886 --> 00:00:36,236
-medidas precautorias como inmovilizar o asegurar el producto,
+00:00:31,346 --> 00:00:34,386
+35, cuando se afecta o puede afectar a
 
 12
-00:00:36,666 --> 00:00:40,446
-suspender su comercialización o retirarlo del mercado, artículo
+00:00:34,386 --> 00:00:38,146
+una colectividad, puede dictar medidas precautorias como inmovilizar
 
 13
-00:00:40,446 --> 00:00:41,596
-25 -BIS.
+00:00:38,146 --> 00:00:41,126
+o asegurar productos y suspender su comercialización.
 
 14
-00:00:42,146 --> 00:00:45,126
-Además, la COFE -PRIS tiene facultades sanitarias sobre
+00:00:41,126 --> 00:00:43,256
+Artículo 25 Bis.
 
 15
-00:00:45,126 --> 00:00:48,066
-alimentos y bebidas, artículo 17 -BIS de la
+00:00:43,686 --> 00:00:46,976
+Además, la cofepris tiene facultades sanitarias.
 
 16
-00:00:48,066 --> 00:00:49,376
-Ley General de Salud.
+00:00:47,226 --> 00:00:49,646
+Artículo 17 Bis de la Ley General de
 
 17
-00:00:50,006 --> 00:00:52,826
-Sarsolutions te recomienda corregir antes de que llegue
+00:00:49,646 --> 00:00:50,176
+Salud.
 
 18
-00:00:52,826 --> 00:00:53,576
-una visita.
+00:00:50,446 --> 00:00:52,846
+Sar Solutions te recomienda corregir antes de que
+
+19
+00:00:52,846 --> 00:00:53,876
+llegue una visita.
 

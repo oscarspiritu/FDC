@@ -1,60 +1,64 @@
 1
-00:00:04,200 --> 00:00:08,340
-El numeral 4 .2 .8 trata los productos
+00:00:04,200 --> 00:00:07,300
+El capítulo 1 de la norma, Objetivo y
 
 2
-00:00:08,340 --> 00:00:10,600
-pre -embasados que cuentan con su propia norma
+00:00:07,300 --> 00:00:10,020
+campo de aplicación, trata los productos que tienen
 
 3
-00:00:10,600 --> 00:00:11,670
-oficial mexicana.
+00:00:10,020 --> 00:00:11,990
+su propia norma oficial mexicana.
 
 4
-00:00:12,280 --> 00:00:12,970
+00:00:12,340 --> 00:00:13,070
 La regla.
 
 5
-00:00:13,440 --> 00:00:15,720
-Si una norma específica no toma como referencia
+00:00:13,400 --> 00:00:15,360
+Si el producto está sujeto a una norma
 
 6
-00:00:15,720 --> 00:00:18,960
-a la NOM -051, el producto queda excluido
+00:00:15,360 --> 00:00:18,220
+específica de información comercial y sanitaria que no
 
 7
-00:00:18,960 --> 00:00:19,590
-de ésta.
+00:00:18,220 --> 00:00:21,540
+toma como referencia a la GNOME -051, queda
 
 8
-00:00:20,020 --> 00:00:22,500
-Si la toma como referencia, aplica en lo
+00:00:21,540 --> 00:00:22,790
+excluido de ésta.
 
 9
-00:00:22,500 --> 00:00:24,270
-que la norma específica remita.
+00:00:23,200 --> 00:00:26,040
+Si la toma como referencia, no queda excluido
 
 10
-00:00:25,000 --> 00:00:26,900
-Revisa siempre cuál es la norma de tu
+00:00:26,040 --> 00:00:26,930
+por esa causa.
 
 11
-00:00:26,900 --> 00:00:27,430
-producto.
+00:00:27,480 --> 00:00:29,480
+Revisa siempre cuál es la norma de tu
 
 12
-00:00:28,000 --> 00:00:31,780
-El numeral 4 .4 permite información adicional, siempre
+00:00:29,480 --> 00:00:30,010
+producto.
 
 13
-00:00:31,780 --> 00:00:33,470
-que no contradiga ni confunda.
+00:00:30,480 --> 00:00:34,400
+El numeral 4 .4 permite información adicional siempre
 
 14
-00:00:34,746 --> 00:00:37,786
-Sarsolutions te recomienda hacer una matriz de normas
+00:00:34,400 --> 00:00:37,110
+que no contradiga los requisitos obligatorios.
 
 15
-00:00:37,786 --> 00:00:38,496
+00:00:38,476 --> 00:00:41,516
+Sarsolutions te recomienda hacer una matriz de normas
+
+16
+00:00:41,516 --> 00:00:42,226
 por producto.
 
