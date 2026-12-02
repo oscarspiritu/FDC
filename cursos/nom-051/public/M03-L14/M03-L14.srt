@@ -3,42 +3,38 @@
 La norma reconoce que el valor real varía.
 
 2
-00:00:08,540 --> 00:00:13,500
-El numeral 4 .5 .2 .4 .14 habla
+00:00:08,540 --> 00:00:15,190
+El numeral 4.5.2.4.14 habla de tolerancias y cumplimiento.
 
 3
-00:00:13,500 --> 00:00:15,190
-de tolerancia y cumplimiento.
+00:00:15,780 --> 00:00:21,180
+Y el 4.5.2.4.16 dice que para el redondeo
 
 4
-00:00:15,780 --> 00:00:20,120
-Y el 4 .5 .2 .4 .16 dice
+00:00:21,180 --> 00:00:23,470
+se pueden utilizar los parámetros de la Tabla
 
 5
-00:00:20,120 --> 00:00:22,300
-que para el redondeo se pueden utilizar los
+00:00:23,470 --> 00:00:23,870
+5.
 
 6
-00:00:22,300 --> 00:00:23,870
-parámetros de la tabla 5.
+00:00:25,203 --> 00:00:27,743
+Usar la Tabla 5 es una opción que
 
 7
-00:00:25,203 --> 00:00:27,743
-Usar la tabla 5 es una opción que
-
-8
 00:00:27,743 --> 00:00:28,973
 la propia norma te da.
 
-9
+8
 00:00:29,503 --> 00:00:32,523
 Lo recomendable es elegir un criterio, aplicarlo igual
 
-10
+9
 00:00:32,523 --> 00:00:34,593
 en todos tus productos y documentarlo.
 
-11
+10
 00:00:35,243 --> 00:00:36,993
-Así trabajamos en Sarsolutions.
+Así trabajamos en SAR Solutions.
 

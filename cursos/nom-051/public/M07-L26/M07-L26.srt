@@ -23,12 +23,12 @@ Si el producto está sujeto a una norma
 específica de información comercial y sanitaria que no
 
 7
-00:00:18,220 --> 00:00:21,540
-toma como referencia a la GNOME -051, queda
+00:00:18,220 --> 00:00:22,180
+toma como referencia a la NOM-051, queda excluido
 
 8
-00:00:21,540 --> 00:00:22,790
-excluido de ésta.
+00:00:22,180 --> 00:00:22,790
+de ésta.
 
 9
 00:00:23,200 --> 00:00:26,040
@@ -47,18 +47,18 @@ Revisa siempre cuál es la norma de tu
 producto.
 
 13
-00:00:30,480 --> 00:00:34,400
-El numeral 4 .4 permite información adicional siempre
+00:00:30,480 --> 00:00:34,720
+El numeral 4.4 permite información adicional siempre que
 
 14
-00:00:34,400 --> 00:00:37,110
-que no contradiga los requisitos obligatorios.
+00:00:34,720 --> 00:00:37,110
+no contradiga los requisitos obligatorios.
 
 15
-00:00:38,476 --> 00:00:41,516
-Sarsolutions te recomienda hacer una matriz de normas
+00:00:38,476 --> 00:00:41,096
+SAR Solutions te recomienda hacer una matriz de
 
 16
-00:00:41,516 --> 00:00:42,226
-por producto.
+00:00:41,096 --> 00:00:42,226
+normas por producto.
 

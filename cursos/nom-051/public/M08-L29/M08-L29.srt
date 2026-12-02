@@ -1,10 +1,10 @@
 1
-00:00:04,200 --> 00:00:06,580
-La evaluación de la conformidad de la NOM
+00:00:04,200 --> 00:00:07,820
+La evaluación de la conformidad de la NOM-051
 
 2
-00:00:06,580 --> 00:00:09,070
--051 es voluntaria.
+00:00:07,820 --> 00:00:09,070
+es voluntaria.
 
 3
 00:00:09,600 --> 00:00:12,200
@@ -27,50 +27,46 @@ y Normalización, abrogada en 2020 y sustituida por
 la Ley de Infraestructura de la Calidad.
 
 8
-00:00:22,460 --> 00:00:22,760
-El N.
+00:00:22,460 --> 00:00:25,360
+El numeral 9.5 habla de la constancia o
 
 9
-00:00:22,760 --> 00:00:25,740
-9 .5 habla de la constancia o dictamen
+00:00:25,360 --> 00:00:27,750
+dictamen de cumplimiento de información comercial.
 
 10
-00:00:25,740 --> 00:00:27,750
-de cumplimiento de información comercial.
-
-11
 00:00:28,220 --> 00:00:30,780
 La unidad de verificación debe constatar de forma
 
-12
+11
 00:00:30,780 --> 00:00:33,770
 ocular la información comercial de los capítulos 4,
 
-13
+12
 00:00:33,920 --> 00:00:36,090
 5, 6 y 7.
 
-14
+13
 00:00:37,363 --> 00:00:40,183
 Para el dictamen se hace muestreo y para
 
-15
+14
 00:00:40,183 --> 00:00:42,633
 la constancia, constatación ocular.
 
-16
+15
 00:00:43,123 --> 00:00:45,143
 Sólo se emite si se cumplen los capítulos
 
-17
+16
 00:00:45,143 --> 00:00:47,373
 4, 5, 6 y 7.
 
-18
+17
 00:00:47,903 --> 00:00:50,223
-Sar Solutions te enseña a prepararte para ese
+SAR Solutions te enseña a prepararte para ese
 
-19
+18
 00:00:50,223 --> 00:00:50,693
 proceso.
 

@@ -3,16 +3,16 @@
 Los errores más comunes son, cambiar la receta
 
 2
-00:00:07,460 --> 00:00:10,880
-sin cambiar la etiqueta, calcular mala energía, ubicar
+00:00:07,460 --> 00:00:10,250
+sin cambiar la etiqueta, calcular mal la energía,
 
 3
-00:00:10,880 --> 00:00:13,400
-mal los sellos, olvidar las leyendas y usar
+00:00:10,580 --> 00:00:13,180
+ubicar mal los sellos, olvidar las leyendas y
 
 4
-00:00:13,400 --> 00:00:15,750
-personajes dirigidos a niños con sellos.
+00:00:13,180 --> 00:00:15,750
+usar personajes dirigidos a niños con sellos.
 
 5
 00:00:16,060 --> 00:00:16,890
@@ -24,7 +24,7 @@ Según la Ley Federal de Protección al Consumidor,
 
 7
 00:00:21,246 --> 00:00:23,306
-la profeco vigila el cumplimiento de las normas
+la Profeco vigila el cumplimiento de las normas
 
 8
 00:00:23,306 --> 00:00:25,596
@@ -56,7 +56,7 @@ Artículo 25 Bis.
 
 15
 00:00:43,686 --> 00:00:46,976
-Además, la cofepris tiene facultades sanitarias.
+Además, la Cofepris tiene facultades sanitarias.
 
 16
 00:00:47,226 --> 00:00:49,646
@@ -68,7 +68,7 @@ Salud.
 
 18
 00:00:50,446 --> 00:00:52,846
-Sar Solutions te recomienda corregir antes de que
+SAR Solutions te recomienda corregir antes de que
 
 19
 00:00:52,846 --> 00:00:53,876

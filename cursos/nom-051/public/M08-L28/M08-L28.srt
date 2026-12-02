@@ -3,20 +3,20 @@
 El capítulo 8 establece que la verificación y
 
 2
-00:00:07,100 --> 00:00:10,380
-vigilancia de la NOM -051 las realiza en
+00:00:07,100 --> 00:00:11,140
+vigilancia de la NOM-051 las realizan la Procuraduría
 
 3
-00:00:10,380 --> 00:00:13,740
-la Procuraduría Federal del Consumidor, Profeco y la
+00:00:11,140 --> 00:00:14,460
+Federal del Consumidor, Profeco y la Comisión Federal
 
 4
-00:00:13,740 --> 00:00:17,130
-Comisión Federal para la Protección Contra Riesgos Sanitarios,
+00:00:14,460 --> 00:00:18,540
+para la Protección Contra Riesgos Sanitarios, Cofepris, además
 
 5
-00:00:17,240 --> 00:00:20,310
-Cofepris, además de las dependencias competentes.
+00:00:18,540 --> 00:00:20,310
+de las dependencias competentes.
 
 6
 00:00:20,780 --> 00:00:22,960
