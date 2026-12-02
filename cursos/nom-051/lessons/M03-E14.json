@@ -10,20 +10,20 @@
  "scenes": [
   {
    "n": 1,
-   "texto": "Una fábrica de sopas instantáneas de Querétaro redondeaba el sodio al múltiplo de diez que le parecía.",
+   "texto": "Una fábrica de sopas instantáneas de Querétaro redondeaba el sodio de forma distinta en cada presentación.",
    "visual": {
     "type": "hero",
     "theme": "dark",
     "kicker": "QUERÉTARO · SOPAS",
-    "title": "Sodio\nredondeado «a *ojo*»",
-    "body": "Redondeaba al múltiplo de diez que le parecía",
+    "title": "Sodio con redondeo\n*distinto*",
+    "body": "Redondeaba distinto en cada presentación",
     "icon": "Soup",
     "titleAt": 0.15
    }
   },
   {
    "n": 2,
-   "texto": "Una verificación mostró que la cifra rebasaba la tolerancia. Aplicaron la Tabla cinco y documentaron.",
+   "texto": "Una revisión interna encontró cifras que no coincidían entre sí. Tomaron los parámetros de la Tabla cinco como criterio único y lo documentaron.",
    "visual": {
     "type": "steps",
     "theme": "light",
@@ -33,21 +33,21 @@
      {
       "icon": "Eye",
       "text": "Situación",
-      "sub": "Redondeaba al múltiplo de diez que le parecía",
-      "at": "verificación",
+      "sub": "Redondeaba distinto en cada presentación",
+      "at": "revisión",
       "cueFrac": 0.067
      },
      {
       "icon": "AlertTriangle",
       "text": "Qué pasó",
-      "sub": "La cifra rebasaba la tolerancia",
-      "at": "cifra",
+      "sub": "Las cifras no coincidían",
+      "at": "cifras",
       "cueFrac": 0.333
      },
      {
       "icon": "CheckCircle2",
       "text": "Cómo se resolvió",
-      "sub": "Aplicaron la Tabla 5 y documentaron",
+      "sub": "Adoptaron la Tabla 5 y documentaron",
       "at": "Tabla",
       "cueFrac": 0.733
      }
@@ -58,7 +58,7 @@
   },
   {
    "n": 3,
-   "texto": "Lo que pide el punto: redondear con la tabla.",
+   "texto": "La lección: un solo criterio de redondeo, y por escrito.",
    "visual": {
     "type": "rows",
     "theme": "dark",
@@ -67,8 +67,8 @@
     "items": [
      {
       "icon": "Target",
-      "text": "Redondear con la tabla",
-      "at": "pide",
+      "text": "Un criterio, por escrito",
+      "at": "criterio",
       "cueFrac": 0.222
      }
     ],

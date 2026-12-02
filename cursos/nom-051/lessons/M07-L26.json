@@ -10,7 +10,7 @@
  "scenes": [
   {
    "n": 1,
-   "texto": "El numeral cuatro punto dos punto ocho trata los productos preenvasados que cuentan con su propia norma oficial mexicana. La regla: si una norma específica no toma como referencia a la NOM cero cincuenta y uno, el producto queda excluido de ésta; si la toma como referencia, aplica en lo que la norma específica remita. Revisa siempre cuál es la norma de tu producto. El numeral cuatro punto cuatro permite información adicional, siempre que no contradiga ni confunda.",
+   "texto": "El capítulo uno de la norma, objetivo y campo de aplicación, trata los productos que tienen su propia norma oficial mexicana. La regla: si el producto está sujeto a una norma específica de información comercial y sanitaria que no toma como referencia a la NOM cero cincuenta y uno, queda excluido de ésta; si la toma como referencia, no queda excluido por esa causa. Revisa siempre cuál es la norma de tu producto. El numeral cuatro punto cuatro permite información adicional, siempre que no contradiga los requisitos obligatorios.",
    "visual": {
     "type": "rows",
     "theme": "dark",
@@ -20,8 +20,8 @@
      {
       "icon": "FileCheck",
       "text": "Con NOM propia",
-      "sub": "Contraseña oficial y clave de la NOM",
-      "at": "numeral",
+      "sub": "Capítulo 1: revisa si te excluye",
+      "at": "capítulo",
       "cueFrac": 0.014
      },
      {

@@ -23,7 +23,7 @@
   },
   {
    "n": 2,
-   "texto": "El numeral cuatro punto cinco punto dos punto cuatro punto catorce habla de tolerancias y cumplimiento, y el cuatro punto cinco punto dos punto cuatro punto dieciséis establece el redondeo con la Tabla cinco.",
+   "texto": "El numeral cuatro punto cinco punto dos punto cuatro punto catorce habla de tolerancias y cumplimiento, y el cuatro punto cinco punto dos punto cuatro punto dieciséis dice que para el redondeo se pueden utilizar los parámetros de la Tabla cinco.",
    "visual": {
     "type": "rows",
     "theme": "light",
@@ -41,7 +41,7 @@
       "icon": "Table",
       "text": "Redondeo",
       "sub": "Tabla 5, numeral 4.5.2.4.16",
-      "at": "cuatro",
+      "at": "dice",
       "cueFrac": 0.529
      }
     ],
@@ -50,7 +50,7 @@
   },
   {
    "n": 3,
-   "texto": "Redondear no es opcional: se hace según la tabla. Una cifra redondeada a criterio propio puede generar un incumplimiento. Así trabajamos en Sar Solutions.",
+   "texto": "Usar la Tabla cinco es una opción que la propia norma te da. Lo recomendable es elegir un criterio, aplicarlo igual en todos tus productos y documentarlo. Así trabajamos en Sar Solutions.",
    "visual": {
     "type": "compare",
     "theme": "dark",
@@ -62,34 +62,34 @@
       "tone": "warn",
       "items": [
        {
-        "text": "A criterio propio",
-        "at": "Redondear",
+        "text": "Sin criterio fijo",
+        "at": "Usar",
         "cueFrac": 0.0
        },
        {
         "text": "«A ojo»",
-        "at": "según",
-        "cueFrac": 0.25
+        "at": "opción",
+        "cueFrac": 0.2
        }
       ],
-      "at": "Redondear"
+      "at": "Usar"
      },
      {
       "label": "Así sí",
       "tone": "ok",
       "items": [
        {
-        "text": "Con la Tabla 5",
-        "at": "criterio",
-        "cueFrac": 0.542
+        "text": "Tabla 5 como referencia",
+        "at": "recomendable",
+        "cueFrac": 0.45
        },
        {
         "text": "Documentado",
-        "at": "incumplimiento",
+        "at": "documentarlo",
         "cueFrac": 0.75
        }
       ],
-      "at": "criterio"
+      "at": "recomendable"
      }
     ],
     "titleAt": 0.15

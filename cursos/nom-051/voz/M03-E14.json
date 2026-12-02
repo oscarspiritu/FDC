@@ -1,0 +1,26 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions-mujer",
+  "voz": "F2",
+  "cambia": true,
+  "text": "Una fábrica de sopas instantáneas de Querétaro redondeaba el sodio de forma distinta en cada presentación."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions-mujer",
+  "voz": "F2",
+  "cambia": true,
+  "text": "Una revisión interna encontró cifras que no coincidían entre sí. Tomaron los parámetros de la Tabla cinco como criterio único y lo documentaron."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions-mujer",
+  "voz": "F2",
+  "cambia": true,
+  "text": "La lección: un solo criterio de redondeo, y por escrito."
+ }
+]

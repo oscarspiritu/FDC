@@ -1,0 +1,26 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": true,
+  "text": "El numeral cuatro punto cinco punto dos regula la declaración nutrimental: qué nutrimentos se declaran y sobre qué base. Los nutrimentos van por cien gramos o por cien mililitros, y la energía además por el contenido total del envase. La porción es un dato adicional."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": false,
+  "text": "Se apoya en análisis del producto o en cálculo a partir de la receta."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": false,
+  "text": "Debes poder respaldar cada cifra con un documento: un reporte de laboratorio o una memoria de cálculo."
+ }
+]

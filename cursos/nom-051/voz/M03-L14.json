@@ -1,0 +1,26 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": false,
+  "text": "La norma reconoce que el valor real varía."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": true,
+  "text": "El numeral cuatro punto cinco punto dos punto cuatro punto catorce habla de tolerancias y cumplimiento, y el cuatro punto cinco punto dos punto cuatro punto dieciséis dice que para el redondeo se pueden utilizar los parámetros de la Tabla cinco."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": true,
+  "text": "Usar la Tabla cinco es una opción que la propia norma te da. Lo recomendable es elegir un criterio, aplicarlo igual en todos tus productos y documentarlo. Así trabajamos en Sar Solutions."
+ }
+]

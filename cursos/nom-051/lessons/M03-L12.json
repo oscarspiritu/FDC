@@ -9,7 +9,7 @@
  "scenes": [
   {
    "n": 1,
-   "texto": "El numeral cuatro punto cinco punto dos regula la declaración nutrimental: qué nutrimentos se declaran y por qué base, por ejemplo por cien gramos, por cien mililitros o por porción.",
+   "texto": "El numeral cuatro punto cinco punto dos regula la declaración nutrimental: qué nutrimentos se declaran y sobre qué base. Los nutrimentos van por cien gramos o por cien mililitros, y la energía además por el contenido total del envase. La porción es un dato adicional.",
    "visual": {
     "type": "hero",
     "theme": "dark",
@@ -39,7 +39,7 @@
      {
       "icon": "Scale",
       "text": "Base de declaración",
-      "sub": "Por 100 g, 100 mL o por porción",
+      "sub": "Por 100 g o 100 mL; energía también por envase; porción opcional",
       "at": "producto",
       "cueFrac": 0.357
      },

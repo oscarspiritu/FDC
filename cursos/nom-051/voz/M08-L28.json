@@ -1,0 +1,18 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": true,
+  "text": "El capítulo ocho establece que la verificación y vigilancia de la NOM cero cincuenta y uno las realizan la Procuraduría Federal del Consumidor, Profeco, y la Comisión Federal para la Protección contra Riesgos Sanitarios, Cofepris, además de las dependencias competentes. La norma cita la Ley Federal de Protección al Consumidor, la Ley General de Salud y la Ley Federal sobre Metrología y Normalización. Esta última fue abrogada en dos mil veinte; en su lugar está la Ley de Infraestructura de la Calidad."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": false,
+  "text": "En la práctica, pueden revisar tu etiqueta en el punto de venta o en tu fábrica. Sar Solutions te recomienda tener tu expediente listo."
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": false,
+  "text": "El numeral cuatro punto dos punto dos pide la lista de ingredientes."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": true,
+  "text": "Se encabeza con Ingredientes: y se ordena en orden cuantitativo decreciente. Desde la modificación, los azúcares añadidos se agrupan bajo azúcares añadidos con sus denominaciones específicas. Los alérgenos se declaran al final de la lista, en negrillas, después de la palabra Contiene; y si hay riesgo de contaminación cruzada, se usa la frase Puede contener. Si un ingrediente compuesto representa menos del cinco por ciento, no hace falta listar sus partes, salvo los aditivos con función tecnológica, o los aditivos e ingredientes asociados a alergias. Y solo un producto de un único ingrediente y sin aditivos puede omitir la lista."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": false,
+  "text": "Revisa cada materia prima de la receta contra la etiqueta. Y recuerda que de la lista dependen las leyendas: si hay edulcorantes o cafeína añadida, la etiqueta debe decirlo, y eso lo veremos en el módulo cinco. Sar Solutions te acompaña en cada paso."
+ }
+]

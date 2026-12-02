@@ -55,7 +55,7 @@
   },
   {
    "n": 2,
-   "texto": "Según la Ley Federal de Protección al Consumidor, la Profeco vigila el cumplimiento de las normas oficiales mexicanas y puede ordenar suspender o corregir la información, artículo treinta y cinco. Cuando se afecta a una colectividad, puede dictar medidas precautorias como inmovilizar o asegurar el producto, suspender su comercialización o retirarlo del mercado, artículo veinticinco Bis. Además, la Cofepris tiene facultades sanitarias sobre alimentos y bebidas, artículo diecisiete Bis de la Ley General de Salud. Sar Solutions te recomienda corregir antes de que llegue una visita.",
+   "texto": "Según la Ley Federal de Protección al Consumidor, la Profeco vigila el cumplimiento de las normas oficiales mexicanas, artículo veinticuatro. Puede ordenar que se suspenda o corrija la información o publicidad que viole esa ley, artículo treinta y cinco. Cuando se afecta o puede afectar a una colectividad, puede dictar medidas precautorias como inmovilizar o asegurar productos y suspender su comercialización, artículo veinticinco Bis. Además, la Cofepris tiene facultades sanitarias, artículo diecisiete Bis de la Ley General de Salud. Sar Solutions te recomienda corregir antes de que llegue una visita.",
    "visual": {
     "type": "rows",
     "theme": "light",
@@ -65,7 +65,7 @@
      {
       "icon": "Gavel",
       "text": "Profeco",
-      "sub": "Puede ordenar corregir o suspender (LFPC art. 35)",
+      "sub": "Vigila las NOM (LFPC art. 24). Puede ordenar corregir o suspender (art. 35)",
       "at": "Según",
       "cueFrac": 0.0
      },

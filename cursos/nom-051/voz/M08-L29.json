@@ -1,0 +1,18 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": true,
+  "text": "La evaluación de la conformidad de la NOM cero cincuenta y uno es voluntaria. La norma indica que la hacen personas acreditadas y aprobadas; cita para ello la Ley Federal sobre Metrología y Normalización, abrogada en dos mil veinte y sustituida por la Ley de Infraestructura de la Calidad. El numeral nueve punto cinco habla de la constancia o dictamen de cumplimiento de información comercial. La Unidad de Verificación debe constatar de forma ocular la información comercial de los capítulos cuatro, cinco, seis y siete."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": false,
+  "text": "Para el dictamen se hace muestreo, y para la constancia, constatación ocular. Solo se emite si se cumplen los capítulos cuatro, cinco, seis y siete. Sar Solutions te enseña a prepararte para ese proceso."
+ }
+]

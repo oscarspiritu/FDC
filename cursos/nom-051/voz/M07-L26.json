@@ -1,0 +1,18 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": true,
+  "text": "El capítulo uno de la norma, objetivo y campo de aplicación, trata los productos que tienen su propia norma oficial mexicana. La regla: si el producto está sujeto a una norma específica de información comercial y sanitaria que no toma como referencia a la NOM cero cincuenta y uno, queda excluido de ésta; si la toma como referencia, no queda excluido por esa causa. Revisa siempre cuál es la norma de tu producto. El numeral cuatro punto cuatro permite información adicional, siempre que no contradiga los requisitos obligatorios."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": false,
+  "text": "Sar Solutions te recomienda hacer una matriz de normas por producto."
+ }
+]

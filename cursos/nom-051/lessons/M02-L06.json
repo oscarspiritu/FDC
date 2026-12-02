@@ -22,7 +22,7 @@
   },
   {
    "n": 2,
-   "texto": "Se encabeza con Ingredientes: y se ordena en orden cuantitativo decreciente. Desde la modificación, los azúcares añadidos se agrupan bajo azúcares añadidos con sus denominaciones específicas, y los alérgenos se declaran al final de la lista, con la leyenda Puede contener en negrillas cuando hay contaminación cruzada. Si un ingrediente compuesto representa menos del cinco por ciento, no hace falta listar sus partes, salvo los aditivos con función tecnológica o asociados a alergias. Y solo un producto de un único ingrediente y sin aditivos puede omitir la lista.",
+   "texto": "Se encabeza con Ingredientes: y se ordena en orden cuantitativo decreciente. Desde la modificación, los azúcares añadidos se agrupan bajo azúcares añadidos con sus denominaciones específicas. Los alérgenos se declaran al final de la lista, en negrillas, después de la palabra Contiene; y si hay riesgo de contaminación cruzada, se usa la frase Puede contener. Si un ingrediente compuesto representa menos del cinco por ciento, no hace falta listar sus partes, salvo los aditivos con función tecnológica, o los aditivos e ingredientes asociados a alergias. Y solo un producto de un único ingrediente y sin aditivos puede omitir la lista.",
    "visual": {
     "type": "rows",
     "theme": "light",
@@ -46,8 +46,8 @@
      {
       "icon": "Wheat",
       "text": "Alérgenos",
-      "sub": "Al final; «Puede contener» en negrillas",
-      "at": "contaminación",
+      "sub": "Al final, en negrillas; «Contiene» y «Puede contener»",
+      "at": "alérgenos",
       "cueFrac": 0.511
      },
      {

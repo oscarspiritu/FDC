@@ -1,0 +1,18 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": false,
+  "text": "Los errores más comunes son: cambiar la receta sin cambiar la etiqueta, calcular mal la energía, ubicar mal los sellos, olvidar las leyendas y usar personajes dirigidos a niños con sellos. ¿Qué puede pasar?"
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "cambia": true,
+  "text": "Según la Ley Federal de Protección al Consumidor, la Profeco vigila el cumplimiento de las normas oficiales mexicanas, artículo veinticuatro. Puede ordenar que se suspenda o corrija la información o publicidad que viole esa ley, artículo treinta y cinco. Cuando se afecta o puede afectar a una colectividad, puede dictar medidas precautorias como inmovilizar o asegurar productos y suspender su comercialización, artículo veinticinco Bis. Además, la Cofepris tiene facultades sanitarias, artículo diecisiete Bis de la Ley General de Salud. Sar Solutions te recomienda corregir antes de que llegue una visita."
+ }
+]

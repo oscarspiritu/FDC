@@ -9,7 +9,7 @@
  "scenes": [
   {
    "n": 1,
-   "texto": "El capítulo ocho establece que la verificación y vigilancia de la NOM cero cincuenta y uno las realizan la Procuraduría Federal del Consumidor, Profeco, y la Comisión Federal para la Protección contra Riesgos Sanitarios, Cofepris, además de las dependencias competentes, según sus atribuciones, conforme a la Ley Federal de Protección al Consumidor, la Ley General de Salud y la Ley Federal sobre Metrología y Normalización.",
+   "texto": "El capítulo ocho establece que la verificación y vigilancia de la NOM cero cincuenta y uno las realizan la Procuraduría Federal del Consumidor, Profeco, y la Comisión Federal para la Protección contra Riesgos Sanitarios, Cofepris, además de las dependencias competentes. La norma cita la Ley Federal de Protección al Consumidor, la Ley General de Salud y la Ley Federal sobre Metrología y Normalización. Esta última fue abrogada en dos mil veinte; en su lugar está la Ley de Infraestructura de la Calidad.",
    "visual": {
     "type": "rows",
     "theme": "dark",
@@ -33,8 +33,8 @@
      {
       "icon": "Gavel",
       "text": "Con base en",
-      "sub": "LFPC, Ley General de Salud y LFMN",
-      "at": "Federal",
+      "sub": "LFPC, Ley General de Salud y Ley de Infraestructura de la Calidad",
+      "at": "cita",
       "cueFrac": 0.705
      }
     ],
