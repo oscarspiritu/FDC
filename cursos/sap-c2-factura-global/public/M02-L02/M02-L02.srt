@@ -1,0 +1,64 @@
+1
+00:00:03,600 --> 00:00:08,360
+Bienvenido a SAR Solutions. Para la factura global juntamos
+
+2
+00:00:08,360 --> 00:00:12,630
+las ventas de mostrador en una sola factura. Entramos
+
+3
+00:00:12,630 --> 00:00:17,550
+a VF04, tratar pool de facturación. En Solicitante escribimos
+
+4
+00:00:17,550 --> 00:00:20,690
+139509 y damos clic en Visualizar pool.
+
+5
+00:00:21,190 --> 00:00:23,640
+La lista trae las seis entregas de Público en
+
+6
+00:00:23,640 --> 00:00:25,320
+General pendientes de facturar.
+
+7
+00:00:25,820 --> 00:00:30,250
+Dejamos marcadas solo las tres de la semana uno,
+
+8
+00:00:30,250 --> 00:00:35,410
+de la 80019908 a la 80019910. Se seleccionan arrastrando
+
+9
+00:00:35,410 --> 00:00:38,920
+sobre las casillas del lado izquierdo.
+
+10
+00:00:39,420 --> 00:00:43,000
+SAP arma una sola factura con tres posiciones: agua,
+
+11
+00:00:43,000 --> 00:00:46,790
+cuarenta y siete con cincuenta; refresco, sesenta y uno
+
+12
+00:00:46,790 --> 00:00:50,230
+con cuarenta; y galletas, sesenta y dos pesos, sin
+
+13
+00:00:50,230 --> 00:00:50,510
+IVA.
+
+14
+00:00:51,010 --> 00:00:56,510
+Grabamos: documento 90041267. Las tres entregas quedan con palomita
+
+15
+00:00:56,510 --> 00:01:00,450
+verde, y las de la semana dos siguen pendientes.
+
+16
+00:01:00,450 --> 00:01:02,340
+Esto fue SAR Solutions.
+

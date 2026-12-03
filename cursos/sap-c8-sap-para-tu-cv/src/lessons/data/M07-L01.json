@@ -1,0 +1,404 @@
+{
+ "id": "M07-L01",
+ "curso": "SAP para tu CV",
+ "modulo": "Módulo 7",
+ "titulo": "Examen práctico en sistema",
+ "videoSeg": 154.78,
+ "segs": [
+  {
+   "texto": "Bienvenido al examen práctico de SAR Solutions. El caso: Minisuper Las Palmas, cliente 139504, manda su orden de compra OC-MLP-0007 por doce piezas de arroz blanco de un kilo, a veinticinco pesos cada una. Tarea uno: revisar si hay arroz suficiente. En MMBE escribimos el material DLM-COM-06, el centro DLM1, y ejecutamos con F8. Hay doscientas noventa piezas en el Almacén Principal y cien en el CEDIS: sí alcanza.",
+   "file": "M07-L01/audio/takes/01_v1.mp3",
+   "dur": 35.81,
+   "slot": 36.31,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 36.31,
+     "src": 0.0,
+     "rate": 0.689
+    }
+   ],
+   "hl": [
+    {
+     "at": 23.85,
+     "dur": 3.4,
+     "rect": [
+      180,
+      166,
+      100,
+      31
+     ],
+     "zoom": true
+    },
+    {
+     "at": 33.86,
+     "dur": 3.4,
+     "rect": [
+      130,
+      511,
+      69,
+      26
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Tarea dos: capturar el pedido. En VA01 usamos la clase TA, organización DLM1, canal 10, sector 00. Solicitante 139504, Nº pedido cliente OC-MLP-0007, material DLM-COM-06, doce piezas, y si falta el precio, lo escribimos en la columna Importe: veinticinco pesos.",
+   "file": "M07-L01/audio/takes/02_v1.mp3",
+   "dur": 28.3,
+   "slot": 28.8,
+   "start": 36.31,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 28.8,
+     "src": 25.0,
+     "rate": 1.215
+    }
+   ],
+   "hl": [
+    {
+     "at": 10.33,
+     "dur": 3.4,
+     "rect": [
+      6,
+      171,
+      80,
+      25
+     ],
+     "zoom": true
+    },
+    {
+     "at": 16.84,
+     "dur": 3.4,
+     "rect": [
+      87,
+      628,
+      98,
+      28
+     ],
+     "zoom": true
+    },
+    {
+     "at": 24.97,
+     "dur": 3.4,
+     "rect": [
+      1102,
+      601,
+      73,
+      31
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Grabamos: pedido 20922, valor neto trescientos pesos. Si sale Remote Logon, cerramos con Log off.",
+   "file": "M07-L01/audio/takes/03_v1.mp3",
+   "dur": 9.02,
+   "slot": 9.52,
+   "start": 65.11,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.52,
+     "src": 60.0,
+     "rate": 2.101
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Tarea tres: la entrega. En VL01N, puesto de expedición DLM1 y pedido 20922. En la pestaña Picking, cantidad doce, y clic en Contabilizar SM. Entrega 80019903 con salida de mercancía.",
+   "file": "M07-L01/audio/takes/04_v1.mp3",
+   "dur": 19.58,
+   "slot": 20.08,
+   "start": 74.63,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.08,
+     "src": 80.0,
+     "rate": 2.092
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.28,
+     "dur": 3.4,
+     "rect": [
+      207,
+      224,
+      69,
+      34
+     ],
+     "zoom": true
+    },
+    {
+     "at": 12.94,
+     "dur": 3.4,
+     "rect": [
+      490,
+      92,
+      114,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Tarea cuatro: la factura. En VF01 usamos la entrega 80019903, revisamos doce piezas por trescientos pesos y grabamos: factura 90041257.",
+   "file": "M07-L01/audio/takes/05_v1.mp3",
+   "dur": 14.62,
+   "slot": 15.12,
+   "start": 94.71,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.12,
+     "src": 122.0,
+     "rate": 2.183
+    }
+   ],
+   "hl": [
+    {
+     "at": 13.25,
+     "dur": 3.4,
+     "rect": [
+      116,
+      1001,
+      78,
+      24
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Tarea cinco: comprobar que el cliente ya debe la factura. En FBL5N, deudor 139504, sociedad DLM1, partidas abiertas, F8. Aparece la partida por trescientos pesos, junto a una factura anterior de trescientos trece con veinte, para un total de seiscientos trece con veinte.",
+   "file": "M07-L01/audio/takes/06_v1.mp3",
+   "dur": 22.85,
+   "slot": 23.35,
+   "start": 109.83,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 23.35,
+     "src": 155.0,
+     "rate": 0.985
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.92,
+     "dur": 3.4,
+     "rect": [
+      275,
+      166,
+      70,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Tarea seis: demostrar que todo quedó enlazado. En VA03 abrimos el pedido 20922 y pulsamos F5, Flujo de documentos: pedido, entrega, orden de picking, salida de mercancía, factura y documento contable. El arroz va con IVA en cero porque es alimento básico. Esto fue SAR Solutions.",
+   "file": "M07-L01/audio/takes/07_v1.mp3",
+   "dur": 21.1,
+   "slot": 21.6,
+   "start": 133.18,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 21.6,
+     "src": 178.0,
+     "rate": 1.551
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.12,
+     "dur": 3.4,
+     "rect": [
+      1022,
+      41,
+      68,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido al examen práctico de SAR Solutions. El caso:",
+   "s": 0.0,
+   "e": 4.92
+  },
+  {
+   "text": "Minisuper Las Palmas, cliente 139504, manda su orden de",
+   "s": 4.92,
+   "e": 9.74
+  },
+  {
+   "text": "compra OC-MLP-0007 por doce piezas de arroz blanco de",
+   "s": 9.74,
+   "e": 14.39
+  },
+  {
+   "text": "un kilo, a veinticinco pesos cada una. Tarea uno:",
+   "s": 14.39,
+   "e": 18.69
+  },
+  {
+   "text": "revisar si hay arroz suficiente. En MMBE escribimos el",
+   "s": 18.69,
+   "e": 23.43
+  },
+  {
+   "text": "material DLM-COM-06, el centro DLM1, y ejecutamos con F8.",
+   "s": 23.43,
+   "e": 28.44
+  },
+  {
+   "text": "Hay doscientas noventa piezas en el Almacén Principal y",
+   "s": 28.44,
+   "e": 33.26
+  },
+  {
+   "text": "cien en el CEDIS: sí alcanza.",
+   "s": 33.26,
+   "e": 35.81
+  },
+  {
+   "text": "Tarea dos: capturar el pedido. En VA01 usamos la",
+   "s": 36.31,
+   "e": 41.6
+  },
+  {
+   "text": "clase TA, organización DLM1, canal 10, sector 00. Solicitante",
+   "s": 41.6,
+   "e": 48.31
+  },
+  {
+   "text": "139504, Nº pedido cliente OC-MLP-0007, material DLM-COM-06, doce piezas,",
+   "s": 48.31,
+   "e": 56.24
+  },
+  {
+   "text": "y si falta el precio, lo escribimos en la",
+   "s": 56.24,
+   "e": 60.76
+  },
+  {
+   "text": "columna Importe: veinticinco pesos.",
+   "s": 60.76,
+   "e": 64.61
+  },
+  {
+   "text": "Grabamos: pedido 20922, valor neto trescientos pesos. Si sale",
+   "s": 65.11,
+   "e": 70.84
+  },
+  {
+   "text": "Remote Logon, cerramos con Log off.",
+   "s": 70.84,
+   "e": 74.13
+  },
+  {
+   "text": "Tarea tres: la entrega. En VL01N, puesto de expedición",
+   "s": 74.63,
+   "e": 80.54
+  },
+  {
+   "text": "DLM1 y pedido 20922. En la pestaña Picking, cantidad",
+   "s": 80.54,
+   "e": 86.22
+  },
+  {
+   "text": "doce, y clic en Contabilizar SM. Entrega 80019903 con",
+   "s": 86.22,
+   "e": 92.02
+  },
+  {
+   "text": "salida de mercancía.",
+   "s": 92.02,
+   "e": 94.21
+  },
+  {
+   "text": "Tarea cuatro: la factura. En VF01 usamos la entrega",
+   "s": 94.71,
+   "e": 100.32
+  },
+  {
+   "text": "80019903, revisamos doce piezas por trescientos pesos y grabamos:",
+   "s": 100.32,
+   "e": 107.46
+  },
+  {
+   "text": "factura 90041257.",
+   "s": 107.46,
+   "e": 109.33
+  },
+  {
+   "text": "Tarea cinco: comprobar que el cliente ya debe la",
+   "s": 109.83,
+   "e": 113.94
+  },
+  {
+   "text": "factura. En FBL5N, deudor 139504, sociedad DLM1, partidas abiertas,",
+   "s": 113.94,
+   "e": 119.67
+  },
+  {
+   "text": "F8. Aparece la partida por trescientos pesos, junto a",
+   "s": 119.67,
+   "e": 124.21
+  },
+  {
+   "text": "una factura anterior de trescientos trece con veinte, para",
+   "s": 124.21,
+   "e": 129.17
+  },
+  {
+   "text": "un total de seiscientos trece con veinte.",
+   "s": 129.17,
+   "e": 132.68
+  },
+  {
+   "text": "Tarea seis: demostrar que todo quedó enlazado. En VA03",
+   "s": 133.18,
+   "e": 137.34
+  },
+  {
+   "text": "abrimos el pedido 20922 y pulsamos F5, Flujo de",
+   "s": 137.34,
+   "e": 140.96
+  },
+  {
+   "text": "documentos: pedido, entrega, orden de picking, salida de mercancía,",
+   "s": 140.96,
+   "e": 146.12
+  },
+  {
+   "text": "factura y documento contable. El arroz va con IVA",
+   "s": 146.12,
+   "e": 149.89
+  },
+  {
+   "text": "en cero porque es alimento básico. Esto fue SAR",
+   "s": 149.89,
+   "e": 153.51
+  },
+  {
+   "text": "Solutions.",
+   "s": 153.51,
+   "e": 154.28
+  }
+ ]
+}

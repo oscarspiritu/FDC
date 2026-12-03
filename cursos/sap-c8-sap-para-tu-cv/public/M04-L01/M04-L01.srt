@@ -1,0 +1,100 @@
+1
+00:00:03,600 --> 00:00:07,340
+Bienvenido a SAR Solutions. En VA05, la lista de
+
+2
+00:00:07,340 --> 00:00:12,170
+pedidos de cliente, escribimos la organización de ventas DLM1,
+
+3
+00:00:12,170 --> 00:00:15,910
+dejamos la opción Todos los pedidos de cliente y
+
+4
+00:00:15,910 --> 00:00:19,420
+ejecutamos con F8. Salen veinticinco pedidos.
+
+5
+00:00:19,920 --> 00:00:23,490
+En el menú Lista elegimos Exportar y después Hoja
+
+6
+00:00:23,490 --> 00:00:24,290
+de cálculo.
+
+7
+00:00:24,790 --> 00:00:30,050
+Elige siempre el formato Excel, Open XML, que termina
+
+8
+00:00:30,050 --> 00:00:34,920
+en XLSX. Así no se pierden columnas ni decimales.
+
+9
+00:00:35,420 --> 00:00:38,940
+Escribimos el nombre del archivo, damos Guardar, y SAP
+
+10
+00:00:38,940 --> 00:00:40,440
+abre Excel por sí solo.
+
+11
+00:00:40,940 --> 00:00:44,280
+En Excel, las columnas Documento de ventas, Posición y
+
+12
+00:00:44,280 --> 00:00:47,620
+Solicitante llegan como texto: lo ves por el triángulo
+
+13
+00:00:47,620 --> 00:00:49,720
+verde en la esquina de cada celda.
+
+14
+00:00:50,220 --> 00:00:53,470
+Seleccionamos de D2 a F26, damos clic en el
+
+15
+00:00:53,470 --> 00:00:58,090
+icono amarillo de advertencia y elegimos Convertir en número.
+
+16
+00:00:58,090 --> 00:01:00,280
+Ya se pueden sumar y ordenar.
+
+17
+00:01:00,780 --> 00:01:04,030
+Seleccionamos todo y damos doble clic en el borde
+
+18
+00:01:04,030 --> 00:01:07,480
+entre dos encabezados de columna. Ajusta el ancho de
+
+19
+00:01:07,480 --> 00:01:07,880
+todas.
+
+20
+00:01:08,380 --> 00:01:11,600
+Con Control T convertimos el rango en tabla, que
+
+21
+00:01:11,600 --> 00:01:12,600
+agrega filtros.
+
+22
+00:01:13,100 --> 00:01:16,630
+En la flecha del filtro de Solicitante elegimos Ordenar
+
+23
+00:01:16,630 --> 00:01:19,450
+de menor a mayor, y guardamos con Control S.
+
+24
+00:01:19,450 --> 00:01:22,920
+Los pedidos quedan ordenados por cliente. Esto fue SAR
+
+25
+00:01:22,920 --> 00:01:23,560
+Solutions.
+

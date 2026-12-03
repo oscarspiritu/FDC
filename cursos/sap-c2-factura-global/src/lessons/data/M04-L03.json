@@ -1,0 +1,364 @@
+{
+ "id": "M04-L03",
+ "curso": "Factura global",
+ "modulo": "Módulo 4",
+ "titulo": "Devoluciones de tickets",
+ "videoSeg": 125.4,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Un cliente de mostrador devuelve mercancía de un ticket que ya iba en la factura global. En VA01 elegimos la clase de pedido Devolución, RE, con la organización DLM1, canal 10, sector 00. Damos clic en Crear con referencia, pestaña Factura, escribimos 90041267 y damos Tomar.",
+   "file": "M04-L03/audio/takes/01_v1.mp3",
+   "dur": 24.05,
+   "slot": 24.55,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 24.55,
+     "src": 0.0,
+     "rate": 1.426
+    }
+   ],
+   "hl": [
+    {
+     "at": 20.24,
+     "dur": 3.4,
+     "rect": [
+      72,
+      413,
+      63,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "SAP copia la cabecera: cliente 139509, condición DL00 y un bloqueo de factura 08. En Nº pedido cliente escribimos DEV-TICKET-0101, y el motivo de pedido, 101, mala calidad.",
+   "file": "M04-L03/audio/takes/02_v1.mp3",
+   "dur": 16.85,
+   "slot": 17.35,
+   "start": 24.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.35,
+     "src": 35.0,
+     "rate": 0.865
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.64,
+     "dur": 3.4,
+     "rect": [
+      140,
+      165,
+      67,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "La posición no se copia: la capturamos. DLM-COM-01, dos piezas, precio nueve con cincuenta. Grabamos: devolución 60000268.",
+   "file": "M04-L03/audio/takes/03_v1.mp3",
+   "dur": 13.34,
+   "slot": 13.84,
+   "start": 41.9,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.84,
+     "src": 50.0,
+     "rate": 1.445
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.97,
+     "dur": 3.4,
+     "rect": [
+      89,
+      628,
+      95,
+      28
+     ],
+     "zoom": true
+    },
+    {
+     "at": 11.96,
+     "dur": 3.4,
+     "rect": [
+      121,
+      1000,
+      75,
+      24
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "La mercancía regresa al almacén. En VL01N escribimos el puesto DLM1 y el pedido 60000268, y damos clic en Contabilizar EM, entrada de mercancías. SAP avisa: entrega de devoluciones 84000256.",
+   "file": "M04-L03/audio/takes/04_v1.mp3",
+   "dur": 20.69,
+   "slot": 21.19,
+   "start": 55.74,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 21.19,
+     "src": 70.0,
+     "rate": 2.124
+    }
+   ],
+   "hl": [
+    {
+     "at": 11.14,
+     "dur": 3.4,
+     "rect": [
+      452,
+      92,
+      114,
+      25
+     ],
+     "zoom": true
+    },
+    {
+     "at": 19.31,
+     "dur": 3.4,
+     "rect": [
+      186,
+      1001,
+      72,
+      24
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Quitamos el bloqueo de facturación en V.23: organización DLM1, documento 60000268, y damos clic en Borrar bloqueo de factura.",
+   "file": "M04-L03/audio/takes/05_v1.mp3",
+   "dur": 12.05,
+   "slot": 12.55,
+   "start": 76.93,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.55,
+     "src": 115.0,
+     "rate": 3.187
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.64,
+     "dur": 3.4,
+     "rect": [
+      43,
+      182,
+      82,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Facturamos en VF01 con la entrega 84000256: Crédito por devolución, diecinueve pesos más IVA de tres con cuatro. Documento 90041274.",
+   "file": "M04-L03/audio/takes/06_v1.mp3",
+   "dur": 15.41,
+   "slot": 15.91,
+   "start": 89.48,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.91,
+     "src": 155.0,
+     "rate": 1.571
+    }
+   ],
+   "hl": [
+    {
+     "at": 13.96,
+     "dur": 3.4,
+     "rect": [
+      140,
+      192,
+      84,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VF03, en Finanzas, vemos el documento contable 1400000031: baja el saldo de Público en General y se revierten ingreso e IVA. En la vida real también se emite un CFDI de egreso, que vemos en la siguiente lección. Esto fue SAR Solutions.",
+   "file": "M04-L03/audio/takes/07_v1.mp3",
+   "dur": 19.51,
+   "slot": 20.01,
+   "start": 105.39,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.01,
+     "src": 180.0,
+     "rate": 1.139
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.7,
+     "dur": 3.4,
+     "rect": [
+      29,
+      271,
+      98,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Un cliente de mostrador devuelve",
+   "s": 0.0,
+   "e": 4.84
+  },
+  {
+   "text": "mercancía de un ticket que ya iba en la",
+   "s": 4.84,
+   "e": 7.99
+  },
+  {
+   "text": "factura global. En VA01 elegimos la clase de pedido",
+   "s": 7.99,
+   "e": 12.11
+  },
+  {
+   "text": "Devolución, RE, con la organización DLM1, canal 10, sector",
+   "s": 12.11,
+   "e": 16.79
+  },
+  {
+   "text": "00. Damos clic en Crear con referencia, pestaña Factura,",
+   "s": 16.79,
+   "e": 21.31
+  },
+  {
+   "text": "escribimos 90041267 y damos Tomar.",
+   "s": 21.31,
+   "e": 24.05
+  },
+  {
+   "text": "SAP copia la cabecera: cliente 139509, condición DL00 y",
+   "s": 24.55,
+   "e": 30.03
+  },
+  {
+   "text": "un bloqueo de factura 08. En Nº pedido cliente",
+   "s": 30.03,
+   "e": 34.62
+  },
+  {
+   "text": "escribimos DEV-TICKET-0101, y el motivo de pedido, 101, mala",
+   "s": 34.62,
+   "e": 40.6
+  },
+  {
+   "text": "calidad.",
+   "s": 40.6,
+   "e": 41.4
+  },
+  {
+   "text": "La posición no se copia: la capturamos. DLM-COM-01, dos",
+   "s": 41.9,
+   "e": 47.96
+  },
+  {
+   "text": "piezas, precio nueve con cincuenta. Grabamos: devolución 60000268.",
+   "s": 47.96,
+   "e": 55.24
+  },
+  {
+   "text": "La mercancía regresa al almacén. En VL01N escribimos el",
+   "s": 55.74,
+   "e": 61.83
+  },
+  {
+   "text": "puesto DLM1 y el pedido 60000268, y damos clic",
+   "s": 61.83,
+   "e": 66.91
+  },
+  {
+   "text": "en Contabilizar EM, entrada de mercancías. SAP avisa: entrega",
+   "s": 66.91,
+   "e": 73.66
+  },
+  {
+   "text": "de devoluciones 84000256.",
+   "s": 73.66,
+   "e": 76.43
+  },
+  {
+   "text": "Quitamos el bloqueo de facturación en V.23: organización DLM1,",
+   "s": 76.93,
+   "e": 83.0
+  },
+  {
+   "text": "documento 60000268, y damos clic en Borrar bloqueo de",
+   "s": 83.0,
+   "e": 88.2
+  },
+  {
+   "text": "factura.",
+   "s": 88.2,
+   "e": 88.98
+  },
+  {
+   "text": "Facturamos en VF01 con la entrega 84000256: Crédito por",
+   "s": 89.48,
+   "e": 96.0
+  },
+  {
+   "text": "devolución, diecinueve pesos más IVA de tres con cuatro.",
+   "s": 96.0,
+   "e": 102.64
+  },
+  {
+   "text": "Documento 90041274.",
+   "s": 102.64,
+   "e": 104.89
+  },
+  {
+   "text": "En VF03, en Finanzas, vemos el documento contable 1400000031:",
+   "s": 105.39,
+   "e": 110.48
+  },
+  {
+   "text": "baja el saldo de Público en General y se",
+   "s": 110.48,
+   "e": 113.81
+  },
+  {
+   "text": "revierten ingreso e IVA. En la vida real también",
+   "s": 113.81,
+   "e": 117.81
+  },
+  {
+   "text": "se emite un CFDI de egreso, que vemos en",
+   "s": 117.81,
+   "e": 121.15
+  },
+  {
+   "text": "la siguiente lección. Esto fue SAR Solutions.",
+   "s": 121.15,
+   "e": 124.9
+  }
+ ]
+}

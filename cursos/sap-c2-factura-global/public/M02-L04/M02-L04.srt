@@ -1,0 +1,96 @@
+1
+00:00:03,600 --> 00:00:08,250
+Bienvenido a SAR Solutions. Veamos cómo SAP calcula cada
+
+2
+00:00:08,250 --> 00:00:12,480
+impuesto en la factura global 90041267. En VF03, el
+
+3
+00:00:12,480 --> 00:00:17,300
+resumen muestra tres posiciones con su impuesto: siete con
+
+4
+00:00:17,300 --> 00:00:20,620
+sesenta, nueve con ochenta y dos y cero.
+
+5
+00:00:21,120 --> 00:00:25,340
+Vamos a Pasar a, Cabecera, Cabecera condiciones de precio.
+
+6
+00:00:25,340 --> 00:00:28,610
+El precio PR00 suma ciento sesenta y tres con
+
+7
+00:00:28,610 --> 00:00:33,190
+cincuenta. Después el IEPS, condición ZIEP, siete con cuarenta.
+
+8
+00:00:33,190 --> 00:00:36,830
+El valor neto es ciento setenta con noventa. Luego
+
+9
+00:00:36,830 --> 00:00:39,520
+el IVA al cero por ciento, cero, y el
+
+10
+00:00:39,520 --> 00:00:43,450
+IVA al dieciséis por ciento, diecisiete con cuarenta y
+
+11
+00:00:43,450 --> 00:00:47,300
+dos. Importe final: ciento ochenta y ocho con treinta
+
+12
+00:00:47,300 --> 00:00:47,740
+y dos.
+
+13
+00:00:48,240 --> 00:00:52,030
+Ahora la posición dos, el refresco, y sus condiciones.
+
+14
+00:00:52,030 --> 00:00:55,900
+Cuatro piezas a trece con cincuenta, cincuenta y cuatro
+
+15
+00:00:55,900 --> 00:00:58,570
+pesos. El IEPS es una cuota de uno con
+
+16
+00:00:58,570 --> 00:01:01,590
+ochenta y cinco por pieza, que da siete con
+
+17
+00:01:01,590 --> 00:01:04,890
+cuarenta. El IVA se calcula sobre el precio más
+
+18
+00:01:04,890 --> 00:01:08,410
+el IEPS: sesenta y uno con cuarenta, por dieciséis
+
+19
+00:01:08,410 --> 00:01:11,570
+por ciento, nueve con ochenta y dos. Total de
+
+20
+00:01:11,570 --> 00:01:15,080
+la posición: setenta y uno con veintidós. La cuota
+
+21
+00:01:15,080 --> 00:01:17,330
+de IEPS del ejemplo es ficticia.
+
+22
+00:01:17,830 --> 00:01:21,860
+Pasamos a la posición tres, galletas: sesenta y dos
+
+23
+00:01:21,860 --> 00:01:24,940
+pesos y el IVA a tasa cero, cero pesos.
+
+24
+00:01:24,940 --> 00:01:26,760
+Esto fue SAR Solutions.
+

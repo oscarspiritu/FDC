@@ -1,0 +1,76 @@
+1
+00:00:03,600 --> 00:00:07,510
+Bienvenido a SAR Solutions. Consultar es la forma más
+
+2
+00:00:07,510 --> 00:00:11,640
+segura de aprender SAP, porque no cambias nada. Entramos
+
+3
+00:00:11,640 --> 00:00:15,620
+a MB51, la lista de documentos de material. Escribimos
+
+4
+00:00:15,620 --> 00:00:18,870
+el centro DLM1 y la clase de movimiento 601,
+
+5
+00:00:18,870 --> 00:00:21,890
+que son las salidas por entrega de venta.
+
+6
+00:00:22,390 --> 00:00:27,430
+Ejecutamos con F8. Salen las mercancías que se entregaron:
+
+7
+00:00:27,430 --> 00:00:32,300
+agua, refresco y detergente. Los números en rojo indican
+
+8
+00:00:32,300 --> 00:00:33,000
+salidas.
+
+9
+00:00:33,500 --> 00:00:37,140
+Para ver el detalle, damos doble clic sobre el
+
+10
+00:00:37,140 --> 00:00:41,720
+documento 4900000590. Se abre el documento de material: la
+
+11
+00:00:41,720 --> 00:00:45,520
+fecha, la nota de entrega 80019900 y seis piezas
+
+12
+00:00:45,520 --> 00:00:49,390
+de detergente que salieron del Almacén Principal.
+
+13
+00:00:49,890 --> 00:00:52,820
+Con F3 volvemos a la lista.
+
+14
+00:00:53,320 --> 00:00:58,520
+Ahora entramos a VA03, visualizar pedido de cliente, y
+
+15
+00:00:58,520 --> 00:01:01,220
+consultamos el pedido 20920.
+
+16
+00:01:01,720 --> 00:01:05,350
+En el resumen vemos al cliente Minisuper Las Palmas,
+
+17
+00:01:05,350 --> 00:01:08,560
+el valor neto de doscientos setenta pesos y la
+
+18
+00:01:08,560 --> 00:01:12,610
+posición del detergente, seis piezas. Es modo de consulta:
+
+19
+00:01:12,610 --> 00:01:16,170
+no se puede modificar nada. Esto fue SAR Solutions.
+

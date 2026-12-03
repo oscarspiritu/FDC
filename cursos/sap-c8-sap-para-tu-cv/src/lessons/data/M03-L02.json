@@ -1,0 +1,635 @@
+{
+ "id": "M03-L02",
+ "curso": "SAP para tu CV",
+ "modulo": "Módulo 3",
+ "titulo": "Ruta compras",
+ "videoSeg": 232.31,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Recorrerás la compra completa: solicitud, pedido, liberación, entrada de mercancía y factura del proveedor. Primero la solicitud de pedido, en la transacción ME51N. Capturamos el material DLM-COM-01, agua purificada de un litro, sesenta piezas, entrega el veinte de noviembre de 2026, centro DLM1 y almacén 0001.",
+   "file": "M03-L02/audio/takes/01_v1.mp3",
+   "dur": 28.78,
+   "slot": 29.28,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 29.28,
+     "src": 0.0,
+     "rate": 1.366
+    }
+   ],
+   "hl": [
+    {
+     "at": 17.88,
+     "dur": 3.4,
+     "rect": [
+      212,
+      315,
+      107,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Pulsamos Grabar. SAP avisa en la barra de estado que creó la solicitud de pedido 10050262.",
+   "file": "M03-L02/audio/takes/02_v1.mp3",
+   "dur": 7.9,
+   "slot": 8.4,
+   "start": 29.28,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.4,
+     "src": 40.0,
+     "rate": 1.19
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Segundo paso, el pedido de compra, en ME21N. Escribimos el proveedor DLMPROV03, Bebidas del Norte. SAP pide la organización de compras: DLM1, grupo 001 y sociedad DLM1.",
+   "file": "M03-L02/audio/takes/03_v1.mp3",
+   "dur": 18.86,
+   "slot": 19.36,
+   "start": 37.68,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.36,
+     "src": 50.0,
+     "rate": 1.55
+    }
+   ],
+   "hl": [
+    {
+     "at": 16.21,
+     "dur": 3.4,
+     "rect": [
+      897,
+      250,
+      52,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el panel Resumen del documento, elegimos la variante Mis solicitudes de pedido, marcamos la solicitud 10050262 y damos clic en Tomar. La posición pasa al pedido.",
+   "file": "M03-L02/audio/takes/04_v1.mp3",
+   "dur": 13.66,
+   "slot": 14.16,
+   "start": 57.04,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.16,
+     "src": 80.0,
+     "rate": 1.412
+    }
+   ],
+   "hl": [
+    {
+     "at": 8.35,
+     "dur": 3.4,
+     "rect": [
+      78,
+      292,
+      85,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la pestaña Condiciones capturamos la condición obligatoria PBXX, seis pesos con cincuenta centavos por pieza. Y en la pestaña Factura elegimos el indicador de impuesto B3, que es el IVA de dieciséis por ciento.",
+   "file": "M03-L02/audio/takes/05_v1.mp3",
+   "dur": 15.26,
+   "slot": 15.76,
+   "start": 71.2,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.76,
+     "src": 100.0,
+     "rate": 1.586
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.6,
+     "dur": 3.4,
+     "rect": [
+      1379,
+      283,
+      103,
+      25
+     ],
+     "zoom": true
+    },
+    {
+     "at": 8.84,
+     "dur": 3.4,
+     "rect": [
+      1290,
+      282,
+      73,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Grabamos, y SAP crea el pedido estándar 4700003387.",
+   "file": "M03-L02/audio/takes/06_v1.mp3",
+   "dur": 6.62,
+   "slot": 7.12,
+   "start": 86.96,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.12,
+     "src": 125.0,
+     "rate": 1.404
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Tercer paso, la liberación. Con ME29N abrimos el pedido: el estatus dice En proceso de liberación. En la pestaña Estrategia de liberación vemos que lo autoriza el código 10, Jefe de Compras.",
+   "file": "M03-L02/audio/takes/07_v1.mp3",
+   "dur": 14.38,
+   "slot": 14.88,
+   "start": 94.08,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.88,
+     "src": 135.0,
+     "rate": 2.016
+    }
+   ],
+   "hl": [
+    {
+     "at": 8.15,
+     "dur": 3.4,
+     "rect": [
+      1075,
+      174,
+      89,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En este sistema liberamos con ME28. Escribimos el código de liberación 10, el grupo M1 y el pedido 4700003387, y damos clic en Liberar y grabar. SAP confirma que las liberaciones fueron grabadas.",
+   "file": "M03-L02/audio/takes/08_v1.mp3",
+   "dur": 15.98,
+   "slot": 16.48,
+   "start": 108.96,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.48,
+     "src": 165.0,
+     "rate": 1.517
+    }
+   ],
+   "hl": [
+    {
+     "at": 10.01,
+     "dur": 3.4,
+     "rect": [
+      803,
+      40,
+      88,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Cuarto paso, la entrada de mercancía contra el pedido, en MIGO. Elegimos Entrada de mercancías, con referencia a un Pedido, clase 101. Escribimos la nota de entrega del proveedor, REM-PROV03-0002, y marcamos la casilla Posición OK.",
+   "file": "M03-L02/audio/takes/09_v1.mp3",
+   "dur": 17.98,
+   "slot": 18.48,
+   "start": 125.44,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.48,
+     "src": 190.0,
+     "rate": 1.894
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.72,
+     "dur": 3.4,
+     "rect": [
+      1796,
+      1055,
+      52,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Verificamos y contabilizamos. Se crea el documento de material 5000000382.",
+   "file": "M03-L02/audio/takes/10_v1.mp3",
+   "dur": 6.86,
+   "slot": 7.36,
+   "start": 143.92,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.36,
+     "src": 225.0,
+     "rate": 2.717
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Quinto paso, la factura del proveedor, en MIRO. Fecha once de noviembre de 2026, referencia FAC-PROV-0002, importe cuatrocientos cincuenta y dos pesos con cuarenta centavos, marcamos Calcular impuestos y escribimos el pedido 4700003387.",
+   "file": "M03-L02/audio/takes/11_v1.mp3",
+   "dur": 20.38,
+   "slot": 20.88,
+   "start": 151.28,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.88,
+     "src": 245.0,
+     "rate": 1.676
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Antes de contabilizar usamos Simular. Aparece un saldo de sesenta y dos pesos con cuarenta centavos: falta la línea del IVA, porque la cabecera tenía el indicador V0.",
+   "file": "M03-L02/audio/takes/12_v1.mp3",
+   "dur": 12.29,
+   "slot": 12.79,
+   "start": 172.16,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.79,
+     "src": 280.0,
+     "rate": 1.564
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Corregimos el indicador de impuesto a B3 y simulamos otra vez. Ahora el proveedor lleva cuatrocientos cincuenta y dos con cuarenta, la cuenta puente de entradas trescientos noventa y el IVA sesenta y dos con cuarenta. El saldo es cero. Para eso sirve Simular: revisar antes de contabilizar.",
+   "file": "M03-L02/audio/takes/13_v1.mp3",
+   "dur": 17.26,
+   "slot": 17.76,
+   "start": 184.95,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.76,
+     "src": 300.0,
+     "rate": 1.689
+    }
+   ],
+   "hl": [
+    {
+     "at": 14.54,
+     "dur": 3.4,
+     "rect": [
+      618,
+      90,
+      87,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Contabilizamos. SAP crea el documento 5105610743 y lo deja bloqueado para pago.",
+   "file": "M03-L02/audio/takes/14_v1.mp3",
+   "dur": 9.26,
+   "slot": 9.76,
+   "start": 202.71,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.76,
+     "src": 330.0,
+     "rate": 1.537
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Para terminar, en ME23N abrimos el pedido y vamos al Historial de pedido. Ahí quedan enlazados la entrada de mercancía 5000000382 y la factura 5105610743, sesenta piezas por trescientos noventa pesos. Esto fue SAR Solutions.",
+   "file": "M03-L02/audio/takes/15_v1.mp3",
+   "dur": 19.34,
+   "slot": 19.84,
+   "start": 212.47,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.84,
+     "src": 345.0,
+     "rate": 2.112
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.87,
+     "dur": 3.4,
+     "rect": [
+      135,
+      397,
+      99,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Recorrerás la compra completa: solicitud,",
+   "s": 0.0,
+   "e": 5.93
+  },
+  {
+   "text": "pedido, liberación, entrada de mercancía y factura del proveedor.",
+   "s": 5.93,
+   "e": 11.51
+  },
+  {
+   "text": "Primero la solicitud de pedido, en la transacción ME51N.",
+   "s": 11.51,
+   "e": 16.32
+  },
+  {
+   "text": "Capturamos el material DLM-COM-01, agua purificada de un litro,",
+   "s": 16.32,
+   "e": 21.74
+  },
+  {
+   "text": "sesenta piezas, entrega el veinte de noviembre de 2026,",
+   "s": 21.74,
+   "e": 26.46
+  },
+  {
+   "text": "centro DLM1 y almacén 0001.",
+   "s": 26.46,
+   "e": 28.78
+  },
+  {
+   "text": "Pulsamos Grabar. SAP avisa en la barra de estado",
+   "s": 29.28,
+   "e": 33.54
+  },
+  {
+   "text": "que creó la solicitud de pedido 10050262.",
+   "s": 33.54,
+   "e": 37.18
+  },
+  {
+   "text": "Segundo paso, el pedido de compra, en ME21N. Escribimos",
+   "s": 37.68,
+   "e": 43.93
+  },
+  {
+   "text": "el proveedor DLMPROV03, Bebidas del Norte. SAP pide la",
+   "s": 43.93,
+   "e": 50.06
+  },
+  {
+   "text": "organización de compras: DLM1, grupo 001 y sociedad DLM1.",
+   "s": 50.06,
+   "e": 56.54
+  },
+  {
+   "text": "En el panel Resumen del documento, elegimos la variante",
+   "s": 57.04,
+   "e": 61.68
+  },
+  {
+   "text": "Mis solicitudes de pedido, marcamos la solicitud 10050262 y",
+   "s": 61.68,
+   "e": 66.65
+  },
+  {
+   "text": "damos clic en Tomar. La posición pasa al pedido.",
+   "s": 66.65,
+   "e": 70.7
+  },
+  {
+   "text": "En la pestaña Condiciones capturamos la condición obligatoria PBXX,",
+   "s": 71.2,
+   "e": 76.07
+  },
+  {
+   "text": "seis pesos con cincuenta centavos por pieza. Y en",
+   "s": 76.07,
+   "e": 79.63
+  },
+  {
+   "text": "la pestaña Factura elegimos el indicador de impuesto B3,",
+   "s": 79.63,
+   "e": 83.7
+  },
+  {
+   "text": "que es el IVA de dieciséis por ciento.",
+   "s": 83.7,
+   "e": 86.46
+  },
+  {
+   "text": "Grabamos, y SAP crea el pedido estándar 4700003387.",
+   "s": 86.96,
+   "e": 93.58
+  },
+  {
+   "text": "Tercer paso, la liberación. Con ME29N abrimos el pedido:",
+   "s": 94.08,
+   "e": 98.39
+  },
+  {
+   "text": "el estatus dice En proceso de liberación. En la",
+   "s": 98.39,
+   "e": 102.0
+  },
+  {
+   "text": "pestaña Estrategia de liberación vemos que lo autoriza el",
+   "s": 102.0,
+   "e": 106.38
+  },
+  {
+   "text": "código 10, Jefe de Compras.",
+   "s": 106.38,
+   "e": 108.46
+  },
+  {
+   "text": "En este sistema liberamos con ME28. Escribimos el código",
+   "s": 108.96,
+   "e": 113.62
+  },
+  {
+   "text": "de liberación 10, el grupo M1 y el pedido",
+   "s": 113.62,
+   "e": 117.03
+  },
+  {
+   "text": "4700003387, y damos clic en Liberar y grabar. SAP",
+   "s": 117.03,
+   "e": 121.11
+  },
+  {
+   "text": "confirma que las liberaciones fueron grabadas.",
+   "s": 121.11,
+   "e": 124.94
+  },
+  {
+   "text": "Cuarto paso, la entrada de mercancía contra el pedido,",
+   "s": 125.44,
+   "e": 129.7
+  },
+  {
+   "text": "en MIGO. Elegimos Entrada de mercancías, con referencia a",
+   "s": 129.7,
+   "e": 134.19
+  },
+  {
+   "text": "un Pedido, clase 101. Escribimos la nota de entrega",
+   "s": 134.19,
+   "e": 138.22
+  },
+  {
+   "text": "del proveedor, REM-PROV03-0002, y marcamos la casilla Posición OK.",
+   "s": 138.22,
+   "e": 143.42
+  },
+  {
+   "text": "Verificamos y contabilizamos. Se crea el documento de material",
+   "s": 143.92,
+   "e": 149.75
+  },
+  {
+   "text": "5000000382.",
+   "s": 149.75,
+   "e": 150.78
+  },
+  {
+   "text": "Quinto paso, la factura del proveedor, en MIRO. Fecha",
+   "s": 151.28,
+   "e": 155.92
+  },
+  {
+   "text": "once de noviembre de 2026, referencia FAC-PROV-0002, importe cuatrocientos",
+   "s": 155.92,
+   "e": 162.39
+  },
+  {
+   "text": "cincuenta y dos pesos con cuarenta centavos, marcamos Calcular",
+   "s": 162.39,
+   "e": 167.81
+  },
+  {
+   "text": "impuestos y escribimos el pedido 4700003387.",
+   "s": 167.81,
+   "e": 171.66
+  },
+  {
+   "text": "Antes de contabilizar usamos Simular. Aparece un saldo de",
+   "s": 172.16,
+   "e": 176.46
+  },
+  {
+   "text": "sesenta y dos pesos con cuarenta centavos: falta la",
+   "s": 176.46,
+   "e": 180.3
+  },
+  {
+   "text": "línea del IVA, porque la cabecera tenía el indicador",
+   "s": 180.3,
+   "e": 184.22
+  },
+  {
+   "text": "V0.",
+   "s": 184.22,
+   "e": 184.45
+  },
+  {
+   "text": "Corregimos el indicador de impuesto a B3 y simulamos",
+   "s": 184.95,
+   "e": 188.1
+  },
+  {
+   "text": "otra vez. Ahora el proveedor lleva cuatrocientos cincuenta y",
+   "s": 188.1,
+   "e": 191.73
+  },
+  {
+   "text": "dos con cuarenta, la cuenta puente de entradas trescientos",
+   "s": 191.73,
+   "e": 195.25
+  },
+  {
+   "text": "noventa y el IVA sesenta y dos con cuarenta.",
+   "s": 195.25,
+   "e": 197.91
+  },
+  {
+   "text": "El saldo es cero. Para eso sirve Simular: revisar",
+   "s": 197.91,
+   "e": 200.88
+  },
+  {
+   "text": "antes de contabilizar.",
+   "s": 200.88,
+   "e": 202.21
+  },
+  {
+   "text": "Contabilizamos. SAP crea el documento 5105610743 y lo deja",
+   "s": 202.71,
+   "e": 209.6
+  },
+  {
+   "text": "bloqueado para pago.",
+   "s": 209.6,
+   "e": 211.97
+  },
+  {
+   "text": "Para terminar, en ME23N abrimos el pedido y vamos",
+   "s": 212.47,
+   "e": 216.76
+  },
+  {
+   "text": "al Historial de pedido. Ahí quedan enlazados la entrada",
+   "s": 216.76,
+   "e": 221.57
+  },
+  {
+   "text": "de mercancía 5000000382 y la factura 5105610743, sesenta piezas",
+   "s": 221.57,
+   "e": 227.08
+  },
+  {
+   "text": "por trescientos noventa pesos. Esto fue SAR Solutions.",
+   "s": 227.08,
+   "e": 231.81
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+1
+00:00:03,600 --> 00:00:08,520
+Bienvenido al examen práctico de SAR Solutions. El caso:
+
+2
+00:00:08,520 --> 00:00:13,340
+Minisuper Las Palmas, cliente 139504, manda su orden de
+
+3
+00:00:13,340 --> 00:00:17,990
+compra OC-MLP-0007 por doce piezas de arroz blanco de
+
+4
+00:00:17,990 --> 00:00:22,290
+un kilo, a veinticinco pesos cada una. Tarea uno:
+
+5
+00:00:22,290 --> 00:00:27,030
+revisar si hay arroz suficiente. En MMBE escribimos el
+
+6
+00:00:27,030 --> 00:00:32,040
+material DLM-COM-06, el centro DLM1, y ejecutamos con F8.
+
+7
+00:00:32,040 --> 00:00:36,860
+Hay doscientas noventa piezas en el Almacén Principal y
+
+8
+00:00:36,860 --> 00:00:39,410
+cien en el CEDIS: sí alcanza.
+
+9
+00:00:39,910 --> 00:00:45,200
+Tarea dos: capturar el pedido. En VA01 usamos la
+
+10
+00:00:45,200 --> 00:00:51,910
+clase TA, organización DLM1, canal 10, sector 00. Solicitante
+
+11
+00:00:51,910 --> 00:00:59,840
+139504, Nº pedido cliente OC-MLP-0007, material DLM-COM-06, doce piezas,
+
+12
+00:00:59,840 --> 00:01:04,360
+y si falta el precio, lo escribimos en la
+
+13
+00:01:04,360 --> 00:01:08,210
+columna Importe: veinticinco pesos.
+
+14
+00:01:08,710 --> 00:01:14,440
+Grabamos: pedido 20922, valor neto trescientos pesos. Si sale
+
+15
+00:01:14,440 --> 00:01:17,730
+Remote Logon, cerramos con Log off.
+
+16
+00:01:18,230 --> 00:01:24,140
+Tarea tres: la entrega. En VL01N, puesto de expedición
+
+17
+00:01:24,140 --> 00:01:29,820
+DLM1 y pedido 20922. En la pestaña Picking, cantidad
+
+18
+00:01:29,820 --> 00:01:35,620
+doce, y clic en Contabilizar SM. Entrega 80019903 con
+
+19
+00:01:35,620 --> 00:01:37,810
+salida de mercancía.
+
+20
+00:01:38,310 --> 00:01:43,920
+Tarea cuatro: la factura. En VF01 usamos la entrega
+
+21
+00:01:43,920 --> 00:01:51,060
+80019903, revisamos doce piezas por trescientos pesos y grabamos:
+
+22
+00:01:51,060 --> 00:01:52,930
+factura 90041257.
+
+23
+00:01:53,430 --> 00:01:57,540
+Tarea cinco: comprobar que el cliente ya debe la
+
+24
+00:01:57,540 --> 00:02:03,270
+factura. En FBL5N, deudor 139504, sociedad DLM1, partidas abiertas,
+
+25
+00:02:03,270 --> 00:02:07,810
+F8. Aparece la partida por trescientos pesos, junto a
+
+26
+00:02:07,810 --> 00:02:12,770
+una factura anterior de trescientos trece con veinte, para
+
+27
+00:02:12,770 --> 00:02:16,280
+un total de seiscientos trece con veinte.
+
+28
+00:02:16,780 --> 00:02:20,940
+Tarea seis: demostrar que todo quedó enlazado. En VA03
+
+29
+00:02:20,940 --> 00:02:24,560
+abrimos el pedido 20922 y pulsamos F5, Flujo de
+
+30
+00:02:24,560 --> 00:02:29,720
+documentos: pedido, entrega, orden de picking, salida de mercancía,
+
+31
+00:02:29,720 --> 00:02:33,490
+factura y documento contable. El arroz va con IVA
+
+32
+00:02:33,490 --> 00:02:37,110
+en cero porque es alimento básico. Esto fue SAR
+
+33
+00:02:37,110 --> 00:02:37,880
+Solutions.
+

@@ -1,0 +1,207 @@
+{
+ "id": "M02-L02",
+ "curso": "Factura global",
+ "modulo": "Módulo 2",
+ "titulo": "Agrupar las ventas del periodo",
+ "videoSeg": 59.24,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Para la factura global juntamos las ventas de mostrador en una sola factura. Entramos a VF04, tratar pool de facturación. En Solicitante escribimos 139509 y damos clic en Visualizar pool.",
+   "file": "M02-L02/audio/takes/01_v1.mp3",
+   "dur": 17.09,
+   "slot": 17.59,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.59,
+     "src": 0.0,
+     "rate": 0.853
+    }
+   ],
+   "hl": [
+    {
+     "at": 11.76,
+     "dur": 3.4,
+     "rect": [
+      30,
+      548,
+      81,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "La lista trae las seis entregas de Público en General pendientes de facturar.",
+   "file": "M02-L02/audio/takes/02_v1.mp3",
+   "dur": 4.13,
+   "slot": 4.63,
+   "start": 17.59,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.63,
+     "src": 15.0,
+     "rate": 1.08
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Dejamos marcadas solo las tres de la semana uno, de la 80019908 a la 80019910. Se seleccionan arrastrando sobre las casillas del lado izquierdo.",
+   "file": "M02-L02/audio/takes/03_v1.mp3",
+   "dur": 13.1,
+   "slot": 13.6,
+   "start": 22.22,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.6,
+     "src": 20.0,
+     "rate": 2.574
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.6,
+     "dur": 3.4,
+     "rect": [
+      422,
+      171,
+      81,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "SAP arma una sola factura con tres posiciones: agua, cuarenta y siete con cincuenta; refresco, sesenta y uno con cuarenta; y galletas, sesenta y dos pesos, sin IVA.",
+   "file": "M02-L02/audio/takes/04_v1.mp3",
+   "dur": 11.09,
+   "slot": 11.59,
+   "start": 35.82,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.59,
+     "src": 55.0,
+     "rate": 2.157
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Grabamos: documento 90041267. Las tres entregas quedan con palomita verde, y las de la semana dos siguen pendientes. Esto fue SAR Solutions.",
+   "file": "M02-L02/audio/takes/05_v1.mp3",
+   "dur": 11.33,
+   "slot": 11.83,
+   "start": 47.41,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.83,
+     "src": 80.0,
+     "rate": 1.615
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.22,
+     "dur": 3.4,
+     "rect": [
+      116,
+      1001,
+      78,
+      24
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Para la factura global juntamos",
+   "s": 0.0,
+   "e": 4.76
+  },
+  {
+   "text": "las ventas de mostrador en una sola factura. Entramos",
+   "s": 4.76,
+   "e": 9.03
+  },
+  {
+   "text": "a VF04, tratar pool de facturación. En Solicitante escribimos",
+   "s": 9.03,
+   "e": 13.95
+  },
+  {
+   "text": "139509 y damos clic en Visualizar pool.",
+   "s": 13.95,
+   "e": 17.09
+  },
+  {
+   "text": "La lista trae las seis entregas de Público en",
+   "s": 17.59,
+   "e": 20.04
+  },
+  {
+   "text": "General pendientes de facturar.",
+   "s": 20.04,
+   "e": 21.72
+  },
+  {
+   "text": "Dejamos marcadas solo las tres de la semana uno,",
+   "s": 22.22,
+   "e": 26.65
+  },
+  {
+   "text": "de la 80019908 a la 80019910. Se seleccionan arrastrando",
+   "s": 26.65,
+   "e": 31.81
+  },
+  {
+   "text": "sobre las casillas del lado izquierdo.",
+   "s": 31.81,
+   "e": 35.32
+  },
+  {
+   "text": "SAP arma una sola factura con tres posiciones: agua,",
+   "s": 35.82,
+   "e": 39.4
+  },
+  {
+   "text": "cuarenta y siete con cincuenta; refresco, sesenta y uno",
+   "s": 39.4,
+   "e": 43.19
+  },
+  {
+   "text": "con cuarenta; y galletas, sesenta y dos pesos, sin",
+   "s": 43.19,
+   "e": 46.63
+  },
+  {
+   "text": "IVA.",
+   "s": 46.63,
+   "e": 46.91
+  },
+  {
+   "text": "Grabamos: documento 90041267. Las tres entregas quedan con palomita",
+   "s": 47.41,
+   "e": 52.91
+  },
+  {
+   "text": "verde, y las de la semana dos siguen pendientes.",
+   "s": 52.91,
+   "e": 56.85
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 56.85,
+   "e": 58.74
+  }
+ ]
+}

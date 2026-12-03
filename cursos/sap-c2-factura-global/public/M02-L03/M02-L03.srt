@@ -1,0 +1,120 @@
+1
+00:00:03,600 --> 00:00:07,590
+Bienvenido a SAR Solutions. Vemos la factura global de
+
+2
+00:00:07,590 --> 00:00:11,350
+la semana dos en VF03, la 90041268: tres posiciones
+
+3
+00:00:11,350 --> 00:00:14,670
+con su impuesto y un valor neto de doscientos
+
+4
+00:00:14,670 --> 00:00:18,070
+siete pesos con noventa y dos centavos. SAP no
+
+5
+00:00:18,070 --> 00:00:21,170
+timbra en este sistema, así que el CFDI se
+
+6
+00:00:21,170 --> 00:00:24,570
+genera en el portal de pruebas de un proveedor
+
+7
+00:00:24,570 --> 00:00:26,930
+de timbrado, sin validez fiscal.
+
+8
+00:00:27,430 --> 00:00:30,870
+En Crear Factura elegimos al cliente PUBLICO EN GENERAL.
+
+9
+00:00:30,870 --> 00:00:34,000
+El tipo de comprobante cambia solo a Factura Global
+
+10
+00:00:34,000 --> 00:00:36,450
+y aparece la sección Información Global.
+
+11
+00:00:36,950 --> 00:00:46,580
+Abrimos Editar cliente solo para leer: RFC XAXX010101000, régimen
+
+12
+00:00:46,580 --> 00:00:53,250
+616, uso S01 y código postal 42501. Cerramos.
+
+13
+00:00:53,750 --> 00:00:57,470
+La forma de pago es 01, efectivo. En Información
+
+14
+00:00:57,470 --> 00:01:02,280
+Global: periodicidad 02, semanal; mes 11, noviembre; año 2026.
+
+15
+00:01:02,280 --> 00:01:06,090
+Con periodicidad semanal solo se captura el mes y
+
+16
+00:01:06,090 --> 00:01:09,340
+el año, porque el CFDI no tiene campo para
+
+17
+00:01:09,340 --> 00:01:10,120
+la semana.
+
+18
+00:01:10,620 --> 00:01:16,420
+Un concepto por ticket: tres líneas llamadas Venta, con
+
+19
+00:01:16,420 --> 00:01:20,540
+la clave 01010101 y la unidad ACT, y en
+
+20
+00:01:20,540 --> 00:01:26,970
+No. de identificación, el número de ticket: TICKET-0201, 0202
+
+21
+00:01:26,970 --> 00:01:27,710
+y 0203.
+
+22
+00:01:28,210 --> 00:01:31,320
+Subtotal doscientos siete con noventa y dos más IVA
+
+23
+00:01:31,320 --> 00:01:35,900
+veintiuno con veintisiete: doscientos veintinueve con diecinueve, igual que
+
+24
+00:01:35,900 --> 00:01:38,100
+en SAP. Damos clic en Crear Factura.
+
+25
+00:01:38,600 --> 00:01:42,500
+El portal avisa que la factura se generó exitosamente.
+
+26
+00:01:42,500 --> 00:01:44,740
+Damos clic en Ver en consultar.
+
+27
+00:01:45,240 --> 00:01:48,960
+Es la factura global, folio 15, del mes de
+
+28
+00:01:48,960 --> 00:01:54,090
+noviembre de 2026, semanal, con cada ticket como concepto,
+
+29
+00:01:54,090 --> 00:01:57,540
+su código QR y sus sellos. Esto fue SAR
+
+30
+00:01:57,540 --> 00:01:58,420
+Solutions.
+

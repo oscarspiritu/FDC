@@ -1,0 +1,242 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 25.0,
+   "way": [],
+   "hl": [
+    [
+     "0201",
+     [
+      1195,
+      604,
+      52,
+      24
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 25.0,
+   "srcEnd": 35.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      63,
+      354,
+      102,
+      30
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 35.0,
+   "srcEnd": 65.0,
+   "way": [],
+   "hl": [
+    [
+     "VENTA-G16",
+     [
+      294,
+      705,
+      94,
+      28
+     ],
+     true
+    ],
+    [
+     "250",
+     [
+      1104,
+      376,
+      52,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 65.0,
+   "srcEnd": 80.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      64,
+      355,
+      100,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 80.0,
+   "srcEnd": 100.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 100.0,
+   "srcEnd": 125.0,
+   "way": [],
+   "hl": [
+    [
+     "GENERAL",
+     [
+      323,
+      538,
+      70,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 125.0,
+   "srcEnd": 130.0,
+   "way": [],
+   "hl": [
+    [
+     "Información Global",
+     [
+      299,
+      640,
+      160,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 130.0,
+   "srcEnd": 145.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 145.0,
+   "srcEnd": 185.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 185.0,
+   "srcEnd": 200.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      64,
+      355,
+      100,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 200.0,
+   "srcEnd": 230.0,
+   "way": [],
+   "hl": [
+    [
+     "42501",
+     [
+      1094,
+      376,
+      60,
+      29
+     ],
+     true
+    ],
+    [
+     "Información Global",
+     [
+      298,
+      735,
+      161,
+      27
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 230.0,
+   "srcEnd": 245.0,
+   "way": [],
+   "hl": [
+    [
+     "Ver en consultar",
+     [
+      1007,
+      354,
+      125,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 245.0,
+   "srcEnd": 275.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 275.0,
+   "srcEnd": 290.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 290.0,
+   "srcEnd": 315.0,
+   "way": [],
+   "hl": [
+    [
+     "Cancelar",
+     [
+      1640,
+      505,
+      76,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 315.0,
+   "srcEnd": 342.0,
+   "way": [],
+   "hl": [
+    [
+     "Consultar",
+     [
+      1482,
+      202,
+      107,
+      28
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

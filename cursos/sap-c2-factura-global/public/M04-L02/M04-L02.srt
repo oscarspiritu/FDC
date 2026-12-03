@@ -1,0 +1,56 @@
+1
+00:00:03,600 --> 00:00:07,430
+Bienvenido a SAR Solutions. Un cliente pide su factura
+
+2
+00:00:07,430 --> 00:00:10,130
+de una venta que ya entró a la global.
+
+3
+00:00:10,130 --> 00:00:13,890
+Primero hay que localizarla. En VA03 dejamos vacío el
+
+4
+00:00:13,890 --> 00:00:16,800
+número de pedido, y en el campo Nº pedido
+
+5
+00:00:16,800 --> 00:00:21,410
+cliente escribimos TICKET-0202 y damos clic en Ejecutar búsqueda.
+
+6
+00:00:21,910 --> 00:00:29,640
+Sale una entrada: TICKET-0202, solicitante 139509. Doble clic.
+
+7
+00:00:30,140 --> 00:00:34,630
+Es el pedido 20931: dos piezas de bebida energética
+
+8
+00:00:34,630 --> 00:00:38,590
+por cincuenta y seis pesos con noventa y dos.
+
+9
+00:00:39,090 --> 00:00:43,800
+Con F5 vemos el flujo: pedido 20931, entrega 80019912,
+
+10
+00:00:43,800 --> 00:00:49,300
+factura global 90041268 y su documento contable, compensado. La
+
+11
+00:00:49,300 --> 00:00:52,710
+venta ya va en una global timbrada y ya
+
+12
+00:00:52,710 --> 00:00:56,900
+se cobró; eso define cómo atender la petición, y
+
+13
+00:00:56,900 --> 00:01:00,920
+lo vemos en la siguiente lección. Esto fue SAR
+
+14
+00:01:00,920 --> 00:01:01,790
+Solutions.
+

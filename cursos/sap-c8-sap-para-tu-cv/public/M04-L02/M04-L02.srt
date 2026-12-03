@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:06,920
+Bienvenido a SAR Solutions. Con el archivo de pedidos
+
+2
+00:00:06,920 --> 00:00:10,230
+de la lección anterior, damos clic en cualquier celda
+
+3
+00:00:10,230 --> 00:00:11,420
+dentro de la tabla.
+
+4
+00:00:11,920 --> 00:00:15,540
+En la pestaña Insertar damos clic en Tabla dinámica,
+
+5
+00:00:15,540 --> 00:00:19,090
+elegimos Nueva hoja de cálculo y Aceptar. Aparece a
+
+6
+00:00:19,090 --> 00:00:22,220
+la derecha el panel Campos de tabla dinámica.
+
+7
+00:00:22,720 --> 00:00:26,550
+Arrastramos Solicitante a Filas, Material a Columnas, y Valor
+
+8
+00:00:26,550 --> 00:00:29,500
+neto de la posición a Valores, que suma. Moneda
+
+9
+00:00:29,500 --> 00:00:32,950
+del documento va a Filtros. Solicitante se arrastra, no
+
+10
+00:00:32,950 --> 00:00:35,650
+se marca, porque si solo lo marcas Excel lo
+
+11
+00:00:35,650 --> 00:00:36,780
+suma como importe.
+
+12
+00:00:37,280 --> 00:00:40,630
+En el filtro de Moneda elegimos MXN, para no
+
+13
+00:00:40,630 --> 00:00:43,900
+mezclar el pedido en dólares con los pesos.
+
+14
+00:00:44,400 --> 00:00:48,350
+Y listo: el resumen por cliente y material, con
+
+15
+00:00:48,350 --> 00:00:52,140
+un total general de tres mil ciento setenta y
+
+16
+00:00:52,140 --> 00:00:56,680
+ocho pesos con doce centavos. Guardamos con Control S.
+
+17
+00:00:56,680 --> 00:00:58,610
+Esto fue SAR Solutions.
+

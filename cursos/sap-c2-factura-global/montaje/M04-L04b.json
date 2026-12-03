@@ -1,0 +1,83 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 30.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      64,
+      354,
+      100,
+      30
+     ],
+     true
+    ],
+    [
+     "PUBLICO",
+     [
+      299,
+      287,
+      79,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 30.0,
+   "srcEnd": 65.0,
+   "way": [],
+   "hl": [
+    [
+     "TICKET-0001",
+     [
+      642,
+      627,
+      99,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 65.0,
+   "srcEnd": 85.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      63,
+      354,
+      102,
+      30
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 85.0,
+   "srcEnd": 113.7,
+   "way": [],
+   "hl": [
+    [
+     "Consultar",
+     [
+      1495,
+      202,
+      93,
+      28
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

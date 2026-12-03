@@ -1,0 +1,96 @@
+1
+00:00:03,600 --> 00:00:07,330
+Bienvenido a SAR Solutions. El cliente pagó y hay
+
+2
+00:00:07,330 --> 00:00:11,660
+que registrar el depósito. Usamos la transacción F-28. En
+
+3
+00:00:11,660 --> 00:00:15,620
+la cabecera escribimos la fecha once de noviembre de
+
+4
+00:00:15,620 --> 00:00:18,050
+2026 y la referencia DEP-ESQ-01.
+
+5
+00:00:18,550 --> 00:00:21,770
+En los datos del banco, la cuenta 113100, que
+
+6
+00:00:21,770 --> 00:00:24,840
+es la cuenta de banco, y el importe: ciento
+
+7
+00:00:24,840 --> 00:00:28,130
+treinta y dos pesos con veinticuatro centavos.
+
+8
+00:00:28,630 --> 00:00:34,210
+Después, en Selección de partidas abiertas, escribimos la cuenta
+
+9
+00:00:34,210 --> 00:00:38,130
+del cliente, la 139503, con clase de cuenta D
+
+10
+00:00:38,130 --> 00:00:39,000
+de deudor.
+
+11
+00:00:39,500 --> 00:00:44,030
+Damos clic en Tratar partidas abiertas. Aparece la factura
+
+12
+00:00:44,030 --> 00:00:48,180
+1400000005, y el importe asignado es igual al importe
+
+13
+00:00:48,180 --> 00:00:51,070
+del depósito: nada queda sin asignar.
+
+14
+00:00:51,570 --> 00:00:54,980
+En el menú Documento elegimos Simular. El asiento cargo
+
+15
+00:00:54,980 --> 00:00:57,770
+al banco y abono al cliente, ciento treinta y
+
+16
+00:00:57,770 --> 00:00:59,630
+dos con veinticuatro cada uno.
+
+17
+00:01:00,130 --> 00:01:06,450
+Grabamos, y SAP avisa: documento 1400000006 contabilizado en la
+
+18
+00:01:06,450 --> 00:01:07,860
+sociedad DLM1.
+
+19
+00:01:08,360 --> 00:01:15,080
+Para comprobarlo, en FBL5N escribimos el cliente 139503, todas
+
+20
+00:01:15,080 --> 00:01:17,140
+las partidas, y F8.
+
+21
+00:01:17,640 --> 00:01:21,270
+Las dos partidas, la factura y el cobro, salen
+
+22
+00:01:21,270 --> 00:01:24,980
+en verde: están compensadas y el saldo es cero.
+
+23
+00:01:25,480 --> 00:01:28,500
+Con doble clic sobre el cobro vemos la posición
+
+24
+00:01:28,500 --> 00:01:32,100
+del cliente con su compensación. Esto fue SAR Solutions.
+

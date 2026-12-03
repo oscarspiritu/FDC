@@ -1,0 +1,358 @@
+{
+ "id": "M03-L04b",
+ "curso": "SAP desde cero",
+ "modulo": "Módulo 3",
+ "titulo": "Timbrado y estatus del CFDI",
+ "videoSeg": 117.57,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Una aclaración importante: este SAP de prácticas no timbra por sí solo. Aquí la factura se convierte en CFDI en el portal de pruebas de un proveedor autorizado, sin validez fiscal; nada llega al SAT. En VF03 vemos la factura 90041255: doce piezas, ciento catorce pesos más dieciocho con veinticuatro de impuesto.",
+   "file": "M03-L04b/audio/takes/01_v1.mp3",
+   "dur": 26.21,
+   "slot": 26.71,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 26.71,
+     "src": 0.0,
+     "rate": 0.449
+    }
+   ],
+   "hl": [
+    {
+     "at": 19.1,
+     "dur": 3.4,
+     "rect": [
+      743,
+      43,
+      116,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el flujo de documentos vemos el pedido 20919, la entrega 80019901, la factura y su documento contable, ya compensado: el cliente pagó.",
+   "file": "M03-L04b/audio/takes/02_v1.mp3",
+   "dur": 13.1,
+   "slot": 13.6,
+   "start": 26.71,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.6,
+     "src": 12.0,
+     "rate": 0.956
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.62,
+     "dur": 3.4,
+     "rect": [
+      188,
+      237,
+      55,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ahora pasamos al portal de pruebas, en Crear Factura. Usamos un cliente de prueba que hace el papel de Tiendas La Esquina. La forma de pago es 99, por definir, y el método es PPD, pago en parcialidades o diferido, porque la condición DL30 es crédito a treinta días.",
+   "file": "M03-L04b/audio/takes/03_v1.mp3",
+   "dur": 19.25,
+   "slot": 19.75,
+   "start": 40.31,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.75,
+     "src": 25.0,
+     "rate": 1.266
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.43,
+     "dur": 3.4,
+     "rect": [
+      48,
+      292,
+      98,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Capturamos el concepto: el material DLM-COM-01, doce piezas. El total es de ciento treinta y dos pesos con veinticuatro, igual que en SAP.",
+   "file": "M03-L04b/audio/takes/04_v1.mp3",
+   "dur": 10.78,
+   "slot": 11.28,
+   "start": 60.06,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.28,
+     "src": 50.0,
+     "rate": 1.33
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Damos clic en Crear Factura. El portal dice que se generó exitosamente. Damos clic en Ver en consultar.",
+   "file": "M03-L04b/audio/takes/05_v1.mp3",
+   "dur": 7.49,
+   "slot": 7.99,
+   "start": 71.34,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.99,
+     "src": 65.0,
+     "rate": 1.877
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.62,
+     "dur": 3.4,
+     "rect": [
+      45,
+      344,
+      102,
+      30
+     ],
+     "zoom": true
+    },
+    {
+     "at": 5.85,
+     "dur": 3.4,
+     "rect": [
+      998,
+      345,
+      124,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el detalle aparecen el folio 23 y el folio fiscal, el UUID, que es la identificación única del CFDI.",
+   "file": "M03-L04b/audio/takes/06_v1.mp3",
+   "dur": 10.06,
+   "slot": 10.56,
+   "start": 79.33,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.56,
+     "src": 80.0,
+     "rate": 1.894
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Para revisar su estatus, en Más filtros elegimos el status Activas y el folio 23. El CFDI aparece activo, vigente, con el mismo total que SAP.",
+   "file": "M03-L04b/audio/takes/07_v1.mp3",
+   "dur": 11.66,
+   "slot": 12.16,
+   "start": 89.89,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.16,
+     "src": 100.0,
+     "rate": 1.645
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Dos cosas para la vida real: el receptor sería el RFC de tu cliente, no uno de prueba; y como este CFDI es PPD, después del cobro se necesita su complemento de pago. Esto fue SAR Solutions.",
+   "file": "M03-L04b/audio/takes/08_v1.mp3",
+   "dur": 15.02,
+   "slot": 15.52,
+   "start": 102.05,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.52,
+     "src": 120.0,
+     "rate": 1.553
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Una aclaración importante: este SAP",
+   "s": 0.0,
+   "e": 4.94
+  },
+  {
+   "text": "de prácticas no timbra por sí solo. Aquí la",
+   "s": 4.94,
+   "e": 8.32
+  },
+  {
+   "text": "factura se convierte en CFDI en el portal de",
+   "s": 8.32,
+   "e": 11.77
+  },
+  {
+   "text": "pruebas de un proveedor autorizado, sin validez fiscal; nada",
+   "s": 11.77,
+   "e": 16.48
+  },
+  {
+   "text": "llega al SAT. En VF03 vemos la factura 90041255:",
+   "s": 16.48,
+   "e": 20.25
+  },
+  {
+   "text": "doce piezas, ciento catorce pesos más dieciocho con veinticuatro",
+   "s": 20.25,
+   "e": 25.27
+  },
+  {
+   "text": "de impuesto.",
+   "s": 25.27,
+   "e": 26.21
+  },
+  {
+   "text": "En el flujo de documentos vemos el pedido 20919,",
+   "s": 26.71,
+   "e": 31.37
+  },
+  {
+   "text": "la entrega 80019901, la factura y su documento contable,",
+   "s": 31.37,
+   "e": 36.8
+  },
+  {
+   "text": "ya compensado: el cliente pagó.",
+   "s": 36.8,
+   "e": 39.81
+  },
+  {
+   "text": "Ahora pasamos al portal de pruebas, en Crear Factura.",
+   "s": 40.31,
+   "e": 44.23
+  },
+  {
+   "text": "Usamos un cliente de prueba que hace el papel",
+   "s": 44.23,
+   "e": 47.57
+  },
+  {
+   "text": "de Tiendas La Esquina. La forma de pago es",
+   "s": 47.57,
+   "e": 50.68
+  },
+  {
+   "text": "99, por definir, y el método es PPD, pago",
+   "s": 50.68,
+   "e": 53.71
+  },
+  {
+   "text": "en parcialidades o diferido, porque la condición DL30 es",
+   "s": 53.71,
+   "e": 57.86
+  },
+  {
+   "text": "crédito a treinta días.",
+   "s": 57.86,
+   "e": 59.56
+  },
+  {
+   "text": "Capturamos el concepto: el material DLM-COM-01, doce piezas. El",
+   "s": 60.06,
+   "e": 65.05
+  },
+  {
+   "text": "total es de ciento treinta y dos pesos con",
+   "s": 65.05,
+   "e": 68.38
+  },
+  {
+   "text": "veinticuatro, igual que en SAP.",
+   "s": 68.38,
+   "e": 70.84
+  },
+  {
+   "text": "Damos clic en Crear Factura. El portal dice que",
+   "s": 71.34,
+   "e": 74.79
+  },
+  {
+   "text": "se generó exitosamente. Damos clic en Ver en consultar.",
+   "s": 74.79,
+   "e": 78.83
+  },
+  {
+   "text": "En el detalle aparecen el folio 23 y el",
+   "s": 79.33,
+   "e": 83.21
+  },
+  {
+   "text": "folio fiscal, el UUID, que es la identificación única",
+   "s": 83.21,
+   "e": 88.49
+  },
+  {
+   "text": "del CFDI.",
+   "s": 88.49,
+   "e": 89.39
+  },
+  {
+   "text": "Para revisar su estatus, en Más filtros elegimos el",
+   "s": 89.89,
+   "e": 94.14
+  },
+  {
+   "text": "status Activas y el folio 23. El CFDI aparece",
+   "s": 94.14,
+   "e": 97.89
+  },
+  {
+   "text": "activo, vigente, con el mismo total que SAP.",
+   "s": 97.89,
+   "e": 101.55
+  },
+  {
+   "text": "Dos cosas para la vida real: el receptor sería",
+   "s": 102.05,
+   "e": 105.78
+  },
+  {
+   "text": "el RFC de tu cliente, no uno de prueba;",
+   "s": 105.78,
+   "e": 108.95
+  },
+  {
+   "text": "y como este CFDI es PPD, después del cobro",
+   "s": 108.95,
+   "e": 112.36
+  },
+  {
+   "text": "se necesita su complemento de pago. Esto fue SAR",
+   "s": 112.36,
+   "e": 116.26
+  },
+  {
+   "text": "Solutions.",
+   "s": 116.26,
+   "e": 117.07
+  }
+ ]
+}

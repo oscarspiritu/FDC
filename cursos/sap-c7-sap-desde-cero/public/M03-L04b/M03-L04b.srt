@@ -1,0 +1,128 @@
+1
+00:00:03,600 --> 00:00:08,540
+Bienvenido a SAR Solutions. Una aclaración importante: este SAP
+
+2
+00:00:08,540 --> 00:00:11,920
+de prácticas no timbra por sí solo. Aquí la
+
+3
+00:00:11,920 --> 00:00:15,370
+factura se convierte en CFDI en el portal de
+
+4
+00:00:15,370 --> 00:00:20,080
+pruebas de un proveedor autorizado, sin validez fiscal; nada
+
+5
+00:00:20,080 --> 00:00:23,850
+llega al SAT. En VF03 vemos la factura 90041255:
+
+6
+00:00:23,850 --> 00:00:28,870
+doce piezas, ciento catorce pesos más dieciocho con veinticuatro
+
+7
+00:00:28,870 --> 00:00:29,810
+de impuesto.
+
+8
+00:00:30,310 --> 00:00:34,970
+En el flujo de documentos vemos el pedido 20919,
+
+9
+00:00:34,970 --> 00:00:40,400
+la entrega 80019901, la factura y su documento contable,
+
+10
+00:00:40,400 --> 00:00:43,410
+ya compensado: el cliente pagó.
+
+11
+00:00:43,910 --> 00:00:47,830
+Ahora pasamos al portal de pruebas, en Crear Factura.
+
+12
+00:00:47,830 --> 00:00:51,170
+Usamos un cliente de prueba que hace el papel
+
+13
+00:00:51,170 --> 00:00:54,280
+de Tiendas La Esquina. La forma de pago es
+
+14
+00:00:54,280 --> 00:00:57,310
+99, por definir, y el método es PPD, pago
+
+15
+00:00:57,310 --> 00:01:01,460
+en parcialidades o diferido, porque la condición DL30 es
+
+16
+00:01:01,460 --> 00:01:03,160
+crédito a treinta días.
+
+17
+00:01:03,660 --> 00:01:08,650
+Capturamos el concepto: el material DLM-COM-01, doce piezas. El
+
+18
+00:01:08,650 --> 00:01:11,980
+total es de ciento treinta y dos pesos con
+
+19
+00:01:11,980 --> 00:01:14,440
+veinticuatro, igual que en SAP.
+
+20
+00:01:14,940 --> 00:01:18,390
+Damos clic en Crear Factura. El portal dice que
+
+21
+00:01:18,390 --> 00:01:22,430
+se generó exitosamente. Damos clic en Ver en consultar.
+
+22
+00:01:22,930 --> 00:01:26,810
+En el detalle aparecen el folio 23 y el
+
+23
+00:01:26,810 --> 00:01:32,090
+folio fiscal, el UUID, que es la identificación única
+
+24
+00:01:32,090 --> 00:01:32,990
+del CFDI.
+
+25
+00:01:33,490 --> 00:01:37,740
+Para revisar su estatus, en Más filtros elegimos el
+
+26
+00:01:37,740 --> 00:01:41,490
+status Activas y el folio 23. El CFDI aparece
+
+27
+00:01:41,490 --> 00:01:45,150
+activo, vigente, con el mismo total que SAP.
+
+28
+00:01:45,650 --> 00:01:49,380
+Dos cosas para la vida real: el receptor sería
+
+29
+00:01:49,380 --> 00:01:52,550
+el RFC de tu cliente, no uno de prueba;
+
+30
+00:01:52,550 --> 00:01:55,960
+y como este CFDI es PPD, después del cobro
+
+31
+00:01:55,960 --> 00:01:59,860
+se necesita su complemento de pago. Esto fue SAR
+
+32
+00:01:59,860 --> 00:02:00,670
+Solutions.
+

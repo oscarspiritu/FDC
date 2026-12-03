@@ -1,0 +1,136 @@
+1
+00:00:03,600 --> 00:00:07,380
+Bienvenido a SAR Solutions. Un cliente de Distribuidora La
+
+2
+00:00:07,380 --> 00:00:10,780
+Mexicana nos manda un pedido. Para capturarlo, en el
+
+3
+00:00:10,780 --> 00:00:14,500
+campo de comandos, arriba a la izquierda, escribimos VA01
+
+4
+00:00:14,500 --> 00:00:15,410
+y damos Enter.
+
+5
+00:00:15,910 --> 00:00:20,090
+Esta es la pantalla Crear pedido de cliente. En
+
+6
+00:00:20,090 --> 00:00:24,710
+Clase de pedido escribimos TA, pedido estándar. Y en
+
+7
+00:00:24,710 --> 00:00:29,950
+la organización de ventas, DLM1; canal de distribución, 10;
+
+8
+00:00:29,950 --> 00:00:30,930
+sector, 00.
+
+9
+00:00:31,430 --> 00:00:38,190
+En el campo Solicitante escribimos el cliente 139503, Tiendas
+
+10
+00:00:38,190 --> 00:00:43,960
+La Esquina. SAP pregunta el área de ventas; elegimos
+
+11
+00:00:43,960 --> 00:00:45,400
+DLM1, 10, 00.
+
+12
+00:00:45,900 --> 00:00:50,270
+Fíjate que SAP llena solo el destinatario, la condición
+
+13
+00:00:50,270 --> 00:00:53,600
+de pago DL30, crédito a treinta días, y el
+
+14
+00:00:53,600 --> 00:00:57,810
+Incoterm. En Nº pedido cliente escribimos la orden de
+
+15
+00:00:57,810 --> 00:01:00,350
+compra del cliente: OC-ESQ-C7L2.
+
+16
+00:01:00,850 --> 00:01:04,880
+En la tabla de abajo, en la columna Material,
+
+17
+00:01:04,880 --> 00:01:09,980
+escribimos DLM-COM-01, y en Cantidad, doce. SAP avisa que
+
+18
+00:01:09,980 --> 00:01:14,820
+falta la condición obligatoria PR00, que es el precio.
+
+19
+00:01:15,320 --> 00:01:18,200
+En este sistema de prácticas el precio no se
+
+20
+00:01:18,200 --> 00:01:21,860
+propone solo: lo escribimos en la columna Importe, nueve
+
+21
+00:01:21,860 --> 00:01:25,130
+pesos con cincuenta centavos. El valor neto pasa a
+
+22
+00:01:25,130 --> 00:01:28,470
+ciento catorce pesos. En una empresa real el precio
+
+23
+00:01:28,470 --> 00:01:30,820
+saldría solo de la lista de precios.
+
+24
+00:01:31,320 --> 00:01:34,990
+Damos clic en Grabar, el disquete. Aparece la ventana
+
+25
+00:01:34,990 --> 00:01:39,010
+Remote Logon, propia del servidor de prácticas; siempre se
+
+26
+00:01:39,010 --> 00:01:41,980
+cierra con Log off, y nunca se escribe nada
+
+27
+00:01:41,980 --> 00:01:42,260
+ahí.
+
+28
+00:01:42,760 --> 00:01:47,460
+En la barra de estado, abajo, SAP confirma: pedido
+
+29
+00:01:47,460 --> 00:01:49,620
+estándar 20919 grabado.
+
+30
+00:01:50,120 --> 00:01:56,560
+Para consultarlo abrimos VA03. SAP propone el último pedido,
+
+31
+00:01:56,560 --> 00:01:59,140
+el 20919, y damos Enter.
+
+32
+00:01:59,640 --> 00:02:03,290
+Aquí está el pedido en modo visualizar: el cliente,
+
+33
+00:02:03,290 --> 00:02:06,290
+el valor neto de ciento catorce pesos y la
+
+34
+00:02:06,290 --> 00:02:09,290
+posición del agua. Esto fue SAR Solutions.
+

@@ -1,0 +1,212 @@
+1
+00:00:03,600 --> 00:00:09,530
+Bienvenido a SAR Solutions. Recorrerás la compra completa: solicitud,
+
+2
+00:00:09,530 --> 00:00:15,110
+pedido, liberación, entrada de mercancía y factura del proveedor.
+
+3
+00:00:15,110 --> 00:00:19,920
+Primero la solicitud de pedido, en la transacción ME51N.
+
+4
+00:00:19,920 --> 00:00:25,340
+Capturamos el material DLM-COM-01, agua purificada de un litro,
+
+5
+00:00:25,340 --> 00:00:30,060
+sesenta piezas, entrega el veinte de noviembre de 2026,
+
+6
+00:00:30,060 --> 00:00:32,380
+centro DLM1 y almacén 0001.
+
+7
+00:00:32,880 --> 00:00:37,140
+Pulsamos Grabar. SAP avisa en la barra de estado
+
+8
+00:00:37,140 --> 00:00:40,780
+que creó la solicitud de pedido 10050262.
+
+9
+00:00:41,280 --> 00:00:47,530
+Segundo paso, el pedido de compra, en ME21N. Escribimos
+
+10
+00:00:47,530 --> 00:00:53,660
+el proveedor DLMPROV03, Bebidas del Norte. SAP pide la
+
+11
+00:00:53,660 --> 00:01:00,140
+organización de compras: DLM1, grupo 001 y sociedad DLM1.
+
+12
+00:01:00,640 --> 00:01:05,280
+En el panel Resumen del documento, elegimos la variante
+
+13
+00:01:05,280 --> 00:01:10,250
+Mis solicitudes de pedido, marcamos la solicitud 10050262 y
+
+14
+00:01:10,250 --> 00:01:14,300
+damos clic en Tomar. La posición pasa al pedido.
+
+15
+00:01:14,800 --> 00:01:19,670
+En la pestaña Condiciones capturamos la condición obligatoria PBXX,
+
+16
+00:01:19,670 --> 00:01:23,230
+seis pesos con cincuenta centavos por pieza. Y en
+
+17
+00:01:23,230 --> 00:01:27,300
+la pestaña Factura elegimos el indicador de impuesto B3,
+
+18
+00:01:27,300 --> 00:01:30,060
+que es el IVA de dieciséis por ciento.
+
+19
+00:01:30,560 --> 00:01:37,180
+Grabamos, y SAP crea el pedido estándar 4700003387.
+
+20
+00:01:37,680 --> 00:01:41,990
+Tercer paso, la liberación. Con ME29N abrimos el pedido:
+
+21
+00:01:41,990 --> 00:01:45,600
+el estatus dice En proceso de liberación. En la
+
+22
+00:01:45,600 --> 00:01:49,980
+pestaña Estrategia de liberación vemos que lo autoriza el
+
+23
+00:01:49,980 --> 00:01:52,060
+código 10, Jefe de Compras.
+
+24
+00:01:52,560 --> 00:01:57,220
+En este sistema liberamos con ME28. Escribimos el código
+
+25
+00:01:57,220 --> 00:02:00,630
+de liberación 10, el grupo M1 y el pedido
+
+26
+00:02:00,630 --> 00:02:04,710
+4700003387, y damos clic en Liberar y grabar. SAP
+
+27
+00:02:04,710 --> 00:02:08,540
+confirma que las liberaciones fueron grabadas.
+
+28
+00:02:09,040 --> 00:02:13,300
+Cuarto paso, la entrada de mercancía contra el pedido,
+
+29
+00:02:13,300 --> 00:02:17,790
+en MIGO. Elegimos Entrada de mercancías, con referencia a
+
+30
+00:02:17,790 --> 00:02:21,820
+un Pedido, clase 101. Escribimos la nota de entrega
+
+31
+00:02:21,820 --> 00:02:27,020
+del proveedor, REM-PROV03-0002, y marcamos la casilla Posición OK.
+
+32
+00:02:27,520 --> 00:02:33,350
+Verificamos y contabilizamos. Se crea el documento de material
+
+33
+00:02:33,350 --> 00:02:34,380
+5000000382.
+
+34
+00:02:34,880 --> 00:02:39,520
+Quinto paso, la factura del proveedor, en MIRO. Fecha
+
+35
+00:02:39,520 --> 00:02:45,990
+once de noviembre de 2026, referencia FAC-PROV-0002, importe cuatrocientos
+
+36
+00:02:45,990 --> 00:02:51,410
+cincuenta y dos pesos con cuarenta centavos, marcamos Calcular
+
+37
+00:02:51,410 --> 00:02:55,260
+impuestos y escribimos el pedido 4700003387.
+
+38
+00:02:55,760 --> 00:03:00,060
+Antes de contabilizar usamos Simular. Aparece un saldo de
+
+39
+00:03:00,060 --> 00:03:03,900
+sesenta y dos pesos con cuarenta centavos: falta la
+
+40
+00:03:03,900 --> 00:03:07,820
+línea del IVA, porque la cabecera tenía el indicador
+
+41
+00:03:07,820 --> 00:03:08,050
+V0.
+
+42
+00:03:08,550 --> 00:03:11,700
+Corregimos el indicador de impuesto a B3 y simulamos
+
+43
+00:03:11,700 --> 00:03:15,330
+otra vez. Ahora el proveedor lleva cuatrocientos cincuenta y
+
+44
+00:03:15,330 --> 00:03:18,850
+dos con cuarenta, la cuenta puente de entradas trescientos
+
+45
+00:03:18,850 --> 00:03:21,510
+noventa y el IVA sesenta y dos con cuarenta.
+
+46
+00:03:21,510 --> 00:03:24,480
+El saldo es cero. Para eso sirve Simular: revisar
+
+47
+00:03:24,480 --> 00:03:25,810
+antes de contabilizar.
+
+48
+00:03:26,310 --> 00:03:33,200
+Contabilizamos. SAP crea el documento 5105610743 y lo deja
+
+49
+00:03:33,200 --> 00:03:35,570
+bloqueado para pago.
+
+50
+00:03:36,070 --> 00:03:40,360
+Para terminar, en ME23N abrimos el pedido y vamos
+
+51
+00:03:40,360 --> 00:03:45,170
+al Historial de pedido. Ahí quedan enlazados la entrada
+
+52
+00:03:45,170 --> 00:03:50,680
+de mercancía 5000000382 y la factura 5105610743, sesenta piezas
+
+53
+00:03:50,680 --> 00:03:55,410
+por trescientos noventa pesos. Esto fue SAR Solutions.
+

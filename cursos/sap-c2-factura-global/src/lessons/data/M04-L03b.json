@@ -1,0 +1,254 @@
+{
+ "id": "M04-L03b",
+ "curso": "Factura global",
+ "modulo": "Módulo 4",
+ "titulo": "CFDI de egreso por devolución de un ticket",
+ "videoSeg": 80.15,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. El CFDI de egreso se emite en el portal de pruebas de un proveedor de timbrado, sin validez fiscal. En Crear Factura elegimos el tipo Nota de Crédito, el cliente PUBLICO EN GENERAL con código postal 42501, forma de pago 01 y método PUE.",
+   "file": "M04-L03b/audio/takes/01_v1.mp3",
+   "dur": 19.66,
+   "slot": 20.16,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.16,
+     "src": 0.0,
+     "rate": 1.488
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.36,
+     "dur": 3.4,
+     "rect": [
+      64,
+      355,
+      100,
+      28
+     ],
+     "zoom": true
+    },
+    {
+     "at": 13.75,
+     "dur": 3.4,
+     "rect": [
+      300,
+      459,
+      79,
+      24
+     ],
+     "zoom": true
+    },
+    {
+     "at": 16.5,
+     "dur": 3.4,
+     "rect": [
+      1094,
+      376,
+      60,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Opciones adicionales marcamos CFDI relacionado, tipo 03, Devolución de mercancía, con el folio fiscal de la factura global donde iba el ticket. El egreso se relaciona con la global, no con el ticket.",
+   "file": "M04-L03b/audio/takes/02_v1.mp3",
+   "dur": 13.66,
+   "slot": 14.16,
+   "start": 20.16,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.16,
+     "src": 30.0,
+     "rate": 2.119
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Concepto: agua natural de un litro, cantidad dos, precio nueve con cincuenta; en la descripción, la devolución y el ticket TICKET-0101. Diecinueve pesos más IVA de tres con cuatro: veintidós con cuatro centavos, igual que el crédito 90041274 de SAP.",
+   "file": "M04-L03b/audio/takes/03_v1.mp3",
+   "dur": 19.97,
+   "slot": 20.47,
+   "start": 34.32,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.47,
+     "src": 60.0,
+     "rate": 2.198
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Damos Crear Factura y Ver en consultar.",
+   "file": "M04-L03b/audio/takes/04_v1.mp3",
+   "dur": 2.54,
+   "slot": 3.04,
+   "start": 54.79,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 3.04,
+     "src": 105.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      65,
+      357,
+      99,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Folio 45: nota de crédito, efecto egreso, receptor XAXX010101000, relación 03 con la global, total veintidós con cuatro. Si el ticket aún no iba en la global, basta restarlo de la venta del periodo y no se emite egreso. Esto fue SAR Solutions.",
+   "file": "M04-L03b/audio/takes/05_v1.mp3",
+   "dur": 21.82,
+   "slot": 22.32,
+   "start": 57.83,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 22.32,
+     "src": 130.0,
+     "rate": 1.891
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.18,
+     "dur": 3.4,
+     "rect": [
+      289,
+      597,
+      113,
+      24
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. El CFDI de egreso se",
+   "s": 0.0,
+   "e": 3.64
+  },
+  {
+   "text": "emite en el portal de pruebas de un proveedor",
+   "s": 3.64,
+   "e": 7.06
+  },
+  {
+   "text": "de timbrado, sin validez fiscal. En Crear Factura elegimos",
+   "s": 7.06,
+   "e": 11.46
+  },
+  {
+   "text": "el tipo Nota de Crédito, el cliente PUBLICO EN",
+   "s": 11.46,
+   "e": 14.95
+  },
+  {
+   "text": "GENERAL con código postal 42501, forma de pago 01",
+   "s": 14.95,
+   "e": 18.67
+  },
+  {
+   "text": "y método PUE.",
+   "s": 18.67,
+   "e": 19.66
+  },
+  {
+   "text": "En Opciones adicionales marcamos CFDI relacionado, tipo 03, Devolución",
+   "s": 20.16,
+   "e": 24.97
+  },
+  {
+   "text": "de mercancía, con el folio fiscal de la factura",
+   "s": 24.97,
+   "e": 28.19
+  },
+  {
+   "text": "global donde iba el ticket. El egreso se relaciona",
+   "s": 28.19,
+   "e": 31.62
+  },
+  {
+   "text": "con la global, no con el ticket.",
+   "s": 31.62,
+   "e": 33.82
+  },
+  {
+   "text": "Concepto: agua natural de un litro, cantidad dos, precio",
+   "s": 34.32,
+   "e": 38.88
+  },
+  {
+   "text": "nueve con cincuenta; en la descripción, la devolución y",
+   "s": 38.88,
+   "e": 43.37
+  },
+  {
+   "text": "el ticket TICKET-0101. Diecinueve pesos más IVA de tres",
+   "s": 43.37,
+   "e": 47.85
+  },
+  {
+   "text": "con cuatro: veintidós con cuatro centavos, igual que el",
+   "s": 47.85,
+   "e": 52.33
+  },
+  {
+   "text": "crédito 90041274 de SAP.",
+   "s": 52.33,
+   "e": 54.29
+  },
+  {
+   "text": "Damos Crear Factura y Ver en consultar.",
+   "s": 54.79,
+   "e": 57.33
+  },
+  {
+   "text": "Folio 45: nota de crédito, efecto egreso, receptor XAXX010101000,",
+   "s": 57.83,
+   "e": 63.76
+  },
+  {
+   "text": "relación 03 con la global, total veintidós con cuatro.",
+   "s": 63.76,
+   "e": 68.69
+  },
+  {
+   "text": "Si el ticket aún no iba en la global,",
+   "s": 68.69,
+   "e": 72.07
+  },
+  {
+   "text": "basta restarlo de la venta del periodo y no",
+   "s": 72.07,
+   "e": 76.0
+  },
+  {
+   "text": "se emite egreso. Esto fue SAR Solutions.",
+   "s": 76.0,
+   "e": 79.65
+  }
+ ]
+}

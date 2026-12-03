@@ -1,0 +1,136 @@
+1
+00:00:03,600 --> 00:00:07,580
+Bienvenido a SAR Solutions. En el timbrado hay errores
+
+2
+00:00:07,580 --> 00:00:11,630
+comunes, y aprender a leerlos ahorra mucho tiempo. Esto
+
+3
+00:00:11,630 --> 00:00:15,020
+ocurre en el portal de pruebas de un proveedor
+
+4
+00:00:15,020 --> 00:00:19,070
+de timbrado, sin validez fiscal. Partimos de la factura
+
+5
+00:00:19,070 --> 00:00:22,380
+global de la semana uno en VF03, la 90041267:
+
+6
+00:00:22,380 --> 00:00:26,210
+tres posiciones, neto de ciento setenta con noventa.
+
+7
+00:00:26,710 --> 00:00:30,390
+En Crear Factura elegimos el cliente PUBLICO EN GENERAL,
+
+8
+00:00:30,390 --> 00:00:33,280
+con forma de pago 01. A propósito dejamos el
+
+9
+00:00:33,280 --> 00:00:37,100
+tipo de comprobante en Factura normal. Capturamos los tres
+
+10
+00:00:37,100 --> 00:00:40,650
+conceptos, uno por ticket, con total de ciento ochenta
+
+11
+00:00:40,650 --> 00:00:42,290
+y ocho con treinta y dos.
+
+12
+00:00:42,790 --> 00:00:46,020
+Primer rechazo. El mensaje dice que el nodo de
+
+13
+00:00:46,020 --> 00:00:49,960
+Información Global debe existir cuando el receptor es el
+
+14
+00:00:49,960 --> 00:00:53,260
+RFC genérico y el nombre PUBLICO EN GENERAL. En
+
+15
+00:00:53,260 --> 00:00:56,990
+palabras simples: a una factura de público en general
+
+16
+00:00:56,990 --> 00:01:00,290
+hay que declararle que es una global. Damos OK.
+
+17
+00:01:00,790 --> 00:01:04,740
+Cambiamos el tipo a Factura Global. Para provocar el
+
+18
+00:01:04,740 --> 00:01:10,360
+siguiente error, en Información Global ponemos periodicidad 05, bimestral,
+
+19
+00:01:10,360 --> 00:01:13,250
+y meses noviembre-diciembre, año 2026.
+
+20
+00:01:13,750 --> 00:01:17,410
+Segundo rechazo: cuando la clave es 05, el régimen
+
+21
+00:01:17,410 --> 00:01:21,060
+fiscal del emisor debe ser el 621. La periodicidad
+
+22
+00:01:21,060 --> 00:01:25,230
+bimestral solo la usan los contribuyentes de ese régimen.
+
+23
+00:01:25,230 --> 00:01:25,890
+Damos OK.
+
+24
+00:01:26,390 --> 00:01:31,340
+Cambiamos a periodicidad 02, semanal, mes 11, noviembre, y,
+
+25
+00:01:31,340 --> 00:01:34,530
+para provocar otro error, el año 2019.
+
+26
+00:01:35,030 --> 00:01:38,300
+Tercer rechazo: el año debe ser el año en
+
+27
+00:01:38,300 --> 00:01:41,490
+curso o el inmediato anterior. Damos OK.
+
+28
+00:01:41,990 --> 00:01:45,710
+Corregimos el año a 2026 y damos clic en
+
+29
+00:01:45,710 --> 00:01:47,010
+Crear Factura.
+
+30
+00:01:47,510 --> 00:01:52,060
+Ahora sí. Ver en consultar: folio 16, factura global,
+
+31
+00:01:52,060 --> 00:01:56,690
+2026, noviembre, semanal, con los tickets 0101 al 0103
+
+32
+00:01:56,690 --> 00:02:00,460
+y total de ciento ochenta y ocho con treinta
+
+33
+00:02:00,460 --> 00:02:04,670
+y dos, igual que SAP. Los rechazos no consumieron
+
+34
+00:02:04,670 --> 00:02:07,240
+folio. Esto fue SAR Solutions.
+

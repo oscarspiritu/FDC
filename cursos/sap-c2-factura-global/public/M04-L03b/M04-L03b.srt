@@ -1,0 +1,84 @@
+1
+00:00:03,600 --> 00:00:07,240
+Bienvenido a SAR Solutions. El CFDI de egreso se
+
+2
+00:00:07,240 --> 00:00:10,660
+emite en el portal de pruebas de un proveedor
+
+3
+00:00:10,660 --> 00:00:15,060
+de timbrado, sin validez fiscal. En Crear Factura elegimos
+
+4
+00:00:15,060 --> 00:00:18,550
+el tipo Nota de Crédito, el cliente PUBLICO EN
+
+5
+00:00:18,550 --> 00:00:22,270
+GENERAL con código postal 42501, forma de pago 01
+
+6
+00:00:22,270 --> 00:00:23,260
+y método PUE.
+
+7
+00:00:23,760 --> 00:00:28,570
+En Opciones adicionales marcamos CFDI relacionado, tipo 03, Devolución
+
+8
+00:00:28,570 --> 00:00:31,790
+de mercancía, con el folio fiscal de la factura
+
+9
+00:00:31,790 --> 00:00:35,220
+global donde iba el ticket. El egreso se relaciona
+
+10
+00:00:35,220 --> 00:00:37,420
+con la global, no con el ticket.
+
+11
+00:00:37,920 --> 00:00:42,480
+Concepto: agua natural de un litro, cantidad dos, precio
+
+12
+00:00:42,480 --> 00:00:46,970
+nueve con cincuenta; en la descripción, la devolución y
+
+13
+00:00:46,970 --> 00:00:51,450
+el ticket TICKET-0101. Diecinueve pesos más IVA de tres
+
+14
+00:00:51,450 --> 00:00:55,930
+con cuatro: veintidós con cuatro centavos, igual que el
+
+15
+00:00:55,930 --> 00:00:57,890
+crédito 90041274 de SAP.
+
+16
+00:00:58,390 --> 00:01:00,930
+Damos Crear Factura y Ver en consultar.
+
+17
+00:01:01,430 --> 00:01:07,360
+Folio 45: nota de crédito, efecto egreso, receptor XAXX010101000,
+
+18
+00:01:07,360 --> 00:01:12,290
+relación 03 con la global, total veintidós con cuatro.
+
+19
+00:01:12,290 --> 00:01:15,670
+Si el ticket aún no iba en la global,
+
+20
+00:01:15,670 --> 00:01:19,600
+basta restarlo de la venta del periodo y no
+
+21
+00:01:19,600 --> 00:01:23,250
+se emite egreso. Esto fue SAR Solutions.
+

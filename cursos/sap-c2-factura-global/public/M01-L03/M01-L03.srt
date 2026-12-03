@@ -1,0 +1,48 @@
+1
+00:00:03,600 --> 00:00:08,180
+Bienvenido a SAR Solutions. Las ventas de mostrador se
+
+2
+00:00:08,180 --> 00:00:13,270
+facturan a un cliente genérico: Público en General. Entramos
+
+3
+00:00:13,270 --> 00:00:17,510
+a XD03, visualizar cliente, con la sociedad DLM1 y
+
+4
+00:00:17,510 --> 00:00:20,140
+el área de ventas DLM1, 10, 00.
+
+5
+00:00:20,640 --> 00:00:25,730
+En el campo Deudor escribimos 139509 y damos Enter.
+
+6
+00:00:26,230 --> 00:00:30,170
+En la pestaña Dirección vemos el nombre, la calle,
+
+7
+00:00:30,170 --> 00:00:33,480
+el código postal 03100 y Ciudad de México.
+
+8
+00:00:33,980 --> 00:00:38,520
+En la pestaña Datos de control, en Información fiscal,
+
+9
+00:00:38,520 --> 00:00:43,470
+está el RFC genérico XAXX010101000 con el indicador Persona
+
+10
+00:00:43,470 --> 00:00:46,830
+física marcado. Ese RFC es el que se usa
+
+11
+00:00:46,830 --> 00:00:50,780
+para las ventas al público en general. Esto fue
+
+12
+00:00:50,780 --> 00:00:51,960
+SAR Solutions.
+

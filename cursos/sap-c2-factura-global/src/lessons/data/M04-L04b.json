@@ -1,0 +1,239 @@
+{
+ "id": "M04-L04b",
+ "curso": "Factura global",
+ "modulo": "Módulo 4",
+ "titulo": "Global con lo que restó del mes",
+ "videoSeg": 67.74,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Para las ventas de mostrador que quedaron sin factura a nombre del cliente, se emite la global, en el portal de pruebas de un proveedor de timbrado, sin validez fiscal. En Crear Factura elegimos el cliente PUBLICO EN GENERAL, tipo Factura Global, periodicidad semanal, mes 11, año 2026, forma de pago 01.",
+   "file": "M04-L04b/audio/takes/01_v1.mp3",
+   "dur": 22.06,
+   "slot": 22.56,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 22.56,
+     "src": 0.0,
+     "rate": 1.33
+    }
+   ],
+   "hl": [
+    {
+     "at": 12.89,
+     "dur": 3.4,
+     "rect": [
+      64,
+      354,
+      100,
+      30
+     ],
+     "zoom": true
+    },
+    {
+     "at": 15.15,
+     "dur": 3.4,
+     "rect": [
+      299,
+      287,
+      79,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Un renglón por ticket: el pedido 20915, dos piezas a trece con cincuenta, y el pedido 20916, tres piezas a trece con cincuenta. Cada uno con su número de ticket en No. de identificación: TICKET-0001 y TICKET-0002.",
+   "file": "M04-L04b/audio/takes/02_v1.mp3",
+   "dur": 16.7,
+   "slot": 17.2,
+   "start": 22.56,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.2,
+     "src": 30.0,
+     "rate": 2.035
+    }
+   ],
+   "hl": [
+    {
+     "at": 14.26,
+     "dur": 3.4,
+     "rect": [
+      642,
+      627,
+      99,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Subtotal sesenta y siete con cincuenta, IVA diez con ochenta, total setenta y ocho con treinta: igual que la factura 90041252 de SAP. Damos clic en Crear Factura.",
+   "file": "M04-L04b/audio/takes/03_v1.mp3",
+   "dur": 12.53,
+   "slot": 13.03,
+   "start": 39.76,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.03,
+     "src": 65.0,
+     "rate": 1.535
+    }
+   ],
+   "hl": [
+    {
+     "at": 11.05,
+     "dur": 3.4,
+     "rect": [
+      63,
+      354,
+      102,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Consultar, folio 46: la global con su información global, sus dos conceptos y su total. Si un cliente pide su factura después, el ticket se saca de la global, como vimos antes. Esto fue SAR Solutions.",
+   "file": "M04-L04b/audio/takes/04_v1.mp3",
+   "dur": 14.45,
+   "slot": 14.95,
+   "start": 52.79,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.95,
+     "src": 85.0,
+     "rate": 1.92
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      1495,
+      202,
+      93,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Para las ventas de mostrador",
+   "s": 0.0,
+   "e": 3.79
+  },
+  {
+   "text": "que quedaron sin factura a nombre del cliente, se",
+   "s": 3.79,
+   "e": 7.11
+  },
+  {
+   "text": "emite la global, en el portal de pruebas de",
+   "s": 7.11,
+   "e": 10.01
+  },
+  {
+   "text": "un proveedor de timbrado, sin validez fiscal. En Crear",
+   "s": 10.01,
+   "e": 13.67
+  },
+  {
+   "text": "Factura elegimos el cliente PUBLICO EN GENERAL, tipo Factura",
+   "s": 13.67,
+   "e": 17.73
+  },
+  {
+   "text": "Global, periodicidad semanal, mes 11, año 2026, forma de",
+   "s": 17.73,
+   "e": 21.52
+  },
+  {
+   "text": "pago 01.",
+   "s": 21.52,
+   "e": 22.06
+  },
+  {
+   "text": "Un renglón por ticket: el pedido 20915, dos piezas",
+   "s": 22.56,
+   "e": 26.56
+  },
+  {
+   "text": "a trece con cincuenta, y el pedido 20916, tres",
+   "s": 26.56,
+   "e": 30.23
+  },
+  {
+   "text": "piezas a trece con cincuenta. Cada uno con su",
+   "s": 30.23,
+   "e": 33.83
+  },
+  {
+   "text": "número de ticket en No. de identificación: TICKET-0001 y",
+   "s": 33.83,
+   "e": 38.3
+  },
+  {
+   "text": "TICKET-0002.",
+   "s": 38.3,
+   "e": 39.26
+  },
+  {
+   "text": "Subtotal sesenta y siete con cincuenta, IVA diez con",
+   "s": 39.76,
+   "e": 43.86
+  },
+  {
+   "text": "ochenta, total setenta y ocho con treinta: igual que",
+   "s": 43.86,
+   "e": 47.96
+  },
+  {
+   "text": "la factura 90041252 de SAP. Damos clic en Crear",
+   "s": 47.96,
+   "e": 51.66
+  },
+  {
+   "text": "Factura.",
+   "s": 51.66,
+   "e": 52.29
+  },
+  {
+   "text": "En Consultar, folio 46: la global con su información",
+   "s": 52.79,
+   "e": 56.57
+  },
+  {
+   "text": "global, sus dos conceptos y su total. Si un",
+   "s": 56.57,
+   "e": 59.69
+  },
+  {
+   "text": "cliente pide su factura después, el ticket se saca",
+   "s": 59.69,
+   "e": 63.32
+  },
+  {
+   "text": "de la global, como vimos antes. Esto fue SAR",
+   "s": 63.32,
+   "e": 66.51
+  },
+  {
+   "text": "Solutions.",
+   "s": 66.51,
+   "e": 67.24
+  }
+ ]
+}

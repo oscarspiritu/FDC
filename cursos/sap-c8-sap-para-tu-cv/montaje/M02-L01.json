@@ -1,0 +1,93 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 10.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 10.0,
+   "srcEnd": 20.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 20.0,
+   "srcEnd": 35.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 35.0,
+   "srcEnd": 45.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 45.0,
+   "srcEnd": 50.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 50.0,
+   "srcEnd": 65.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 65.0,
+   "srcEnd": 80.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 80.0,
+   "srcEnd": 110.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 110.0,
+   "srcEnd": 140.0,
+   "way": [],
+   "hl": [
+    [
+     "Favoritos",
+     [
+      152,
+      2,
+      76,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 140.0,
+   "srcEnd": 160.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 160.0,
+   "srcEnd": 176.4,
+   "way": [],
+   "hl": [
+    [
+     "VL03N",
+     [
+      59,
+      190,
+      53,
+      29
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

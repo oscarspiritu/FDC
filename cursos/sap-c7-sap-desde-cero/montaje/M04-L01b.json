@@ -1,0 +1,115 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 10.0,
+   "way": [],
+   "hl": [
+    [
+     "800",
+     [
+      1693,
+      3,
+      52,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 10.0,
+   "srcEnd": 20.0,
+   "way": [],
+   "hl": [
+    [
+     "Sistema",
+     [
+      301,
+      3,
+      68,
+      26
+     ],
+     true
+    ],
+    [
+     "GUI.",
+     [
+      426,
+      64,
+      52,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 20.0,
+   "srcEnd": 30.0,
+   "way": [],
+   "hl": [
+    [
+     "Ventana GUI",
+     [
+      373,
+      64,
+      88,
+      28
+     ],
+     true
+    ],
+    [
+     "800",
+     [
+      1699,
+      3,
+      52,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 30.0,
+   "srcEnd": 40.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 40.0,
+   "srcEnd": 55.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 55.0,
+   "srcEnd": 84.7,
+   "way": [],
+   "hl": [
+    [
+     "Borrar",
+     [
+      421,
+      494,
+      56,
+      25
+     ],
+     true
+    ],
+    [
+     "800",
+     [
+      1699,
+      3,
+      52,
+      28
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+1
+00:00:03,600 --> 00:00:07,390
+Bienvenido a SAR Solutions. Para las ventas de mostrador
+
+2
+00:00:07,390 --> 00:00:10,710
+que quedaron sin factura a nombre del cliente, se
+
+3
+00:00:10,710 --> 00:00:13,610
+emite la global, en el portal de pruebas de
+
+4
+00:00:13,610 --> 00:00:17,270
+un proveedor de timbrado, sin validez fiscal. En Crear
+
+5
+00:00:17,270 --> 00:00:21,330
+Factura elegimos el cliente PUBLICO EN GENERAL, tipo Factura
+
+6
+00:00:21,330 --> 00:00:25,120
+Global, periodicidad semanal, mes 11, año 2026, forma de
+
+7
+00:00:25,120 --> 00:00:25,660
+pago 01.
+
+8
+00:00:26,160 --> 00:00:30,160
+Un renglón por ticket: el pedido 20915, dos piezas
+
+9
+00:00:30,160 --> 00:00:33,830
+a trece con cincuenta, y el pedido 20916, tres
+
+10
+00:00:33,830 --> 00:00:37,430
+piezas a trece con cincuenta. Cada uno con su
+
+11
+00:00:37,430 --> 00:00:41,900
+número de ticket en No. de identificación: TICKET-0001 y
+
+12
+00:00:41,900 --> 00:00:42,860
+TICKET-0002.
+
+13
+00:00:43,360 --> 00:00:47,460
+Subtotal sesenta y siete con cincuenta, IVA diez con
+
+14
+00:00:47,460 --> 00:00:51,560
+ochenta, total setenta y ocho con treinta: igual que
+
+15
+00:00:51,560 --> 00:00:55,260
+la factura 90041252 de SAP. Damos clic en Crear
+
+16
+00:00:55,260 --> 00:00:55,890
+Factura.
+
+17
+00:00:56,390 --> 00:01:00,170
+En Consultar, folio 46: la global con su información
+
+18
+00:01:00,170 --> 00:01:03,290
+global, sus dos conceptos y su total. Si un
+
+19
+00:01:03,290 --> 00:01:06,920
+cliente pide su factura después, el ticket se saca
+
+20
+00:01:06,920 --> 00:01:10,110
+de la global, como vimos antes. Esto fue SAR
+
+21
+00:01:10,110 --> 00:01:10,840
+Solutions.
+

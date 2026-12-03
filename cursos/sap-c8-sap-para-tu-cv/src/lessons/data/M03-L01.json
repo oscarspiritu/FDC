@@ -1,0 +1,526 @@
+{
+ "id": "M03-L01",
+ "curso": "SAP para tu CV",
+ "modulo": "Módulo 3",
+ "titulo": "Ruta almacén",
+ "videoSeg": 154.19,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Vas a recorrer el ciclo de almacén: ver existencias, dar entrada, traspasar, dar salida y comprobar. Empezamos en MMBE, el resumen de stocks. Escribimos el material DLM-COM-05, aceite vegetal de un litro, el centro DLM1, y ejecutamos con F8 para ver cuánto hay antes de movernos.",
+   "file": "M03-L01/audio/takes/01_v1.mp3",
+   "dur": 25.97,
+   "slot": 26.47,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 26.47,
+     "src": 0.0,
+     "rate": 0.491
+    }
+   ],
+   "hl": [
+    {
+     "at": 15.93,
+     "dur": 3.4,
+     "rect": [
+      179,
+      166,
+      101,
+      31
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Segundo paso, la entrada de mercancía, en la transacción MIGO. Arriba a la izquierda elegimos Entrada de mercancías, sin pedido, con la clase de movimiento 501.",
+   "file": "M03-L01/audio/takes/02_v1.mp3",
+   "dur": 11.26,
+   "slot": 11.76,
+   "start": 26.47,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.76,
+     "src": 13.0,
+     "rate": 1.446
+    }
+   ],
+   "hl": [
+    {
+     "at": 10.58,
+     "dur": 3.4,
+     "rect": [
+      1054,
+      142,
+      52,
+      26
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la pestaña de la posición escribimos el material DLM-COM-05, diez piezas, y el almacén 0001, el Almacén Principal.",
+   "file": "M03-L01/audio/takes/03_v1.mp3",
+   "dur": 10.22,
+   "slot": 10.72,
+   "start": 38.23,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.72,
+     "src": 30.0,
+     "rate": 1.399
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.46,
+     "dur": 3.4,
+     "rect": [
+      621,
+      790,
+      52,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Pulsamos Verificar. SAP responde que el documento está en orden. Entonces damos clic en Contabilizar, el disquete, y queda el documento 4900000595.",
+   "file": "M03-L01/audio/takes/04_v1.mp3",
+   "dur": 12.53,
+   "slot": 13.03,
+   "start": 48.95,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.03,
+     "src": 45.0,
+     "rate": 0.998
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.37,
+     "dur": 3.4,
+     "rect": [
+      515,
+      94,
+      66,
+      21
+     ],
+     "zoom": true
+    },
+    {
+     "at": 11.19,
+     "dur": 3.4,
+     "rect": [
+      42,
+      362,
+      97,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Tercer paso, el traspaso entre almacenes. En MIGO elegimos Traslado, con la clase de movimiento 311. Pasamos diez piezas de DLM-COM-05 del almacén 0001, Almacén Principal, al 0002, el CEDIS.",
+   "file": "M03-L01/audio/takes/05_v1.mp3",
+   "dur": 15.89,
+   "slot": 16.39,
+   "start": 61.98,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.39,
+     "src": 58.0,
+     "rate": 1.952
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.63,
+     "dur": 3.4,
+     "rect": [
+      1055,
+      144,
+      52,
+      23
+     ],
+     "zoom": true
+    },
+    {
+     "at": 9.97,
+     "dur": 3.4,
+     "rect": [
+      294,
+      466,
+      97,
+      27
+     ],
+     "zoom": true
+    },
+    {
+     "at": 14.24,
+     "dur": 3.4,
+     "rect": [
+      803,
+      519,
+      54,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Verificamos y contabilizamos. SAP genera el documento 4900000596.",
+   "file": "M03-L01/audio/takes/06_v1.mp3",
+   "dur": 7.18,
+   "slot": 7.68,
+   "start": 78.37,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.68,
+     "src": 90.0,
+     "rate": 1.562
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.56,
+     "dur": 3.4,
+     "rect": [
+      43,
+      363,
+      96,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Cuarto paso, la salida a producción, clase de movimiento 261. Es otro material: DLM-MP-02, tapa plástica de veintiocho milímetros, cincuenta piezas, del lote MP02-2611, hacia la orden de fabricación 60006845.",
+   "file": "M03-L01/audio/takes/07_v1.mp3",
+   "dur": 22.13,
+   "slot": 22.63,
+   "start": 86.05,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 22.63,
+     "src": 102.0,
+     "rate": 1.016
+    }
+   ],
+   "hl": [
+    {
+     "at": 8.11,
+     "dur": 3.4,
+     "rect": [
+      365,
+      706,
+      96,
+      31
+     ],
+     "zoom": true
+    },
+    {
+     "at": 20.77,
+     "dur": 3.4,
+     "rect": [
+      42,
+      266,
+      81,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Recorre las pestañas de la posición: Cantidad, Lote e Imputación, que es donde se indica la orden de fabricación.",
+   "file": "M03-L01/audio/takes/08_v1.mp3",
+   "dur": 7.66,
+   "slot": 8.16,
+   "start": 108.68,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.16,
+     "src": 125.0,
+     "rate": 3.064
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Verificamos y contabilizamos. Documento 4900000597.",
+   "file": "M03-L01/audio/takes/09_v1.mp3",
+   "dur": 6.38,
+   "slot": 6.88,
+   "start": 116.84,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.88,
+     "src": 150.0,
+     "rate": 2.18
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.6,
+     "dur": 3.4,
+     "rect": [
+      44,
+      364,
+      93,
+      22
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Quinto paso, comprobar. Regresamos a MMBE con el aceite: en el Almacén Principal quedan ciento cincuenta piezas, en el CEDIS veinte, ciento setenta en total.",
+   "file": "M03-L01/audio/takes/10_v1.mp3",
+   "dur": 12.86,
+   "slot": 13.36,
+   "start": 123.72,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.36,
+     "src": 165.0,
+     "rate": 0.973
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.35,
+     "dur": 3.4,
+     "rect": [
+      129,
+      511,
+      70,
+      26
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Y en MB51, la lista de documentos de material, borramos los campos que SAP rellenó solos, cliente y pedido, y listamos los movimientos del aceite: la entrada 501 y el traspaso 311. Esto fue SAR Solutions.",
+   "file": "M03-L01/audio/takes/11_v1.mp3",
+   "dur": 16.61,
+   "slot": 17.11,
+   "start": 137.08,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.11,
+     "src": 178.0,
+     "rate": 2.028
+    }
+   ],
+   "hl": [
+    {
+     "at": 12.46,
+     "dur": 3.4,
+     "rect": [
+      49,
+      258,
+      52,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Vas a recorrer el ciclo",
+   "s": 0.0,
+   "e": 4.39
+  },
+  {
+   "text": "de almacén: ver existencias, dar entrada, traspasar, dar salida",
+   "s": 4.39,
+   "e": 9.8
+  },
+  {
+   "text": "y comprobar. Empezamos en MMBE, el resumen de stocks.",
+   "s": 9.8,
+   "e": 14.36
+  },
+  {
+   "text": "Escribimos el material DLM-COM-05, aceite vegetal de un litro,",
+   "s": 14.36,
+   "e": 19.69
+  },
+  {
+   "text": "el centro DLM1, y ejecutamos con F8 para ver",
+   "s": 19.69,
+   "e": 23.48
+  },
+  {
+   "text": "cuánto hay antes de movernos.",
+   "s": 23.48,
+   "e": 25.97
+  },
+  {
+   "text": "Segundo paso, la entrada de mercancía, en la transacción",
+   "s": 26.47,
+   "e": 30.46
+  },
+  {
+   "text": "MIGO. Arriba a la izquierda elegimos Entrada de mercancías,",
+   "s": 30.46,
+   "e": 34.67
+  },
+  {
+   "text": "sin pedido, con la clase de movimiento 501.",
+   "s": 34.67,
+   "e": 37.73
+  },
+  {
+   "text": "En la pestaña de la posición escribimos el material",
+   "s": 38.23,
+   "e": 42.76
+  },
+  {
+   "text": "DLM-COM-05, diez piezas, y el almacén 0001, el Almacén",
+   "s": 42.76,
+   "e": 47.56
+  },
+  {
+   "text": "Principal.",
+   "s": 47.56,
+   "e": 48.45
+  },
+  {
+   "text": "Pulsamos Verificar. SAP responde que el documento está en",
+   "s": 48.95,
+   "e": 53.88
+  },
+  {
+   "text": "orden. Entonces damos clic en Contabilizar, el disquete, y",
+   "s": 53.88,
+   "e": 58.89
+  },
+  {
+   "text": "queda el documento 4900000595.",
+   "s": 58.89,
+   "e": 61.48
+  },
+  {
+   "text": "Tercer paso, el traspaso entre almacenes. En MIGO elegimos",
+   "s": 61.98,
+   "e": 66.91
+  },
+  {
+   "text": "Traslado, con la clase de movimiento 311. Pasamos diez",
+   "s": 66.91,
+   "e": 71.5
+  },
+  {
+   "text": "piezas de DLM-COM-05 del almacén 0001, Almacén Principal, al",
+   "s": 71.5,
+   "e": 76.6
+  },
+  {
+   "text": "0002, el CEDIS.",
+   "s": 76.6,
+   "e": 77.87
+  },
+  {
+   "text": "Verificamos y contabilizamos. SAP genera el documento 4900000596.",
+   "s": 78.37,
+   "e": 85.55
+  },
+  {
+   "text": "Cuarto paso, la salida a producción, clase de movimiento",
+   "s": 86.05,
+   "e": 92.1
+  },
+  {
+   "text": "261. Es otro material: DLM-MP-02, tapa plástica de veintiocho",
+   "s": 92.1,
+   "e": 98.68
+  },
+  {
+   "text": "milímetros, cincuenta piezas, del lote MP02-2611, hacia la orden",
+   "s": 98.68,
+   "e": 105.59
+  },
+  {
+   "text": "de fabricación 60006845.",
+   "s": 105.59,
+   "e": 108.18
+  },
+  {
+   "text": "Recorre las pestañas de la posición: Cantidad, Lote e",
+   "s": 108.68,
+   "e": 112.34
+  },
+  {
+   "text": "Imputación, que es donde se indica la orden de",
+   "s": 112.34,
+   "e": 115.51
+  },
+  {
+   "text": "fabricación.",
+   "s": 115.51,
+   "e": 116.34
+  },
+  {
+   "text": "Verificamos y contabilizamos. Documento 4900000597.",
+   "s": 116.84,
+   "e": 123.22
+  },
+  {
+   "text": "Quinto paso, comprobar. Regresamos a MMBE con el aceite:",
+   "s": 123.72,
+   "e": 128.37
+  },
+  {
+   "text": "en el Almacén Principal quedan ciento cincuenta piezas, en",
+   "s": 128.37,
+   "e": 133.18
+  },
+  {
+   "text": "el CEDIS veinte, ciento setenta en total.",
+   "s": 133.18,
+   "e": 136.58
+  },
+  {
+   "text": "Y en MB51, la lista de documentos de material,",
+   "s": 137.08,
+   "e": 140.88
+  },
+  {
+   "text": "borramos los campos que SAP rellenó solos, cliente y",
+   "s": 140.88,
+   "e": 145.18
+  },
+  {
+   "text": "pedido, y listamos los movimientos del aceite: la entrada",
+   "s": 145.18,
+   "e": 149.89
+  },
+  {
+   "text": "501 y el traspaso 311. Esto fue SAR Solutions.",
+   "s": 149.89,
+   "e": 153.69
+  }
+ ]
+}

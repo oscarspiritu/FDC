@@ -1,0 +1,56 @@
+1
+00:00:03,600 --> 00:00:08,190
+Bienvenido a SAR Solutions. Ahora emitimos la global de
+
+2
+00:00:08,190 --> 00:00:12,690
+la semana dos capturando las entregas directo en VF01.
+
+3
+00:00:12,690 --> 00:00:17,120
+En la tabla Documentos a procesar escribimos las tres
+
+4
+00:00:17,120 --> 00:00:22,040
+entregas: 80019911, 80019912 y 80019913, y damos Enter. Las
+
+5
+00:00:22,040 --> 00:00:24,460
+tres se validan como Entrega.
+
+6
+00:00:24,960 --> 00:00:28,330
+SAP arma una sola factura F2 para el cliente
+
+7
+00:00:28,330 --> 00:00:32,550
+139509 con tres posiciones: agua, setenta y seis pesos;
+
+8
+00:00:32,550 --> 00:00:36,530
+bebida energética, cincuenta y seis noventa y dos; y
+
+9
+00:00:36,530 --> 00:00:39,980
+arroz, setenta y cinco pesos con IVA en cero.
+
+10
+00:00:40,480 --> 00:00:45,900
+Grabamos: documento 90041268.
+
+11
+00:00:46,400 --> 00:00:52,080
+En FBL5N, partidas abiertas del cliente 139509, vemos las
+
+12
+00:00:52,080 --> 00:00:58,470
+tres facturas globales pendientes de cobro: 90041252, 90041267 y
+
+13
+00:00:58,470 --> 00:01:04,750
+90041268. Suman cuatrocientos noventa y cinco pesos con ochenta
+
+14
+00:01:04,750 --> 00:01:07,740
+y uno. Esto fue SAR Solutions.
+

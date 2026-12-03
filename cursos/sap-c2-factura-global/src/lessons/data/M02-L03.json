@@ -1,0 +1,428 @@
+{
+ "id": "M02-L03",
+ "curso": "Factura global",
+ "modulo": "Módulo 2",
+ "titulo": "Información Global y CFDI de la factura global",
+ "videoSeg": 115.32,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Vemos la factura global de la semana dos en VF03, la 90041268: tres posiciones con su impuesto y un valor neto de doscientos siete pesos con noventa y dos centavos. SAP no timbra en este sistema, así que el CFDI se genera en el portal de pruebas de un proveedor de timbrado, sin validez fiscal.",
+   "file": "M02-L03/audio/takes/01_v1.mp3",
+   "dur": 23.33,
+   "slot": 23.83,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 23.83,
+     "src": 0.0,
+     "rate": 0.923
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.47,
+     "dur": 3.4,
+     "rect": [
+      740,
+      43,
+      113,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Crear Factura elegimos al cliente PUBLICO EN GENERAL. El tipo de comprobante cambia solo a Factura Global y aparece la sección Información Global.",
+   "file": "M02-L03/audio/takes/02_v1.mp3",
+   "dur": 9.02,
+   "slot": 9.52,
+   "start": 23.83,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.52,
+     "src": 22.0,
+     "rate": 0.84
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      48,
+      292,
+      98,
+      25
+     ],
+     "zoom": true
+    },
+    {
+     "at": 1.84,
+     "dur": 3.4,
+     "rect": [
+      295,
+      170,
+      70,
+      25
+     ],
+     "zoom": true
+    },
+    {
+     "at": 7.47,
+     "dur": 3.4,
+     "rect": [
+      281,
+      632,
+      159,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Abrimos Editar cliente solo para leer: RFC XAXX010101000, régimen 616, uso S01 y código postal 42501. Cerramos.",
+   "file": "M02-L03/audio/takes/03_v1.mp3",
+   "dur": 16.3,
+   "slot": 16.8,
+   "start": 33.35,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.8,
+     "src": 30.0,
+     "rate": 1.488
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.77,
+     "dur": 3.4,
+     "rect": [
+      465,
+      226,
+      147,
+      34
+     ],
+     "zoom": true
+    },
+    {
+     "at": 5.91,
+     "dur": 3.4,
+     "rect": [
+      476,
+      529,
+      125,
+      28
+     ],
+     "zoom": true
+    },
+    {
+     "at": 13.55,
+     "dur": 3.4,
+     "rect": [
+      979,
+      775,
+      58,
+      26
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "La forma de pago es 01, efectivo. En Información Global: periodicidad 02, semanal; mes 11, noviembre; año 2026. Con periodicidad semanal solo se captura el mes y el año, porque el CFDI no tiene campo para la semana.",
+   "file": "M02-L03/audio/takes/04_v1.mp3",
+   "dur": 16.37,
+   "slot": 16.87,
+   "start": 50.15,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.87,
+     "src": 55.0,
+     "rate": 1.186
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.42,
+     "dur": 3.4,
+     "rect": [
+      280,
+      630,
+      161,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Un concepto por ticket: tres líneas llamadas Venta, con la clave 01010101 y la unidad ACT, y en No. de identificación, el número de ticket: TICKET-0201, 0202 y 0203.",
+   "file": "M02-L03/audio/takes/05_v1.mp3",
+   "dur": 17.09,
+   "slot": 17.59,
+   "start": 67.02,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.59,
+     "src": 75.0,
+     "rate": 2.843
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.33,
+     "dur": 3.4,
+     "rect": [
+      481,
+      554,
+      77,
+      25
+     ],
+     "zoom": true
+    },
+    {
+     "at": 14.1,
+     "dur": 3.4,
+     "rect": [
+      627,
+      389,
+      100,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Subtotal doscientos siete con noventa y dos más IVA veintiuno con veintisiete: doscientos veintinueve con diecinueve, igual que en SAP. Damos clic en Crear Factura.",
+   "file": "M02-L03/audio/takes/06_v1.mp3",
+   "dur": 9.89,
+   "slot": 10.39,
+   "start": 84.61,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.39,
+     "src": 125.0,
+     "rate": 1.925
+    }
+   ],
+   "hl": [
+    {
+     "at": 8.65,
+     "dur": 3.4,
+     "rect": [
+      46,
+      346,
+      101,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "El portal avisa que la factura se generó exitosamente. Damos clic en Ver en consultar.",
+   "file": "M02-L03/audio/takes/07_v1.mp3",
+   "dur": 6.14,
+   "slot": 6.64,
+   "start": 95.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.64,
+     "src": 145.0,
+     "rate": 2.259
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.53,
+     "dur": 3.4,
+     "rect": [
+      998,
+      345,
+      124,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Es la factura global, folio 15, del mes de noviembre de 2026, semanal, con cada ticket como concepto, su código QR y sus sellos. Esto fue SAR Solutions.",
+   "file": "M02-L03/audio/takes/08_v1.mp3",
+   "dur": 13.18,
+   "slot": 13.68,
+   "start": 101.64,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.68,
+     "src": 160.0,
+     "rate": 2.705
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Vemos la factura global de",
+   "s": 0.0,
+   "e": 3.99
+  },
+  {
+   "text": "la semana dos en VF03, la 90041268: tres posiciones",
+   "s": 3.99,
+   "e": 7.75
+  },
+  {
+   "text": "con su impuesto y un valor neto de doscientos",
+   "s": 7.75,
+   "e": 11.07
+  },
+  {
+   "text": "siete pesos con noventa y dos centavos. SAP no",
+   "s": 11.07,
+   "e": 14.47
+  },
+  {
+   "text": "timbra en este sistema, así que el CFDI se",
+   "s": 14.47,
+   "e": 17.57
+  },
+  {
+   "text": "genera en el portal de pruebas de un proveedor",
+   "s": 17.57,
+   "e": 20.97
+  },
+  {
+   "text": "de timbrado, sin validez fiscal.",
+   "s": 20.97,
+   "e": 23.33
+  },
+  {
+   "text": "En Crear Factura elegimos al cliente PUBLICO EN GENERAL.",
+   "s": 23.83,
+   "e": 27.27
+  },
+  {
+   "text": "El tipo de comprobante cambia solo a Factura Global",
+   "s": 27.27,
+   "e": 30.4
+  },
+  {
+   "text": "y aparece la sección Información Global.",
+   "s": 30.4,
+   "e": 32.85
+  },
+  {
+   "text": "Abrimos Editar cliente solo para leer: RFC XAXX010101000, régimen",
+   "s": 33.35,
+   "e": 42.98
+  },
+  {
+   "text": "616, uso S01 y código postal 42501. Cerramos.",
+   "s": 42.98,
+   "e": 49.65
+  },
+  {
+   "text": "La forma de pago es 01, efectivo. En Información",
+   "s": 50.15,
+   "e": 53.87
+  },
+  {
+   "text": "Global: periodicidad 02, semanal; mes 11, noviembre; año 2026.",
+   "s": 53.87,
+   "e": 58.68
+  },
+  {
+   "text": "Con periodicidad semanal solo se captura el mes y",
+   "s": 58.68,
+   "e": 62.49
+  },
+  {
+   "text": "el año, porque el CFDI no tiene campo para",
+   "s": 62.49,
+   "e": 65.74
+  },
+  {
+   "text": "la semana.",
+   "s": 65.74,
+   "e": 66.52
+  },
+  {
+   "text": "Un concepto por ticket: tres líneas llamadas Venta, con",
+   "s": 67.02,
+   "e": 72.82
+  },
+  {
+   "text": "la clave 01010101 y la unidad ACT, y en",
+   "s": 72.82,
+   "e": 76.94
+  },
+  {
+   "text": "No. de identificación, el número de ticket: TICKET-0201, 0202",
+   "s": 76.94,
+   "e": 83.37
+  },
+  {
+   "text": "y 0203.",
+   "s": 83.37,
+   "e": 84.11
+  },
+  {
+   "text": "Subtotal doscientos siete con noventa y dos más IVA",
+   "s": 84.61,
+   "e": 87.72
+  },
+  {
+   "text": "veintiuno con veintisiete: doscientos veintinueve con diecinueve, igual que",
+   "s": 87.72,
+   "e": 92.3
+  },
+  {
+   "text": "en SAP. Damos clic en Crear Factura.",
+   "s": 92.3,
+   "e": 94.5
+  },
+  {
+   "text": "El portal avisa que la factura se generó exitosamente.",
+   "s": 95.0,
+   "e": 98.9
+  },
+  {
+   "text": "Damos clic en Ver en consultar.",
+   "s": 98.9,
+   "e": 101.14
+  },
+  {
+   "text": "Es la factura global, folio 15, del mes de",
+   "s": 101.64,
+   "e": 105.36
+  },
+  {
+   "text": "noviembre de 2026, semanal, con cada ticket como concepto,",
+   "s": 105.36,
+   "e": 110.49
+  },
+  {
+   "text": "su código QR y sus sellos. Esto fue SAR",
+   "s": 110.49,
+   "e": 113.94
+  },
+  {
+   "text": "Solutions.",
+   "s": 113.94,
+   "e": 114.82
+  }
+ ]
+}

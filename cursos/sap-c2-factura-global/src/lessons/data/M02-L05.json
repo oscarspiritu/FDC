@@ -1,0 +1,169 @@
+{
+ "id": "M02-L05",
+ "curso": "Factura global",
+ "modulo": "Módulo 2",
+ "titulo": "Práctica: factura global semanal",
+ "videoSeg": 64.64,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Ahora emitimos la global de la semana dos capturando las entregas directo en VF01. En la tabla Documentos a procesar escribimos las tres entregas: 80019911, 80019912 y 80019913, y damos Enter. Las tres se validan como Entrega.",
+   "file": "M02-L05/audio/takes/01_v1.mp3",
+   "dur": 20.86,
+   "slot": 21.36,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 21.36,
+     "src": 0.0,
+     "rate": 1.17
+    }
+   ],
+   "hl": [
+    {
+     "at": 13.97,
+     "dur": 3.4,
+     "rect": [
+      25,
+      301,
+      85,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "SAP arma una sola factura F2 para el cliente 139509 con tres posiciones: agua, setenta y seis pesos; bebida energética, cincuenta y seis noventa y dos; y arroz, setenta y cinco pesos con IVA en cero.",
+   "file": "M02-L05/audio/takes/02_v1.mp3",
+   "dur": 15.02,
+   "slot": 15.52,
+   "start": 21.36,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.52,
+     "src": 25.0,
+     "rate": 1.289
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Grabamos: documento 90041268.",
+   "file": "M02-L05/audio/takes/03_v1.mp3",
+   "dur": 5.42,
+   "slot": 5.92,
+   "start": 36.88,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.92,
+     "src": 45.0,
+     "rate": 1.689
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FBL5N, partidas abiertas del cliente 139509, vemos las tres facturas globales pendientes de cobro: 90041252, 90041267 y 90041268. Suman cuatrocientos noventa y cinco pesos con ochenta y uno. Esto fue SAR Solutions.",
+   "file": "M02-L05/audio/takes/04_v1.mp3",
+   "dur": 21.34,
+   "slot": 21.84,
+   "start": 42.8,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 21.84,
+     "src": 55.0,
+     "rate": 1.497
+    }
+   ],
+   "hl": [
+    {
+     "at": 10.61,
+     "dur": 3.4,
+     "rect": [
+      1236,
+      456,
+      81,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Ahora emitimos la global de",
+   "s": 0.0,
+   "e": 4.59
+  },
+  {
+   "text": "la semana dos capturando las entregas directo en VF01.",
+   "s": 4.59,
+   "e": 9.09
+  },
+  {
+   "text": "En la tabla Documentos a procesar escribimos las tres",
+   "s": 9.09,
+   "e": 13.52
+  },
+  {
+   "text": "entregas: 80019911, 80019912 y 80019913, y damos Enter. Las",
+   "s": 13.52,
+   "e": 18.44
+  },
+  {
+   "text": "tres se validan como Entrega.",
+   "s": 18.44,
+   "e": 20.86
+  },
+  {
+   "text": "SAP arma una sola factura F2 para el cliente",
+   "s": 21.36,
+   "e": 24.73
+  },
+  {
+   "text": "139509 con tres posiciones: agua, setenta y seis pesos;",
+   "s": 24.73,
+   "e": 28.95
+  },
+  {
+   "text": "bebida energética, cincuenta y seis noventa y dos; y",
+   "s": 28.95,
+   "e": 32.93
+  },
+  {
+   "text": "arroz, setenta y cinco pesos con IVA en cero.",
+   "s": 32.93,
+   "e": 36.38
+  },
+  {
+   "text": "Grabamos: documento 90041268.",
+   "s": 36.88,
+   "e": 42.3
+  },
+  {
+   "text": "En FBL5N, partidas abiertas del cliente 139509, vemos las",
+   "s": 42.8,
+   "e": 48.48
+  },
+  {
+   "text": "tres facturas globales pendientes de cobro: 90041252, 90041267 y",
+   "s": 48.48,
+   "e": 54.87
+  },
+  {
+   "text": "90041268. Suman cuatrocientos noventa y cinco pesos con ochenta",
+   "s": 54.87,
+   "e": 61.15
+  },
+  {
+   "text": "y uno. Esto fue SAR Solutions.",
+   "s": 61.15,
+   "e": 64.14
+  }
+ ]
+}

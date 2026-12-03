@@ -1,0 +1,140 @@
+1
+00:00:03,600 --> 00:00:07,070
+Bienvenido a SAR Solutions. Estás en la pantalla inicial
+
+2
+00:00:07,070 --> 00:00:09,870
+de SAP, que se llama SAP Easy Access. Arriba,
+
+3
+00:00:09,870 --> 00:00:12,470
+justo debajo de la barra de menús, está el
+
+4
+00:00:12,470 --> 00:00:15,820
+campo de comandos: la casilla blanca donde se escriben
+
+5
+00:00:15,820 --> 00:00:17,810
+las claves de las transacciones.
+
+6
+00:00:18,310 --> 00:00:21,870
+Escribimos en ese campo SEARCH_SAP_MENU y damos Enter. Esta
+
+7
+00:00:21,870 --> 00:00:25,240
+clave abre un buscador que encuentra una transacción por
+
+8
+00:00:25,240 --> 00:00:27,650
+su nombre, aunque no recuerdes su clave.
+
+9
+00:00:28,150 --> 00:00:31,710
+En la casilla de texto escribimos «pedido de cliente»
+
+10
+00:00:31,710 --> 00:00:34,870
+y pulsamos el botón de buscar. SAP nos devuelve
+
+11
+00:00:34,870 --> 00:00:37,560
+una lista de transacciones relacionadas.
+
+12
+00:00:38,060 --> 00:00:41,380
+Fíjate en dos columnas: la clave de la transacción
+
+13
+00:00:41,380 --> 00:00:44,230
+y la ruta del menú donde vive. Así aprendes
+
+14
+00:00:44,230 --> 00:00:46,680
+dónde está cada una dentro del árbol.
+
+15
+00:00:47,180 --> 00:00:51,570
+Con la tecla F3, que significa regresar, volvemos a
+
+16
+00:00:51,570 --> 00:00:52,600
+Easy Access.
+
+17
+00:00:53,100 --> 00:00:57,020
+Ahora crearemos tu carpeta de favoritos. Arriba, en la
+
+18
+00:00:57,020 --> 00:01:00,650
+barra de menús, damos clic en Favoritos y elegimos
+
+19
+00:01:00,650 --> 00:01:01,880
+Insertar carpeta.
+
+20
+00:01:02,380 --> 00:01:05,980
+Escribimos el nombre de la carpeta: Ventas DLM, y
+
+21
+00:01:05,980 --> 00:01:09,640
+confirmamos con el botón verde de la palomita. SAP
+
+22
+00:01:09,640 --> 00:01:12,730
+avisa en la barra de estado, abajo, que la
+
+23
+00:01:12,730 --> 00:01:14,120
+carpeta fue creada.
+
+24
+00:01:14,620 --> 00:01:18,020
+Para llenarla, otra vez en Favoritos damos clic en
+
+25
+00:01:18,020 --> 00:01:22,370
+Insertar transacción. En la ventana que aparece escribimos VA03,
+
+26
+00:01:22,370 --> 00:01:25,700
+que sirve para visualizar un pedido de cliente, y
+
+27
+00:01:25,700 --> 00:01:26,520
+damos Enter.
+
+28
+00:01:27,020 --> 00:01:32,190
+Repetimos: Favoritos, Insertar transacción, y ahora VL03N, que sirve
+
+29
+00:01:32,190 --> 00:01:35,080
+para visualizar una entrega de salida.
+
+30
+00:01:35,580 --> 00:01:38,860
+Con doble clic sobre VA03, dentro de tu carpeta,
+
+31
+00:01:38,860 --> 00:01:42,080
+la transacción se abre sin escribir nada: es la
+
+32
+00:01:42,080 --> 00:01:44,680
+pantalla Visualizar pedido de cliente.
+
+33
+00:01:45,180 --> 00:01:50,570
+Presionamos F3 para volver. Tu carpeta Ventas DLM queda
+
+34
+00:01:50,570 --> 00:01:55,470
+abierta, con VL03N y VA03 listas para usarse. Esto
+
+35
+00:01:55,470 --> 00:01:57,230
+fue SAR Solutions.
+

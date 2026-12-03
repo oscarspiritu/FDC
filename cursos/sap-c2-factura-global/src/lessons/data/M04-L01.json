@@ -1,0 +1,196 @@
+{
+ "id": "M04-L01",
+ "curso": "Factura global",
+ "modulo": "Módulo 4",
+ "titulo": "Cuadre: globales vs ventas vs bancos",
+ "videoSeg": 67.18,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Hay que comprobar que lo facturado coincide con lo depositado. En FBL5N, cliente 139509, partidas abiertas: tres globales por cobrar que suman cuatrocientos noventa y cinco con ochenta y uno.",
+   "file": "M04-L01/audio/takes/01_v1.mp3",
+   "dur": 16.85,
+   "slot": 17.35,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.35,
+     "src": 0.0,
+     "rate": 1.153
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.99,
+     "dur": 3.4,
+     "rect": [
+      277,
+      168,
+      67,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Registramos el depósito del efectivo con F-28: referencia DEP-MOSTR-NOV, importe cuatrocientos noventa y cinco con ochenta y uno, a la cuenta de banco 113100, cliente 139509. En Tratar partidas abiertas se marcan las tres facturas y lo Sin asignar es cero.",
+   "file": "M04-L01/audio/takes/02_v1.mp3",
+   "dur": 20.06,
+   "slot": 20.56,
+   "start": 17.35,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.56,
+     "src": 20.0,
+     "rate": 1.459
+    }
+   ],
+   "hl": [
+    {
+     "at": 11.43,
+     "dur": 3.4,
+     "rect": [
+      140,
+      326,
+      67,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Simulamos: banco por cuatrocientos noventa y cinco con ochenta y uno, cliente por el mismo importe. Contabilizamos: documento 1400000025.",
+   "file": "M04-L01/audio/takes/03_v1.mp3",
+   "dur": 10.85,
+   "slot": 11.35,
+   "start": 37.91,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.35,
+     "src": 50.0,
+     "rate": 1.762
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.58,
+     "dur": 3.4,
+     "rect": [
+      65,
+      1001,
+      91,
+      23
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Y en FBL3N, cuenta 113100, todas las partidas desde el once de noviembre, aparece el depósito de cuatrocientos noventa y cinco con ochenta y uno junto con los demás cobros. Las tres cifras coinciden. Esto fue SAR Solutions.",
+   "file": "M04-L01/audio/takes/04_v1.mp3",
+   "dur": 17.42,
+   "slot": 17.92,
+   "start": 49.26,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.92,
+     "src": 70.0,
+     "rate": 1.618
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Hay que comprobar que lo",
+   "s": 0.0,
+   "e": 4.06
+  },
+  {
+   "text": "facturado coincide con lo depositado. En FBL5N, cliente 139509,",
+   "s": 4.06,
+   "e": 8.97
+  },
+  {
+   "text": "partidas abiertas: tres globales por cobrar que suman cuatrocientos",
+   "s": 8.97,
+   "e": 14.2
+  },
+  {
+   "text": "noventa y cinco con ochenta y uno.",
+   "s": 14.2,
+   "e": 16.85
+  },
+  {
+   "text": "Registramos el depósito del efectivo con F-28: referencia DEP-MOSTR-NOV,",
+   "s": 17.35,
+   "e": 23.08
+  },
+  {
+   "text": "importe cuatrocientos noventa y cinco con ochenta y uno,",
+   "s": 23.08,
+   "e": 27.54
+  },
+  {
+   "text": "a la cuenta de banco 113100, cliente 139509. En",
+   "s": 27.54,
+   "e": 31.28
+  },
+  {
+   "text": "Tratar partidas abiertas se marcan las tres facturas y",
+   "s": 31.28,
+   "e": 35.58
+  },
+  {
+   "text": "lo Sin asignar es cero.",
+   "s": 35.58,
+   "e": 37.41
+  },
+  {
+   "text": "Simulamos: banco por cuatrocientos noventa y cinco con ochenta",
+   "s": 37.91,
+   "e": 42.89
+  },
+  {
+   "text": "y uno, cliente por el mismo importe. Contabilizamos: documento",
+   "s": 42.89,
+   "e": 47.88
+  },
+  {
+   "text": "1400000025.",
+   "s": 47.88,
+   "e": 48.76
+  },
+  {
+   "text": "Y en FBL3N, cuenta 113100, todas las partidas desde",
+   "s": 49.26,
+   "e": 53.32
+  },
+  {
+   "text": "el once de noviembre, aparece el depósito de cuatrocientos",
+   "s": 53.32,
+   "e": 57.93
+  },
+  {
+   "text": "noventa y cinco con ochenta y uno junto con",
+   "s": 57.93,
+   "e": 61.35
+  },
+  {
+   "text": "los demás cobros. Las tres cifras coinciden. Esto fue",
+   "s": 61.35,
+   "e": 65.57
+  },
+  {
+   "text": "SAR Solutions.",
+   "s": 65.57,
+   "e": 66.68
+  }
+ ]
+}

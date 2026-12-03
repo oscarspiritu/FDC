@@ -1,0 +1,249 @@
+{
+ "id": "M02-L03",
+ "curso": "SAP para tu CV",
+ "modulo": "Módulo 2",
+ "titulo": "Consultar información sin modificar nada",
+ "videoSeg": 73.07,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Consultar es la forma más segura de aprender SAP, porque no cambias nada. Entramos a MB51, la lista de documentos de material. Escribimos el centro DLM1 y la clase de movimiento 601, que son las salidas por entrega de venta.",
+   "file": "M02-L03/audio/takes/01_v1.mp3",
+   "dur": 18.29,
+   "slot": 18.79,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.79,
+     "src": 0.0,
+     "rate": 1.064
+    }
+   ],
+   "hl": [
+    {
+     "at": 14.55,
+     "dur": 3.4,
+     "rect": [
+      49,
+      222,
+      52,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ejecutamos con F8. Salen las mercancías que se entregaron: agua, refresco y detergente. Los números en rojo indican salidas.",
+   "file": "M02-L03/audio/takes/02_v1.mp3",
+   "dur": 10.61,
+   "slot": 11.11,
+   "start": 18.79,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.11,
+     "src": 20.0,
+     "rate": 1.17
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Para ver el detalle, damos doble clic sobre el documento 4900000590. Se abre el documento de material: la fecha, la nota de entrega 80019900 y seis piezas de detergente que salieron del Almacén Principal.",
+   "file": "M02-L03/audio/takes/03_v1.mp3",
+   "dur": 15.89,
+   "slot": 16.39,
+   "start": 29.9,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.39,
+     "src": 33.0,
+     "rate": 0.915
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.04,
+     "dur": 3.4,
+     "rect": [
+      325,
+      140,
+      99,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 9.88,
+     "dur": 3.4,
+     "rect": [
+      453,
+      247,
+      82,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Con F3 volvemos a la lista.",
+   "file": "M02-L03/audio/takes/04_v1.mp3",
+   "dur": 2.93,
+   "slot": 3.43,
+   "start": 46.29,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 3.43,
+     "src": 48.0,
+     "rate": 1.166
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ahora entramos a VA03, visualizar pedido de cliente, y consultamos el pedido 20920.",
+   "file": "M02-L03/audio/takes/05_v1.mp3",
+   "dur": 7.9,
+   "slot": 8.4,
+   "start": 49.72,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.4,
+     "src": 52.0,
+     "rate": 0.476
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.93,
+     "dur": 3.4,
+     "rect": [
+      180,
+      194,
+      60,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el resumen vemos al cliente Minisuper Las Palmas, el valor neto de doscientos setenta pesos y la posición del detergente, seis piezas. Es modo de consulta: no se puede modificar nada. Esto fue SAR Solutions.",
+   "file": "M02-L03/audio/takes/06_v1.mp3",
+   "dur": 14.45,
+   "slot": 14.95,
+   "start": 58.12,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.95,
+     "src": 56.0,
+     "rate": 1.258
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Consultar es la forma más",
+   "s": 0.0,
+   "e": 3.91
+  },
+  {
+   "text": "segura de aprender SAP, porque no cambias nada. Entramos",
+   "s": 3.91,
+   "e": 8.04
+  },
+  {
+   "text": "a MB51, la lista de documentos de material. Escribimos",
+   "s": 8.04,
+   "e": 12.02
+  },
+  {
+   "text": "el centro DLM1 y la clase de movimiento 601,",
+   "s": 12.02,
+   "e": 15.27
+  },
+  {
+   "text": "que son las salidas por entrega de venta.",
+   "s": 15.27,
+   "e": 18.29
+  },
+  {
+   "text": "Ejecutamos con F8. Salen las mercancías que se entregaron:",
+   "s": 18.79,
+   "e": 23.83
+  },
+  {
+   "text": "agua, refresco y detergente. Los números en rojo indican",
+   "s": 23.83,
+   "e": 28.7
+  },
+  {
+   "text": "salidas.",
+   "s": 28.7,
+   "e": 29.4
+  },
+  {
+   "text": "Para ver el detalle, damos doble clic sobre el",
+   "s": 29.9,
+   "e": 33.54
+  },
+  {
+   "text": "documento 4900000590. Se abre el documento de material: la",
+   "s": 33.54,
+   "e": 38.12
+  },
+  {
+   "text": "fecha, la nota de entrega 80019900 y seis piezas",
+   "s": 38.12,
+   "e": 41.92
+  },
+  {
+   "text": "de detergente que salieron del Almacén Principal.",
+   "s": 41.92,
+   "e": 45.79
+  },
+  {
+   "text": "Con F3 volvemos a la lista.",
+   "s": 46.29,
+   "e": 49.22
+  },
+  {
+   "text": "Ahora entramos a VA03, visualizar pedido de cliente, y",
+   "s": 49.72,
+   "e": 54.92
+  },
+  {
+   "text": "consultamos el pedido 20920.",
+   "s": 54.92,
+   "e": 57.62
+  },
+  {
+   "text": "En el resumen vemos al cliente Minisuper Las Palmas,",
+   "s": 58.12,
+   "e": 61.75
+  },
+  {
+   "text": "el valor neto de doscientos setenta pesos y la",
+   "s": 61.75,
+   "e": 64.96
+  },
+  {
+   "text": "posición del detergente, seis piezas. Es modo de consulta:",
+   "s": 64.96,
+   "e": 69.01
+  },
+  {
+   "text": "no se puede modificar nada. Esto fue SAR Solutions.",
+   "s": 69.01,
+   "e": 72.57
+  }
+ ]
+}

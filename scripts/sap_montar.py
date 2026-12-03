@@ -8,12 +8,15 @@ curso, lid = sys.argv[1], sys.argv[2]
 P = f"{curso}/src/lessons/data/{lid}.json"
 d = json.load(open(P, encoding="utf-8")); g = json.load(open(f"{curso}/montaje/{lid}.json", encoding="utf-8"))
 ENT, PAUSA = 3.6, 0.5
+import os
+def TAKE(i):  # usa la toma v2 si existe (piloto), si no la v1
+    return "v2" if os.path.exists(f"{curso}/public/{lid}/audio/takes/{i:02d}_v2.mp3") else "v1"
 def dur_audio(i):
-    f = f"{curso}/public/{lid}/audio/takes/{i:02d}_v2.mp3"
+    f = f"{curso}/public/{lid}/audio/takes/{i:02d}_{TAKE(i)}.mp3"
     return round(float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f])), 2)
 out = 0.0; caps = []
 for i, (s, m) in enumerate(zip(d["segs"], g["segs"]), 1):
-    s["file"] = f"{lid}/audio/takes/{i:02d}_v2.mp3"; s["dur"] = dur_audio(i)
+    s["file"] = f"{lid}/audio/takes/{i:02d}_{TAKE(i)}.mp3"; s["dur"] = dur_audio(i)
     txt = s["texto"]; slot = round(s["dur"] + PAUSA, 2); s["slot"] = slot; s["start"] = round(out, 2)
     frac = lambda term: txt.index(term) / len(txt)
     # puntos clave: (segundo de la narración dentro del tramo, segundo de la grabación)

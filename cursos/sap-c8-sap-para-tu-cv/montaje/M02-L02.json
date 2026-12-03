@@ -1,0 +1,123 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 17.0,
+   "way": [],
+   "hl": [
+    [
+     "139501",
+     [
+      276,
+      167,
+      67,
+      29
+     ],
+     true
+    ],
+    [
+     "Todas",
+     [
+      52,
+      626,
+      52,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 17.0,
+   "srcEnd": 35.0,
+   "way": [],
+   "hl": [
+    [
+     "ZDLM_CLIENTES",
+     [
+      117,
+      1001,
+      103,
+      23
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 35.0,
+   "srcEnd": 40.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 40.0,
+   "srcEnd": 46.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 46.0,
+   "srcEnd": 71.0,
+   "way": [],
+   "hl": [
+    [
+     "Texto",
+     [
+      429,
+      346,
+      68,
+      26
+     ],
+     true
+    ],
+    [
+     "Fecha",
+     [
+      49,
+      376,
+      57,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 71.0,
+   "srcEnd": 83.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 83.0,
+   "srcEnd": 86.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 86.0,
+   "srcEnd": 95.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 95.0,
+   "srcEnd": 114.1,
+   "way": [],
+   "hl": [
+    [
+     "139501",
+     [
+      277,
+      168,
+      67,
+      29
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

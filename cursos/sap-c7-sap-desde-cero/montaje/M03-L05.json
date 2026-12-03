@@ -1,0 +1,125 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 15.0,
+   "way": [],
+   "hl": [
+    [
+     "DEP-ESQ-01",
+     [
+      142,
+      223,
+      96,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 15.0,
+   "srcEnd": 25.0,
+   "way": [],
+   "hl": [
+    [
+     "113100",
+     [
+      139,
+      326,
+      68,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 25.0,
+   "srcEnd": 35.0,
+   "way": [],
+   "hl": [
+    [
+     "139503",
+     [
+      168,
+      196,
+      66,
+      26
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 35.0,
+   "srcEnd": 50.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 50.0,
+   "srcEnd": 65.0,
+   "way": [],
+   "hl": [
+    [
+     "Documento",
+     [
+      43,
+      5,
+      86,
+      22
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 65.0,
+   "srcEnd": 75.0,
+   "way": [],
+   "hl": [
+    [
+     "1400000006",
+     [
+      65,
+      1001,
+      91,
+      23
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 75.0,
+   "srcEnd": 90.0,
+   "way": [],
+   "hl": [
+    [
+     "139503",
+     [
+      212,
+      150,
+      65,
+      26
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 90.0,
+   "srcEnd": 105.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 105.0,
+   "srcEnd": 114.0,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

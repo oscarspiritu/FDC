@@ -1,0 +1,200 @@
+{
+ "id": "M04-L02",
+ "curso": "SAP para tu CV",
+ "modulo": "Módulo 4",
+ "titulo": "Tabla dinámica con datos de SAP",
+ "videoSeg": 55.51,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Con el archivo de pedidos de la lección anterior, damos clic en cualquier celda dentro de la tabla.",
+   "file": "M04-L02/audio/takes/01_v1.mp3",
+   "dur": 7.82,
+   "slot": 8.32,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.32,
+     "src": 0.0,
+     "rate": 0.601
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la pestaña Insertar damos clic en Tabla dinámica, elegimos Nueva hoja de cálculo y Aceptar. Aparece a la derecha el panel Campos de tabla dinámica.",
+   "file": "M04-L02/audio/takes/02_v1.mp3",
+   "dur": 10.3,
+   "slot": 10.8,
+   "start": 8.32,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.8,
+     "src": 5.0,
+     "rate": 0.926
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.56,
+     "dur": 3.4,
+     "rect": [
+      138,
+      38,
+      61,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Arrastramos Solicitante a Filas, Material a Columnas, y Valor neto de la posición a Valores, que suma. Moneda del documento va a Filtros. Solicitante se arrastra, no se marca, porque si solo lo marcas Excel lo suma como importe.",
+   "file": "M04-L02/audio/takes/03_v1.mp3",
+   "dur": 14.06,
+   "slot": 14.56,
+   "start": 19.12,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.56,
+     "src": 15.0,
+     "rate": 1.717
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.34,
+     "dur": 3.4,
+     "rect": [
+      729,
+      220,
+      82,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el filtro de Moneda elegimos MXN, para no mezclar el pedido en dólares con los pesos.",
+   "file": "M04-L02/audio/takes/04_v1.mp3",
+   "dur": 6.62,
+   "slot": 7.12,
+   "start": 33.68,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.12,
+     "src": 40.0,
+     "rate": 1.404
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Y listo: el resumen por cliente y material, con un total general de tres mil ciento setenta y ocho pesos con doce centavos. Guardamos con Control S. Esto fue SAR Solutions.",
+   "file": "M04-L02/audio/takes/05_v1.mp3",
+   "dur": 14.21,
+   "slot": 14.71,
+   "start": 40.8,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.71,
+     "src": 50.0,
+     "rate": 0.741
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Con el archivo de pedidos",
+   "s": 0.0,
+   "e": 3.32
+  },
+  {
+   "text": "de la lección anterior, damos clic en cualquier celda",
+   "s": 3.32,
+   "e": 6.63
+  },
+  {
+   "text": "dentro de la tabla.",
+   "s": 6.63,
+   "e": 7.82
+  },
+  {
+   "text": "En la pestaña Insertar damos clic en Tabla dinámica,",
+   "s": 8.32,
+   "e": 11.94
+  },
+  {
+   "text": "elegimos Nueva hoja de cálculo y Aceptar. Aparece a",
+   "s": 11.94,
+   "e": 15.49
+  },
+  {
+   "text": "la derecha el panel Campos de tabla dinámica.",
+   "s": 15.49,
+   "e": 18.62
+  },
+  {
+   "text": "Arrastramos Solicitante a Filas, Material a Columnas, y Valor",
+   "s": 19.12,
+   "e": 22.95
+  },
+  {
+   "text": "neto de la posición a Valores, que suma. Moneda",
+   "s": 22.95,
+   "e": 25.9
+  },
+  {
+   "text": "del documento va a Filtros. Solicitante se arrastra, no",
+   "s": 25.9,
+   "e": 29.35
+  },
+  {
+   "text": "se marca, porque si solo lo marcas Excel lo",
+   "s": 29.35,
+   "e": 32.05
+  },
+  {
+   "text": "suma como importe.",
+   "s": 32.05,
+   "e": 33.18
+  },
+  {
+   "text": "En el filtro de Moneda elegimos MXN, para no",
+   "s": 33.68,
+   "e": 37.03
+  },
+  {
+   "text": "mezclar el pedido en dólares con los pesos.",
+   "s": 37.03,
+   "e": 40.3
+  },
+  {
+   "text": "Y listo: el resumen por cliente y material, con",
+   "s": 40.8,
+   "e": 44.75
+  },
+  {
+   "text": "un total general de tres mil ciento setenta y",
+   "s": 44.75,
+   "e": 48.54
+  },
+  {
+   "text": "ocho pesos con doce centavos. Guardamos con Control S.",
+   "s": 48.54,
+   "e": 53.08
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 53.08,
+   "e": 55.01
+  }
+ ]
+}

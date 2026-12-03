@@ -1,0 +1,661 @@
+{
+ "id": "M04-L02b",
+ "curso": "Factura global",
+ "modulo": "Módulo 4",
+ "titulo": "Factura nominativa, global sustituta y cancelación",
+ "videoSeg": 175.79,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Esta práctica ocurre en el portal de pruebas de un proveedor de timbrado, sin validez fiscal. Filtramos por el folio 15: la global de doscientos veintinueve con diecinueve con los tickets 0201, 0202 y 0203. Son tres pasos, en este orden: facturar al cliente, emitir una global nueva sin ese ticket, y cancelar la original.",
+   "file": "M04-L02b/audio/takes/01_v1.mp3",
+   "dur": 22.7,
+   "slot": 23.2,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 23.2,
+     "src": 0.0,
+     "rate": 1.078
+    }
+   ],
+   "hl": [
+    {
+     "at": 13.61,
+     "dur": 3.4,
+     "rect": [
+      1195,
+      604,
+      52,
+      24
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Paso uno, la factura a nombre del cliente. En Crear Factura elegimos al cliente de prueba y forma de pago 01, efectivo.",
+   "file": "M04-L02b/audio/takes/02_v1.mp3",
+   "dur": 8.38,
+   "slot": 8.88,
+   "start": 23.2,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.88,
+     "src": 25.0,
+     "rate": 1.126
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.84,
+     "dur": 3.4,
+     "rect": [
+      63,
+      354,
+      102,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Concepto: VENTA-G16, cantidad dos, precio veintiocho con cuarenta y seis; descripción Bebida energética 250 ml, venta de mostrador; y en No. de identificación, TICKET-0202. El total es sesenta y seis con cero tres.",
+   "file": "M04-L02b/audio/takes/03_v1.mp3",
+   "dur": 16.3,
+   "slot": 16.8,
+   "start": 32.08,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.8,
+     "src": 35.0,
+     "rate": 1.786
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.36,
+     "dur": 3.4,
+     "rect": [
+      294,
+      705,
+      94,
+      28
+     ],
+     "zoom": true
+    },
+    {
+     "at": 7.52,
+     "dur": 3.4,
+     "rect": [
+      1104,
+      376,
+      52,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Crear Factura, y luego Ver en consultar.",
+   "file": "M04-L02b/audio/takes/04_v1.mp3",
+   "dur": 3.74,
+   "slot": 4.24,
+   "start": 48.88,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.24,
+     "src": 65.0,
+     "rate": 3.538
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      64,
+      355,
+      100,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Folio 43: la nominativa de sesenta y seis con cero tres.",
+   "file": "M04-L02b/audio/takes/05_v1.mp3",
+   "dur": 5.09,
+   "slot": 5.59,
+   "start": 53.12,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.59,
+     "src": 80.0,
+     "rate": 3.578
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Paso dos, la global nueva. Cliente PUBLICO EN GENERAL, tipo Factura Global y forma de pago 01.",
+   "file": "M04-L02b/audio/takes/06_v1.mp3",
+   "dur": 7.25,
+   "slot": 7.75,
+   "start": 58.71,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.75,
+     "src": 100.0,
+     "rate": 3.226
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.15,
+     "dur": 3.4,
+     "rect": [
+      323,
+      538,
+      70,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Información Global: periodicidad 02, semanal; mes 11; año 2026.",
+   "file": "M04-L02b/audio/takes/07_v1.mp3",
+   "dur": 6.77,
+   "slot": 7.27,
+   "start": 66.46,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.27,
+     "src": 125.0,
+     "rate": 0.688
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      299,
+      640,
+      160,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Y en Ver opciones adicionales, CFDI relacionados: el tipo 04, Sustitución de los CFDI previos, con el folio fiscal de la global original, la del folio 15.",
+   "file": "M04-L02b/audio/takes/08_v1.mp3",
+   "dur": 14.62,
+   "slot": 15.12,
+   "start": 73.73,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.12,
+     "src": 130.0,
+     "rate": 0.992
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Solo van los tickets 0201 y 0203, setenta y seis y setenta y cinco pesos: sin el 0202, que ya se facturó aparte. Total: ciento sesenta y tres con dieciséis.",
+   "file": "M04-L02b/audio/takes/09_v1.mp3",
+   "dur": 12.14,
+   "slot": 12.64,
+   "start": 88.85,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.64,
+     "src": 145.0,
+     "rate": 3.165
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Damos Crear Factura y el portal rechaza: el código postal del receptor es requerido. En el catálogo había dos clientes PUBLICO EN GENERAL y el primero no tenía código postal. En CFDI cuatro punto cero el domicilio fiscal del receptor es obligatorio.",
+   "file": "M04-L02b/audio/takes/10_v1.mp3",
+   "dur": 16.37,
+   "slot": 16.87,
+   "start": 101.49,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.87,
+     "src": 185.0,
+     "rate": 0.889
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      64,
+      355,
+      100,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Elegimos el cliente que sí tiene el código postal 42501. Al cambiar de cliente el portal borró la forma de pago y la Información Global, así que las capturamos otra vez: 01 y 02, 11, 2026.",
+   "file": "M04-L02b/audio/takes/11_v1.mp3",
+   "dur": 15.02,
+   "slot": 15.52,
+   "start": 118.36,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.52,
+     "src": 200.0,
+     "rate": 1.933
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.59,
+     "dur": 3.4,
+     "rect": [
+      1094,
+      376,
+      60,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 8.95,
+     "dur": 3.4,
+     "rect": [
+      298,
+      735,
+      161,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ahora sí: se generó exitosamente. Ver en consultar.",
+   "file": "M04-L02b/audio/takes/12_v1.mp3",
+   "dur": 4.54,
+   "slot": 5.04,
+   "start": 133.88,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.04,
+     "src": 230.0,
+     "rate": 2.976
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.63,
+     "dur": 3.4,
+     "rect": [
+      1007,
+      354,
+      125,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Folio 44: la global sustituta de ciento sesenta y tres con dieciséis, sin el ticket 0202, relacionada con el folio 15 con relación 04.",
+   "file": "M04-L02b/audio/takes/13_v1.mp3",
+   "dur": 10.06,
+   "slot": 10.56,
+   "start": 138.92,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.56,
+     "src": 245.0,
+     "rate": 2.841
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Paso tres, cancelar la original. Filtramos el folio 15 y lo abrimos.",
+   "file": "M04-L02b/audio/takes/14_v1.mp3",
+   "dur": 5.42,
+   "slot": 5.92,
+   "start": 149.48,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.92,
+     "src": 275.0,
+     "rate": 2.534
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Damos clic en Cancelar y elegimos el motivo 04: Operación nominativa relacionada en una factura global. Confirmamos con Sí. El portal responde: factura cancelada sin autorización.",
+   "file": "M04-L02b/audio/takes/15_v1.mp3",
+   "dur": 13.01,
+   "slot": 13.51,
+   "start": 155.4,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.51,
+     "src": 290.0,
+     "rate": 1.85
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.62,
+     "dur": 3.4,
+     "rect": [
+      1640,
+      505,
+      76,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Consultar, el folio 15 aparece con la marca de comprobante cancelado. Esto fue SAR Solutions.",
+   "file": "M04-L02b/audio/takes/16_v1.mp3",
+   "dur": 6.38,
+   "slot": 6.88,
+   "start": 168.91,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.88,
+     "src": 315.0,
+     "rate": 3.924
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      1482,
+      202,
+      107,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Esta práctica ocurre en el",
+   "s": 0.0,
+   "e": 3.56
+  },
+  {
+   "text": "portal de pruebas de un proveedor de timbrado, sin",
+   "s": 3.56,
+   "e": 6.86
+  },
+  {
+   "text": "validez fiscal. Filtramos por el folio 15: la global",
+   "s": 6.86,
+   "e": 10.29
+  },
+  {
+   "text": "de doscientos veintinueve con diecinueve con los tickets 0201,",
+   "s": 10.29,
+   "e": 14.39
+  },
+  {
+   "text": "0202 y 0203. Son tres pasos, en este orden:",
+   "s": 14.39,
+   "e": 17.22
+  },
+  {
+   "text": "facturar al cliente, emitir una global nueva sin ese",
+   "s": 17.22,
+   "e": 20.65
+  },
+  {
+   "text": "ticket, y cancelar la original.",
+   "s": 20.65,
+   "e": 22.7
+  },
+  {
+   "text": "Paso uno, la factura a nombre del cliente. En",
+   "s": 23.2,
+   "e": 26.42
+  },
+  {
+   "text": "Crear Factura elegimos al cliente de prueba y forma",
+   "s": 26.42,
+   "e": 30.08
+  },
+  {
+   "text": "de pago 01, efectivo.",
+   "s": 30.08,
+   "e": 31.58
+  },
+  {
+   "text": "Concepto: VENTA-G16, cantidad dos, precio veintiocho con cuarenta y",
+   "s": 32.08,
+   "e": 37.26
+  },
+  {
+   "text": "seis; descripción Bebida energética 250 ml, venta de mostrador;",
+   "s": 37.26,
+   "e": 42.12
+  },
+  {
+   "text": "y en No. de identificación, TICKET-0202. El total es",
+   "s": 42.12,
+   "e": 46.14
+  },
+  {
+   "text": "sesenta y seis con cero tres.",
+   "s": 46.14,
+   "e": 48.38
+  },
+  {
+   "text": "Crear Factura, y luego Ver en consultar.",
+   "s": 48.88,
+   "e": 52.62
+  },
+  {
+   "text": "Folio 43: la nominativa de sesenta y seis con",
+   "s": 53.12,
+   "e": 57.28
+  },
+  {
+   "text": "cero tres.",
+   "s": 57.28,
+   "e": 58.21
+  },
+  {
+   "text": "Paso dos, la global nueva. Cliente PUBLICO EN GENERAL,",
+   "s": 58.71,
+   "e": 62.92
+  },
+  {
+   "text": "tipo Factura Global y forma de pago 01.",
+   "s": 62.92,
+   "e": 65.96
+  },
+  {
+   "text": "En Información Global: periodicidad 02, semanal; mes 11; año",
+   "s": 66.46,
+   "e": 72.71
+  },
+  {
+   "text": "2026.",
+   "s": 72.71,
+   "e": 73.23
+  },
+  {
+   "text": "Y en Ver opciones adicionales, CFDI relacionados: el tipo",
+   "s": 73.73,
+   "e": 79.21
+  },
+  {
+   "text": "04, Sustitución de los CFDI previos, con el folio",
+   "s": 79.21,
+   "e": 83.93
+  },
+  {
+   "text": "fiscal de la global original, la del folio 15.",
+   "s": 83.93,
+   "e": 88.35
+  },
+  {
+   "text": "Solo van los tickets 0201 y 0203, setenta y",
+   "s": 88.85,
+   "e": 92.26
+  },
+  {
+   "text": "seis y setenta y cinco pesos: sin el 0202,",
+   "s": 92.26,
+   "e": 95.59
+  },
+  {
+   "text": "que ya se facturó aparte. Total: ciento sesenta y",
+   "s": 95.59,
+   "e": 99.48
+  },
+  {
+   "text": "tres con dieciséis.",
+   "s": 99.48,
+   "e": 100.99
+  },
+  {
+   "text": "Damos Crear Factura y el portal rechaza: el código",
+   "s": 101.49,
+   "e": 104.83
+  },
+  {
+   "text": "postal del receptor es requerido. En el catálogo había",
+   "s": 104.83,
+   "e": 108.44
+  },
+  {
+   "text": "dos clientes PUBLICO EN GENERAL y el primero no",
+   "s": 108.44,
+   "e": 111.58
+  },
+  {
+   "text": "tenía código postal. En CFDI cuatro punto cero el",
+   "s": 111.58,
+   "e": 114.85
+  },
+  {
+   "text": "domicilio fiscal del receptor es obligatorio.",
+   "s": 114.85,
+   "e": 117.86
+  },
+  {
+   "text": "Elegimos el cliente que sí tiene el código postal",
+   "s": 118.36,
+   "e": 122.34
+  },
+  {
+   "text": "42501. Al cambiar de cliente el portal borró la",
+   "s": 122.34,
+   "e": 126.15
+  },
+  {
+   "text": "forma de pago y la Información Global, así que",
+   "s": 126.15,
+   "e": 129.89
+  },
+  {
+   "text": "las capturamos otra vez: 01 y 02, 11, 2026.",
+   "s": 129.89,
+   "e": 133.38
+  },
+  {
+   "text": "Ahora sí: se generó exitosamente. Ver en consultar.",
+   "s": 133.88,
+   "e": 138.42
+  },
+  {
+   "text": "Folio 44: la global sustituta de ciento sesenta y",
+   "s": 138.92,
+   "e": 142.65
+  },
+  {
+   "text": "tres con dieciséis, sin el ticket 0202, relacionada con",
+   "s": 142.65,
+   "e": 146.85
+  },
+  {
+   "text": "el folio 15 con relación 04.",
+   "s": 146.85,
+   "e": 148.98
+  },
+  {
+   "text": "Paso tres, cancelar la original. Filtramos el folio 15",
+   "s": 149.48,
+   "e": 153.85
+  },
+  {
+   "text": "y lo abrimos.",
+   "s": 153.85,
+   "e": 154.9
+  },
+  {
+   "text": "Damos clic en Cancelar y elegimos el motivo 04:",
+   "s": 155.4,
+   "e": 158.85
+  },
+  {
+   "text": "Operación nominativa relacionada en una factura global. Confirmamos con",
+   "s": 158.85,
+   "e": 164.07
+  },
+  {
+   "text": "Sí. El portal responde: factura cancelada sin autorización.",
+   "s": 164.07,
+   "e": 168.41
+  },
+  {
+   "text": "En Consultar, el folio 15 aparece con la marca",
+   "s": 168.91,
+   "e": 172.0
+  },
+  {
+   "text": "de comprobante cancelado. Esto fue SAR Solutions.",
+   "s": 172.0,
+   "e": 175.29
+  }
+ ]
+}

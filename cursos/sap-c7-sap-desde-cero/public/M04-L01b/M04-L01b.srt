@@ -1,0 +1,76 @@
+1
+00:00:03,600 --> 00:00:08,550
+Bienvenido a SAR Solutions. Arriba a la derecha dice
+
+2
+00:00:08,550 --> 00:00:12,350
+ER1, uno, 800. ER1 es el sistema, el uno
+
+3
+00:00:12,350 --> 00:00:15,680
+es el número de ventana y 800 es el
+
+4
+00:00:15,680 --> 00:00:16,540
+mandante.
+
+5
+00:00:17,040 --> 00:00:20,090
+Puedes trabajar en varias ventanas a la vez. En
+
+6
+00:00:20,090 --> 00:00:23,450
+el menú Sistema están Ventana GUI nueva, con Control
+
+7
+00:00:23,450 --> 00:00:25,010
+N, y Cerrar ventana GUI.
+
+8
+00:00:25,510 --> 00:00:30,080
+Damos clic en Ventana GUI nueva. Se abre otra,
+
+9
+00:00:30,080 --> 00:00:32,760
+y ahora dice ER1, dos, 800.
+
+10
+00:00:33,260 --> 00:00:37,600
+En la ventana dos abrimos VA03. Cada ventana puede
+
+11
+00:00:37,600 --> 00:00:40,030
+tener su propia transacción.
+
+12
+00:00:40,530 --> 00:00:43,920
+Para ver todas tus sesiones escribimos barra o en
+
+13
+00:00:43,920 --> 00:00:47,090
+el campo de comandos. Aparece la lista: la uno
+
+14
+00:00:47,090 --> 00:00:50,410
+con Easy Access, la dos con Visualizar pedido de
+
+15
+00:00:50,410 --> 00:00:51,860
+cliente, con su hora.
+
+16
+00:00:52,360 --> 00:00:56,480
+Seleccionamos la dos y damos clic en Borrar sesión.
+
+17
+00:00:56,480 --> 00:01:00,930
+Queda solo ER1, uno, 800. Cada ventana consume recursos
+
+18
+00:01:00,930 --> 00:01:04,560
+del servidor, así que cierra las que no uses.
+
+19
+00:01:04,560 --> 00:01:06,420
+Esto fue SAR Solutions.
+

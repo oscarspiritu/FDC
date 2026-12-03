@@ -1,0 +1,204 @@
+{
+ "id": "M04-L02",
+ "curso": "Factura global",
+ "modulo": "Módulo 4",
+ "titulo": "El cliente pide su factura después de la global",
+ "videoSeg": 58.69,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Un cliente pide su factura de una venta que ya entró a la global. Primero hay que localizarla. En VA03 dejamos vacío el número de pedido, y en el campo Nº pedido cliente escribimos TICKET-0202 y damos clic en Ejecutar búsqueda.",
+   "file": "M04-L02/audio/takes/01_v1.mp3",
+   "dur": 17.81,
+   "slot": 18.31,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.31,
+     "src": 0.0,
+     "rate": 0.983
+    }
+   ],
+   "hl": [
+    {
+     "at": 14.2,
+     "dur": 3.4,
+     "rect": [
+      182,
+      276,
+      107,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Sale una entrada: TICKET-0202, solicitante 139509. Doble clic.",
+   "file": "M04-L02/audio/takes/02_v1.mp3",
+   "dur": 7.73,
+   "slot": 8.23,
+   "start": 18.31,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.23,
+     "src": 18.0,
+     "rate": 1.823
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.84,
+     "dur": 3.4,
+     "rect": [
+      1,
+      108,
+      101,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Es el pedido 20931: dos piezas de bebida energética por cincuenta y seis pesos con noventa y dos.",
+   "file": "M04-L02/audio/takes/03_v1.mp3",
+   "dur": 8.45,
+   "slot": 8.95,
+   "start": 26.54,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.95,
+     "src": 33.0,
+     "rate": 0.782
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.73,
+     "dur": 3.4,
+     "rect": [
+      1022,
+      41,
+      68,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Con F5 vemos el flujo: pedido 20931, entrega 80019912, factura global 90041268 y su documento contable, compensado. La venta ya va en una global timbrada y ya se cobró; eso define cómo atender la petición, y lo vemos en la siguiente lección. Esto fue SAR Solutions.",
+   "file": "M04-L02/audio/takes/04_v1.mp3",
+   "dur": 22.7,
+   "slot": 23.2,
+   "start": 35.49,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 23.2,
+     "src": 40.0,
+     "rate": 0.431
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.17,
+     "dur": 3.4,
+     "rect": [
+      1022,
+      41,
+      68,
+      30
+     ],
+     "zoom": true
+    },
+    {
+     "at": 5.6,
+     "dur": 3.4,
+     "rect": [
+      167,
+      352,
+      94,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Un cliente pide su factura",
+   "s": 0.0,
+   "e": 3.83
+  },
+  {
+   "text": "de una venta que ya entró a la global.",
+   "s": 3.83,
+   "e": 6.53
+  },
+  {
+   "text": "Primero hay que localizarla. En VA03 dejamos vacío el",
+   "s": 6.53,
+   "e": 10.29
+  },
+  {
+   "text": "número de pedido, y en el campo Nº pedido",
+   "s": 10.29,
+   "e": 13.2
+  },
+  {
+   "text": "cliente escribimos TICKET-0202 y damos clic en Ejecutar búsqueda.",
+   "s": 13.2,
+   "e": 17.81
+  },
+  {
+   "text": "Sale una entrada: TICKET-0202, solicitante 139509. Doble clic.",
+   "s": 18.31,
+   "e": 26.04
+  },
+  {
+   "text": "Es el pedido 20931: dos piezas de bebida energética",
+   "s": 26.54,
+   "e": 31.03
+  },
+  {
+   "text": "por cincuenta y seis pesos con noventa y dos.",
+   "s": 31.03,
+   "e": 34.99
+  },
+  {
+   "text": "Con F5 vemos el flujo: pedido 20931, entrega 80019912,",
+   "s": 35.49,
+   "e": 40.2
+  },
+  {
+   "text": "factura global 90041268 y su documento contable, compensado. La",
+   "s": 40.2,
+   "e": 45.7
+  },
+  {
+   "text": "venta ya va en una global timbrada y ya",
+   "s": 45.7,
+   "e": 49.11
+  },
+  {
+   "text": "se cobró; eso define cómo atender la petición, y",
+   "s": 49.11,
+   "e": 53.3
+  },
+  {
+   "text": "lo vemos en la siguiente lección. Esto fue SAR",
+   "s": 53.3,
+   "e": 57.32
+  },
+  {
+   "text": "Solutions.",
+   "s": 57.32,
+   "e": 58.19
+  }
+ ]
+}

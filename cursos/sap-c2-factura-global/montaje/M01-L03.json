@@ -1,0 +1,72 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 10.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 10.0,
+   "srcEnd": 15.0,
+   "way": [],
+   "hl": [
+    [
+     "Deudor",
+     [
+      42,
+      3,
+      64,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 15.0,
+   "srcEnd": 25.0,
+   "way": [],
+   "hl": [
+    [
+     "Dirección",
+     [
+      4,
+      198,
+      86,
+      31
+     ],
+     true
+    ],
+    [
+     "03100",
+     [
+      189,
+      547,
+      58,
+      26
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 25.0,
+   "srcEnd": 46.5,
+   "way": [],
+   "hl": [
+    [
+     "XAXX010101000",
+     [
+      150,
+      574,
+      120,
+      25
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:03,600 --> 00:00:07,800
+Bienvenido a SAR Solutions. Estas son las diez transacciones
+
+2
+00:00:07,800 --> 00:00:10,390
+que más vas a oír. Para saltar de una
+
+3
+00:00:10,390 --> 00:00:13,690
+a otra escribimos en el campo de comandos barra
+
+4
+00:00:13,690 --> 00:00:16,770
+n y su clave. La primera, VA01: crear pedido
+
+5
+00:00:16,770 --> 00:00:18,940
+de cliente. Aquí nace la venta.
+
+6
+00:00:19,440 --> 00:00:24,570
+VL01N: crear la entrega de salida; sacar la mercancía
+
+7
+00:00:24,570 --> 00:00:25,730
+del almacén.
+
+8
+00:00:26,230 --> 00:00:29,330
+VF01: crear la factura.
+
+9
+00:00:29,830 --> 00:00:34,940
+MIGO: entrada de mercancías. Sirve para recibir, sacar o
+
+10
+00:00:34,940 --> 00:00:36,770
+traspasar mercancía.
+
+11
+00:00:37,270 --> 00:00:42,360
+ME21N: crear pedido, la compra al proveedor.
+
+12
+00:00:42,860 --> 00:00:48,760
+MMBE: resumen de stocks; cuánto hay en cada almacén.
+
+13
+00:00:49,260 --> 00:00:55,480
+FB03: visualizar documento; consultar una póliza contable.
+
+14
+00:00:55,980 --> 00:01:00,970
+FBL5N: lista de partidas individuales de deudores; lo que
+
+15
+00:01:00,970 --> 00:01:02,990
+nos deben los clientes.
+
+16
+00:01:03,490 --> 00:01:08,340
+MB51: lista de documentos de material; todos los movimientos
+
+17
+00:01:08,340 --> 00:01:09,470
+de inventario.
+
+18
+00:01:09,970 --> 00:01:17,870
+SE16N: visualización general de tablas, para consultar, solo lectura.
+
+19
+00:01:18,370 --> 00:01:22,530
+Con barra n regresamos a la pantalla inicial. Esto
+
+20
+00:01:22,530 --> 00:01:24,030
+fue SAR Solutions.
+

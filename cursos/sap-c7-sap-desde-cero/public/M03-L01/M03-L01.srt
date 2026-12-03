@@ -1,0 +1,128 @@
+1
+00:00:03,600 --> 00:00:08,140
+Bienvenido a SAR Solutions. En este curso practicarás con
+
+2
+00:00:08,140 --> 00:00:13,240
+una empresa ficticia: Distribuidora La Mexicana. Vamos a conocer
+
+3
+00:00:13,240 --> 00:00:16,830
+sus piezas dentro de SAP. Entramos a MMBE, el
+
+4
+00:00:16,830 --> 00:00:21,770
+resumen de stocks. En el campo Material escribimos DLM-COM-01,
+
+5
+00:00:21,770 --> 00:00:25,520
+agua purificada de un litro; en Centro, DLM1; y
+
+6
+00:00:25,520 --> 00:00:29,100
+damos F8, el botón del reloj con la palomita,
+
+7
+00:00:29,100 --> 00:00:30,220
+para ejecutar.
+
+8
+00:00:30,720 --> 00:00:36,020
+Aparece un árbol. Arriba la sociedad DLM1, Distribuidora La
+
+9
+00:00:36,020 --> 00:00:40,780
+Mexicana; debajo, el centro DLM1, la matriz en Ciudad
+
+10
+00:00:40,780 --> 00:00:44,650
+de México; y debajo de él dos almacenes: el
+
+11
+00:00:44,650 --> 00:00:48,870
+0001, Almacén Principal, y el 0002, el CEDIS. A
+
+12
+00:00:48,870 --> 00:00:53,090
+la derecha, las piezas disponibles en cada uno.
+
+13
+00:00:53,590 --> 00:00:58,840
+Ahora un cliente. Con la transacción XD03 visualizamos al
+
+14
+00:00:58,840 --> 00:01:04,360
+cliente 139503, Tiendas La Esquina, de Guadalajara. Vemos su
+
+15
+00:01:04,360 --> 00:01:08,870
+nombre, su dirección, el código postal 44100 y su
+
+16
+00:01:08,870 --> 00:01:13,100
+teléfono. Solo consultamos; no cambiamos nada.
+
+17
+00:01:13,600 --> 00:01:18,950
+Ahora un proveedor, con XK03: DLMPROV03, Bebidas del Norte,
+
+18
+00:01:18,950 --> 00:01:23,660
+de Monterrey. En la vista Dirección vemos sus datos,
+
+19
+00:01:23,660 --> 00:01:25,740
+con un correo ficticio.
+
+20
+00:01:26,240 --> 00:01:31,340
+Y por último el material, con MM03: DLM-COM-01. SAP
+
+21
+00:01:31,340 --> 00:01:37,140
+pregunta qué vistas queremos ver. Las aceptamos, y después
+
+22
+00:01:37,140 --> 00:01:42,940
+los niveles organizativos: el centro DLM1, el almacén 0001
+
+23
+00:01:42,940 --> 00:01:47,440
+y la organización de ventas DLM1 con el canal
+
+24
+00:01:47,440 --> 00:01:47,740
+10.
+
+25
+00:01:48,240 --> 00:01:51,740
+En Datos básicos uno vemos la unidad de medida
+
+26
+00:01:51,740 --> 00:01:55,550
+PI, que significa pieza, el grupo de artículos 001
+
+27
+00:01:55,550 --> 00:01:58,900
+y el peso: mil cincuenta gramos brutos y mil
+
+28
+00:01:58,900 --> 00:02:01,340
+netos, expresados en kilogramos.
+
+29
+00:02:01,840 --> 00:02:05,610
+En la pestaña Ventas organización uno vemos el centro
+
+30
+00:02:05,610 --> 00:02:10,020
+suministrador DLM1 y la clasificación fiscal del material. Con
+
+31
+00:02:10,020 --> 00:02:13,780
+esto ya conoces al cliente, al proveedor, al material
+
+32
+00:02:13,780 --> 00:02:16,770
+y a sus almacenes. Esto fue SAR Solutions.
+

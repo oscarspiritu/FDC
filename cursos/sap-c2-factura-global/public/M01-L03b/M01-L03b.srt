@@ -1,0 +1,84 @@
+1
+00:00:03,600 --> 00:00:07,180
+Bienvenido a SAR Solutions. Este SAP no guarda el
+
+2
+00:00:07,180 --> 00:00:10,550
+régimen fiscal ni el uso del CFDI del cliente.
+
+3
+00:00:10,550 --> 00:00:13,690
+Por eso lo vemos en el catálogo de clientes
+
+4
+00:00:13,690 --> 00:00:17,790
+del portal de pruebas, sin validez fiscal. En Catálogos,
+
+5
+00:00:17,790 --> 00:00:21,300
+Clientes, está la fila PUBLICO EN GENERAL con su
+
+6
+00:00:21,300 --> 00:00:23,420
+RFC y el código postal 42501.
+
+7
+00:00:23,920 --> 00:00:29,860
+Abrimos Editar cliente solo para leer: nombre, RFC, uso
+
+8
+00:00:29,860 --> 00:00:34,940
+de la factura S01, régimen fiscal 616, correo y
+
+9
+00:00:34,940 --> 00:00:36,450
+código postal.
+
+10
+00:00:36,950 --> 00:00:40,150
+En la lista de régimen fiscal está el 616,
+
+11
+00:00:40,150 --> 00:00:42,130
+Sin obligaciones fiscales.
+
+12
+00:00:42,630 --> 00:00:45,530
+En la lista de uso de la factura, hasta
+
+13
+00:00:45,530 --> 00:00:48,200
+el final, S01, Sin efectos fiscales.
+
+14
+00:00:48,700 --> 00:00:51,570
+El código postal es el del lugar de expedición
+
+15
+00:00:51,570 --> 00:00:54,440
+del emisor: en la factura a público en general
+
+16
+00:00:54,440 --> 00:00:57,180
+el domicilio del receptor es el del lugar de
+
+17
+00:00:57,180 --> 00:00:57,870
+expedición.
+
+18
+00:00:58,370 --> 00:01:02,270
+Cerramos sin guardar nada. Si el cliente pide factura
+
+19
+00:01:02,270 --> 00:01:04,850
+a su nombre, ya no se usa este RFC:
+
+20
+00:01:04,850 --> 00:01:08,380
+se piden sus datos de la Constancia de Situación
+
+21
+00:01:08,380 --> 00:01:10,660
+Fiscal. Esto fue SAR Solutions.
+

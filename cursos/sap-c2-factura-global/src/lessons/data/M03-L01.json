@@ -1,0 +1,431 @@
+{
+ "id": "M03-L01",
+ "curso": "Factura global",
+ "modulo": "Módulo 3",
+ "titulo": "Errores de la factura global",
+ "videoSeg": 124.14,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En el timbrado hay errores comunes, y aprender a leerlos ahorra mucho tiempo. Esto ocurre en el portal de pruebas de un proveedor de timbrado, sin validez fiscal. Partimos de la factura global de la semana uno en VF03, la 90041267: tres posiciones, neto de ciento setenta con noventa.",
+   "file": "M03-L01/audio/takes/01_v1.mp3",
+   "dur": 22.61,
+   "slot": 23.11,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 23.11,
+     "src": 0.0,
+     "rate": 0.519
+    }
+   ],
+   "hl": [
+    {
+     "at": 17.72,
+     "dur": 3.4,
+     "rect": [
+      739,
+      43,
+      113,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Crear Factura elegimos el cliente PUBLICO EN GENERAL, con forma de pago 01. A propósito dejamos el tipo de comprobante en Factura normal. Capturamos los tres conceptos, uno por ticket, con total de ciento ochenta y ocho con treinta y dos.",
+   "file": "M03-L01/audio/takes/02_v1.mp3",
+   "dur": 15.58,
+   "slot": 16.08,
+   "start": 23.11,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.08,
+     "src": 12.0,
+     "rate": 3.918
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      47,
+      292,
+      99,
+      25
+     ],
+     "zoom": true
+    },
+    {
+     "at": 1.99,
+     "dur": 3.4,
+     "rect": [
+      280,
+      449,
+      79,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Primer rechazo. El mensaje dice que el nodo de Información Global debe existir cuando el receptor es el RFC genérico y el nombre PUBLICO EN GENERAL. En palabras simples: a una factura de público en general hay que declararle que es una global. Damos OK.",
+   "file": "M03-L01/audio/takes/03_v1.mp3",
+   "dur": 17.5,
+   "slot": 18.0,
+   "start": 39.19,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.0,
+     "src": 75.0,
+     "rate": 0.556
+    }
+   ],
+   "hl": [
+    {
+     "at": 8.52,
+     "dur": 3.4,
+     "rect": [
+      782,
+      321,
+      88,
+      24
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Cambiamos el tipo a Factura Global. Para provocar el siguiente error, en Información Global ponemos periodicidad 05, bimestral, y meses noviembre-diciembre, año 2026.",
+   "file": "M03-L01/audio/takes/04_v1.mp3",
+   "dur": 12.46,
+   "slot": 12.96,
+   "start": 57.19,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.96,
+     "src": 85.0,
+     "rate": 1.929
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.08,
+     "dur": 3.4,
+     "rect": [
+      280,
+      630,
+      161,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Segundo rechazo: cuando la clave es 05, el régimen fiscal del emisor debe ser el 621. La periodicidad bimestral solo la usan los contribuyentes de ese régimen. Damos OK.",
+   "file": "M03-L01/audio/takes/05_v1.mp3",
+   "dur": 12.14,
+   "slot": 12.64,
+   "start": 70.15,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.64,
+     "src": 110.0,
+     "rate": 1.187
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.42,
+     "dur": 3.4,
+     "rect": [
+      776,
+      298,
+      52,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Cambiamos a periodicidad 02, semanal, mes 11, noviembre, y, para provocar otro error, el año 2019.",
+   "file": "M03-L01/audio/takes/06_v1.mp3",
+   "dur": 8.14,
+   "slot": 8.64,
+   "start": 82.79,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.64,
+     "src": 125.0,
+     "rate": 2.315
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Tercer rechazo: el año debe ser el año en curso o el inmediato anterior. Damos OK.",
+   "file": "M03-L01/audio/takes/07_v1.mp3",
+   "dur": 6.46,
+   "slot": 6.96,
+   "start": 91.43,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.96,
+     "src": 145.0,
+     "rate": 1.437
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Corregimos el año a 2026 y damos clic en Crear Factura.",
+   "file": "M03-L01/audio/takes/08_v1.mp3",
+   "dur": 5.02,
+   "slot": 5.52,
+   "start": 98.39,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.52,
+     "src": 155.0,
+     "rate": 2.717
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.34,
+     "dur": 3.4,
+     "rect": [
+      46,
+      345,
+      100,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ahora sí. Ver en consultar: folio 16, factura global, 2026, noviembre, semanal, con los tickets 0101 al 0103 y total de ciento ochenta y ocho con treinta y dos, igual que SAP. Los rechazos no consumieron folio. Esto fue SAR Solutions.",
+   "file": "M03-L01/audio/takes/09_v1.mp3",
+   "dur": 19.73,
+   "slot": 20.23,
+   "start": 103.91,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.23,
+     "src": 170.0,
+     "rate": 2.279
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.44,
+     "dur": 3.4,
+     "rect": [
+      998,
+      345,
+      124,
+      25
+     ],
+     "zoom": true
+    },
+    {
+     "at": 7.69,
+     "dur": 3.4,
+     "rect": [
+      302,
+      587,
+      52,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En el timbrado hay errores",
+   "s": 0.0,
+   "e": 3.98
+  },
+  {
+   "text": "comunes, y aprender a leerlos ahorra mucho tiempo. Esto",
+   "s": 3.98,
+   "e": 8.03
+  },
+  {
+   "text": "ocurre en el portal de pruebas de un proveedor",
+   "s": 8.03,
+   "e": 11.42
+  },
+  {
+   "text": "de timbrado, sin validez fiscal. Partimos de la factura",
+   "s": 11.42,
+   "e": 15.47
+  },
+  {
+   "text": "global de la semana uno en VF03, la 90041267:",
+   "s": 15.47,
+   "e": 18.78
+  },
+  {
+   "text": "tres posiciones, neto de ciento setenta con noventa.",
+   "s": 18.78,
+   "e": 22.61
+  },
+  {
+   "text": "En Crear Factura elegimos el cliente PUBLICO EN GENERAL,",
+   "s": 23.11,
+   "e": 26.79
+  },
+  {
+   "text": "con forma de pago 01. A propósito dejamos el",
+   "s": 26.79,
+   "e": 29.68
+  },
+  {
+   "text": "tipo de comprobante en Factura normal. Capturamos los tres",
+   "s": 29.68,
+   "e": 33.5
+  },
+  {
+   "text": "conceptos, uno por ticket, con total de ciento ochenta",
+   "s": 33.5,
+   "e": 37.05
+  },
+  {
+   "text": "y ocho con treinta y dos.",
+   "s": 37.05,
+   "e": 38.69
+  },
+  {
+   "text": "Primer rechazo. El mensaje dice que el nodo de",
+   "s": 39.19,
+   "e": 42.42
+  },
+  {
+   "text": "Información Global debe existir cuando el receptor es el",
+   "s": 42.42,
+   "e": 46.36
+  },
+  {
+   "text": "RFC genérico y el nombre PUBLICO EN GENERAL. En",
+   "s": 46.36,
+   "e": 49.66
+  },
+  {
+   "text": "palabras simples: a una factura de público en general",
+   "s": 49.66,
+   "e": 53.39
+  },
+  {
+   "text": "hay que declararle que es una global. Damos OK.",
+   "s": 53.39,
+   "e": 56.69
+  },
+  {
+   "text": "Cambiamos el tipo a Factura Global. Para provocar el",
+   "s": 57.19,
+   "e": 61.14
+  },
+  {
+   "text": "siguiente error, en Información Global ponemos periodicidad 05, bimestral,",
+   "s": 61.14,
+   "e": 66.76
+  },
+  {
+   "text": "y meses noviembre-diciembre, año 2026.",
+   "s": 66.76,
+   "e": 69.65
+  },
+  {
+   "text": "Segundo rechazo: cuando la clave es 05, el régimen",
+   "s": 70.15,
+   "e": 73.81
+  },
+  {
+   "text": "fiscal del emisor debe ser el 621. La periodicidad",
+   "s": 73.81,
+   "e": 77.46
+  },
+  {
+   "text": "bimestral solo la usan los contribuyentes de ese régimen.",
+   "s": 77.46,
+   "e": 81.63
+  },
+  {
+   "text": "Damos OK.",
+   "s": 81.63,
+   "e": 82.29
+  },
+  {
+   "text": "Cambiamos a periodicidad 02, semanal, mes 11, noviembre, y,",
+   "s": 82.79,
+   "e": 87.74
+  },
+  {
+   "text": "para provocar otro error, el año 2019.",
+   "s": 87.74,
+   "e": 90.93
+  },
+  {
+   "text": "Tercer rechazo: el año debe ser el año en",
+   "s": 91.43,
+   "e": 94.7
+  },
+  {
+   "text": "curso o el inmediato anterior. Damos OK.",
+   "s": 94.7,
+   "e": 97.89
+  },
+  {
+   "text": "Corregimos el año a 2026 y damos clic en",
+   "s": 98.39,
+   "e": 102.11
+  },
+  {
+   "text": "Crear Factura.",
+   "s": 102.11,
+   "e": 103.41
+  },
+  {
+   "text": "Ahora sí. Ver en consultar: folio 16, factura global,",
+   "s": 103.91,
+   "e": 108.46
+  },
+  {
+   "text": "2026, noviembre, semanal, con los tickets 0101 al 0103",
+   "s": 108.46,
+   "e": 113.09
+  },
+  {
+   "text": "y total de ciento ochenta y ocho con treinta",
+   "s": 113.09,
+   "e": 116.86
+  },
+  {
+   "text": "y dos, igual que SAP. Los rechazos no consumieron",
+   "s": 116.86,
+   "e": 121.07
+  },
+  {
+   "text": "folio. Esto fue SAR Solutions.",
+   "s": 121.07,
+   "e": 123.64
+  }
+ ]
+}

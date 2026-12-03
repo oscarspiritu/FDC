@@ -1,0 +1,344 @@
+{
+ "id": "M03-L04",
+ "curso": "SAP desde cero",
+ "modulo": "Módulo 3",
+ "titulo": "Se entrega y se factura",
+ "videoSeg": 97.64,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Seguimos con el pedido 20919. Primero la entrega, en VL01N. Escribimos el Puesto de expedición DLM1, la fecha de selección y el pedido 20919, y damos Enter.",
+   "file": "M03-L04/audio/takes/01_v1.mp3",
+   "dur": 16.61,
+   "slot": 17.11,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.11,
+     "src": 0.0,
+     "rate": 1.461
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la pestaña Picking, en la columna de cantidad, escribimos doce piezas, del almacén 0001.",
+   "file": "M03-L04/audio/takes/02_v1.mp3",
+   "dur": 7.01,
+   "slot": 7.51,
+   "start": 17.11,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.51,
+     "src": 25.0,
+     "rate": 1.997
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.68,
+     "dur": 3.4,
+     "rect": [
+      207,
+      225,
+      69,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 6.22,
+     "dur": 3.4,
+     "rect": [
+      274,
+      410,
+      52,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Damos clic en Contabilizar SM, salida de mercancías. SAP avisa: entrega 80019901 grabada. La mercancía salió del almacén.",
+   "file": "M03-L04/audio/takes/03_v1.mp3",
+   "dur": 12.29,
+   "slot": 12.79,
+   "start": 24.62,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.79,
+     "src": 40.0,
+     "rate": 0.782
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.91,
+     "dur": 3.4,
+     "rect": [
+      96,
+      1001,
+      74,
+      24
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ahora la factura, en VF01. SAP propone la entrega 80019901; damos Enter.",
+   "file": "M03-L04/audio/takes/04_v1.mp3",
+   "dur": 8.86,
+   "slot": 9.36,
+   "start": 37.41,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.36,
+     "src": 50.0,
+     "rate": 1.068
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.75,
+     "dur": 3.4,
+     "rect": [
+      31,
+      302,
+      83,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Es una factura F2 para el cliente 139503: doce piezas, valor neto de ciento catorce pesos e impuesto de dieciocho pesos con veinticuatro centavos.",
+   "file": "M03-L04/audio/takes/05_v1.mp3",
+   "dur": 11.9,
+   "slot": 12.4,
+   "start": 46.77,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.4,
+     "src": 60.0,
+     "rate": 1.21
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.37,
+     "dur": 3.4,
+     "rect": [
+      173,
+      165,
+      66,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Grabamos: documento 90041255.",
+   "file": "M03-L04/audio/takes/06_v1.mp3",
+   "dur": 5.02,
+   "slot": 5.52,
+   "start": 59.17,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.52,
+     "src": 75.0,
+     "rate": 1.812
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.06,
+     "dur": 3.4,
+     "rect": [
+      116,
+      1001,
+      78,
+      24
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Para ver todo el camino, abrimos el pedido en VA03 y pulsamos F5, Flujo de documentos.",
+   "file": "M03-L04/audio/takes/07_v1.mp3",
+   "dur": 7.18,
+   "slot": 7.68,
+   "start": 64.69,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.68,
+     "src": 85.0,
+     "rate": 2.604
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El flujo muestra la cadena completa: pedido 20919, entrega 80019901, orden de picking, salida de mercancías 4900000591, factura 90041255 y el documento contable 1400000005, todavía sin compensar, es decir, sin cobrar. Esto fue SAR Solutions.",
+   "file": "M03-L04/audio/takes/08_v1.mp3",
+   "dur": 24.77,
+   "slot": 25.27,
+   "start": 72.37,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 25.27,
+     "src": 105.0,
+     "rate": 1.274
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.12,
+     "dur": 3.4,
+     "rect": [
+      1022,
+      41,
+      68,
+      30
+     ],
+     "zoom": true
+    },
+    {
+     "at": 10.7,
+     "dur": 3.4,
+     "rect": [
+      212,
+      328,
+      103,
+      27
+     ],
+     "zoom": true
+    },
+    {
+     "at": 16.15,
+     "dur": 3.4,
+     "rect": [
+      222,
+      375,
+      99,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Seguimos con el pedido 20919.",
+   "s": 0.0,
+   "e": 5.23
+  },
+  {
+   "text": "Primero la entrega, en VL01N. Escribimos el Puesto de",
+   "s": 5.23,
+   "e": 10.09
+  },
+  {
+   "text": "expedición DLM1, la fecha de selección y el pedido",
+   "s": 10.09,
+   "e": 14.68
+  },
+  {
+   "text": "20919, y damos Enter.",
+   "s": 14.68,
+   "e": 16.61
+  },
+  {
+   "text": "En la pestaña Picking, en la columna de cantidad,",
+   "s": 17.11,
+   "e": 20.93
+  },
+  {
+   "text": "escribimos doce piezas, del almacén 0001.",
+   "s": 20.93,
+   "e": 24.12
+  },
+  {
+   "text": "Damos clic en Contabilizar SM, salida de mercancías. SAP",
+   "s": 24.62,
+   "e": 30.36
+  },
+  {
+   "text": "avisa: entrega 80019901 grabada. La mercancía salió del almacén.",
+   "s": 30.36,
+   "e": 36.91
+  },
+  {
+   "text": "Ahora la factura, en VF01. SAP propone la entrega",
+   "s": 37.41,
+   "e": 43.52
+  },
+  {
+   "text": "80019901; damos Enter.",
+   "s": 43.52,
+   "e": 46.27
+  },
+  {
+   "text": "Es una factura F2 para el cliente 139503: doce",
+   "s": 46.77,
+   "e": 50.57
+  },
+  {
+   "text": "piezas, valor neto de ciento catorce pesos e impuesto",
+   "s": 50.57,
+   "e": 54.95
+  },
+  {
+   "text": "de dieciocho pesos con veinticuatro centavos.",
+   "s": 54.95,
+   "e": 58.67
+  },
+  {
+   "text": "Grabamos: documento 90041255.",
+   "s": 59.17,
+   "e": 64.19
+  },
+  {
+   "text": "Para ver todo el camino, abrimos el pedido en",
+   "s": 64.69,
+   "e": 68.49
+  },
+  {
+   "text": "VA03 y pulsamos F5, Flujo de documentos.",
+   "s": 68.49,
+   "e": 71.87
+  },
+  {
+   "text": "El flujo muestra la cadena completa: pedido 20919, entrega",
+   "s": 72.37,
+   "e": 78.41
+  },
+  {
+   "text": "80019901, orden de picking, salida de mercancías 4900000591, factura",
+   "s": 78.41,
+   "e": 85.48
+  },
+  {
+   "text": "90041255 y el documento contable 1400000005, todavía sin compensar,",
+   "s": 85.48,
+   "e": 92.46
+  },
+  {
+   "text": "es decir, sin cobrar. Esto fue SAR Solutions.",
+   "s": 92.46,
+   "e": 97.14
+  }
+ ]
+}

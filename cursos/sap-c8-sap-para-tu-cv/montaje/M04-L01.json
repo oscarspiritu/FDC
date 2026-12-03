@@ -1,0 +1,114 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 15.0,
+   "way": [],
+   "hl": [
+    [
+     "Todos",
+     [
+      44,
+      873,
+      52,
+      24
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 15.0,
+   "srcEnd": 20.0,
+   "way": [],
+   "hl": [
+    [
+     "Lista",
+     [
+      41,
+      3,
+      52,
+      26
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 20.0,
+   "srcEnd": 25.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 25.0,
+   "srcEnd": 50.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 50.0,
+   "srcEnd": 55.0,
+   "way": [],
+   "hl": [
+    [
+     "Solicitante",
+     [
+      461,
+      220,
+      78,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 55.0,
+   "srcEnd": 65.0,
+   "way": [],
+   "hl": [
+    [
+     "Convertir en número",
+     [
+      341,
+      344,
+      126,
+      24
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 65.0,
+   "srcEnd": 75.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 75.0,
+   "srcEnd": 85.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 85.0,
+   "srcEnd": 106.8,
+   "way": [],
+   "hl": [
+    [
+     "Solicitante",
+     [
+      254,
+      173,
+      83,
+      25
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

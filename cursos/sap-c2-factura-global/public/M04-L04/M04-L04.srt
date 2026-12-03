@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:07,580
+Bienvenido a SAR Solutions. Al cerrar el mes hacemos
+
+2
+00:00:07,580 --> 00:00:12,170
+tres revisiones. Primera: que no queden ventas sin facturar.
+
+3
+00:00:12,170 --> 00:00:15,770
+En VF04 con el solicitante 139509 damos clic en
+
+4
+00:00:15,770 --> 00:00:19,820
+Visualizar pool: está vacío, todo está en una global.
+
+5
+00:00:20,320 --> 00:00:24,470
+Segunda: que el cliente no deba nada. En FBL5N,
+
+6
+00:00:24,470 --> 00:00:29,500
+partidas abiertas: SAP avisa que no se seleccionó ninguna
+
+7
+00:00:29,500 --> 00:00:30,210
+partida.
+
+8
+00:00:30,710 --> 00:00:34,540
+Cambiamos a partidas compensadas: tres facturas, por setenta y
+
+9
+00:00:34,540 --> 00:00:37,700
+ocho con treinta, ciento ochenta y ocho con treinta
+
+10
+00:00:37,700 --> 00:00:40,850
+y dos y doscientos veintinueve con diecinueve, y un
+
+11
+00:00:40,850 --> 00:00:44,130
+cobro por cuatrocientos noventa y cinco con ochenta y
+
+12
+00:00:44,130 --> 00:00:45,490
+uno. El saldo es cero.
+
+13
+00:00:45,990 --> 00:00:49,380
+Tercera: que el dinero esté en el banco. En
+
+14
+00:00:49,380 --> 00:00:53,640
+FBL3N, cuenta 113100, todas las partidas desde el once
+
+15
+00:00:53,640 --> 00:00:59,160
+de noviembre, aparece el depósito 1400000025 por cuatrocientos noventa
+
+16
+00:00:59,160 --> 00:01:02,480
+y cinco con ochenta y uno. Las tres cifras
+
+17
+00:01:02,480 --> 00:01:05,000
+cuadran. Esto fue SAR Solutions.
+

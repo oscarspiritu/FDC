@@ -1,0 +1,558 @@
+{
+ "id": "M03-L03",
+ "curso": "SAP para tu CV",
+ "modulo": "Módulo 3",
+ "titulo": "Ruta ventas",
+ "videoSeg": 156.73,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Recorrerás la venta completa: pedido, entrega, factura y partida abierta. En VA01 escribimos la clase de pedido TA, la organización de ventas DLM1, el canal de distribución 10 y el sector 00.",
+   "file": "M03-L03/audio/takes/01_v1.mp3",
+   "dur": 18.05,
+   "slot": 18.55,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.55,
+     "src": 0.0,
+     "rate": 0.377
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Solicitante escribimos el cliente 139505, Distribuciones Bajío, y en Nº pedido cliente su orden de compra OC-DB-1105. SAP trae solo del maestro la condición de pago DL30, crédito a treinta días, y el Incoterm EXW.",
+   "file": "M03-L03/audio/takes/02_v1.mp3",
+   "dur": 18.29,
+   "slot": 18.79,
+   "start": 18.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.79,
+     "src": 7.0,
+     "rate": 0.692
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      6,
+      171,
+      80,
+      25
+     ],
+     "zoom": true
+    },
+    {
+     "at": 2.73,
+     "dur": 3.4,
+     "rect": [
+      140,
+      165,
+      67,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 8.83,
+     "dur": 3.4,
+     "rect": [
+      141,
+      219,
+      96,
+      31
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la tabla de posiciones, en la columna Material, escribimos DLM-COM-06, arroz blanco de un kilo, y en Cantidad, diez piezas. SAP advierte que falta la condición obligatoria PR00, que es el precio.",
+   "file": "M03-L03/audio/takes/03_v1.mp3",
+   "dur": 16.85,
+   "slot": 17.35,
+   "start": 37.34,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.35,
+     "src": 20.0,
+     "rate": 3.458
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.09,
+     "dur": 3.4,
+     "rect": [
+      92,
+      604,
+      68,
+      25
+     ],
+     "zoom": true
+    },
+    {
+     "at": 8.45,
+     "dur": 3.4,
+     "rect": [
+      222,
+      600,
+      88,
+      31
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En este sistema de prácticas el precio no se propone solo, así que lo capturamos en la columna Importe: veinticinco pesos. La condición PR00 queda correcta y el valor neto es de doscientos cincuenta pesos. En una empresa real el precio sale de la lista de precios.",
+   "file": "M03-L03/audio/takes/04_v1.mp3",
+   "dur": 18.7,
+   "slot": 19.2,
+   "start": 54.69,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.2,
+     "src": 80.0,
+     "rate": 0.938
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.33,
+     "dur": 3.4,
+     "rect": [
+      1102,
+      600,
+      73,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Grabamos. Si aparece la ventana Remote Logon, solo damos clic en Log off. SAP confirma: pedido estándar 20921 grabado.",
+   "file": "M03-L03/audio/takes/05_v1.mp3",
+   "dur": 10.46,
+   "slot": 10.96,
+   "start": 73.89,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.96,
+     "src": 98.0,
+     "rate": 1.551
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.36,
+     "dur": 3.4,
+     "rect": [
+      1842,
+      91,
+      63,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 8.82,
+     "dur": 3.4,
+     "rect": [
+      152,
+      1001,
+      52,
+      23
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Segundo paso, la entrega, en VL01N. Escribimos el puesto de expedición DLM1 y el pedido 20921, y damos Enter.",
+   "file": "M03-L03/audio/takes/06_v1.mp3",
+   "dur": 10.85,
+   "slot": 11.35,
+   "start": 84.85,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.35,
+     "src": 115.0,
+     "rate": 1.322
+    }
+   ],
+   "hl": [
+    {
+     "at": 8.36,
+     "dur": 3.4,
+     "rect": [
+      197,
+      303,
+      58,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la pestaña Picking escribimos la cantidad de picking, diez. El estatus de picking cambia a C, completo.",
+   "file": "M03-L03/audio/takes/07_v1.mp3",
+   "dur": 7.49,
+   "slot": 7.99,
+   "start": 96.2,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.99,
+     "src": 130.0,
+     "rate": 2.253
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.59,
+     "dur": 3.4,
+     "rect": [
+      207,
+      224,
+      70,
+      34
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Damos clic en Contabilizar SM, que da salida a la mercancía. SAP responde: entrega 80019902 grabada.",
+   "file": "M03-L03/audio/takes/08_v1.mp3",
+   "dur": 10.22,
+   "slot": 10.72,
+   "start": 104.19,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.72,
+     "src": 148.0,
+     "rate": 1.119
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.03,
+     "dur": 3.4,
+     "rect": [
+      490,
+      92,
+      114,
+      25
+     ],
+     "zoom": true
+    },
+    {
+     "at": 8.08,
+     "dur": 3.4,
+     "rect": [
+      96,
+      1001,
+      74,
+      24
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Tercer paso, la factura, en VF01. SAP propone la entrega 80019902; damos Enter. Es una factura F2 de diez piezas por doscientos cincuenta pesos, con impuesto cero porque el arroz es un alimento con tasa cero.",
+   "file": "M03-L03/audio/takes/09_v1.mp3",
+   "dur": 16.94,
+   "slot": 17.44,
+   "start": 114.91,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.44,
+     "src": 160.0,
+     "rate": 1.376
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.24,
+     "dur": 3.4,
+     "rect": [
+      32,
+      302,
+      83,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Grabamos: documento 90041256.",
+   "file": "M03-L03/audio/takes/10_v1.mp3",
+   "dur": 5.09,
+   "slot": 5.59,
+   "start": 132.35,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.59,
+     "src": 184.0,
+     "rate": 1.431
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.11,
+     "dur": 3.4,
+     "rect": [
+      116,
+      1001,
+      78,
+      24
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Por último, en FBL5N vemos lo que el cliente 139505 nos debe: la partida abierta por doscientos cincuenta pesos, con la referencia a la factura 90041256, y vence el diez de diciembre. Esto fue SAR Solutions.",
+   "file": "M03-L03/audio/takes/11_v1.mp3",
+   "dur": 18.29,
+   "slot": 18.79,
+   "start": 137.94,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.79,
+     "src": 192.0,
+     "rate": 1.437
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.58,
+     "dur": 3.4,
+     "rect": [
+      277,
+      168,
+      67,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 12.32,
+     "dur": 3.4,
+     "rect": [
+      1237,
+      439,
+      79,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Recorrerás la venta completa: pedido,",
+   "s": 0.0,
+   "e": 5.43
+  },
+  {
+   "text": "entrega, factura y partida abierta. En VA01 escribimos la",
+   "s": 5.43,
+   "e": 10.19
+  },
+  {
+   "text": "clase de pedido TA, la organización de ventas DLM1,",
+   "s": 10.19,
+   "e": 14.46
+  },
+  {
+   "text": "el canal de distribución 10 y el sector 00.",
+   "s": 14.46,
+   "e": 18.05
+  },
+  {
+   "text": "En Solicitante escribimos el cliente 139505, Distribuciones Bajío, y",
+   "s": 18.55,
+   "e": 24.39
+  },
+  {
+   "text": "en Nº pedido cliente su orden de compra OC-DB-1105.",
+   "s": 24.39,
+   "e": 28.77
+  },
+  {
+   "text": "SAP trae solo del maestro la condición de pago",
+   "s": 28.77,
+   "e": 32.72
+  },
+  {
+   "text": "DL30, crédito a treinta días, y el Incoterm EXW.",
+   "s": 32.72,
+   "e": 36.84
+  },
+  {
+   "text": "En la tabla de posiciones, en la columna Material,",
+   "s": 37.34,
+   "e": 41.66
+  },
+  {
+   "text": "escribimos DLM-COM-06, arroz blanco de un kilo, y en",
+   "s": 41.66,
+   "e": 46.15
+  },
+  {
+   "text": "Cantidad, diez piezas. SAP advierte que falta la condición",
+   "s": 46.15,
+   "e": 51.17
+  },
+  {
+   "text": "obligatoria PR00, que es el precio.",
+   "s": 51.17,
+   "e": 54.19
+  },
+  {
+   "text": "En este sistema de prácticas el precio no se",
+   "s": 54.69,
+   "e": 57.87
+  },
+  {
+   "text": "propone solo, así que lo capturamos en la columna",
+   "s": 57.87,
+   "e": 61.4
+  },
+  {
+   "text": "Importe: veinticinco pesos. La condición PR00 queda correcta y",
+   "s": 61.4,
+   "e": 65.88
+  },
+  {
+   "text": "el valor neto es de doscientos cincuenta pesos. En",
+   "s": 65.88,
+   "e": 69.49
+  },
+  {
+   "text": "una empresa real el precio sale de la lista",
+   "s": 69.49,
+   "e": 72.6
+  },
+  {
+   "text": "de precios.",
+   "s": 72.6,
+   "e": 73.39
+  },
+  {
+   "text": "Grabamos. Si aparece la ventana Remote Logon, solo damos",
+   "s": 73.89,
+   "e": 78.94
+  },
+  {
+   "text": "clic en Log off. SAP confirma: pedido estándar 20921",
+   "s": 78.94,
+   "e": 83.63
+  },
+  {
+   "text": "grabado.",
+   "s": 83.63,
+   "e": 84.35
+  },
+  {
+   "text": "Segundo paso, la entrega, en VL01N. Escribimos el puesto",
+   "s": 84.85,
+   "e": 90.53
+  },
+  {
+   "text": "de expedición DLM1 y el pedido 20921, y damos",
+   "s": 90.53,
+   "e": 95.09
+  },
+  {
+   "text": "Enter.",
+   "s": 95.09,
+   "e": 95.7
+  },
+  {
+   "text": "En la pestaña Picking escribimos la cantidad de picking,",
+   "s": 96.2,
+   "e": 100.19
+  },
+  {
+   "text": "diez. El estatus de picking cambia a C, completo.",
+   "s": 100.19,
+   "e": 103.69
+  },
+  {
+   "text": "Damos clic en Contabilizar SM, que da salida a",
+   "s": 104.19,
+   "e": 108.94
+  },
+  {
+   "text": "la mercancía. SAP responde: entrega 80019902 grabada.",
+   "s": 108.94,
+   "e": 114.41
+  },
+  {
+   "text": "Tercer paso, la factura, en VF01. SAP propone la",
+   "s": 114.91,
+   "e": 118.88
+  },
+  {
+   "text": "entrega 80019902; damos Enter. Es una factura F2 de",
+   "s": 118.88,
+   "e": 123.09
+  },
+  {
+   "text": "diez piezas por doscientos cincuenta pesos, con impuesto cero",
+   "s": 123.09,
+   "e": 128.13
+  },
+  {
+   "text": "porque el arroz es un alimento con tasa cero.",
+   "s": 128.13,
+   "e": 131.85
+  },
+  {
+   "text": "Grabamos: documento 90041256.",
+   "s": 132.35,
+   "e": 137.44
+  },
+  {
+   "text": "Por último, en FBL5N vemos lo que el cliente",
+   "s": 137.94,
+   "e": 141.88
+  },
+  {
+   "text": "139505 nos debe: la partida abierta por doscientos cincuenta",
+   "s": 141.88,
+   "e": 147.26
+  },
+  {
+   "text": "pesos, con la referencia a la factura 90041256, y",
+   "s": 147.26,
+   "e": 151.66
+  },
+  {
+   "text": "vence el diez de diciembre. Esto fue SAR Solutions.",
+   "s": 151.66,
+   "e": 156.23
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+1
+00:00:03,600 --> 00:00:07,290
+Bienvenido a SAR Solutions. Vamos a conocer las partes
+
+2
+00:00:07,290 --> 00:00:10,150
+de la pantalla de SAP, sin tocar datos. La
+
+3
+00:00:10,150 --> 00:00:12,950
+barra azul de hasta arriba es la barra de
+
+4
+00:00:12,950 --> 00:00:15,340
+título; ahora dice SAP Easy Access.
+
+5
+00:00:15,840 --> 00:00:19,040
+Justo debajo está la barra de menús. Abrimos Menú
+
+6
+00:00:19,040 --> 00:00:21,650
+y luego Favoritos para ver sus opciones.
+
+7
+00:00:22,150 --> 00:00:24,980
+La siguiente es la barra de herramientas. A la
+
+8
+00:00:24,980 --> 00:00:28,370
+izquierda el campo de comandos, donde escribes la clave
+
+9
+00:00:28,370 --> 00:00:31,200
+de una transacción; junto a él, el botón verde
+
+10
+00:00:31,200 --> 00:00:33,840
+de la palomita, que es Enter; y después los
+
+11
+00:00:33,840 --> 00:00:36,120
+botones de guardar, regresar y otros.
+
+12
+00:00:36,620 --> 00:00:39,680
+Arriba a la derecha vemos ER1, que es el
+
+13
+00:00:39,680 --> 00:00:43,360
+sistema, y 800, el mandante. Ahí también está el
+
+14
+00:00:43,360 --> 00:00:45,960
+botón para crear una nueva sesión.
+
+15
+00:00:46,460 --> 00:00:49,500
+Abajo, el árbol del menú SAP. Abrimos la carpeta
+
+16
+00:00:49,500 --> 00:00:52,920
+Logística para ver cómo está organizado y la cerramos.
+
+17
+00:00:53,420 --> 00:00:57,080
+Ahora escribimos VA03 en el campo de comandos y
+
+18
+00:00:57,080 --> 00:00:59,880
+damos Enter. Se abre la transacción.
+
+19
+00:01:00,380 --> 00:01:03,270
+Con la flecha verde de regresar volvemos a la
+
+20
+00:01:03,270 --> 00:01:04,360
+pantalla inicial.
+
+21
+00:01:04,860 --> 00:01:08,430
+Abajo está la barra de estado: aquí SAP te
+
+22
+00:01:08,430 --> 00:01:12,760
+habla. Verde, todo salió bien; rojo, hubo un error.
+
+23
+00:01:13,260 --> 00:01:16,240
+En el menú Sistema están Crear sesión y Finalizar
+
+24
+00:01:16,240 --> 00:01:16,670
+sesión.
+
+25
+00:01:17,170 --> 00:01:21,210
+Y aquí, el botón Salir del sistema; lo señalamos,
+
+26
+00:01:21,210 --> 00:01:24,830
+pero no lo pulsamos. Esto fue SAR Solutions.
+

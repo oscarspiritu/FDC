@@ -1,0 +1,140 @@
+1
+00:00:03,600 --> 00:00:07,990
+Bienvenido a SAR Solutions. Vas a recorrer el ciclo
+
+2
+00:00:07,990 --> 00:00:13,400
+de almacén: ver existencias, dar entrada, traspasar, dar salida
+
+3
+00:00:13,400 --> 00:00:17,960
+y comprobar. Empezamos en MMBE, el resumen de stocks.
+
+4
+00:00:17,960 --> 00:00:23,290
+Escribimos el material DLM-COM-05, aceite vegetal de un litro,
+
+5
+00:00:23,290 --> 00:00:27,080
+el centro DLM1, y ejecutamos con F8 para ver
+
+6
+00:00:27,080 --> 00:00:29,570
+cuánto hay antes de movernos.
+
+7
+00:00:30,070 --> 00:00:34,060
+Segundo paso, la entrada de mercancía, en la transacción
+
+8
+00:00:34,060 --> 00:00:38,270
+MIGO. Arriba a la izquierda elegimos Entrada de mercancías,
+
+9
+00:00:38,270 --> 00:00:41,330
+sin pedido, con la clase de movimiento 501.
+
+10
+00:00:41,830 --> 00:00:46,360
+En la pestaña de la posición escribimos el material
+
+11
+00:00:46,360 --> 00:00:51,160
+DLM-COM-05, diez piezas, y el almacén 0001, el Almacén
+
+12
+00:00:51,160 --> 00:00:52,050
+Principal.
+
+13
+00:00:52,550 --> 00:00:57,480
+Pulsamos Verificar. SAP responde que el documento está en
+
+14
+00:00:57,480 --> 00:01:02,490
+orden. Entonces damos clic en Contabilizar, el disquete, y
+
+15
+00:01:02,490 --> 00:01:05,080
+queda el documento 4900000595.
+
+16
+00:01:05,580 --> 00:01:10,510
+Tercer paso, el traspaso entre almacenes. En MIGO elegimos
+
+17
+00:01:10,510 --> 00:01:15,100
+Traslado, con la clase de movimiento 311. Pasamos diez
+
+18
+00:01:15,100 --> 00:01:20,200
+piezas de DLM-COM-05 del almacén 0001, Almacén Principal, al
+
+19
+00:01:20,200 --> 00:01:21,470
+0002, el CEDIS.
+
+20
+00:01:21,970 --> 00:01:29,150
+Verificamos y contabilizamos. SAP genera el documento 4900000596.
+
+21
+00:01:29,650 --> 00:01:35,700
+Cuarto paso, la salida a producción, clase de movimiento
+
+22
+00:01:35,700 --> 00:01:42,280
+261. Es otro material: DLM-MP-02, tapa plástica de veintiocho
+
+23
+00:01:42,280 --> 00:01:49,190
+milímetros, cincuenta piezas, del lote MP02-2611, hacia la orden
+
+24
+00:01:49,190 --> 00:01:51,780
+de fabricación 60006845.
+
+25
+00:01:52,280 --> 00:01:55,940
+Recorre las pestañas de la posición: Cantidad, Lote e
+
+26
+00:01:55,940 --> 00:01:59,110
+Imputación, que es donde se indica la orden de
+
+27
+00:01:59,110 --> 00:01:59,940
+fabricación.
+
+28
+00:02:00,440 --> 00:02:06,820
+Verificamos y contabilizamos. Documento 4900000597.
+
+29
+00:02:07,320 --> 00:02:11,970
+Quinto paso, comprobar. Regresamos a MMBE con el aceite:
+
+30
+00:02:11,970 --> 00:02:16,780
+en el Almacén Principal quedan ciento cincuenta piezas, en
+
+31
+00:02:16,780 --> 00:02:20,180
+el CEDIS veinte, ciento setenta en total.
+
+32
+00:02:20,680 --> 00:02:24,480
+Y en MB51, la lista de documentos de material,
+
+33
+00:02:24,480 --> 00:02:28,780
+borramos los campos que SAP rellenó solos, cliente y
+
+34
+00:02:28,780 --> 00:02:33,490
+pedido, y listamos los movimientos del aceite: la entrada
+
+35
+00:02:33,490 --> 00:02:37,290
+501 y el traspaso 311. Esto fue SAR Solutions.
+

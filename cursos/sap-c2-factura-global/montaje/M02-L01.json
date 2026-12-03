@@ -1,0 +1,72 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 12.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 12.0,
+   "srcEnd": 25.0,
+   "way": [],
+   "hl": [
+    [
+     "Dirección",
+     [
+      4,
+      197,
+      85,
+      32
+     ],
+     true
+    ],
+    [
+     "03100",
+     [
+      189,
+      547,
+      58,
+      26
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 25.0,
+   "srcEnd": 35.0,
+   "way": [],
+   "hl": [
+    [
+     "Ventas",
+     [
+      601,
+      92,
+      59,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 35.0,
+   "srcEnd": 59.4,
+   "way": [],
+   "hl": [
+    [
+     "Factura",
+     [
+      1400,
+      92,
+      65,
+      25
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

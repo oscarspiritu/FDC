@@ -1,0 +1,395 @@
+{
+ "id": "M03-L04",
+ "curso": "SAP para tu CV",
+ "modulo": "Módulo 3",
+ "titulo": "Ruta contabilidad",
+ "videoSeg": 110.38,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Vamos a registrar un asiento manual con la transacción FB50, Registrar documento de cuenta de mayor, en la sociedad DLM1.",
+   "file": "M03-L04/audio/takes/01_v1.mp3",
+   "dur": 10.78,
+   "slot": 11.28,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.28,
+     "src": 0.0,
+     "rate": 0.887
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la cabecera escribimos la fecha once de noviembre de 2026, la referencia TRASP-0001 y el texto Fondo de caja chica.",
+   "file": "M03-L04/audio/takes/02_v1.mp3",
+   "dur": 9.58,
+   "slot": 10.08,
+   "start": 11.28,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.08,
+     "src": 10.0,
+     "rate": 0.496
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.77,
+     "dur": 3.4,
+     "rect": [
+      142,
+      251,
+      96,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En las posiciones: la cuenta 100000, caja de gastos menores, al debe quinientos pesos, y la cuenta 113100, banco, al haber quinientos. Cuando el semáforo se pone verde significa que debe y haber están cuadrados.",
+   "file": "M03-L04/audio/takes/03_v1.mp3",
+   "dur": 14.93,
+   "slot": 15.43,
+   "start": 21.36,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.43,
+     "src": 15.0,
+     "rate": 0.843
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.65,
+     "dur": 3.4,
+     "rect": [
+      54,
+      492,
+      67,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 6.61,
+     "dur": 3.4,
+     "rect": [
+      55,
+      521,
+      65,
+      26
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Damos clic en Simular. Vemos la clase de documento SA, la clave 40 para el cargo y la clave 50 para el abono.",
+   "file": "M03-L04/audio/takes/04_v1.mp3",
+   "dur": 8.69,
+   "slot": 9.19,
+   "start": 36.79,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.19,
+     "src": 28.0,
+     "rate": 0.544
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ojo: para contabilizar usamos el disquete, o Control S. El botón con el texto Grabar de esta pantalla solo guarda el diseño de la lista. SAP avisa que el documento 100000000 se contabilizó.",
+   "file": "M03-L04/audio/takes/05_v1.mp3",
+   "dur": 13.58,
+   "slot": 14.08,
+   "start": 45.98,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.08,
+     "src": 33.0,
+     "rate": 0.781
+    }
+   ],
+   "hl": [
+    {
+     "at": 11.38,
+     "dur": 3.4,
+     "rect": [
+      65,
+      1001,
+      83,
+      23
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Para consultarlo usamos FB03: documento 100000000, sociedad DLM1, año 2026. Vemos sus dos posiciones.",
+   "file": "M03-L04/audio/takes/06_v1.mp3",
+   "dur": 9.82,
+   "slot": 10.32,
+   "start": 60.06,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.32,
+     "src": 44.0,
+     "rate": 1.938
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.49,
+     "dur": 3.4,
+     "rect": [
+      206,
+      195,
+      90,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ahora lo que le debemos a un proveedor: FBL1N, proveedor DLMPROV03, partidas abiertas. Hay dos facturas que suman mil doscientos seis pesos con cuarenta centavos.",
+   "file": "M03-L04/audio/takes/07_v1.mp3",
+   "dur": 12.62,
+   "slot": 13.12,
+   "start": 70.38,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.12,
+     "src": 64.0,
+     "rate": 1.143
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.04,
+     "dur": 3.4,
+     "rect": [
+      277,
+      168,
+      90,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Y lo que nos deben: FBL5N, cliente 139505, partidas abiertas: la factura de la venta por doscientos cincuenta pesos.",
+   "file": "M03-L04/audio/takes/08_v1.mp3",
+   "dur": 11.5,
+   "slot": 12.0,
+   "start": 83.5,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.0,
+     "src": 79.0,
+     "rate": 1.333
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.07,
+     "dur": 3.4,
+     "rect": [
+      277,
+      168,
+      67,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Damos doble clic sobre la partida y SAP abre el detalle: el deudor 139505, el importe, la condición de pago DL30 y la referencia de pago. Esto fue SAR Solutions.",
+   "file": "M03-L04/audio/takes/09_v1.mp3",
+   "dur": 14.38,
+   "slot": 14.88,
+   "start": 95.5,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.88,
+     "src": 95.0,
+     "rate": 1.142
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.58,
+     "dur": 3.4,
+     "rect": [
+      95,
+      138,
+      74,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Vamos a registrar un asiento",
+   "s": 0.0,
+   "e": 4.11
+  },
+  {
+   "text": "manual con la transacción FB50, Registrar documento de cuenta",
+   "s": 4.11,
+   "e": 8.58
+  },
+  {
+   "text": "de mayor, en la sociedad DLM1.",
+   "s": 8.58,
+   "e": 10.78
+  },
+  {
+   "text": "En la cabecera escribimos la fecha once de noviembre",
+   "s": 11.28,
+   "e": 15.57
+  },
+  {
+   "text": "de 2026, la referencia TRASP-0001 y el texto Fondo",
+   "s": 15.57,
+   "e": 19.7
+  },
+  {
+   "text": "de caja chica.",
+   "s": 19.7,
+   "e": 20.86
+  },
+  {
+   "text": "En las posiciones: la cuenta 100000, caja de gastos",
+   "s": 21.36,
+   "e": 25.02
+  },
+  {
+   "text": "menores, al debe quinientos pesos, y la cuenta 113100,",
+   "s": 25.02,
+   "e": 28.9
+  },
+  {
+   "text": "banco, al haber quinientos. Cuando el semáforo se pone",
+   "s": 28.9,
+   "e": 32.77
+  },
+  {
+   "text": "verde significa que debe y haber están cuadrados.",
+   "s": 32.77,
+   "e": 36.29
+  },
+  {
+   "text": "Damos clic en Simular. Vemos la clase de documento",
+   "s": 36.79,
+   "e": 40.85
+  },
+  {
+   "text": "SA, la clave 40 para el cargo y la",
+   "s": 40.85,
+   "e": 43.61
+  },
+  {
+   "text": "clave 50 para el abono.",
+   "s": 43.61,
+   "e": 45.48
+  },
+  {
+   "text": "Ojo: para contabilizar usamos el disquete, o Control S.",
+   "s": 45.98,
+   "e": 50.0
+  },
+  {
+   "text": "El botón con el texto Grabar de esta pantalla",
+   "s": 50.0,
+   "e": 53.28
+  },
+  {
+   "text": "solo guarda el diseño de la lista. SAP avisa",
+   "s": 53.28,
+   "e": 56.49
+  },
+  {
+   "text": "que el documento 100000000 se contabilizó.",
+   "s": 56.49,
+   "e": 59.56
+  },
+  {
+   "text": "Para consultarlo usamos FB03: documento 100000000, sociedad DLM1, año",
+   "s": 60.06,
+   "e": 66.84
+  },
+  {
+   "text": "2026. Vemos sus dos posiciones.",
+   "s": 66.84,
+   "e": 69.88
+  },
+  {
+   "text": "Ahora lo que le debemos a un proveedor: FBL1N,",
+   "s": 70.38,
+   "e": 74.01
+  },
+  {
+   "text": "proveedor DLMPROV03, partidas abiertas. Hay dos facturas que suman",
+   "s": 74.01,
+   "e": 79.21
+  },
+  {
+   "text": "mil doscientos seis pesos con cuarenta centavos.",
+   "s": 79.21,
+   "e": 83.0
+  },
+  {
+   "text": "Y lo que nos deben: FBL5N, cliente 139505, partidas",
+   "s": 83.5,
+   "e": 88.64
+  },
+  {
+   "text": "abiertas: la factura de la venta por doscientos cincuenta",
+   "s": 88.64,
+   "e": 94.39
+  },
+  {
+   "text": "pesos.",
+   "s": 94.39,
+   "e": 95.0
+  },
+  {
+   "text": "Damos doble clic sobre la partida y SAP abre",
+   "s": 95.5,
+   "e": 99.5
+  },
+  {
+   "text": "el detalle: el deudor 139505, el importe, la condición",
+   "s": 99.5,
+   "e": 104.42
+  },
+  {
+   "text": "de pago DL30 y la referencia de pago. Esto",
+   "s": 104.42,
+   "e": 108.24
+  },
+  {
+   "text": "fue SAR Solutions.",
+   "s": 108.24,
+   "e": 109.88
+  }
+ ]
+}

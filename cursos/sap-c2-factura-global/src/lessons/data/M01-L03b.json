@@ -1,0 +1,259 @@
+{
+ "id": "M01-L03b",
+ "curso": "Factura global",
+ "modulo": "Módulo 1",
+ "titulo": "Régimen 616 y uso S01",
+ "videoSeg": 67.56,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Este SAP no guarda el régimen fiscal ni el uso del CFDI del cliente. Por eso lo vemos en el catálogo de clientes del portal de pruebas, sin validez fiscal. En Catálogos, Clientes, está la fila PUBLICO EN GENERAL con su RFC y el código postal 42501.",
+   "file": "M01-L03b/audio/takes/01_v1.mp3",
+   "dur": 19.82,
+   "slot": 20.32,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.32,
+     "src": 0.0,
+     "rate": 0.591
+    }
+   ],
+   "hl": [
+    {
+     "at": 15.47,
+     "dur": 3.4,
+     "rect": [
+      434,
+      468,
+      79,
+      25
+     ],
+     "zoom": true
+    },
+    {
+     "at": 18.99,
+     "dur": 3.4,
+     "rect": [
+      1632,
+      430,
+      58,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Abrimos Editar cliente solo para leer: nombre, RFC, uso de la factura S01, régimen fiscal 616, correo y código postal.",
+   "file": "M01-L03b/audio/takes/02_v1.mp3",
+   "dur": 12.53,
+   "slot": 13.03,
+   "start": 20.32,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.03,
+     "src": 12.0,
+     "rate": 0.998
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.16,
+     "dur": 3.4,
+     "rect": [
+      490,
+      621,
+      52,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la lista de régimen fiscal está el 616, Sin obligaciones fiscales.",
+   "file": "M01-L03b/audio/takes/03_v1.mp3",
+   "dur": 5.18,
+   "slot": 5.68,
+   "start": 33.35,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.68,
+     "src": 25.0,
+     "rate": 2.641
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.45,
+     "dur": 3.4,
+     "rect": [
+      490,
+      621,
+      52,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la lista de uso de la factura, hasta el final, S01, Sin efectos fiscales.",
+   "file": "M01-L03b/audio/takes/04_v1.mp3",
+   "dur": 5.57,
+   "slot": 6.07,
+   "start": 39.03,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.07,
+     "src": 40.0,
+     "rate": 2.471
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El código postal es el del lugar de expedición del emisor: en la factura a público en general el domicilio del receptor es el del lugar de expedición.",
+   "file": "M01-L03b/audio/takes/05_v1.mp3",
+   "dur": 9.17,
+   "slot": 9.67,
+   "start": 45.1,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.67,
+     "src": 55.0,
+     "rate": 1.034
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Cerramos sin guardar nada. Si el cliente pide factura a su nombre, ya no se usa este RFC: se piden sus datos de la Constancia de Situación Fiscal. Esto fue SAR Solutions.",
+   "file": "M01-L03b/audio/takes/06_v1.mp3",
+   "dur": 12.29,
+   "slot": 12.79,
+   "start": 54.77,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.79,
+     "src": 65.0,
+     "rate": 1.618
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Este SAP no guarda el",
+   "s": 0.0,
+   "e": 3.58
+  },
+  {
+   "text": "régimen fiscal ni el uso del CFDI del cliente.",
+   "s": 3.58,
+   "e": 6.95
+  },
+  {
+   "text": "Por eso lo vemos en el catálogo de clientes",
+   "s": 6.95,
+   "e": 10.09
+  },
+  {
+   "text": "del portal de pruebas, sin validez fiscal. En Catálogos,",
+   "s": 10.09,
+   "e": 14.19
+  },
+  {
+   "text": "Clientes, está la fila PUBLICO EN GENERAL con su",
+   "s": 14.19,
+   "e": 17.7
+  },
+  {
+   "text": "RFC y el código postal 42501.",
+   "s": 17.7,
+   "e": 19.82
+  },
+  {
+   "text": "Abrimos Editar cliente solo para leer: nombre, RFC, uso",
+   "s": 20.32,
+   "e": 26.26
+  },
+  {
+   "text": "de la factura S01, régimen fiscal 616, correo y",
+   "s": 26.26,
+   "e": 31.34
+  },
+  {
+   "text": "código postal.",
+   "s": 31.34,
+   "e": 32.85
+  },
+  {
+   "text": "En la lista de régimen fiscal está el 616,",
+   "s": 33.35,
+   "e": 36.55
+  },
+  {
+   "text": "Sin obligaciones fiscales.",
+   "s": 36.55,
+   "e": 38.53
+  },
+  {
+   "text": "En la lista de uso de la factura, hasta",
+   "s": 39.03,
+   "e": 41.93
+  },
+  {
+   "text": "el final, S01, Sin efectos fiscales.",
+   "s": 41.93,
+   "e": 44.6
+  },
+  {
+   "text": "El código postal es el del lugar de expedición",
+   "s": 45.1,
+   "e": 47.97
+  },
+  {
+   "text": "del emisor: en la factura a público en general",
+   "s": 47.97,
+   "e": 50.84
+  },
+  {
+   "text": "el domicilio del receptor es el del lugar de",
+   "s": 50.84,
+   "e": 53.58
+  },
+  {
+   "text": "expedición.",
+   "s": 53.58,
+   "e": 54.27
+  },
+  {
+   "text": "Cerramos sin guardar nada. Si el cliente pide factura",
+   "s": 54.77,
+   "e": 58.67
+  },
+  {
+   "text": "a su nombre, ya no se usa este RFC:",
+   "s": 58.67,
+   "e": 61.25
+  },
+  {
+   "text": "se piden sus datos de la Constancia de Situación",
+   "s": 61.25,
+   "e": 64.78
+  },
+  {
+   "text": "Fiscal. Esto fue SAR Solutions.",
+   "s": 64.78,
+   "e": 67.06
+  }
+ ]
+}

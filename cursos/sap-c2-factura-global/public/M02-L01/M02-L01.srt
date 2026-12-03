@@ -1,0 +1,52 @@
+1
+00:00:03,600 --> 00:00:09,780
+Bienvenido a SAR Solutions. En XD03 consultamos otra vez
+
+2
+00:00:09,780 --> 00:00:15,740
+al cliente 139509. Se abre en Datos generales, pestaña
+
+3
+00:00:15,740 --> 00:00:21,820
+Datos de control: el RFC XAXX010101000 y Persona física
+
+4
+00:00:21,820 --> 00:00:22,700
+marcada.
+
+5
+00:00:23,200 --> 00:00:26,720
+En la pestaña Dirección, el nombre tal como está
+
+6
+00:00:26,720 --> 00:00:30,100
+en el sistema, la dirección y el código postal
+
+7
+00:00:30,100 --> 00:00:30,540
+03100.
+
+8
+00:00:31,040 --> 00:00:36,660
+Abrimos los Datos del área de ventas, pestaña Ventas:
+
+9
+00:00:36,660 --> 00:00:38,460
+la moneda es MXN.
+
+10
+00:00:38,960 --> 00:00:43,310
+Y en la pestaña Factura: la condición de pago
+
+11
+00:00:43,310 --> 00:00:48,050
+DL00, contado, que corresponde a pago en una sola
+
+12
+00:00:48,050 --> 00:00:51,820
+exhibición, PUE; y el IVA y el IEPS con
+
+13
+00:00:51,820 --> 00:00:56,940
+la clasificación uno, sujeto. Esto fue SAR Solutions.
+

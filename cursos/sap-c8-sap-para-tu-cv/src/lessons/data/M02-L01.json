@@ -1,0 +1,386 @@
+{
+ "id": "M02-L01",
+ "curso": "SAP para tu CV",
+ "modulo": "Módulo 2",
+ "titulo": "Entrar, buscar transacciones y crear favoritos",
+ "videoSeg": 114.13,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Estás en la pantalla inicial de SAP, que se llama SAP Easy Access. Arriba, justo debajo de la barra de menús, está el campo de comandos: la casilla blanca donde se escriben las claves de las transacciones.",
+   "file": "M02-L01/audio/takes/01_v1.mp3",
+   "dur": 14.21,
+   "slot": 14.71,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.71,
+     "src": 0.0,
+     "rate": 0.68
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Escribimos en ese campo SEARCH_SAP_MENU y damos Enter. Esta clave abre un buscador que encuentra una transacción por su nombre, aunque no recuerdes su clave.",
+   "file": "M02-L01/audio/takes/02_v1.mp3",
+   "dur": 9.34,
+   "slot": 9.84,
+   "start": 14.71,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.84,
+     "src": 10.0,
+     "rate": 1.016
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la casilla de texto escribimos «pedido de cliente» y pulsamos el botón de buscar. SAP nos devuelve una lista de transacciones relacionadas.",
+   "file": "M02-L01/audio/takes/03_v1.mp3",
+   "dur": 9.41,
+   "slot": 9.91,
+   "start": 24.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.91,
+     "src": 20.0,
+     "rate": 1.514
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Fíjate en dos columnas: la clave de la transacción y la ruta del menú donde vive. Así aprendes dónde está cada una dentro del árbol.",
+   "file": "M02-L01/audio/takes/04_v1.mp3",
+   "dur": 8.62,
+   "slot": 9.12,
+   "start": 34.46,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.12,
+     "src": 35.0,
+     "rate": 1.096
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con la tecla F3, que significa regresar, volvemos a Easy Access.",
+   "file": "M02-L01/audio/takes/05_v1.mp3",
+   "dur": 5.42,
+   "slot": 5.92,
+   "start": 43.58,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.92,
+     "src": 45.0,
+     "rate": 0.845
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ahora crearemos tu carpeta de favoritos. Arriba, en la barra de menús, damos clic en Favoritos y elegimos Insertar carpeta.",
+   "file": "M02-L01/audio/takes/06_v1.mp3",
+   "dur": 8.78,
+   "slot": 9.28,
+   "start": 49.5,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.28,
+     "src": 50.0,
+     "rate": 1.616
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Escribimos el nombre de la carpeta: Ventas DLM, y confirmamos con el botón verde de la palomita. SAP avisa en la barra de estado, abajo, que la carpeta fue creada.",
+   "file": "M02-L01/audio/takes/07_v1.mp3",
+   "dur": 11.74,
+   "slot": 12.24,
+   "start": 58.78,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.24,
+     "src": 65.0,
+     "rate": 1.225
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Para llenarla, otra vez en Favoritos damos clic en Insertar transacción. En la ventana que aparece escribimos VA03, que sirve para visualizar un pedido de cliente, y damos Enter.",
+   "file": "M02-L01/audio/takes/08_v1.mp3",
+   "dur": 11.9,
+   "slot": 12.4,
+   "start": 71.02,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.4,
+     "src": 80.0,
+     "rate": 2.419
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Repetimos: Favoritos, Insertar transacción, y ahora VL03N, que sirve para visualizar una entrega de salida.",
+   "file": "M02-L01/audio/takes/09_v1.mp3",
+   "dur": 8.06,
+   "slot": 8.56,
+   "start": 83.42,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.56,
+     "src": 110.0,
+     "rate": 3.505
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.43,
+     "dur": 3.4,
+     "rect": [
+      152,
+      2,
+      76,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Con doble clic sobre VA03, dentro de tu carpeta, la transacción se abre sin escribir nada: es la pantalla Visualizar pedido de cliente.",
+   "file": "M02-L01/audio/takes/10_v1.mp3",
+   "dur": 9.1,
+   "slot": 9.6,
+   "start": 91.98,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.6,
+     "src": 140.0,
+     "rate": 2.083
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Presionamos F3 para volver. Tu carpeta Ventas DLM queda abierta, con VL03N y VA03 listas para usarse. Esto fue SAR Solutions.",
+   "file": "M02-L01/audio/takes/11_v1.mp3",
+   "dur": 12.05,
+   "slot": 12.55,
+   "start": 101.58,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.55,
+     "src": 160.0,
+     "rate": 1.307
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.25,
+     "dur": 3.4,
+     "rect": [
+      59,
+      190,
+      53,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Estás en la pantalla inicial",
+   "s": 0.0,
+   "e": 3.47
+  },
+  {
+   "text": "de SAP, que se llama SAP Easy Access. Arriba,",
+   "s": 3.47,
+   "e": 6.27
+  },
+  {
+   "text": "justo debajo de la barra de menús, está el",
+   "s": 6.27,
+   "e": 8.87
+  },
+  {
+   "text": "campo de comandos: la casilla blanca donde se escriben",
+   "s": 8.87,
+   "e": 12.22
+  },
+  {
+   "text": "las claves de las transacciones.",
+   "s": 12.22,
+   "e": 14.21
+  },
+  {
+   "text": "Escribimos en ese campo SEARCH_SAP_MENU y damos Enter. Esta",
+   "s": 14.71,
+   "e": 18.27
+  },
+  {
+   "text": "clave abre un buscador que encuentra una transacción por",
+   "s": 18.27,
+   "e": 21.64
+  },
+  {
+   "text": "su nombre, aunque no recuerdes su clave.",
+   "s": 21.64,
+   "e": 24.05
+  },
+  {
+   "text": "En la casilla de texto escribimos «pedido de cliente»",
+   "s": 24.55,
+   "e": 28.11
+  },
+  {
+   "text": "y pulsamos el botón de buscar. SAP nos devuelve",
+   "s": 28.11,
+   "e": 31.27
+  },
+  {
+   "text": "una lista de transacciones relacionadas.",
+   "s": 31.27,
+   "e": 33.96
+  },
+  {
+   "text": "Fíjate en dos columnas: la clave de la transacción",
+   "s": 34.46,
+   "e": 37.78
+  },
+  {
+   "text": "y la ruta del menú donde vive. Así aprendes",
+   "s": 37.78,
+   "e": 40.63
+  },
+  {
+   "text": "dónde está cada una dentro del árbol.",
+   "s": 40.63,
+   "e": 43.08
+  },
+  {
+   "text": "Con la tecla F3, que significa regresar, volvemos a",
+   "s": 43.58,
+   "e": 47.97
+  },
+  {
+   "text": "Easy Access.",
+   "s": 47.97,
+   "e": 49.0
+  },
+  {
+   "text": "Ahora crearemos tu carpeta de favoritos. Arriba, en la",
+   "s": 49.5,
+   "e": 53.42
+  },
+  {
+   "text": "barra de menús, damos clic en Favoritos y elegimos",
+   "s": 53.42,
+   "e": 57.05
+  },
+  {
+   "text": "Insertar carpeta.",
+   "s": 57.05,
+   "e": 58.28
+  },
+  {
+   "text": "Escribimos el nombre de la carpeta: Ventas DLM, y",
+   "s": 58.78,
+   "e": 62.38
+  },
+  {
+   "text": "confirmamos con el botón verde de la palomita. SAP",
+   "s": 62.38,
+   "e": 66.04
+  },
+  {
+   "text": "avisa en la barra de estado, abajo, que la",
+   "s": 66.04,
+   "e": 69.13
+  },
+  {
+   "text": "carpeta fue creada.",
+   "s": 69.13,
+   "e": 70.52
+  },
+  {
+   "text": "Para llenarla, otra vez en Favoritos damos clic en",
+   "s": 71.02,
+   "e": 74.42
+  },
+  {
+   "text": "Insertar transacción. En la ventana que aparece escribimos VA03,",
+   "s": 74.42,
+   "e": 78.77
+  },
+  {
+   "text": "que sirve para visualizar un pedido de cliente, y",
+   "s": 78.77,
+   "e": 82.1
+  },
+  {
+   "text": "damos Enter.",
+   "s": 82.1,
+   "e": 82.92
+  },
+  {
+   "text": "Repetimos: Favoritos, Insertar transacción, y ahora VL03N, que sirve",
+   "s": 83.42,
+   "e": 88.59
+  },
+  {
+   "text": "para visualizar una entrega de salida.",
+   "s": 88.59,
+   "e": 91.48
+  },
+  {
+   "text": "Con doble clic sobre VA03, dentro de tu carpeta,",
+   "s": 91.98,
+   "e": 95.26
+  },
+  {
+   "text": "la transacción se abre sin escribir nada: es la",
+   "s": 95.26,
+   "e": 98.48
+  },
+  {
+   "text": "pantalla Visualizar pedido de cliente.",
+   "s": 98.48,
+   "e": 101.08
+  },
+  {
+   "text": "Presionamos F3 para volver. Tu carpeta Ventas DLM queda",
+   "s": 101.58,
+   "e": 106.97
+  },
+  {
+   "text": "abierta, con VL03N y VA03 listas para usarse. Esto",
+   "s": 106.97,
+   "e": 111.87
+  },
+  {
+   "text": "fue SAR Solutions.",
+   "s": 111.87,
+   "e": 113.63
+  }
+ ]
+}

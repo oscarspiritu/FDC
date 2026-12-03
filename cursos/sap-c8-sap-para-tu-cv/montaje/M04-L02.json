@@ -1,0 +1,57 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 5.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 5.0,
+   "srcEnd": 15.0,
+   "way": [],
+   "hl": [
+    [
+     "Insertar",
+     [
+      138,
+      38,
+      61,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 15.0,
+   "srcEnd": 40.0,
+   "way": [],
+   "hl": [
+    [
+     "Solicitante",
+     [
+      729,
+      220,
+      82,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 40.0,
+   "srcEnd": 50.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 50.0,
+   "srcEnd": 60.9,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

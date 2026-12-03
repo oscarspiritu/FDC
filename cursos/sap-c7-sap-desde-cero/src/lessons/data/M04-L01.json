@@ -1,0 +1,349 @@
+{
+ "id": "M04-L01",
+ "curso": "SAP desde cero",
+ "modulo": "Módulo 4",
+ "titulo": "Recorrido por la pantalla",
+ "videoSeg": 81.73,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Vamos a conocer las partes de la pantalla de SAP, sin tocar datos. La barra azul de hasta arriba es la barra de título; ahora dice SAP Easy Access.",
+   "file": "M04-L01/audio/takes/01_v1.mp3",
+   "dur": 11.74,
+   "slot": 12.24,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.24,
+     "src": 0.0,
+     "rate": 0.408
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Justo debajo está la barra de menús. Abrimos Menú y luego Favoritos para ver sus opciones.",
+   "file": "M04-L01/audio/takes/02_v1.mp3",
+   "dur": 5.81,
+   "slot": 6.31,
+   "start": 12.24,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.31,
+     "src": 5.0,
+     "rate": 1.585
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.34,
+     "dur": 3.4,
+     "rect": [
+      152,
+      2,
+      76,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "La siguiente es la barra de herramientas. A la izquierda el campo de comandos, donde escribes la clave de una transacción; junto a él, el botón verde de la palomita, que es Enter; y después los botones de guardar, regresar y otros.",
+   "file": "M04-L01/audio/takes/03_v1.mp3",
+   "dur": 13.97,
+   "slot": 14.47,
+   "start": 18.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.47,
+     "src": 15.0,
+     "rate": 0.691
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Arriba a la derecha vemos ER1, que es el sistema, y 800, el mandante. Ahí también está el botón para crear una nueva sesión.",
+   "file": "M04-L01/audio/takes/04_v1.mp3",
+   "dur": 9.34,
+   "slot": 9.84,
+   "start": 33.02,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.84,
+     "src": 25.0,
+     "rate": 0.711
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.52,
+     "dur": 3.4,
+     "rect": [
+      1699,
+      3,
+      52,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Abajo, el árbol del menú SAP. Abrimos la carpeta Logística para ver cómo está organizado y la cerramos.",
+   "file": "M04-L01/audio/takes/05_v1.mp3",
+   "dur": 6.46,
+   "slot": 6.96,
+   "start": 42.86,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.96,
+     "src": 32.0,
+     "rate": 1.868
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ahora escribimos VA03 en el campo de comandos y damos Enter. Se abre la transacción.",
+   "file": "M04-L01/audio/takes/06_v1.mp3",
+   "dur": 6.46,
+   "slot": 6.96,
+   "start": 49.82,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.96,
+     "src": 45.0,
+     "rate": 1.006
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con la flecha verde de regresar volvemos a la pantalla inicial.",
+   "file": "M04-L01/audio/takes/07_v1.mp3",
+   "dur": 3.98,
+   "slot": 4.48,
+   "start": 56.78,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.48,
+     "src": 52.0,
+     "rate": 1.339
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Abajo está la barra de estado: aquí SAP te habla. Verde, todo salió bien; rojo, hubo un error.",
+   "file": "M04-L01/audio/takes/08_v1.mp3",
+   "dur": 7.9,
+   "slot": 8.4,
+   "start": 61.26,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.4,
+     "src": 58.0,
+     "rate": 0.833
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En el menú Sistema están Crear sesión y Finalizar sesión.",
+   "file": "M04-L01/audio/takes/09_v1.mp3",
+   "dur": 3.41,
+   "slot": 3.91,
+   "start": 69.66,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 3.91,
+     "src": 65.0,
+     "rate": 2.558
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.26,
+     "dur": 3.4,
+     "rect": [
+      301,
+      3,
+      68,
+      26
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Y aquí, el botón Salir del sistema; lo señalamos, pero no lo pulsamos. Esto fue SAR Solutions.",
+   "file": "M04-L01/audio/takes/10_v1.mp3",
+   "dur": 7.66,
+   "slot": 8.16,
+   "start": 73.57,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.16,
+     "src": 75.0,
+     "rate": 1.115
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.99,
+     "dur": 3.4,
+     "rect": [
+      1785,
+      90,
+      52,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Vamos a conocer las partes",
+   "s": 0.0,
+   "e": 3.69
+  },
+  {
+   "text": "de la pantalla de SAP, sin tocar datos. La",
+   "s": 3.69,
+   "e": 6.55
+  },
+  {
+   "text": "barra azul de hasta arriba es la barra de",
+   "s": 6.55,
+   "e": 9.35
+  },
+  {
+   "text": "título; ahora dice SAP Easy Access.",
+   "s": 9.35,
+   "e": 11.74
+  },
+  {
+   "text": "Justo debajo está la barra de menús. Abrimos Menú",
+   "s": 12.24,
+   "e": 15.44
+  },
+  {
+   "text": "y luego Favoritos para ver sus opciones.",
+   "s": 15.44,
+   "e": 18.05
+  },
+  {
+   "text": "La siguiente es la barra de herramientas. A la",
+   "s": 18.55,
+   "e": 21.38
+  },
+  {
+   "text": "izquierda el campo de comandos, donde escribes la clave",
+   "s": 21.38,
+   "e": 24.77
+  },
+  {
+   "text": "de una transacción; junto a él, el botón verde",
+   "s": 24.77,
+   "e": 27.6
+  },
+  {
+   "text": "de la palomita, que es Enter; y después los",
+   "s": 27.6,
+   "e": 30.24
+  },
+  {
+   "text": "botones de guardar, regresar y otros.",
+   "s": 30.24,
+   "e": 32.52
+  },
+  {
+   "text": "Arriba a la derecha vemos ER1, que es el",
+   "s": 33.02,
+   "e": 36.08
+  },
+  {
+   "text": "sistema, y 800, el mandante. Ahí también está el",
+   "s": 36.08,
+   "e": 39.76
+  },
+  {
+   "text": "botón para crear una nueva sesión.",
+   "s": 39.76,
+   "e": 42.36
+  },
+  {
+   "text": "Abajo, el árbol del menú SAP. Abrimos la carpeta",
+   "s": 42.86,
+   "e": 45.9
+  },
+  {
+   "text": "Logística para ver cómo está organizado y la cerramos.",
+   "s": 45.9,
+   "e": 49.32
+  },
+  {
+   "text": "Ahora escribimos VA03 en el campo de comandos y",
+   "s": 49.82,
+   "e": 53.48
+  },
+  {
+   "text": "damos Enter. Se abre la transacción.",
+   "s": 53.48,
+   "e": 56.28
+  },
+  {
+   "text": "Con la flecha verde de regresar volvemos a la",
+   "s": 56.78,
+   "e": 59.67
+  },
+  {
+   "text": "pantalla inicial.",
+   "s": 59.67,
+   "e": 60.76
+  },
+  {
+   "text": "Abajo está la barra de estado: aquí SAP te",
+   "s": 61.26,
+   "e": 64.83
+  },
+  {
+   "text": "habla. Verde, todo salió bien; rojo, hubo un error.",
+   "s": 64.83,
+   "e": 69.16
+  },
+  {
+   "text": "En el menú Sistema están Crear sesión y Finalizar",
+   "s": 69.66,
+   "e": 72.64
+  },
+  {
+   "text": "sesión.",
+   "s": 72.64,
+   "e": 73.07
+  },
+  {
+   "text": "Y aquí, el botón Salir del sistema; lo señalamos,",
+   "s": 73.57,
+   "e": 77.61
+  },
+  {
+   "text": "pero no lo pulsamos. Esto fue SAR Solutions.",
+   "s": 77.61,
+   "e": 81.23
+  }
+ ]
+}

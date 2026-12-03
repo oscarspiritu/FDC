@@ -1,0 +1,204 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 40.0,
+   "way": [],
+   "hl": [
+    [
+     "DLM-COM-01",
+     [
+      212,
+      315,
+      107,
+      27
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 40.0,
+   "srcEnd": 50.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 50.0,
+   "srcEnd": 80.0,
+   "way": [],
+   "hl": [
+    [
+     "001",
+     [
+      897,
+      250,
+      52,
+      27
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 80.0,
+   "srcEnd": 100.0,
+   "way": [],
+   "hl": [
+    [
+     "10050262",
+     [
+      78,
+      292,
+      85,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 100.0,
+   "srcEnd": 125.0,
+   "way": [],
+   "hl": [
+    [
+     "Condiciones",
+     [
+      1379,
+      283,
+      103,
+      25
+     ],
+     true
+    ],
+    [
+     "Factura",
+     [
+      1290,
+      282,
+      73,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 125.0,
+   "srcEnd": 135.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 135.0,
+   "srcEnd": 165.0,
+   "way": [],
+   "hl": [
+    [
+     "Estrategia",
+     [
+      1075,
+      174,
+      89,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 165.0,
+   "srcEnd": 190.0,
+   "way": [],
+   "hl": [
+    [
+     "Liberar",
+     [
+      803,
+      40,
+      88,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 190.0,
+   "srcEnd": 225.0,
+   "way": [],
+   "hl": [
+    [
+     "101",
+     [
+      1796,
+      1055,
+      52,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 225.0,
+   "srcEnd": 245.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 245.0,
+   "srcEnd": 280.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 280.0,
+   "srcEnd": 300.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 300.0,
+   "srcEnd": 330.0,
+   "way": [],
+   "hl": [
+    [
+     "Simular",
+     [
+      618,
+      90,
+      87,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 330.0,
+   "srcEnd": 345.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 345.0,
+   "srcEnd": 386.9,
+   "way": [],
+   "hl": [
+    [
+     "5000000382",
+     [
+      135,
+      397,
+      99,
+      25
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

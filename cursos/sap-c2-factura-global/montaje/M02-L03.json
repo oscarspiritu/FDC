@@ -1,0 +1,180 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 22.0,
+   "way": [],
+   "hl": [
+    [
+     "90041268",
+     [
+      740,
+      43,
+      113,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 22.0,
+   "srcEnd": 30.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      48,
+      292,
+      98,
+      25
+     ],
+     true
+    ],
+    [
+     "PUBLICO",
+     [
+      295,
+      170,
+      70,
+      25
+     ],
+     true
+    ],
+    [
+     "Información Global",
+     [
+      281,
+      632,
+      159,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 30.0,
+   "srcEnd": 55.0,
+   "way": [],
+   "hl": [
+    [
+     "Editar cliente",
+     [
+      465,
+      226,
+      147,
+      34
+     ],
+     true
+    ],
+    [
+     "XAXX010101000",
+     [
+      476,
+      529,
+      125,
+      28
+     ],
+     true
+    ],
+    [
+     "42501",
+     [
+      979,
+      775,
+      58,
+      26
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 55.0,
+   "srcEnd": 75.0,
+   "way": [],
+   "hl": [
+    [
+     "Información Global",
+     [
+      280,
+      630,
+      161,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 75.0,
+   "srcEnd": 125.0,
+   "way": [],
+   "hl": [
+    [
+     "01010101",
+     [
+      481,
+      554,
+      77,
+      25
+     ],
+     true
+    ],
+    [
+     "TICKET-0201",
+     [
+      627,
+      389,
+      100,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 125.0,
+   "srcEnd": 145.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      46,
+      346,
+      101,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 145.0,
+   "srcEnd": 160.0,
+   "way": [],
+   "hl": [
+    [
+     "Ver en consultar",
+     [
+      998,
+      345,
+      124,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 160.0,
+   "srcEnd": 197.0,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+1
+00:00:03,600 --> 00:00:07,710
+Bienvenido a SAR Solutions. Vamos a registrar un asiento
+
+2
+00:00:07,710 --> 00:00:12,180
+manual con la transacción FB50, Registrar documento de cuenta
+
+3
+00:00:12,180 --> 00:00:14,380
+de mayor, en la sociedad DLM1.
+
+4
+00:00:14,880 --> 00:00:19,170
+En la cabecera escribimos la fecha once de noviembre
+
+5
+00:00:19,170 --> 00:00:23,300
+de 2026, la referencia TRASP-0001 y el texto Fondo
+
+6
+00:00:23,300 --> 00:00:24,460
+de caja chica.
+
+7
+00:00:24,960 --> 00:00:28,620
+En las posiciones: la cuenta 100000, caja de gastos
+
+8
+00:00:28,620 --> 00:00:32,500
+menores, al debe quinientos pesos, y la cuenta 113100,
+
+9
+00:00:32,500 --> 00:00:36,370
+banco, al haber quinientos. Cuando el semáforo se pone
+
+10
+00:00:36,370 --> 00:00:39,890
+verde significa que debe y haber están cuadrados.
+
+11
+00:00:40,390 --> 00:00:44,450
+Damos clic en Simular. Vemos la clase de documento
+
+12
+00:00:44,450 --> 00:00:47,210
+SA, la clave 40 para el cargo y la
+
+13
+00:00:47,210 --> 00:00:49,080
+clave 50 para el abono.
+
+14
+00:00:49,580 --> 00:00:53,600
+Ojo: para contabilizar usamos el disquete, o Control S.
+
+15
+00:00:53,600 --> 00:00:56,880
+El botón con el texto Grabar de esta pantalla
+
+16
+00:00:56,880 --> 00:01:00,090
+solo guarda el diseño de la lista. SAP avisa
+
+17
+00:01:00,090 --> 00:01:03,160
+que el documento 100000000 se contabilizó.
+
+18
+00:01:03,660 --> 00:01:10,440
+Para consultarlo usamos FB03: documento 100000000, sociedad DLM1, año
+
+19
+00:01:10,440 --> 00:01:13,480
+2026. Vemos sus dos posiciones.
+
+20
+00:01:13,980 --> 00:01:17,610
+Ahora lo que le debemos a un proveedor: FBL1N,
+
+21
+00:01:17,610 --> 00:01:22,810
+proveedor DLMPROV03, partidas abiertas. Hay dos facturas que suman
+
+22
+00:01:22,810 --> 00:01:26,600
+mil doscientos seis pesos con cuarenta centavos.
+
+23
+00:01:27,100 --> 00:01:32,240
+Y lo que nos deben: FBL5N, cliente 139505, partidas
+
+24
+00:01:32,240 --> 00:01:37,990
+abiertas: la factura de la venta por doscientos cincuenta
+
+25
+00:01:37,990 --> 00:01:38,600
+pesos.
+
+26
+00:01:39,100 --> 00:01:43,100
+Damos doble clic sobre la partida y SAP abre
+
+27
+00:01:43,100 --> 00:01:48,020
+el detalle: el deudor 139505, el importe, la condición
+
+28
+00:01:48,020 --> 00:01:51,840
+de pago DL30 y la referencia de pago. Esto
+
+29
+00:01:51,840 --> 00:01:53,480
+fue SAR Solutions.
+
