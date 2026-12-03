@@ -1,0 +1,90 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Vas a recorrer el ciclo de almacén: ver existencias, dar entrada, traspasar, dar salida y comprobar. Empezamos en MMBE, el resumen de stocks. Escribimos el material DLM-COM-05, aceite vegetal de un litro, el centro DLM1, y ejecutamos con F8 para ver cuánto hay antes de movernos."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 13,
+  "text": "Segundo paso, la entrada de mercancía, en la transacción MIGO. Arriba a la izquierda elegimos Entrada de mercancías, sin pedido, con la clase de movimiento 501."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En la pestaña de la posición escribimos el material DLM-COM-05, diez piezas, y el almacén 0001, el Almacén Principal."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Pulsamos Verificar. SAP responde que el documento está en orden. Entonces damos clic en Contabilizar, el disquete, y queda el documento 4900000595."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 58,
+  "text": "Tercer paso, el traspaso entre almacenes. En MIGO elegimos Traslado, con la clase de movimiento 311. Pasamos diez piezas de DLM-COM-05 del almacén 0001, Almacén Principal, al 0002, el CEDIS."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "Verificamos y contabilizamos. SAP genera el documento 4900000596."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 102,
+  "text": "Cuarto paso, la salida a producción, clase de movimiento 261. Es otro material: DLM-MP-02, tapa plástica de veintiocho milímetros, cincuenta piezas, del lote MP02-2611, hacia la orden de fabricación 60006845."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "Recorre las pestañas de la posición: Cantidad, Lote e Imputación, que es donde se indica la orden de fabricación."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 150,
+  "text": "Verificamos y contabilizamos. Documento 4900000597."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 165,
+  "text": "Quinto paso, comprobar. Regresamos a MMBE con el aceite: en el Almacén Principal quedan ciento cincuenta piezas, en el CEDIS veinte, ciento setenta en total."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 178,
+  "text": "Y en MB51, la lista de documentos de material, borramos los campos que SAP rellenó solos, cliente y pedido, y listamos los movimientos del aceite: la entrada 501 y el traspaso 311. Esto fue SAR Solutions."
+ }
+]

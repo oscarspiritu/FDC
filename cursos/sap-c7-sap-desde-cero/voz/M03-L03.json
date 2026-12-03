@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Antes de surtir un pedido hay que saber si hay mercancía. En MMBE escribimos el material DLM-COM-01 y el centro DLM1, y damos F8."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "La lista muestra las existencias por almacén: el Almacén Principal, 0001, y el CEDIS, 0002, en la columna Libre utilización."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "Cuando falta mercancía, se compra. En ME23N, visualizar pedido de compra, damos clic en Otro pedido, o Mayúscula F5, y escribimos el pedido 4700003384."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "Es un pedido al proveedor DLMPROV03: cien piezas de agua a seis pesos con cincuenta centavos cada una."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En la pestaña Historial de pedido vemos que ya llegó la mercancía, con la entrada 5000000380, y que el proveedor ya mandó su factura, la 5105610742. Esto fue SAR Solutions."
+ }
+]

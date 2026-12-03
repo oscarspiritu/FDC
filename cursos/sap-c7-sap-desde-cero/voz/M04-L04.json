@@ -1,0 +1,90 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Estas son las diez transacciones que más vas a oír. Para saltar de una a otra escribimos en el campo de comandos barra n y su clave. La primera, VA01: crear pedido de cliente. Aquí nace la venta."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 6,
+  "text": "VL01N: crear la entrega de salida; sacar la mercancía del almacén."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 12,
+  "text": "VF01: crear la factura."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 17,
+  "text": "MIGO: entrada de mercancías. Sirve para recibir, sacar o traspasar mercancía."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 36,
+  "text": "ME21N: crear pedido, la compra al proveedor."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 51,
+  "text": "MMBE: resumen de stocks; cuánto hay en cada almacén."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 56,
+  "text": "FB03: visualizar documento; consultar una póliza contable."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 61,
+  "text": "FBL5N: lista de partidas individuales de deudores; lo que nos deben los clientes."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 67,
+  "text": "MB51: lista de documentos de material; todos los movimientos de inventario."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 72,
+  "text": "SE16N: visualización general de tablas, para consultar, solo lectura."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 78,
+  "text": "Con barra n regresamos a la pantalla inicial. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido al examen práctico de SAR Solutions. El caso: Minisuper Las Palmas, cliente 139504, manda su orden de compra OC-MLP-0007 por doce piezas de arroz blanco de un kilo, a veinticinco pesos cada una. Tarea uno: revisar si hay arroz suficiente. En MMBE escribimos el material DLM-COM-06, el centro DLM1, y ejecutamos con F8. Hay doscientas noventa piezas en el Almacén Principal y cien en el CEDIS: sí alcanza."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Tarea dos: capturar el pedido. En VA01 usamos la clase TA, organización DLM1, canal 10, sector 00. Solicitante 139504, Nº pedido cliente OC-MLP-0007, material DLM-COM-06, doce piezas, y si falta el precio, lo escribimos en la columna Importe: veinticinco pesos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "Grabamos: pedido 20922, valor neto trescientos pesos. Si sale Remote Logon, cerramos con Log off."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "Tarea tres: la entrega. En VL01N, puesto de expedición DLM1 y pedido 20922. En la pestaña Picking, cantidad doce, y clic en Contabilizar SM. Entrega 80019903 con salida de mercancía."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 122,
+  "text": "Tarea cuatro: la factura. En VF01 usamos la entrega 80019903, revisamos doce piezas por trescientos pesos y grabamos: factura 90041257."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 155,
+  "text": "Tarea cinco: comprobar que el cliente ya debe la factura. En FBL5N, deudor 139504, sociedad DLM1, partidas abiertas, F8. Aparece la partida por trescientos pesos, junto a una factura anterior de trescientos trece con veinte, para un total de seiscientos trece con veinte."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 178,
+  "text": "Tarea seis: demostrar que todo quedó enlazado. En VA03 abrimos el pedido 20922 y pulsamos F5, Flujo de documentos: pedido, entrega, orden de picking, salida de mercancía, factura y documento contable. El arroz va con IVA en cero porque es alimento básico. Esto fue SAR Solutions."
+ }
+]

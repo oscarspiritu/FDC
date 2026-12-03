@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Una aclaración importante: este SAP de prácticas no timbra por sí solo. Aquí la factura se convierte en CFDI en el portal de pruebas de un proveedor autorizado, sin validez fiscal; nada llega al SAT. En VF03 vemos la factura 90041255: doce piezas, ciento catorce pesos más dieciocho con veinticuatro de impuesto."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 12,
+  "text": "En el flujo de documentos vemos el pedido 20919, la entrega 80019901, la factura y su documento contable, ya compensado: el cliente pagó."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Ahora pasamos al portal de pruebas, en Crear Factura. Usamos un cliente de prueba que hace el papel de Tiendas La Esquina. La forma de pago es 99, por definir, y el método es PPD, pago en parcialidades o diferido, porque la condición DL30 es crédito a treinta días."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "Capturamos el concepto: el material DLM-COM-01, doce piezas. El total es de ciento treinta y dos pesos con veinticuatro, igual que en SAP."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Damos clic en Crear Factura. El portal dice que se generó exitosamente. Damos clic en Ver en consultar."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "En el detalle aparecen el folio 23 y el folio fiscal, el UUID, que es la identificación única del CFDI."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "Para revisar su estatus, en Más filtros elegimos el status Activas y el folio 23. El CFDI aparece activo, vigente, con el mismo total que SAP."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "Dos cosas para la vida real: el receptor sería el RFC de tu cliente, no uno de prueba; y como este CFDI es PPD, después del cobro se necesita su complemento de pago. Esto fue SAR Solutions."
+ }
+]

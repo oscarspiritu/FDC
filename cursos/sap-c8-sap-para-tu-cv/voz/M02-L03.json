@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Consultar es la forma más segura de aprender SAP, porque no cambias nada. Entramos a MB51, la lista de documentos de material. Escribimos el centro DLM1 y la clase de movimiento 601, que son las salidas por entrega de venta."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Ejecutamos con F8. Salen las mercancías que se entregaron: agua, refresco y detergente. Los números en rojo indican salidas."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 33,
+  "text": "Para ver el detalle, damos doble clic sobre el documento 4900000590. Se abre el documento de material: la fecha, la nota de entrega 80019900 y seis piezas de detergente que salieron del Almacén Principal."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 48,
+  "text": "Con F3 volvemos a la lista."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 52,
+  "text": "Ahora entramos a VA03, visualizar pedido de cliente, y consultamos el pedido 20920."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 56,
+  "text": "En el resumen vemos al cliente Minisuper Las Palmas, el valor neto de doscientos setenta pesos y la posición del detergente, seis piezas. Es modo de consulta: no se puede modificar nada. Esto fue SAR Solutions."
+ }
+]

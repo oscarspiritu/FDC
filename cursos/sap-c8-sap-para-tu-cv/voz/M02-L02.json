@@ -1,0 +1,74 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Cuando un reporte siempre se llena con los mismos filtros, conviene guardarlos. Estamos en la transacción FBL5N, que lista las partidas de los clientes. Capturamos los deudores del 139501 al 139510, la sociedad DLM1 y marcamos la opción Todas las partidas."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 17,
+  "text": "Ahora, arriba, damos clic en el botón Grabar como variante, el icono del disquete con una lista. Escribimos el nombre ZDLM_CLIENTES y una descripción: Clientes DLM todas las partidas."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "SAP confirma abajo, en la barra de estado: la variante fue grabada."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Ejecutamos con F8 y aparece el listado con las partidas de Comercializadora Del Norte y Tiendas La Esquina."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 46,
+  "text": "El layout es la forma de las columnas. Con Control F8 abrimos la ventana para modificarlo. Quitamos la columna Texto, y agregamos la columna Fecha de contabilización."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 71,
+  "text": "Damos clic en Tomar. La columna nueva aparece al final de la lista y Texto desapareció. SAP avisa que la disposición se tomó."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 83,
+  "text": "Regresamos a la pantalla de selección, ahora vacía, escribiendo en el campo de comandos barra n FBL5N."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 86,
+  "text": "Con Mayúscula F5, o con el botón Variantes, buscamos las variantes guardadas."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "Elegimos ZDLM_CLIENTES y, sin teclear nada, los filtros ya están puestos: deudores 139501 al 139510 y Todas las partidas. Así ahorras tiempo cada vez. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En este curso practicarás con una empresa ficticia: Distribuidora La Mexicana. Vamos a conocer sus piezas dentro de SAP. Entramos a MMBE, el resumen de stocks. En el campo Material escribimos DLM-COM-01, agua purificada de un litro; en Centro, DLM1; y damos F8, el botón del reloj con la palomita, para ejecutar."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Aparece un árbol. Arriba la sociedad DLM1, Distribuidora La Mexicana; debajo, el centro DLM1, la matriz en Ciudad de México; y debajo de él dos almacenes: el 0001, Almacén Principal, y el 0002, el CEDIS. A la derecha, las piezas disponibles en cada uno."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Ahora un cliente. Con la transacción XD03 visualizamos al cliente 139503, Tiendas La Esquina, de Guadalajara. Vemos su nombre, su dirección, el código postal 44100 y su teléfono. Solo consultamos; no cambiamos nada."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "Ahora un proveedor, con XK03: DLMPROV03, Bebidas del Norte, de Monterrey. En la vista Dirección vemos sus datos, con un correo ficticio."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "Y por último el material, con MM03: DLM-COM-01. SAP pregunta qué vistas queremos ver. Las aceptamos, y después los niveles organizativos: el centro DLM1, el almacén 0001 y la organización de ventas DLM1 con el canal 10."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 110,
+  "text": "En Datos básicos uno vemos la unidad de medida PI, que significa pieza, el grupo de artículos 001 y el peso: mil cincuenta gramos brutos y mil netos, expresados en kilogramos."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 135,
+  "text": "En la pestaña Ventas organización uno vemos el centro suministrador DLM1 y la clasificación fiscal del material. Con esto ya conoces al cliente, al proveedor, al material y a sus almacenes. Esto fue SAR Solutions."
+ }
+]

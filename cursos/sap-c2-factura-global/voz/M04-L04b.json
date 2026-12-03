@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Para las ventas de mostrador que quedaron sin factura a nombre del cliente, se emite la global, en el portal de pruebas de un proveedor de timbrado, sin validez fiscal. En Crear Factura elegimos el cliente PUBLICO EN GENERAL, tipo Factura Global, periodicidad semanal, mes 11, año 2026, forma de pago 01."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "Un renglón por ticket: el pedido 20915, dos piezas a trece con cincuenta, y el pedido 20916, tres piezas a trece con cincuenta. Cada uno con su número de ticket en No. de identificación: TICKET-0001 y TICKET-0002."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Subtotal sesenta y siete con cincuenta, IVA diez con ochenta, total setenta y ocho con treinta: igual que la factura 90041252 de SAP. Damos clic en Crear Factura."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 85,
+  "text": "En Consultar, folio 46: la global con su información global, sus dos conceptos y su total. Si un cliente pide su factura después, el ticket se saca de la global, como vimos antes. Esto fue SAR Solutions."
+ }
+]

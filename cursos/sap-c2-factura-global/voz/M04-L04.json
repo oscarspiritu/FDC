@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Al cerrar el mes hacemos tres revisiones. Primera: que no queden ventas sin facturar. En VF04 con el solicitante 139509 damos clic en Visualizar pool: está vacío, todo está en una global."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Segunda: que el cliente no deba nada. En FBL5N, partidas abiertas: SAP avisa que no se seleccionó ninguna partida."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "Cambiamos a partidas compensadas: tres facturas, por setenta y ocho con treinta, ciento ochenta y ocho con treinta y dos y doscientos veintinueve con diecinueve, y un cobro por cuatrocientos noventa y cinco con ochenta y uno. El saldo es cero."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "Tercera: que el dinero esté en el banco. En FBL3N, cuenta 113100, todas las partidas desde el once de noviembre, aparece el depósito 1400000025 por cuatrocientos noventa y cinco con ochenta y uno. Las tres cifras cuadran. Esto fue SAR Solutions."
+ }
+]

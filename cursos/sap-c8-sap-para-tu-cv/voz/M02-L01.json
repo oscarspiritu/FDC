@@ -1,0 +1,90 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Estás en la pantalla inicial de SAP, que se llama SAP Easy Access. Arriba, justo debajo de la barra de menús, está el campo de comandos: la casilla blanca donde se escriben las claves de las transacciones."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "Escribimos en ese campo SEARCH_SAP_MENU y damos Enter. Esta clave abre un buscador que encuentra una transacción por su nombre, aunque no recuerdes su clave."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En la casilla de texto escribimos «pedido de cliente» y pulsamos el botón de buscar. SAP nos devuelve una lista de transacciones relacionadas."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "Fíjate en dos columnas: la clave de la transacción y la ruta del menú donde vive. Así aprendes dónde está cada una dentro del árbol."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Con la tecla F3, que significa regresar, volvemos a Easy Access."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "Ahora crearemos tu carpeta de favoritos. Arriba, en la barra de menús, damos clic en Favoritos y elegimos Insertar carpeta."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Escribimos el nombre de la carpeta: Ventas DLM, y confirmamos con el botón verde de la palomita. SAP avisa en la barra de estado, abajo, que la carpeta fue creada."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "Para llenarla, otra vez en Favoritos damos clic en Insertar transacción. En la ventana que aparece escribimos VA03, que sirve para visualizar un pedido de cliente, y damos Enter."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 110,
+  "text": "Repetimos: Favoritos, Insertar transacción, y ahora VL03N, que sirve para visualizar una entrega de salida."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 140,
+  "text": "Con doble clic sobre VA03, dentro de tu carpeta, la transacción se abre sin escribir nada: es la pantalla Visualizar pedido de cliente."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 160,
+  "text": "Presionamos F3 para volver. Tu carpeta Ventas DLM queda abierta, con VL03N y VA03 listas para usarse. Esto fue SAR Solutions."
+ }
+]

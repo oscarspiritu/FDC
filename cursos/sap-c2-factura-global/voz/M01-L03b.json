@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Este SAP no guarda el régimen fiscal ni el uso del CFDI del cliente. Por eso lo vemos en el catálogo de clientes del portal de pruebas, sin validez fiscal. En Catálogos, Clientes, está la fila PUBLICO EN GENERAL con su RFC y el código postal 42501."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 12,
+  "text": "Abrimos Editar cliente solo para leer: nombre, RFC, uso de la factura S01, régimen fiscal 616, correo y código postal."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En la lista de régimen fiscal está el 616, Sin obligaciones fiscales."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "En la lista de uso de la factura, hasta el final, S01, Sin efectos fiscales."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "El código postal es el del lugar de expedición del emisor: en la factura a público en general el domicilio del receptor es el del lugar de expedición."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Cerramos sin guardar nada. Si el cliente pide factura a su nombre, ya no se usa este RFC: se piden sus datos de la Constancia de Situación Fiscal. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Un cliente de mostrador devuelve mercancía de un ticket que ya iba en la factura global. En VA01 elegimos la clase de pedido Devolución, RE, con la organización DLM1, canal 10, sector 00. Damos clic en Crear con referencia, pestaña Factura, escribimos 90041267 y damos Tomar."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "SAP copia la cabecera: cliente 139509, condición DL00 y un bloqueo de factura 08. En Nº pedido cliente escribimos DEV-TICKET-0101, y el motivo de pedido, 101, mala calidad."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "La posición no se copia: la capturamos. DLM-COM-01, dos piezas, precio nueve con cincuenta. Grabamos: devolución 60000268."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "La mercancía regresa al almacén. En VL01N escribimos el puesto DLM1 y el pedido 60000268, y damos clic en Contabilizar EM, entrada de mercancías. SAP avisa: entrega de devoluciones 84000256."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 115,
+  "text": "Quitamos el bloqueo de facturación en V.23: organización DLM1, documento 60000268, y damos clic en Borrar bloqueo de factura."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 155,
+  "text": "Facturamos en VF01 con la entrega 84000256: Crédito por devolución, diecinueve pesos más IVA de tres con cuatro. Documento 90041274."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 180,
+  "text": "En VF03, en Finanzas, vemos el documento contable 1400000031: baja el saldo de Público en General y se revierten ingreso e IVA. En la vida real también se emite un CFDI de egreso, que vemos en la siguiente lección. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Veamos cómo SAP calcula cada impuesto en la factura global 90041267. En VF03, el resumen muestra tres posiciones con su impuesto: siete con sesenta, nueve con ochenta y dos y cero."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Vamos a Pasar a, Cabecera, Cabecera condiciones de precio. El precio PR00 suma ciento sesenta y tres con cincuenta. Después el IEPS, condición ZIEP, siete con cuarenta. El valor neto es ciento setenta con noventa. Luego el IVA al cero por ciento, cero, y el IVA al dieciséis por ciento, diecisiete con cuarenta y dos. Importe final: ciento ochenta y ocho con treinta y dos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Ahora la posición dos, el refresco, y sus condiciones. Cuatro piezas a trece con cincuenta, cincuenta y cuatro pesos. El IEPS es una cuota de uno con ochenta y cinco por pieza, que da siete con cuarenta. El IVA se calcula sobre el precio más el IEPS: sesenta y uno con cuarenta, por dieciséis por ciento, nueve con ochenta y dos. Total de la posición: setenta y uno con veintidós. La cuota de IEPS del ejemplo es ficticia."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Pasamos a la posición tres, galletas: sesenta y dos pesos y el IVA a tasa cero, cero pesos. Esto fue SAR Solutions."
+ }
+]

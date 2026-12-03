@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. El CFDI de egreso se emite en el portal de pruebas de un proveedor de timbrado, sin validez fiscal. En Crear Factura elegimos el tipo Nota de Crédito, el cliente PUBLICO EN GENERAL con código postal 42501, forma de pago 01 y método PUE."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En Opciones adicionales marcamos CFDI relacionado, tipo 03, Devolución de mercancía, con el folio fiscal de la factura global donde iba el ticket. El egreso se relaciona con la global, no con el ticket."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "Concepto: agua natural de un litro, cantidad dos, precio nueve con cincuenta; en la descripción, la devolución y el ticket TICKET-0101. Diecinueve pesos más IVA de tres con cuatro: veintidós con cuatro centavos, igual que el crédito 90041274 de SAP."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "Damos Crear Factura y Ver en consultar."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 130,
+  "text": "Folio 45: nota de crédito, efecto egreso, receptor XAXX010101000, relación 03 con la global, total veintidós con cuatro. Si el ticket aún no iba en la global, basta restarlo de la venta del periodo y no se emite egreso. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VA05, la lista de pedidos de cliente, escribimos la organización de ventas DLM1, dejamos la opción Todos los pedidos de cliente y ejecutamos con F8. Salen veinticinco pedidos."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "En el menú Lista elegimos Exportar y después Hoja de cálculo."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Elige siempre el formato Excel, Open XML, que termina en XLSX. Así no se pierden columnas ni decimales."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Escribimos el nombre del archivo, damos Guardar, y SAP abre Excel por sí solo."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "En Excel, las columnas Documento de ventas, Posición y Solicitante llegan como texto: lo ves por el triángulo verde en la esquina de cada celda."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "Seleccionamos de D2 a F26, damos clic en el icono amarillo de advertencia y elegimos Convertir en número. Ya se pueden sumar y ordenar."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Seleccionamos todo y damos doble clic en el borde entre dos encabezados de columna. Ajusta el ancho de todas."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Con Control T convertimos el rango en tabla, que agrega filtros."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 85,
+  "text": "En la flecha del filtro de Solicitante elegimos Ordenar de menor a mayor, y guardamos con Control S. Los pedidos quedan ordenados por cliente. Esto fue SAR Solutions."
+ }
+]

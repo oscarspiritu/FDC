@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Seguimos con el pedido 20919. Primero la entrega, en VL01N. Escribimos el Puesto de expedición DLM1, la fecha de selección y el pedido 20919, y damos Enter."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En la pestaña Picking, en la columna de cantidad, escribimos doce piezas, del almacén 0001."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Damos clic en Contabilizar SM, salida de mercancías. SAP avisa: entrega 80019901 grabada. La mercancía salió del almacén."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "Ahora la factura, en VF01. SAP propone la entrega 80019901; damos Enter."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "Es una factura F2 para el cliente 139503: doce piezas, valor neto de ciento catorce pesos e impuesto de dieciocho pesos con veinticuatro centavos."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Grabamos: documento 90041255."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 85,
+  "text": "Para ver todo el camino, abrimos el pedido en VA03 y pulsamos F5, Flujo de documentos."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "El flujo muestra la cadena completa: pedido 20919, entrega 80019901, orden de picking, salida de mercancías 4900000591, factura 90041255 y el documento contable 1400000005, todavía sin compensar, es decir, sin cobrar. Esto fue SAR Solutions."
+ }
+]

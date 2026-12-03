@@ -1,0 +1,74 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Vamos a registrar un asiento manual con la transacción FB50, Registrar documento de cuenta de mayor, en la sociedad DLM1."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "En la cabecera escribimos la fecha once de noviembre de 2026, la referencia TRASP-0001 y el texto Fondo de caja chica."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "En las posiciones: la cuenta 100000, caja de gastos menores, al debe quinientos pesos, y la cuenta 113100, banco, al haber quinientos. Cuando el semáforo se pone verde significa que debe y haber están cuadrados."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 28,
+  "text": "Damos clic en Simular. Vemos la clase de documento SA, la clave 40 para el cargo y la clave 50 para el abono."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 33,
+  "text": "Ojo: para contabilizar usamos el disquete, o Control S. El botón con el texto Grabar de esta pantalla solo guarda el diseño de la lista. SAP avisa que el documento 100000000 se contabilizó."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 44,
+  "text": "Para consultarlo usamos FB03: documento 100000000, sociedad DLM1, año 2026. Vemos sus dos posiciones."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 64,
+  "text": "Ahora lo que le debemos a un proveedor: FBL1N, proveedor DLMPROV03, partidas abiertas. Hay dos facturas que suman mil doscientos seis pesos con cuarenta centavos."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 79,
+  "text": "Y lo que nos deben: FBL5N, cliente 139505, partidas abiertas: la factura de la venta por doscientos cincuenta pesos."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "Damos doble clic sobre la partida y SAP abre el detalle: el deudor 139505, el importe, la condición de pago DL30 y la referencia de pago. Esto fue SAR Solutions."
+ }
+]

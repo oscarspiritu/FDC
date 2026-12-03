@@ -1,0 +1,74 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En el timbrado hay errores comunes, y aprender a leerlos ahorra mucho tiempo. Esto ocurre en el portal de pruebas de un proveedor de timbrado, sin validez fiscal. Partimos de la factura global de la semana uno en VF03, la 90041267: tres posiciones, neto de ciento setenta con noventa."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 12,
+  "text": "En Crear Factura elegimos el cliente PUBLICO EN GENERAL, con forma de pago 01. A propósito dejamos el tipo de comprobante en Factura normal. Capturamos los tres conceptos, uno por ticket, con total de ciento ochenta y ocho con treinta y dos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Primer rechazo. El mensaje dice que el nodo de Información Global debe existir cuando el receptor es el RFC genérico y el nombre PUBLICO EN GENERAL. En palabras simples: a una factura de público en general hay que declararle que es una global. Damos OK."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 85,
+  "text": "Cambiamos el tipo a Factura Global. Para provocar el siguiente error, en Información Global ponemos periodicidad 05, bimestral, y meses noviembre-diciembre, año 2026."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 110,
+  "text": "Segundo rechazo: cuando la clave es 05, el régimen fiscal del emisor debe ser el 621. La periodicidad bimestral solo la usan los contribuyentes de ese régimen. Damos OK."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "Cambiamos a periodicidad 02, semanal, mes 11, noviembre, y, para provocar otro error, el año 2019."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 145,
+  "text": "Tercer rechazo: el año debe ser el año en curso o el inmediato anterior. Damos OK."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 155,
+  "text": "Corregimos el año a 2026 y damos clic en Crear Factura."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 170,
+  "text": "Ahora sí. Ver en consultar: folio 16, factura global, 2026, noviembre, semanal, con los tickets 0101 al 0103 y total de ciento ochenta y ocho con treinta y dos, igual que SAP. Los rechazos no consumieron folio. Esto fue SAR Solutions."
+ }
+]

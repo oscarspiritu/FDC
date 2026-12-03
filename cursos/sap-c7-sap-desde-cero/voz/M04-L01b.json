@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Arriba a la derecha dice ER1, uno, 800. ER1 es el sistema, el uno es el número de ventana y 800 es el mandante."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "Puedes trabajar en varias ventanas a la vez. En el menú Sistema están Ventana GUI nueva, con Control N, y Cerrar ventana GUI."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Damos clic en Ventana GUI nueva. Se abre otra, y ahora dice ER1, dos, 800."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En la ventana dos abrimos VA03. Cada ventana puede tener su propia transacción."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Para ver todas tus sesiones escribimos barra o en el campo de comandos. Aparece la lista: la uno con Easy Access, la dos con Visualizar pedido de cliente, con su hora."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "Seleccionamos la dos y damos clic en Borrar sesión. Queda solo ER1, uno, 800. Cada ventana consume recursos del servidor, así que cierra las que no uses. Esto fue SAR Solutions."
+ }
+]

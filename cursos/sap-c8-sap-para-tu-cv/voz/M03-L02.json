@@ -1,0 +1,122 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Recorrerás la compra completa: solicitud, pedido, liberación, entrada de mercancía y factura del proveedor. Primero la solicitud de pedido, en la transacción ME51N. Capturamos el material DLM-COM-01, agua purificada de un litro, sesenta piezas, entrega el veinte de noviembre de 2026, centro DLM1 y almacén 0001."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Pulsamos Grabar. SAP avisa en la barra de estado que creó la solicitud de pedido 10050262."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "Segundo paso, el pedido de compra, en ME21N. Escribimos el proveedor DLMPROV03, Bebidas del Norte. SAP pide la organización de compras: DLM1, grupo 001 y sociedad DLM1."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "En el panel Resumen del documento, elegimos la variante Mis solicitudes de pedido, marcamos la solicitud 10050262 y damos clic en Tomar. La posición pasa al pedido."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "En la pestaña Condiciones capturamos la condición obligatoria PBXX, seis pesos con cincuenta centavos por pieza. Y en la pestaña Factura elegimos el indicador de impuesto B3, que es el IVA de dieciséis por ciento."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "Grabamos, y SAP crea el pedido estándar 4700003387."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 135,
+  "text": "Tercer paso, la liberación. Con ME29N abrimos el pedido: el estatus dice En proceso de liberación. En la pestaña Estrategia de liberación vemos que lo autoriza el código 10, Jefe de Compras."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 165,
+  "text": "En este sistema liberamos con ME28. Escribimos el código de liberación 10, el grupo M1 y el pedido 4700003387, y damos clic en Liberar y grabar. SAP confirma que las liberaciones fueron grabadas."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 190,
+  "text": "Cuarto paso, la entrada de mercancía contra el pedido, en MIGO. Elegimos Entrada de mercancías, con referencia a un Pedido, clase 101. Escribimos la nota de entrega del proveedor, REM-PROV03-0002, y marcamos la casilla Posición OK."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 225,
+  "text": "Verificamos y contabilizamos. Se crea el documento de material 5000000382."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 245,
+  "text": "Quinto paso, la factura del proveedor, en MIRO. Fecha once de noviembre de 2026, referencia FAC-PROV-0002, importe cuatrocientos cincuenta y dos pesos con cuarenta centavos, marcamos Calcular impuestos y escribimos el pedido 4700003387."
+ },
+ {
+  "id": "12",
+  "file": "12.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 280,
+  "text": "Antes de contabilizar usamos Simular. Aparece un saldo de sesenta y dos pesos con cuarenta centavos: falta la línea del IVA, porque la cabecera tenía el indicador V0."
+ },
+ {
+  "id": "13",
+  "file": "13.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 300,
+  "text": "Corregimos el indicador de impuesto a B3 y simulamos otra vez. Ahora el proveedor lleva cuatrocientos cincuenta y dos con cuarenta, la cuenta puente de entradas trescientos noventa y el IVA sesenta y dos con cuarenta. El saldo es cero. Para eso sirve Simular: revisar antes de contabilizar."
+ },
+ {
+  "id": "14",
+  "file": "14.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 330,
+  "text": "Contabilizamos. SAP crea el documento 5105610743 y lo deja bloqueado para pago."
+ },
+ {
+  "id": "15",
+  "file": "15.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 345,
+  "text": "Para terminar, en ME23N abrimos el pedido y vamos al Historial de pedido. Ahí quedan enlazados la entrada de mercancía 5000000382 y la factura 5105610743, sesenta piezas por trescientos noventa pesos. Esto fue SAR Solutions."
+ }
+]

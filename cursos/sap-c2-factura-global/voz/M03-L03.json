@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. ¿Qué pasa si intentas facturar dos veces el mismo ticket? En VF04, con el solicitante 139509, damos clic en Visualizar pool. La lista está vacía: ya no queda ninguna venta de Público en General por facturar."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Aun así probamos en VF01 con la entrega 80019908 y damos Enter. SAP la marca con estatus Erróneo y avisa que no se creó ninguna factura; hay que ver el log."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Damos clic en Tratar y después en Log. El mensaje dice: Documento facturado completamente."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "Para ver dónde está, abrimos VL03N con la entrega 80019908. Si por error pulsas el botón que cambia entre Visualizar y Modificar, regresa a Visualizar y no se modifica nada."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "En Entorno, Flujo de documentos, vemos que el pedido 20927 llegó a la entrega 80019908 y de ahí a la factura 90041267, con su documento contable sin compensar. Una entrega facturada sale del pool y VF01 la rechaza: así SAP evita duplicar ventas en dos globales. Esto fue SAR Solutions."
+ }
+]

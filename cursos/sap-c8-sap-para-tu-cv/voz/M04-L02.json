@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Con el archivo de pedidos de la lección anterior, damos clic en cualquier celda dentro de la tabla."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 5,
+  "text": "En la pestaña Insertar damos clic en Tabla dinámica, elegimos Nueva hoja de cálculo y Aceptar. Aparece a la derecha el panel Campos de tabla dinámica."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Arrastramos Solicitante a Filas, Material a Columnas, y Valor neto de la posición a Valores, que suma. Moneda del documento va a Filtros. Solicitante se arrastra, no se marca, porque si solo lo marcas Excel lo suma como importe."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "En el filtro de Moneda elegimos MXN, para no mezclar el pedido en dólares con los pesos."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "Y listo: el resumen por cliente y material, con un total general de tres mil ciento setenta y ocho pesos con doce centavos. Guardamos con Control S. Esto fue SAR Solutions."
+ }
+]

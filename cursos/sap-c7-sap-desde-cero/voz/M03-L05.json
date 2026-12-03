@@ -1,0 +1,74 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. El cliente pagó y hay que registrar el depósito. Usamos la transacción F-28. En la cabecera escribimos la fecha once de noviembre de 2026 y la referencia DEP-ESQ-01."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "En los datos del banco, la cuenta 113100, que es la cuenta de banco, y el importe: ciento treinta y dos pesos con veinticuatro centavos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Después, en Selección de partidas abiertas, escribimos la cuenta del cliente, la 139503, con clase de cuenta D de deudor."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "Damos clic en Tratar partidas abiertas. Aparece la factura 1400000005, y el importe asignado es igual al importe del depósito: nada queda sin asignar."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "En el menú Documento elegimos Simular. El asiento cargo al banco y abono al cliente, ciento treinta y dos con veinticuatro cada uno."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Grabamos, y SAP avisa: documento 1400000006 contabilizado en la sociedad DLM1."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Para comprobarlo, en FBL5N escribimos el cliente 139503, todas las partidas, y F8."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "Las dos partidas, la factura y el cobro, salen en verde: están compensadas y el saldo es cero."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "Con doble clic sobre el cobro vemos la posición del cliente con su compensación. Esto fue SAR Solutions."
+ }
+]

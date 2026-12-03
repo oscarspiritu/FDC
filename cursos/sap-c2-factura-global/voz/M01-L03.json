@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Las ventas de mostrador se facturan a un cliente genérico: Público en General. Entramos a XD03, visualizar cliente, con la sociedad DLM1 y el área de ventas DLM1, 10, 00."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "En el campo Deudor escribimos 139509 y damos Enter."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "En la pestaña Dirección vemos el nombre, la calle, el código postal 03100 y Ciudad de México."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En la pestaña Datos de control, en Información fiscal, está el RFC genérico XAXX010101000 con el indicador Persona física marcado. Ese RFC es el que se usa para las ventas al público en general. Esto fue SAR Solutions."
+ }
+]

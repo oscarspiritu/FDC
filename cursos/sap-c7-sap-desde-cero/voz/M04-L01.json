@@ -1,0 +1,82 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Vamos a conocer las partes de la pantalla de SAP, sin tocar datos. La barra azul de hasta arriba es la barra de título; ahora dice SAP Easy Access."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 5,
+  "text": "Justo debajo está la barra de menús. Abrimos Menú y luego Favoritos para ver sus opciones."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "La siguiente es la barra de herramientas. A la izquierda el campo de comandos, donde escribes la clave de una transacción; junto a él, el botón verde de la palomita, que es Enter; y después los botones de guardar, regresar y otros."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Arriba a la derecha vemos ER1, que es el sistema, y 800, el mandante. Ahí también está el botón para crear una nueva sesión."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 32,
+  "text": "Abajo, el árbol del menú SAP. Abrimos la carpeta Logística para ver cómo está organizado y la cerramos."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Ahora escribimos VA03 en el campo de comandos y damos Enter. Se abre la transacción."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 52,
+  "text": "Con la flecha verde de regresar volvemos a la pantalla inicial."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 58,
+  "text": "Abajo está la barra de estado: aquí SAP te habla. Verde, todo salió bien; rojo, hubo un error."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En el menú Sistema están Crear sesión y Finalizar sesión."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Y aquí, el botón Salir del sistema; lo señalamos, pero no lo pulsamos. Esto fue SAR Solutions."
+ }
+]

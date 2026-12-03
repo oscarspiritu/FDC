@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En XD03 consultamos otra vez al cliente 139509. Se abre en Datos generales, pestaña Datos de control: el RFC XAXX010101000 y Persona física marcada."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 12,
+  "text": "En la pestaña Dirección, el nombre tal como está en el sistema, la dirección y el código postal 03100."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Abrimos los Datos del área de ventas, pestaña Ventas: la moneda es MXN."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "Y en la pestaña Factura: la condición de pago DL00, contado, que corresponde a pago en una sola exhibición, PUE; y el IVA y el IEPS con la clasificación uno, sujeto. Esto fue SAR Solutions."
+ }
+]

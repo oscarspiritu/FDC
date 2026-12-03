@@ -1,0 +1,130 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Esta práctica ocurre en el portal de pruebas de un proveedor de timbrado, sin validez fiscal. Filtramos por el folio 15: la global de doscientos veintinueve con diecinueve con los tickets 0201, 0202 y 0203. Son tres pasos, en este orden: facturar al cliente, emitir una global nueva sin ese ticket, y cancelar la original."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Paso uno, la factura a nombre del cliente. En Crear Factura elegimos al cliente de prueba y forma de pago 01, efectivo."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "Concepto: VENTA-G16, cantidad dos, precio veintiocho con cuarenta y seis; descripción Bebida energética 250 ml, venta de mostrador; y en No. de identificación, TICKET-0202. El total es sesenta y seis con cero tres."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Crear Factura, y luego Ver en consultar."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "Folio 43: la nominativa de sesenta y seis con cero tres."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "Paso dos, la global nueva. Cliente PUBLICO EN GENERAL, tipo Factura Global y forma de pago 01."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "En Información Global: periodicidad 02, semanal; mes 11; año 2026."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 130,
+  "text": "Y en Ver opciones adicionales, CFDI relacionados: el tipo 04, Sustitución de los CFDI previos, con el folio fiscal de la global original, la del folio 15."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 145,
+  "text": "Solo van los tickets 0201 y 0203, setenta y seis y setenta y cinco pesos: sin el 0202, que ya se facturó aparte. Total: ciento sesenta y tres con dieciséis."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 185,
+  "text": "Damos Crear Factura y el portal rechaza: el código postal del receptor es requerido. En el catálogo había dos clientes PUBLICO EN GENERAL y el primero no tenía código postal. En CFDI cuatro punto cero el domicilio fiscal del receptor es obligatorio."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 200,
+  "text": "Elegimos el cliente que sí tiene el código postal 42501. Al cambiar de cliente el portal borró la forma de pago y la Información Global, así que las capturamos otra vez: 01 y 02, 11, 2026."
+ },
+ {
+  "id": "12",
+  "file": "12.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 230,
+  "text": "Ahora sí: se generó exitosamente. Ver en consultar."
+ },
+ {
+  "id": "13",
+  "file": "13.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 245,
+  "text": "Folio 44: la global sustituta de ciento sesenta y tres con dieciséis, sin el ticket 0202, relacionada con el folio 15 con relación 04."
+ },
+ {
+  "id": "14",
+  "file": "14.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 275,
+  "text": "Paso tres, cancelar la original. Filtramos el folio 15 y lo abrimos."
+ },
+ {
+  "id": "15",
+  "file": "15.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 290,
+  "text": "Damos clic en Cancelar y elegimos el motivo 04: Operación nominativa relacionada en una factura global. Confirmamos con Sí. El portal responde: factura cancelada sin autorización."
+ },
+ {
+  "id": "16",
+  "file": "16.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 315,
+  "text": "En Consultar, el folio 15 aparece con la marca de comprobante cancelado. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Un cliente pide su factura de una venta que ya entró a la global. Primero hay que localizarla. En VA03 dejamos vacío el número de pedido, y en el campo Nº pedido cliente escribimos TICKET-0202 y damos clic en Ejecutar búsqueda."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 18,
+  "text": "Sale una entrada: TICKET-0202, solicitante 139509. Doble clic."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 33,
+  "text": "Es el pedido 20931: dos piezas de bebida energética por cincuenta y seis pesos con noventa y dos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Con F5 vemos el flujo: pedido 20931, entrega 80019912, factura global 90041268 y su documento contable, compensado. La venta ya va en una global timbrada y ya se cobró; eso define cómo atender la petición, y lo vemos en la siguiente lección. Esto fue SAR Solutions."
+ }
+]

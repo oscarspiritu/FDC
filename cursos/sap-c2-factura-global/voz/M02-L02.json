@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Para la factura global juntamos las ventas de mostrador en una sola factura. Entramos a VF04, tratar pool de facturación. En Solicitante escribimos 139509 y damos clic en Visualizar pool."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "La lista trae las seis entregas de Público en General pendientes de facturar."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Dejamos marcadas solo las tres de la semana uno, de la 80019908 a la 80019910. Se seleccionan arrastrando sobre las casillas del lado izquierdo."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "SAP arma una sola factura con tres posiciones: agua, cuarenta y siete con cincuenta; refresco, sesenta y uno con cuarenta; y galletas, sesenta y dos pesos, sin IVA."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "Grabamos: documento 90041267. Las tres entregas quedan con palomita verde, y las de la semana dos siguen pendientes. Esto fue SAR Solutions."
+ }
+]

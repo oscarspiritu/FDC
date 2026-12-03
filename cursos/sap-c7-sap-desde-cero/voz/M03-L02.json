@@ -1,0 +1,82 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Un cliente de Distribuidora La Mexicana nos manda un pedido. Para capturarlo, en el campo de comandos, arriba a la izquierda, escribimos VA01 y damos Enter."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "Esta es la pantalla Crear pedido de cliente. En Clase de pedido escribimos TA, pedido estándar. Y en la organización de ventas, DLM1; canal de distribución, 10; sector, 00."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En el campo Solicitante escribimos el cliente 139503, Tiendas La Esquina. SAP pregunta el área de ventas; elegimos DLM1, 10, 00."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Fíjate que SAP llena solo el destinatario, la condición de pago DL30, crédito a treinta días, y el Incoterm. En Nº pedido cliente escribimos la orden de compra del cliente: OC-ESQ-C7L2."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "En la tabla de abajo, en la columna Material, escribimos DLM-COM-01, y en Cantidad, doce. SAP avisa que falta la condición obligatoria PR00, que es el precio."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En este sistema de prácticas el precio no se propone solo: lo escribimos en la columna Importe, nueve pesos con cincuenta centavos. El valor neto pasa a ciento catorce pesos. En una empresa real el precio saldría solo de la lista de precios."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Damos clic en Grabar, el disquete. Aparece la ventana Remote Logon, propia del servidor de prácticas; siempre se cierra con Log off, y nunca se escribe nada ahí."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "En la barra de estado, abajo, SAP confirma: pedido estándar 20919 grabado."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 110,
+  "text": "Para consultarlo abrimos VA03. SAP propone el último pedido, el 20919, y damos Enter."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "Aquí está el pedido en modo visualizar: el cliente, el valor neto de ciento catorce pesos y la posición del agua. Esto fue SAR Solutions."
+ }
+]

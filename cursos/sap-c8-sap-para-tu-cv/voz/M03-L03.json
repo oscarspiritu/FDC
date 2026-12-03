@@ -1,0 +1,90 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Recorrerás la venta completa: pedido, entrega, factura y partida abierta. En VA01 escribimos la clase de pedido TA, la organización de ventas DLM1, el canal de distribución 10 y el sector 00."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 7,
+  "text": "En Solicitante escribimos el cliente 139505, Distribuciones Bajío, y en Nº pedido cliente su orden de compra OC-DB-1105. SAP trae solo del maestro la condición de pago DL30, crédito a treinta días, y el Incoterm EXW."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En la tabla de posiciones, en la columna Material, escribimos DLM-COM-06, arroz blanco de un kilo, y en Cantidad, diez piezas. SAP advierte que falta la condición obligatoria PR00, que es el precio."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "En este sistema de prácticas el precio no se propone solo, así que lo capturamos en la columna Importe: veinticinco pesos. La condición PR00 queda correcta y el valor neto es de doscientos cincuenta pesos. En una empresa real el precio sale de la lista de precios."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 98,
+  "text": "Grabamos. Si aparece la ventana Remote Logon, solo damos clic en Log off. SAP confirma: pedido estándar 20921 grabado."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 115,
+  "text": "Segundo paso, la entrega, en VL01N. Escribimos el puesto de expedición DLM1 y el pedido 20921, y damos Enter."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 130,
+  "text": "En la pestaña Picking escribimos la cantidad de picking, diez. El estatus de picking cambia a C, completo."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 148,
+  "text": "Damos clic en Contabilizar SM, que da salida a la mercancía. SAP responde: entrega 80019902 grabada."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 160,
+  "text": "Tercer paso, la factura, en VF01. SAP propone la entrega 80019902; damos Enter. Es una factura F2 de diez piezas por doscientos cincuenta pesos, con impuesto cero porque el arroz es un alimento con tasa cero."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 184,
+  "text": "Grabamos: documento 90041256."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 192,
+  "text": "Por último, en FBL5N vemos lo que el cliente 139505 nos debe: la partida abierta por doscientos cincuenta pesos, con la referencia a la factura 90041256, y vence el diez de diciembre. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Vemos la factura global de la semana dos en VF03, la 90041268: tres posiciones con su impuesto y un valor neto de doscientos siete pesos con noventa y dos centavos. SAP no timbra en este sistema, así que el CFDI se genera en el portal de pruebas de un proveedor de timbrado, sin validez fiscal."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 22,
+  "text": "En Crear Factura elegimos al cliente PUBLICO EN GENERAL. El tipo de comprobante cambia solo a Factura Global y aparece la sección Información Global."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "Abrimos Editar cliente solo para leer: RFC XAXX010101000, régimen 616, uso S01 y código postal 42501. Cerramos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "La forma de pago es 01, efectivo. En Información Global: periodicidad 02, semanal; mes 11, noviembre; año 2026. Con periodicidad semanal solo se captura el mes y el año, porque el CFDI no tiene campo para la semana."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Un concepto por ticket: tres líneas llamadas Venta, con la clave 01010101 y la unidad ACT, y en No. de identificación, el número de ticket: TICKET-0201, 0202 y 0203."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "Subtotal doscientos siete con noventa y dos más IVA veintiuno con veintisiete: doscientos veintinueve con diecinueve, igual que en SAP. Damos clic en Crear Factura."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 145,
+  "text": "El portal avisa que la factura se generó exitosamente. Damos clic en Ver en consultar."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 160,
+  "text": "Es la factura global, folio 15, del mes de noviembre de 2026, semanal, con cada ticket como concepto, su código QR y sus sellos. Esto fue SAR Solutions."
+ }
+]

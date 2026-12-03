@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Hay que comprobar que lo facturado coincide con lo depositado. En FBL5N, cliente 139509, partidas abiertas: tres globales por cobrar que suman cuatrocientos noventa y cinco con ochenta y uno."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Registramos el depósito del efectivo con F-28: referencia DEP-MOSTR-NOV, importe cuatrocientos noventa y cinco con ochenta y uno, a la cuenta de banco 113100, cliente 139509. En Tratar partidas abiertas se marcan las tres facturas y lo Sin asignar es cero."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "Simulamos: banco por cuatrocientos noventa y cinco con ochenta y uno, cliente por el mismo importe. Contabilizamos: documento 1400000025."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "Y en FBL3N, cuenta 113100, todas las partidas desde el once de noviembre, aparece el depósito de cuatrocientos noventa y cinco con ochenta y uno junto con los demás cobros. Las tres cifras coinciden. Esto fue SAR Solutions."
+ }
+]
