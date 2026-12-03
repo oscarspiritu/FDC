@@ -1,0 +1,13 @@
+{
+ "01": "Bienvenido a Sar Solutions. Estas son las diez transacciones que más vas a oír. Para saltar de una a otra escribimos en el campo de comandos barra n y su clave. La primera, uve, a cero uno: crear pedido de cliente. Aquí nace la venta.",
+ "02": "uve, ele cero uno ene: crear la entrega de salida; sacar la mercancía del almacén.",
+ "03": "uve, efe cero uno: crear la factura.",
+ "04": "migo: entrada de mercancías. Sirve para recibir, sacar o traspasar mercancía.",
+ "05": "eme, e dos uno ene: crear pedido, la compra al proveedor.",
+ "06": "eme, eme, be, e: resumen de stocks; cuánto hay en cada almacén.",
+ "07": "efe, be cero tres: visualizar documento; consultar una póliza contable.",
+ "08": "efe, be, ele cinco ene: lista de partidas individuales de deudores; lo que nos deben los clientes.",
+ "09": "eme, be cinco uno: lista de documentos de material; todos los movimientos de inventario.",
+ "10": "ese, e uno seis ene: visualización general de tablas, para consultar, solo lectura.",
+ "11": "Con barra n regresamos a la pantalla inicial. Esto fue Sar Solutions."
+}
