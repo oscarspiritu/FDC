@@ -1,0 +1,11 @@
+{
+ "01": "Bienvenido a Sar Solutions. En uve, a cero cinco, la lista de pedidos de cliente, escribimos la organización de ventas de, ele, eme uno, dejamos la opción Todos los pedidos de cliente y ejecutamos con efe ocho. Salen veinticinco pedidos.",
+ "02": "En el menú Lista elegimos Exportar y después Hoja de cálculo.",
+ "03": "Elige siempre el formato éxcel, open, equis, eme, ele, que termina en equis, ele, ese, equis. Así no se pierden columnas ni decimales.",
+ "04": "Escribimos el nombre del archivo, damos Guardar, y sap abre éxcel por sí solo.",
+ "05": "En éxcel, las columnas Documento de ventas, Posición y Solicitante llegan como texto: lo ves por el triángulo verde en la esquina de cada celda.",
+ "06": "Seleccionamos de de dos a efe dos seis, damos clic en el icono amarillo de advertencia y elegimos Convertir en número. Ya se pueden sumar y ordenar.",
+ "07": "Seleccionamos todo y damos doble clic en el borde entre dos encabezados de columna. Ajusta el ancho de todas.",
+ "08": "Con Control te convertimos el rango en tabla, que agrega filtros.",
+ "09": "En la flecha del filtro de Solicitante elegimos Ordenar de menor a mayor, y guardamos con Control ese. Los pedidos quedan ordenados por cliente. Esto fue Sar Solutions."
+}

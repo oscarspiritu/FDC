@@ -1,0 +1,7 @@
+{
+ "01": "Bienvenido a Sar Solutions. Con el archivo de pedidos de la lección anterior, damos clic en cualquier celda dentro de la tabla.",
+ "02": "En la pestaña Insertar damos clic en Tabla dinámica, elegimos Nueva hoja de cálculo y Aceptar. Aparece a la derecha el panel Campos de tabla dinámica.",
+ "03": "Arrastramos Solicitante a Filas, Material a Columnas, y Valor neto de la posición a Valores, que suma. Moneda del documento va a Filtros. Solicitante se arrastra, no se marca, porque si solo lo marcas éxcel lo suma como importe.",
+ "04": "En el filtro de Moneda elegimos eme, equis, ene, para no mezclar el pedido en dólares con los pesos.",
+ "05": "Y listo: el resumen por cliente y material, con un total general de tres mil ciento setenta y ocho pesos con doce centavos. Guardamos con Control ese. Esto fue Sar Solutions."
+}
