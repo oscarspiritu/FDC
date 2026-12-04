@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En F-28 capturamos fecha once de noviembre, referencia DEP-CDN-cero uno, banco 113100, importe doscientos setenta y ocho con cero cinco y cliente 139502."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En Tratar partidas, las tres facturas quedan asignadas: ciento treinta y dos con veinticuatro más treinta y cinco con sesenta y uno más ciento diez con veinte, doscientos setenta y ocho con cero cinco. Sin asignar: cero."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 32,
+  "text": "En Documento, Simular: banco y cliente, doscientos setenta y ocho con cero cinco."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Contabilizamos: documento 1400000015 en la sociedad DLM1."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 47,
+  "text": "En FBL5N, compensadas: las tres facturas y el pago DZ de doscientos setenta y ocho con cero cinco, el once de noviembre. También se ven la factura anulada 90041259 y su anulación. Saldo cero. Esto fue SAR Solutions."
+ }
+]

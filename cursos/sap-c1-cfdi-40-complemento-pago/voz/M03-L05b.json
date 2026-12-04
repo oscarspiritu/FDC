@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Esta práctica es en el portal de pruebas. En Crear Factura elegimos tipo Factura, cliente URE, forma de pago cero tres y método PUE."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Con el botón de más damos de alta el producto Anticipo: clave ochenta y cuatro millones ciento once mil quinientos seis, unidad ACT, descripción Anticipo del bien o servicio, cinco mil pesos, con IVA dieciséis por ciento y retención de IVA cuatro por ciento. Guardamos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "Subtotal cinco mil, IVA ochocientos, retención doscientos, total cinco mil seiscientos. Damos Crear Factura: folio cuarenta y siete."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "Creamos otra factura, forma noventa y nueve, método PPD. En opciones adicionales, CFDI relacionado: cero siete, CFDI por aplicación de anticipo, con el folio cuarenta y siete."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "El concepto es el flete por diez mil pesos con IVA dieciséis por ciento y retención cuatro por ciento: total once mil doscientos. Folio cuarenta y ocho."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 180,
+  "text": "Ahora una Nota de crédito, forma treinta, Aplicación de anticipos, método PUE, con relación cero siete al folio cuarenta y ocho."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 210,
+  "text": "El concepto es el anticipo por cinco mil pesos, con IVA y retención: total cinco mil seiscientos. Folio cuarenta y nueve."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 260,
+  "text": "En Consultar vemos los folios cuarenta y siete, cuarenta y ocho y cuarenta y nueve, con su relación cero siete y la retención de IVA en cada uno. Esto fue SAR Solutions."
+ }
+]

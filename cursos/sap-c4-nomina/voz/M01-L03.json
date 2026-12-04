@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PA30, Mantener datos maestros, escribimos el empleado 99137 y usamos la selección directa del infotipo."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 5,
+  "text": "Elegimos el infotipo cero cero catorce, Devengos y deducciones periódicos, y damos Crear. Capturamos el concepto mil trescientos, Despensa, por trescientos pesos. SAP avisa que es un registro para un pasado de nómina, con cálculo retroactivo. Grabamos: registro creado."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "Otra vez Crear en el cero cero catorce: concepto seis mil doscientos uno, Deducción sin demora, por ciento cincuenta pesos. Registro creado."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "Ahora el infotipo cero cero quince, Pago complementario. Capturamos el concepto mil cuatrocientos uno, Bono de asistencia, por quinientos pesos, con fecha quince de noviembre de dos mil veintiséis. Registro creado."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "Para ver el efecto, abrimos PC00_M32_CALC_SIMU con área DL, empleado 99137, log y prueba de SDI. Es la simulación del periodo veintiuno de dos mil veintiséis."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "En el log, en Lectura de otros pagos y deducciones, Nómina normal, abrimos P0014 y P0015 y damos Salida. La tabla trae los cuatro conceptos: cero ochocientos ochenta, Salario, siete mil quinientos; mil trescientos, Despensa, trescientos; mil cuatrocientos uno, Bono, quinientos; y seis mil doscientos uno, Deducción, ciento cincuenta con signo negativo. Esto fue SAR Solutions."
+ }
+]

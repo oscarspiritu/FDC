@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En SM30, vista V_T511P, Visualizar, con agrupación de países treinta y dos, están las constantes de nómina. La fila UMA, Unidad de Medida y Actualización, del primero de febrero de dos mil veintiséis al treinta y uno de diciembre de nueve mil novecientos noventa y nueve, vale ciento diecisiete con treinta y uno pesos."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En PC00_M32_CALC_SIMU capturamos el empleado 99137, el motivo AG cero uno, liquidación especial A, uno, catorce de noviembre de dos mil veintiséis, proceso de test y log. Al teclear el identificador se abre un momento la ayuda del tipo de nómina y se elige A."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 85,
+  "text": "El log dice un empleado correcto y un aviso de que la fecha de pago es inferior a la del último cálculo, normal en una simulación. En Pago de nómina extra, Tratamiento final, PRINT NP RT, Salida."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 110,
+  "text": "La RT trae el aguinaldo de siete mil quinientos, exento por tres mil quinientos diecinueve con treinta, gravado por tres mil novecientos ochenta con setenta, ISR del aguinaldo de setecientos trece con treinta y dos y neto de seis mil setecientos ochenta y seis con sesenta y ocho."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 140,
+  "text": "Regresamos a la selección: motivo RU cero uno, borramos el identificador y ponemos fecha treinta de noviembre de dos mil veintiséis."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 165,
+  "text": "El log dice pago de nómina extra el treinta de noviembre. En Tratamiento final, PRINT NP RT, Salida."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 185,
+  "text": "La RT de PTU trae M cuatrocientos diez, Reparto de utilidades, ocho mil pesos; exento, mil setecientos cincuenta y nueve con sesenta y cinco; gravado, seis mil doscientos cuarenta con treinta y cinco; ISR de la PTU, mil ciento dieciocho con treinta; y neto de seis mil ochocientos ochenta y uno con setenta. Esto fue SAR Solutions."
+ }
+]

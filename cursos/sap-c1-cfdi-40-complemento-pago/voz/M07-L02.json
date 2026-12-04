@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En XD03 abrimos el cliente 139510, DLM1, diez, cero cero, en Datos de área de ventas, pestaña Factura: Incoterm FCA Nuevo Laredo, DL treinta e impuestos exentos."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "En la pestaña Ventas, la moneda es USD."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En Datos generales, Dirección: Laredo, Texas, Estados Unidos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En Datos de control, el número de identificación fiscal uno es noventa y ocho guion siete seis cinco cuatro tres dos uno: es el Tax ID del extranjero."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "En MM03, material DLM-COM-01, en Selección de vistas elegimos Comercio exterior: Exportación, con los niveles centro DLM1, organización de ventas DLM1 y canal diez."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "En la pestaña Comercio exterior, Exportación, el código de mercancía es dos mil doscientos uno, diez, cero cero, Agua mineral y agua natural envasada, con unidad L y país de origen MX. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En este taller cerramos el mes. En VA01 la clase de pedido venía en LI, del último uso: la cambiamos a TA."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Cliente 139501, pedido AES-NOV-cero uno, veinte piezas, PR cero cero a nueve con cincuenta: valor neto ciento noventa pesos, condición DL treinta. El pedido estándar 20925 se ha grabado."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "En VL01N, picking de veinte y Contabilizar salida: la entrega 80019906 se grabó."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "En VF01: ciento noventa más impuesto de treinta con cuarenta. Documento 90041263 grabado."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "Otro pedido, cliente 139504, MLP-NOV-cero uno, treinta piezas a nueve con cincuenta: doscientos ochenta y cinco. El pedido 20926 se ha grabado."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 145,
+  "text": "Picking de treinta: la entrega 80019907 se grabó."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 165,
+  "text": "En VF01: doscientos ochenta y cinco más impuesto de cuarenta y cinco con sesenta. Documento 90041264 grabado. Esto fue SAR Solutions."
+ }
+]

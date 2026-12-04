@@ -1,0 +1,82 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En el menú SAP vamos a Recursos Humanos, Cálculo de la nómina, América, México. Ahí están las carpetas de Seguridad Social: el cálculo del SDI, PC00_M32_CCSD0, y la generación de notificaciones al IMSS, PC00_M32_CAFL0."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Ejecutamos PC00_M32_CCSD0 con área DL, empleado 99137, log, y Cálculo de salario diario integrado, pero sin proceso de test. SAP responde: se debe ejecutar la nómina en modo prueba para calcular el SDI."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Lo repetimos con Proceso de test y Cálculo de salario diario integrado, y ejecutamos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "El log dice: un empleado correcto, periodos veintiuno y veintidós de dos mil veintiséis. En Tratamiento final, MXSJC, Finalizar cálculo de SDI."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "En el detalle del cálculo del salario diario integrado base de cotización, al primero y al dieciséis de noviembre: SDI fijo, quinientos treinta y seis con noventa y nueve; variable, cero; tope mínimo, ciento veintidós con sesenta y uno; tope máximo, dos mil setecientos catorce con veinticinco; y SBC, quinientos treinta y seis con noventa y nueve."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 145,
+  "text": "Ahora PC00_M32_CAFL0, con otro periodo, del primero al treinta de noviembre, formato Preliminar, que no genera archivos, con altas, modificaciones y bajas."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 170,
+  "text": "En Altas aparece el empleado 99137, válida desde el primero de noviembre, con SBC de quinientos veinte con cincuenta y cinco."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 190,
+  "text": "Modificaciones y bajas están vacías."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 205,
+  "text": "En Avisos: el aviso con fecha de movimiento primero de noviembre es extemporáneo respecto a la fecha actual, dieciséis de noviembre."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 220,
+  "text": "En Errores y advertencias: no existe documento de identificación, infotipo cero uno ochenta y cinco, subtipo cero dos, el RFC. Falta ese dato. Esto fue SAR Solutions."
+ }
+]

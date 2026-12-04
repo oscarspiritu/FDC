@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo cero doscientos sesenta y siete, subtipo M cuatrocientos diez, damos Crear."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "En Crear pagos complementarios de nómina especial: importe ocho mil pesos y motivo RU cero uno. La fecha de pago, treinta de noviembre de dos mil veintiséis, y el tipo de nómina A los propone el sistema. Grabamos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En PC00_M32_CALC_SIMU, con DL, el empleado 99137, motivo de liquidación especial RU cero uno, liquidación especial A, treinta de noviembre de dos mil veintiséis, proceso de test y log. Sin cálculo de SDI, que SAP no permite en nómina especial."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "La estadística dice un empleado procesado correctamente. Abrimos Cálculo de impuestos, MXTAX, Calcula retenciones a cuenta de ISR."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "En Salida: reparto de utilidades, barra cuatrocientos cincuenta y cuatro, ocho mil pesos; exento, mil seiscientos veintiocho con cincuenta y cinco; base gravada, seis mil trescientos setenta y uno con cuarenta y cinco; impuesto del reparto, ciento veintidós con treinta y cinco, que es también el impuesto total. Esto fue SAR Solutions."
+ }
+]

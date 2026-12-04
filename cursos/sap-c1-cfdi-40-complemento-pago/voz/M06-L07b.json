@@ -1,0 +1,114 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Esta práctica es en el portal de pruebas. Crear Factura, cliente URE180429TM6, tipo Complemento de pago."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Caso uno. Pago: fecha once de noviembre, forma cero tres, monto dieciocho, operación ERR-PUE-treinta y dos. La factura original es el folio treinta y dos, que es PUE."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Importe pagado dieciocho. Damos Crear Factura."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "En Consultar, folio cuarenta: se timbró. El PAC no revisa si la factura relacionada es PUE."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "Cancelamos el folio cuarenta con motivo cero dos y Sí. Factura cancelada sin autorización. OK."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 145,
+  "text": "Caso dos. Complemento con fecha once de noviembre, forma cero tres, monto ciento sesenta y tres con veinte, DEP-MLP-cero dos, factura original folio treinta y tres."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 180,
+  "text": "Facturama propone parcialidad tres y saldo anterior cero. El importe pagado es ciento sesenta y tres con veinte."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 190,
+  "text": "Damos Crear Factura y sale: fueron encontrados estos errores. El primero: el saldo anterior debe ser mayor a cero. La factura ya estaba liquidada y no queda saldo que pagar."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 210,
+  "text": "Caso tres. Cerramos el aviso. Capturamos un UUID inventado, uno uno uno uno uno uno uno uno guion dos dos dos dos, folio noventa y nueve, saldo anterior ciento sesenta y tres con veinte, parcialidad uno y pagado ciento sesenta y tres con veinte."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 240,
+  "text": "Al crear la factura, el monto aparece como NaN y dice: Formato incorrecto."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 255,
+  "text": "Ponemos otra vez la moneda MXN y el monto ciento sesenta y tres con veinte, y damos Crear Factura."
+ },
+ {
+  "id": "12",
+  "file": "12.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 265,
+  "text": "Se timbró el complemento con una factura que no existe."
+ },
+ {
+  "id": "13",
+  "file": "13.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 275,
+  "text": "En el folio cuarenta y uno: Complemento P con el documento relacionado inventado."
+ },
+ {
+  "id": "14",
+  "file": "14.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 300,
+  "text": "Lo cancelamos con motivo cero dos y Sí. Factura cancelada sin autorización. OK. Esto fue SAR Solutions."
+ }
+]

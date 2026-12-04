@@ -1,0 +1,26 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU capturamos DL, el periodo actual y el empleado 99137, con proceso de test, log, y Cálculo de SDI con Prueba de SDI."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En el log, en Cálculo de Seguridad Social, MXSI, Calcula bases y contribuciones del IMSS, damos Salida. El salario diario integrado es quinientos veinte con cincuenta y cinco. Hay quince días base y días cotizados por ramo: trece o doce, por la falta y la incapacidad capturadas en el módulo cuatro."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Seguimos en la salida. Las bases por ramo: enfermedad, seis mil setecientos sesenta y siete con quince; invalidez, seis mil doscientos cuarenta y seis con sesenta; riesgo de trabajo, igual; SAR, siete mil doscientos ochenta y siete con setenta; cesantía e Infonavit, seis mil doscientos cuarenta y seis con sesenta. Las cuotas del patrón y del trabajador van de la barra trescientos cuarenta a la trescientos cincuenta y siete. La aportación patronal es mil veintiséis con setenta y cinco, y la del trabajador, ciento sesenta y uno con setenta y cuatro. Esto fue SAR Solutions."
+ }
+]

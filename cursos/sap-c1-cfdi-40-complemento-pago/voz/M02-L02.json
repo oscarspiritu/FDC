@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En la transacción XD03, Visualizar cliente, escribimos el deudor 139501, sociedad DLM1, área de ventas DLM1, diez, cero cero."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "En la pestaña Dirección están el nombre, Abarrotes El Sol S.A. de C.V., y el código postal cero seis mil seiscientos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En Datos de control, en Información fiscal, el número de identificación fiscal uno es el RFC AES cero uno cero uno cero uno AB uno, de doce caracteres: persona moral. La casilla Persona física está sin marcar."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "Con otro cliente, el 139508: su RFC tiene trece caracteres, FIFC ochocientos cero uno cero uno AB uno, y Persona física está marcada. En Dirección, el código postal es cincuenta mil."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "El 139509 es Público en General: código postal cero tres mil cien, RFC genérico X A X X cero uno cero uno cero uno cero cero cero, con Persona física marcada. Esto fue SAR Solutions."
+ }
+]

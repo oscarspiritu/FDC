@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PA30 escribimos el empleado 99137, el infotipo cero trescientos setenta, subtipo cero cero cero uno, y damos Crear."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Capturamos los datos del crédito Infonavit: número, fecha, importe, el veinte por ciento y la distribución A. Grabamos: registro creado."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "En PC00_M32_CALC_SIMU, con DL, el empleado 99137, proceso de test, log, y Cálculo de SDI con Prueba de SDI."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 85,
+  "text": "En el log abrimos Cálculo de deducciones de crédito INFO/FONA, ELSE, P cero trescientos setenta, y damos Salida. La tabla trae: aportación del crédito, barra trescientos ochenta y uno, mil quinientos sesenta y uno con sesenta y cinco; seguro de vivienda, barra trescientos ochenta y siete, quince; y el saldo, barra trescientos ochenta y tres, doscientos cuarenta y ocho mil cuatrocientos treinta y ocho con treinta y cinco. Esto fue SAR Solutions."
+ }
+]

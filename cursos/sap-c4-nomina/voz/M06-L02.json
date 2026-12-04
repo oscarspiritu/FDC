@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU hacemos la selección con log, sin marcar el cálculo del SDI."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 5,
+  "text": "Al ejecutar, el log marca un error en Procesar datos básicos, P cero trescientos setenta y dos, Lectura de datos del salario diario integrado: no existen datos relevantes en el infotipo cero trescientos setenta y dos para el primero de noviembre de dos mil veintiséis. El empleado queda rechazado."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "La causa: el empleado no tiene infotipo cero trescientos setenta y dos, el del SDI."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Regresamos y marcamos Cálculo de salario diario integrado y Prueba de SDI, sin update. Así la nómina calcula el SDI."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Ejecutamos y en Cálculo de Seguridad Social, MXSI, Salida: el SDI ya se calcula. SDI fijo, quinientos veinte con cincuenta y cinco; salario diario, quinientos; quince días cotizados. Esto fue SAR Solutions."
+ }
+]

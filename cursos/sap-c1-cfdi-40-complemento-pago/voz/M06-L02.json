@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En F-28, Pago entrante, capturamos los datos de cabecera: fecha once de noviembre de dos mil veintiséis y referencia DEP-AES-cero uno."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "En los datos bancarios: cuenta 113100 e importe doscientos sesenta y uno."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "En Selección de partidas abiertas: cuenta 139501, clase D."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 22,
+  "text": "En Tratar partidas, la factura 1400000009, de doscientos sesenta y uno, queda asignada. Sin asignar: cero."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 32,
+  "text": "En Documento, Simular: cargo, clave cuarenta, banco 113100 por doscientos sesenta y uno; abono, clave quince, cliente 139501 por doscientos sesenta y uno."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Contabilizamos con Control S: el documento 1400000010 se contabilizó en la sociedad DLM1."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 52,
+  "text": "En FBL5N, partidas compensadas: la RV 1400000009, de la factura 90041258, y la DZ 1400000010, en verde, compensadas el once de noviembre. El saldo es cero. Esto fue SAR Solutions."
+ }
+]

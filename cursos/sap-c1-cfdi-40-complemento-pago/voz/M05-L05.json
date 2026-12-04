@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VF01 facturamos la entrega 80019899: factura F dos, diez piezas, noventa y cinco más quince con veinte. Documento 90041259 grabado."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 36,
+  "text": "Para anularla, usamos VF11, Anular factura, con el documento 90041259, y Enter."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 47,
+  "text": "Se ven la factura F uno y la Anulación de factura, las dos por noventa y cinco."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 58,
+  "text": "Grabamos: documento 90041260 grabado. Es la anulación."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 72,
+  "text": "La misma entrega 80019899 vuelve a estar pendiente de facturar. Facturamos otra vez: documento 90041261, la factura sustituta."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 96,
+  "text": "En VA03, pedido 20918, flujo de documentos: pedido, entrega, factura 90041259 compensada, anulación 90041260 compensada y factura 90041261, con documento contable 1400000014, no compensado. Esto fue SAR Solutions."
+ }
+]

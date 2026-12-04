@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Esta práctica es en el portal de pruebas. En el borrador del grupo, el recibo de la trabajadora de prueba tiene percepciones, deducciones y Otro pago cero cero dos en cero."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "Editamos Otro pago: ponemos importe de quinientos pesos y subsidio causado en cero, y damos Guardar cambios. El total sube a siete mil cuatrocientos siete con cincuenta y tres."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Guardar y revisar, Generar grupo de nóminas, Generar. La revisión muestra otros pagos de quinientos y total de siete mil cuatrocientos siete con cincuenta y tres."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "En Historial, Actualizar y expandir: estatus Con errores. En el folio dos: la solicitud no es válida; el monto no puede ser mayor que el subsidio. Error al timbrar."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "Con el lápiz editamos Otro pago cero cero dos: importe cero. Guardar cambios. El total vuelve a seis mil novecientos siete con cincuenta y tres."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "Guardar y revisar, Generar: confirmamos el timbrado de un recibo por seis mil novecientos siete con cincuenta y tres."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "En Historial, Actualizar: Timbrado completo, folio dos, emitido correctamente. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU capturamos el área DL, el periodo actual y el empleado 99137. Marcamos Proceso de test, Visualizar log, y Cálculo de SDI con Prueba de SDI, sin update."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "El empleado ahora aparece en Números de personal con éxito, periodo veintiuno de dos mil veintiséis, regular. Cerramos los nodos de deducciones, Seguridad Social y provisiones para ver el resumen."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Abrimos Cálculo de impuestos, MXTAX, Calcula retenciones a cuenta de ISR, y damos Salida. Base gravada, barra cuatrocientos, seis mil quinientos; base exenta, barra cuatrocientos treinta, trescientos; impuesto, barra cuatrocientos cuarenta, quinientos cuatro con ocho centavos; e impuesto marginal, cuatro con ochenta y nueve."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "En Tratamiento final, PRINT NP RT, Tabla de resultados: barra cuatrocientos, seis mil quinientos; ISR bruto, quinientos cuatro con ocho; neto legal, barra quinientos cincuenta, cinco mil novecientos noventa y cinco con noventa y dos; transferencia, cinco mil ochocientos cuarenta y seis. No aparece un concepto de subsidio. Esto fue SAR Solutions."
+ }
+]

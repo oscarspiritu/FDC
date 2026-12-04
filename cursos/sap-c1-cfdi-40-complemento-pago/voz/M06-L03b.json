@@ -1,0 +1,114 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Esta práctica es en el portal de pruebas. En Consultar, el folio treinta y tres es la factura PPD de trescientos trece con veinte, de detergente, sin pagos."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En Crear Factura, cliente URE180429TM6, tipo Complemento de pago."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "Pago uno: fecha once de noviembre de dos mil veintiséis y forma cero tres."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Monto ciento cincuenta, operación DEP-MLP-cero uno, y como factura original el folio treinta y tres."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En el documento relacionado: parcialidad uno, saldo anterior trescientos trece con veinte, pagado ciento cincuenta, insoluto ciento sesenta y tres con veinte. El IVA: base ciento veintinueve con treinta y uno, IVA veinte con sesenta y nueve."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Damos Crear Factura: el complemento uno, folio treinta y siete. Luego Crear nueva factura."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "De nuevo cliente URE, tipo Complemento de pago."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "Pago dos: fecha once de noviembre, forma cero tres, monto ciento sesenta y tres con veinte, operación DEP-MLP-cero dos. Buscamos la factura original."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 115,
+  "text": "El navegador tarda en responder; en el video se recortó la espera."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 275,
+  "text": "Buscamos por URE y elegimos el folio treinta y tres."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 295,
+  "text": "Facturama llena solo: parcialidad dos, saldo anterior ciento sesenta y tres con veinte, pagado ciento sesenta y tres con veinte, insoluto cero. El IVA: base ciento cuarenta con sesenta y nueve, IVA veintidós con cincuenta y uno."
+ },
+ {
+  "id": "12",
+  "file": "12.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 305,
+  "text": "El formulario está completo."
+ },
+ {
+  "id": "13",
+  "file": "13.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 405,
+  "text": "Damos Crear Factura: su factura se ha generado exitosamente. Ver en consultar."
+ },
+ {
+  "id": "14",
+  "file": "14.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 425,
+  "text": "En el folio treinta y ocho: Complemento P, total cero. Abajo: forma cero tres, DEP-MLP-cero dos, monto ciento sesenta y tres con veinte, y el documento relacionado, folio treinta y tres, parcialidad dos, insoluto cero. Esto fue SAR Solutions."
+ }
+]

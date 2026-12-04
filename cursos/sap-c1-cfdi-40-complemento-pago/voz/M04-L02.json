@@ -1,0 +1,90 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Este video junta los diez rechazos más comunes al timbrar. Todo es en ambiente de pruebas, sin validez fiscal."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 6,
+  "text": "Uno: el nombre del receptor no corresponde al RFC. El mensaje dice que debe pertenecer al nombre asociado al RFC registrado."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 29,
+  "text": "Dos: el código postal del receptor. El domicilio fiscal debe encontrarse en la lista de RFC inscritos no cancelados."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 52,
+  "text": "Tres: exportación sin complemento. El error CFDI cuarenta mil ciento veintidós avisa que exportación cero dos exige el Complemento de Comercio Exterior."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 76,
+  "text": "Cuatro: factura global sin información global: un receptor público en general sin el nodo de Información global."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "Cinco: periodicidad cero cinco sin el régimen seiscientos veintiuno. La periodicidad bimestral es solo para ese régimen."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 121,
+  "text": "Seis: el año de la global no corresponde al ejercicio de la fecha de emisión."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 144,
+  "text": "Siete: en la Carta Porte, el código postal de una ubicación no existe en el catálogo o no corresponde con estado y municipio."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 171,
+  "text": "Ocho y nueve, del complemento de pago: el importe pagado debe ser menor o igual al saldo anterior, y la fecha del pago no debe ser futura."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 196,
+  "text": "Diez: el saldo anterior debe ser mayor a cero; la factura ya estaba liquidada."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 217,
+  "text": "Antes de timbrar, revisa estos diez puntos. Esto fue SAR Solutions."
+ }
+]

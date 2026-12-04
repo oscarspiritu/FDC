@@ -1,0 +1,114 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En F-29, Anticipo del cliente, capturamos la cabecera: fecha dieciséis de noviembre de dos mil veintiséis, referencia ANT-FLT-cero cero cero uno, cliente 139504 con indicador A, y banco 113100 por cinco mil seiscientos: lo que realmente se cobró."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "En la posición, el anticipo es de cinco mil ochocientos, con indicador VK y calcular impuestos: el impuesto sale de ochocientos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "Al simular, el saldo es doscientos: es la retención que el cliente no pagó."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "Agregamos otra posición: clave cuarenta, cuenta 154150, doscientos pesos, sin indicador de IVA, con el texto IVA retenido cuatro por ciento sobre anticipo."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "Al simular, son cinco partidas con saldo cero. Grabamos: documento 1400000032."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 115,
+  "text": "Ahora la factura, en FB70: cliente 139504, referencia FLT-cero cero cero uno, importe once mil doscientos. Aviso: existen cinco mil ochocientos pesos de anticipo."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 135,
+  "text": "Las partidas: la cuenta 809000 al haber por diez mil, con VK, y la 154150 al debe por cuatrocientos."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 155,
+  "text": "En el detalle de la 809000, en Objeto PA, capturamos cliente, organización DLM1, canal diez y sector cero cero: la cuenta de ingresos pide imputación de costes."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 180,
+  "text": "En la pestaña Impuestos, VK por mil seiscientos."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 190,
+  "text": "Al simular: cliente, once mil doscientos; ingreso, diez mil; retención, cuatrocientos; IVA, mil seiscientos. Documento 1800000000."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 210,
+  "text": "En F-39, cliente 139504, factura 1800000000, referencia APL-ANT-cero cero cero uno. En Tratar anticipos, trasladado: cinco mil ochocientos."
+ },
+ {
+  "id": "12",
+  "file": "12.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 235,
+  "text": "Agregamos la clave cero uno al cliente por doscientos, con el texto Retención del anticipo ya incluida en la factura, y la clave cincuenta a la 154150 por doscientos, Reverso IVA retenido del anticipo. Seis partidas, saldo cero."
+ },
+ {
+  "id": "13",
+  "file": "13.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 265,
+  "text": "Grabamos: documento 1600000000."
+ },
+ {
+  "id": "14",
+  "file": "14.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 275,
+  "text": "En FBL5N, cliente 139504, todas las partidas al diecisiete de noviembre, con operaciones CME: las partidas normales son once mil doscientos menos cinco mil ochocientos más doscientos, cinco mil seiscientos por cobrar. El anticipo A, cinco mil ochocientos y menos cinco mil ochocientos, está compensado. Esto fue SAR Solutions."
+ }
+]

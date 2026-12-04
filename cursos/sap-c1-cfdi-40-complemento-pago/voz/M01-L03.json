@@ -1,0 +1,74 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En SAP, en VF03, Visualizar factura, abrimos la 90041254: una factura normal, sin anulación."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Ahora la 90041259. En su flujo de documentos vemos que tiene una anulación, la 90041260: en SAP queda anulada, pero falta ver el estatus de su CFDI."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "Para eso vamos a Facturama, Consultar. Es la lista de facturas emitidas. Abrimos Más filtros y elegimos Status."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "Con Status Activas aparecen solo los CFDI vigentes."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "Con Canceladas aparecen los folios diecisiete, catorce, trece, diez y cuatro, con borde rojo."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "Con Pendientes no hay facturas: ninguna cancelación espera respuesta."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 115,
+  "text": "Abrimos el folio cuatro: su UUID empieza con cincuenta y tres d sesenta cero once, hay un botón Acuse y la marca Comprobante cancelado."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 155,
+  "text": "El folio cinco está vigente y trae un folio relacionado, el cincuenta y tres d sesenta cero once, con relación cero cuatro."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 185,
+  "text": "El folio tres está vigente; su total, trescientos trece con veinte, es el de la factura 90041254. Esto fue SAR Solutions."
+ }
+]

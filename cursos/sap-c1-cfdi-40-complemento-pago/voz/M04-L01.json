@@ -1,0 +1,90 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Esta práctica es en el portal de pruebas. En Crear Factura usamos un cliente de prueba con datos erróneos, PUE, forma cero tres y un detergente por cincuenta y dos con veinte."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Primer rechazo: el campo Nombre del receptor debe pertenecer al nombre asociado al RFC registrado en el campo RFC del receptor. Damos OK."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "Editamos al cliente: corregimos el nombre a UNIVERSIDAD ROBOTICA ESPAÑOLA, guardamos y reenviamos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "Segundo rechazo: el domicilio fiscal del receptor debe encontrarse en la lista de RFC inscritos no cancelados en el SAT. OK."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "El código postal estaba mal: cambia de cero mil mil a ochenta y seis mil novecientos noventa y uno. Guardamos y reenviamos."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "Se timbra el folio diez, aunque el régimen del receptor sigue en seiscientos veintiséis. Ver en consultar."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 110,
+  "text": "En el detalle del folio diez, el receptor tiene régimen seiscientos veintiséis."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 135,
+  "text": "Lo cancelamos con el motivo cero dos, comprobante emitido con errores sin relación. Factura cancelada sin autorización."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 160,
+  "text": "En Crear Factura, con el mismo cliente, damos Editar Cliente, cambiamos el régimen a seiscientos uno y guardamos."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 195,
+  "text": "Detergente por cincuenta y dos con veinte: Crear Factura."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 215,
+  "text": "En el folio once, la factura correcta: receptor UNIVERSIDAD ROBOTICA ESPAÑOLA, código postal ochenta y seis mil novecientos noventa y uno, régimen seiscientos uno. Esto fue SAR Solutions."
+ }
+]

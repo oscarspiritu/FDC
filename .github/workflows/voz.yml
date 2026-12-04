@@ -38,7 +38,7 @@ jobs:
       MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
       MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
       MODAL_QWEN3_TTS_ENDPOINT_URL: ${{ secrets.MODAL_QWEN3_TTS_ENDPOINT_URL }}
-      MODAL_TOPE_DIA: "3"
+      MODAL_TOPE_DIA: "6"
       MODAL_TOPE_MES: "23"
     steps:
       - name: Revisar autorización y secretos

@@ -1,0 +1,90 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En FBL5N vemos las partidas del cliente 139510: la factura y el cobro."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 5,
+  "text": "En VF03, la factura 90041262: agua purificada en dólares."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En Pasar a, Cabecera, Comercio exterior y Aduana, están los datos de exportación de la factura en SAP."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 41,
+  "text": "Pasamos al portal de pruebas. En Crear Factura: tipo Factura, cliente SOUTHWEST GROCERS INC, moneda USD y exportación cero dos."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Rechazo CFDI cuarenta mil ciento veintidós: cuando se registre el valor cero dos, se debe incluir el Complemento para Comercio Exterior. OK."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "Cambiamos el tipo a Factura Comercio Exterior; la exportación queda en cero dos, Definitiva A uno."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "En Complementos: clave de pedimento A uno, Incoterm FCA, tipo de cambio en dólares, el domicilio del emisor, código postal cuarenta y dos mil quinientos uno, y el del receptor, Laredo, Texas, Estados Unidos."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 160,
+  "text": "Volvemos a agregar el producto para que aparezcan los campos de mercancía: número de identificación, fracción dos mil doscientos uno, diez, cero dos, cero uno, cantidad y unidad de aduana, y valor en dólares."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 210,
+  "text": "Enviamos al PAC."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 215,
+  "text": "Su factura se ha generado exitosamente. Ver en consultar."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 225,
+  "text": "En el folio doce: Factura Comercio Exterior, exportación cero dos, pedimento A uno, FCA, tipo de cambio dieciocho con seis seis siete ocho, los domicilios, la mercancía, total cincuenta y cinco dólares, QR y sellos. Esto fue SAR Solutions."
+ }
+]

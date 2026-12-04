@@ -1,0 +1,74 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En SAP, FBL5N, cliente 139501, DLM1, con las partidas compensadas el once de noviembre, damos F8."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 12,
+  "text": "La RV 1400000009, de la factura 90041258, por doscientos sesenta y uno, y la DZ 1400000010, menos doscientos sesenta y uno, compensadas. Saldo cero."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "Pasamos al portal de pruebas. En Consultar, la factura PPD, folio seis, de doscientos sesenta y uno."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 38,
+  "text": "Con el botón Pagar cuatro punto cero, Pagar esta factura, se abre el Complemento de pago con la factura seis ya relacionada."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Pago uno: fecha once de noviembre de dos mil veintiséis, forma de pago cero tres, monto doscientos sesenta y uno y número de operación DEP-AES-cero uno."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "En Documentos relacionados: el UUID de la factura seis, parcialidad uno, saldo anterior doscientos sesenta y uno, importe pagado doscientos sesenta y uno y saldo insoluto cero. El IVA: base doscientos veinticinco, IVA treinta y seis."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "Su factura se ha generado exitosamente. Ver en consultar."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "En el folio siete: Complemento de pago, efecto P, uso CP cero uno, concepto Pago, total cero con moneda XXX, y su folio fiscal."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 140,
+  "text": "Abajo: forma de pago cero tres, DEP-AES-cero uno, fecha, monto doscientos sesenta y uno, y el documento relacionado con saldo anterior, pagado e insoluto. También el QR y los sellos. Esto fue SAR Solutions."
+ }
+]

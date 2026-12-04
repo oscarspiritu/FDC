@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Esta práctica es en el portal de pruebas. En Consultar, el folio veintitrés es una factura PPD de ciento treinta y dos con veinticuatro, sin pago."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En Pagar cuatro punto cero, Pagar esta factura, se abre el formulario con la factura relacionada: saldo anterior ciento treinta y dos con veinticuatro, parcialidad uno."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Capturamos fecha, forma cero tres, monto ciento cincuenta y número de operación."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "El importe pagado, ciento cincuenta, deja un saldo insoluto de menos diecisiete con setenta y seis. El IVA: ciento veintinueve con treinta y uno y veinte con sesenta y nueve."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Damos Crear Factura y sale: fueron encontrados estos errores. Uno: el importe pagado debe ser menor o igual al saldo anterior. No se puede pagar más de lo que se debe en esa factura. Dos: la fecha del pago no debe ser futura. La fecha era la de hoy, pero la hora todavía no llegaba; hay que revisar también la hora."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "Corregimos: fecha trece de noviembre, monto ciento treinta y dos con veinticuatro, pagado ciento treinta y dos con veinticuatro, insoluto cero. IVA ciento catorce y dieciocho con veinticuatro."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "Su factura se ha generado exitosamente. Ver en consultar."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 140,
+  "text": "En el folio veintiocho: Complemento P, forma cero tres, DEP-URE-F veintitrés, monto ciento treinta y dos con veinticuatro. Documento relacionado, folio veintitrés, saldo anterior, pagado e insoluto cero. Esto fue SAR Solutions."
+ }
+]

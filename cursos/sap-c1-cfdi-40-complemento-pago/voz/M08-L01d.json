@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VF03, la factura 90041263: veinte piezas, ciento noventa más treinta con cuarenta."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 12,
+  "text": "La 90041266: treinta piezas, doscientos ochenta y cinco más cuarenta y cinco con sesenta."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 22,
+  "text": "En el portal de pruebas, Crear Factura: cliente de prueba, noventa y nueve y PPD, DLM-COM-01 por veinte. En opciones adicionales ponemos Exportación cero dos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Rechazo: falta el Complemento para Comercio Exterior."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "Cambiamos Exportación a cero uno y damos Crear Factura: su factura se ha generado exitosamente. Folio veinticuatro."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "Crear nueva factura: DLM-COM-01 por treinta. Folio veinticinco."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 170,
+  "text": "En Consultar, los folios veinticuatro y veinticinco están vigentes, con los mismos totales que SAP. Esto fue SAR Solutions."
+ }
+]

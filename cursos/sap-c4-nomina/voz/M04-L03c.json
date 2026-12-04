@@ -1,0 +1,74 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En Excel, hoja Horas extra, están los datos: la UMA, el tope de cinco UMA, el salario mínimo, el límite de nueve horas dobles y los dos casos."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 3,
+  "text": "La hora normal es el salario entre ocho: sesenta y dos con cincuenta. El total de la semana es once horas."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 9,
+  "text": "Con las fórmulas MIN del total y nueve, y MAX del total menos nueve y cero, salen nueve horas dobles y dos triples."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 17,
+  "text": "Nueve por sesenta y dos con cincuenta por dos: mil ciento veinticinco. Dos por sesenta y dos con cincuenta por tres: trescientos setenta y cinco."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 23,
+  "text": "En el caso A, el cincuenta por ciento es quinientos sesenta y dos con cincuenta y no llega al tope. En el caso B, el cincuenta por ciento es mil ciento veinticinco, pero el tope es quinientos ochenta y seis con cincuenta y cinco."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 33,
+  "text": "El gravado es novecientos treinta y siete con cincuenta y dos mil cuatrocientos trece con cuarenta y cinco: las triples siempre gravan."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 36,
+  "text": "SAP exenta mil ciento veinticinco en el nueve mil ciento veinte; debería ser quinientos sesenta y dos con cincuenta. La diferencia, quinientos sesenta y dos con cincuenta, se va a la base de ISR."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Cambiamos el sábado a cero horas: el total es nueve, todo dobles y triples en cero. Deshacemos el cambio."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "La exención solo aplica dentro de los límites de la ley: tres horas al día, tres veces por semana, y con tope semanal. Revisa siempre la ley vigente. Esto fue SAR Solutions."
+ }
+]

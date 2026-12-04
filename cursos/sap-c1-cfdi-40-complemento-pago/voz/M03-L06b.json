@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En SAP, VF03, escribimos la factura 90041254 y damos Enter."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 8,
+  "text": "El resumen: cliente 139504, seis piezas de detergente, valor neto doscientos setenta e impuesto cuarenta y tres con veinte."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 22,
+  "text": "Minimizamos SAP: queda el sandbox de Facturama, dev punto facturama punto mx."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En Crear Factura, el emisor de prueba EKU nueve cero cero tres uno siete tres C nueve, el cliente URE, método PPD y forma de pago noventa y nueve."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "El producto DLM-COM-08, Detergente en polvo de un kilo, clave cuarenta y siete millones ciento treinta y un mil ochocientos once, unidad H87, cantidad seis. Subtotal doscientos setenta, IVA cuarenta y tres con veinte, total trescientos trece con veinte."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Damos Crear Factura: su factura se ha generado exitosamente. Ver en consultar."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "En el folio tres, el detalle: el folio fiscal, el UUID que empieza con b cero ocho nueve cinco c ocho tres, el certificado, los conceptos y el IVA."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "Abajo: el código QR, la cadena original del complemento de certificación, el sello digital del CFDI y del SAT, la fecha de certificación y el RFC del PAC. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En Excel están los datos del caso, los días de servicio, el factor de integración y el SDI, el tope de prima de antigüedad, cada concepto con su fórmula, los totales del finiquito y la liquidación, una columna con el concepto de nómina de SAP y las notas de criterio."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En SAP, PA40, Medidas de personal, para el empleado 99138: medida Rescisión del contrato, desde el primero de diciembre de dos mil veintiséis, motivo cero tres, Despido. La asignación organizativa trae el área de nómina DL. Se delimitan el sueldo base, cero cero cero ocho, y los elementos del contrato, cero cero dieciséis, y se omiten contingentes y órdenes de personal."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 160,
+  "text": "En PA30, infotipo cero cero quince, capturamos los cinco conceptos con fecha treinta de noviembre de dos mil veintiséis y vemos la lista."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 260,
+  "text": "En PC00_M32_CALC_SIMU, con DL, el empleado 99138, log y cálculo de SDI en prueba, corre sin errores, periodos veintiuno y veintidós de dos mil veintiséis."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 290,
+  "text": "En Tratamiento final, la RT del periodo veintidós: bruto de cuarenta y cinco mil ciento cincuenta y ocho con setenta, seis mil de la quincena más treinta y nueve mil ciento cincuenta y ocho con setenta; aguinaldo, cuatrocientos noventa y dos; prima vacacional, noventa y nueve; indemnización y prima de antigüedad, treinta y ocho mil ciento setenta y uno con setenta; pago extraordinario de vacaciones, trescientos noventa y seis; ISR del finiquito, tres mil once con setenta y cinco; ISR total, cuatro mil uno con treinta y seis; y neto, cuarenta y un mil ciento cincuenta y siete con treinta y cuatro. Esto fue SAR Solutions."
+ }
+]

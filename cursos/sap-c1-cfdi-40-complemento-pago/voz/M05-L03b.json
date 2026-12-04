@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Esta práctica es en el portal de pruebas. En Consultar, el folio veintinueve es la factura de origen: arroz, diez por veinticinco, doscientos cincuenta, IVA cero por ciento."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En Crear Factura, cliente URE180429TM6, tipo Nota de crédito, forma de pago cero tres."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En Editar Cliente cambiamos el uso del CFDI a G cero dos y guardamos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "En Ver opciones adicionales, CFDI relacionados: cero uno, Nota de crédito de los documentos relacionados."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "Escribimos el UUID del folio veintinueve, que empieza con a ocho d tres nueve cero tres a."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "DLM-COM-06, Arroz blanco de un kilo, cantidad dos: cincuenta pesos, IVA cero por ciento."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "Su factura se ha generado exitosamente. Ver en consultar."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 110,
+  "text": "En el folio treinta y uno: egreso por cincuenta pesos, con su folio fiscal, y el CFDI relacionado a ocho d tres nueve cero tres a, con relación cero uno. Esto fue SAR Solutions."
+ }
+]

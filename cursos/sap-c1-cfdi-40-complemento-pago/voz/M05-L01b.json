@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Esta práctica es en el portal de pruebas. En Crear Factura, cliente URE180429TM6, forma de pago cero tres."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "DLM-COM-08, Detergente, cantidad cuatro: ciento ochenta más IVA de veintiocho con ochenta, doscientos ocho con ochenta."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "Su factura se ha generado exitosamente. Ver en consultar."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "En el folio cuarenta y dos: la factura de doscientos ocho con ochenta, con su folio fiscal."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Damos Cancelar y se abre la lista de motivos: cero uno, cero dos, cero tres y cero cuatro."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Elegimos cero tres, No se llevó a cabo la operación. El campo de CFDI sustituto no aparece."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 85,
+  "text": "Damos Sí: factura cancelada sin autorización. OK."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "En el folio cuarenta y dos aparece la marca Comprobante cancelado. Esto fue SAR Solutions."
+ }
+]

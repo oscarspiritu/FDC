@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Esta práctica es en el portal de pruebas. En Consultar, el folio treinta es la factura de origen: arroz, doce por veinticinco, trescientos pesos, IVA cero por ciento."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En Crear Factura, cliente URE180429TM6, tipo Factura, ingreso, forma de pago cero tres."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En opciones adicionales, CFDI relacionados: cero dos, Nota de débito de los documentos relacionados."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Escribimos el UUID del folio treinta, que empieza con treinta y siete cero seis dos a cero a."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Arroz blanco de un kilo, cantidad doce. A la descripción le agregamos: diferencia de precio. El precio es uno con cincuenta, dieciocho pesos, IVA cero."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Su factura se ha generado exitosamente."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "En el folio treinta y dos: ingreso por dieciocho pesos, con su folio fiscal, y el CFDI relacionado, treinta y siete cero seis dos a cero a, con relación cero dos. Esto fue SAR Solutions."
+ }
+]

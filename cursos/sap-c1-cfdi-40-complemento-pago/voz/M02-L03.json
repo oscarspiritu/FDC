@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En Facturama, en Catálogos, Clientes, vemos la lista con RFC, correo y código postal."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 12,
+  "text": "Editamos al cliente URE180429TM6: nombre, RFC, uso G cero tres, régimen seiscientos uno y código postal ochenta y seis mil novecientos noventa y uno."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "La lista de régimen fiscal solo trae regímenes de personas morales: seiscientos uno, seiscientos tres, seiscientos diez, seiscientos veinte, seiscientos veintidós, seiscientos veintitrés, seiscientos veinticuatro y seiscientos veintiséis."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En el uso de la factura: CP cero uno, G cero uno a G cero tres, I cero uno a I cero ocho y S cero uno. No aparecen D cero uno a D diez, las deducciones personales, que son solo para personas físicas."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "Cerramos y editamos PÚBLICO EN GENERAL: RFC genérico, régimen seiscientos dieciséis, uso S cero uno y código postal cuarenta y dos mil quinientos uno."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Su lista de régimen trae los de personas físicas: seiscientos cinco, seiscientos seis, seiscientos siete, seiscientos ocho, seiscientos diez, seiscientos once, seiscientos doce, seiscientos catorce, seiscientos quince, seiscientos dieciséis, seiscientos veintiuno, seiscientos veinticinco y seiscientos veintiséis."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "En el uso de la factura sí aparecen D cero uno a D diez y S cero uno."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "Cerramos sin guardar cambios. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En SM30, tabla CFDI_PAYTERMSV, Visualizar: están las dos condiciones de pago de DLM y su método de pago del SAT."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 27,
+  "text": "En VF03, la factura 90041252 es de contado. Vemos su resumen."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En la cabecera, en Datos sobre precios: condiciones de pago DL cero cero, Contado, PUE."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 48,
+  "text": "Ahora la factura 90041258, a crédito."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "En su cabecera: condiciones de pago DL treinta, Crédito treinta días, PPD. Esto fue SAR Solutions."
+ }
+]

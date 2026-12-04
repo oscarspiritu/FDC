@@ -1,0 +1,82 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Esta práctica es en el portal de pruebas. En Consultar, el folio treinta y cuatro es una factura PPD de ciento treinta y dos con veinticuatro."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Los folios treinta y cinco y treinta y seis son facturas PPD de treinta y cinco con sesenta y uno y de ciento diez con veinte."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En Crear Factura, cliente URE180429TM6, tipo Complemento de pago."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "Pago uno: fecha once de noviembre de dos mil veintiséis, forma cero tres."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Monto doscientos setenta y ocho con cero cinco y operación DEP-CDN-cero uno."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Primer documento relacionado: factura original folio treinta y cuatro, pagado ciento treinta y dos con veinticuatro, insoluto cero."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "Con el botón de más, el segundo: folio treinta y cinco, pagado treinta y cinco con sesenta y uno, insoluto cero."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "Otra vez el botón de más, el tercero: folio treinta y seis, pagado ciento diez con veinte, insoluto cero. La suma de los pagados es doscientos setenta y ocho con cero cinco, igual al monto del pago."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 155,
+  "text": "Su factura se ha generado exitosamente. Ver en consultar."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 170,
+  "text": "En el folio treinta y nueve: Complemento P con un pago de doscientos setenta y ocho con cero cinco y tres documentos relacionados, treinta y cuatro, treinta y cinco y treinta y seis, cada uno con insoluto cero. Esto fue SAR Solutions."
+ }
+]

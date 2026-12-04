@@ -1,0 +1,98 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VA03 abrimos el pedido 20918 y damos Enter."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 8,
+  "text": "Con F5, el flujo de documentos: entrega 80019899, factura 90041259 compensada, anulación 90041260 y factura sustituta 90041261."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Minimizamos SAP: queda el sandbox de Facturama."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En Crear Factura, cliente URE180429TM6, forma de pago noventa y nueve, método PPD."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "En Ver opciones adicionales, CFDI relacionados: cero cuatro, Sustitución de los CFDI previos, con el folio fiscal del original, que empieza con cincuenta y tres d sesenta cero once."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Agua purificada de un litro, clave cincuenta millones doscientos dos mil trescientos uno, H87, por diez: noventa y cinco más IVA de quince con veinte, ciento diez con veinte."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 88,
+  "text": "Su factura se ha generado exitosamente. Ver en consultar."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "En el folio cinco: el folio fiscal que empieza con cuarenta y seis e uno f nueve e seis, el folio relacionado del original y el concepto de relación cero cuatro."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "Filtramos el folio cuatro: el detalle del CFDI original, con método PUE."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 150,
+  "text": "Damos Cancelar: motivo cero uno, comprobante emitido con errores con relación. En el CFDI que sustituye, escribimos cinco y elegimos el UUID del folio cinco. Sí."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 178,
+  "text": "El aviso dice factura cancelada sin autorización. OK."
+ },
+ {
+  "id": "12",
+  "file": "12.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 190,
+  "text": "El folio cuatro aparece marcado en rojo: cancelado. Esto fue SAR Solutions."
+ }
+]

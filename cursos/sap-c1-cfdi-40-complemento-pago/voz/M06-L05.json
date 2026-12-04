@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En F-28 capturamos la fecha, moneda USD, referencia DEP-SWG-cero uno, banco 113100, importe cincuenta y cinco y cliente 139510."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En Tratar partidas aparecen dos partidas en dólares, cinco con cincuenta y cincuenta y cinco. Desactivamos la de cinco con cincuenta con doble clic. Sin asignar: cero."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 38,
+  "text": "Al simular: banco, cincuenta y cinco dólares; cliente, cincuenta y cinco dólares, con tipo de cambio dieciocho con cincuenta."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 48,
+  "text": "Contabilizamos con Control S: documento 1400000017."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "En FBL5N, cliente 139510, compensadas: la RV 1400000016, de la factura 90041262, por mil diecisiete con cincuenta pesos, y la DZ 1400000017, menos mil diecisiete con cincuenta. Saldo cero. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En FBL5N, cliente 139510, DLM1, con las partidas compensadas el once de noviembre, damos F8."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "La RV 1400000016, de la factura 90041262, por mil diecisiete con cincuenta pesos, y la DZ 1400000017, compensadas."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En el portal de pruebas, la factura folio ocho está en dólares: cincuenta y cinco, con tipo de cambio dieciocho con cincuenta e IVA cero por ciento."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "Con Pagar cuatro punto cero, Pagar esta factura, se abre el complemento con la factura ocho relacionada."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Pago uno: fecha once de noviembre, forma cero tres, moneda USD, monto cincuenta y cinco, tipo de cambio dieciocho con cincuenta y operación DEP-SWG-cero uno."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "En el documento relacionado: moneda USD, equivalencia uno, saldo anterior cincuenta y cinco, pagado cincuenta y cinco, insoluto cero. IVA cero por ciento con base cincuenta y cinco."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "Su factura se ha generado exitosamente. Ver en consultar."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 115,
+  "text": "El folio nueve es el Complemento de pago, con su folio fiscal."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 130,
+  "text": "Abajo: forma cero tres, DEP-SWG-cero uno, fecha, moneda USD, monto cincuenta y cinco, y el documento relacionado en dólares con insoluto cero. También el QR y los sellos. Esto fue SAR Solutions."
+ }
+]

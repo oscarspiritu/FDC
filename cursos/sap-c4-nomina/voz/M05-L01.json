@@ -1,0 +1,82 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU capturamos DL, periodo actual, empleado 99137, proceso de test, log y SDI, y damos F8."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "En el log: Personal con éxito, 99137, periodo veintiuno de dos mil veintiséis, Tratamiento final, PRINT NP RT, Salida."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "La tabla RT trae los salarios diarios y el SDI, el bruto, las cuotas del IMSS, la base gravada de la barra cuatrocientos, el ISR de la cuatrocientos cuarenta, el neto de la quinientos cincuenta y la transferencia de la quinientos sesenta. Al final, los conceptos cero cero ochenta, mil trescientos, mil cuatrocientos uno, seis mil doscientos uno, nueve mil ciento veinte, nueve mil ciento treinta y M415."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "Esta parte es en el portal de pruebas. En Historial de nóminas, damos Editar: el detalle del grupo con la trabajadora de prueba, periodo del primero al quince de noviembre de dos mil veintiséis."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "Agregamos cinco percepciones, con las claves cero cero uno, cero cuarenta y nueve, cero veintinueve, cero veintiuno y cero diecinueve, esta última con el detalle de horas dobles y triples, cada una con su monto gravado y exento."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 180,
+  "text": "Agregamos cinco deducciones: cero cero dos, ISR; cero cero uno, IMSS; cero diez, Infonavit; cero cero cuatro, seguro de vivienda; y cero cero cuatro, la deducción seis mil doscientos uno."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 240,
+  "text": "El detalle del grupo da un total calculado de seis mil novecientos siete con cincuenta y tres."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 250,
+  "text": "Damos Guardar y revisar: percepciones, nueve mil trescientos; deducciones, dos mil trescientos noventa y dos con cuarenta y siete. Damos Generar grupo de nóminas y confirmamos."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 280,
+  "text": "El estatus pasa de En proceso, con Actualizar, a Timbrado completo, folio uno, timbrado con éxito."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 300,
+  "text": "En Consultar, Nóminas, folio uno, el recibo de nómina trae los datos del trabajador, percepciones y deducciones con su clave, otro pago cero cero dos, total de seis mil novecientos siete con cincuenta y tres, sellos y código QR. Esto fue SAR Solutions."
+ }
+]

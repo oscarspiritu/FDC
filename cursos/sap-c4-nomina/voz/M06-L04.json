@@ -1,0 +1,82 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PA03, área DL, Visualizar: el periodo de nómina veintidós de dos mil veintiséis, del dieciséis al treinta de noviembre, con estatus Libre para nómina."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En PA20, empleado 99137, infotipo cero cero cero tres, Liquidado a: quince de diciembre de dos mil veintiséis. La empleada va adelante del área: es una inconsistencia."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "En PC_PAYRESULT hay un resultado del periodo veintitrés, del uno al quince de diciembre, aunque el área sigue en el veintidós."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "En PU01, con el empleado 99137, ejecutamos: el último resultado es el periodo en curso doscientos dos mil seiscientos veintitrés, con dos registros: el veintidós recalculado y el veintitrés."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "Damos Borrar y Sí. Aviso: el área de nómina está bloqueada para actualización de datos maestros, aunque aparece libre para nómina."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 110,
+  "text": "En PA03, Modificar, pasamos el área DL a Libre para corrección y grabamos."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 135,
+  "text": "Otra vez PU01, Borrar, Sí. Tarda unos cuarenta y cinco segundos y dice: el último resultado de nómina ha sido borrado."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 210,
+  "text": "En PA20, infotipo cero cero cero tres, Liquidado a: treinta de noviembre de dos mil veintiséis. Ya coincide con el área."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 270,
+  "text": "En PC_PAYRESULT solo quedan los periodos veintiuno y veintidós de dos mil veintiséis."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 315,
+  "text": "En PA03, Modificar, el área DL vuelve a Libre para nómina. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PA20 abrimos al empleado 99137."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "En el infotipo cero trescientos sesenta y nueve, Datos IMSS: relación IMSS uno, Sujeto a obligaciones, con número de afiliación ficticio, sin jornada reducida y sin pensión."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En el cero cero cero ocho, el concepto cero ochocientos ochenta, Salario quincenal, de siete mil quinientos pesos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En PC00_M32_CALC_SIMU, con DL, empleado 99137, log, Cálculo de salario diario integrado y Prueba de SDI, sin update."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "En el log, Cálculo de Seguridad Social, MXSI, damos Salida: salario diario, barra trescientos, quinientos; integrado, barra cero noventa y seis, veinte con cincuenta y cinco; SDI fijo, barra trescientos sesenta y seis, quinientos veinte con cincuenta y cinco; y quince días cotizados. Esto fue SAR Solutions."
+ }
+]

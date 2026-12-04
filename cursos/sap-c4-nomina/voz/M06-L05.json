@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Esta práctica es en el portal de pruebas. En Consultar, Nóminas, folio dos, el recibo tiene fecha de pago trece de noviembre de dos mil veintiséis y periodo del dieciséis al treinta de noviembre: ese es el error."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En Nómina, Crear nómina: grupo General, del dieciséis al treinta de noviembre, pago el treinta de noviembre, quince días, con la descripción Sustituto folio dos. Guardar y continuar."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En Detalles del grupo copiamos los conceptos de la trabajadora. El total es seis mil novecientos siete con cincuenta y tres."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Guardar y revisar, Generar grupo de nóminas, Generar: confirmamos el timbrado de un recibo."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "En Historial, Actualizar: Timbrado completo, folio tres, timbrado con éxito."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 115,
+  "text": "En Consultar, Nóminas, folio tres: el folio fiscal del sustituto y la fecha de pago treinta de noviembre de dos mil veintiséis."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 145,
+  "text": "Ahora el folio dos, Cancelar. Motivo cero uno, y en el CFDI que sustituye al cancelado capturamos el UUID del folio tres. Confirmamos con Sí."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 195,
+  "text": "Aviso: factura cancelada sin autorización. El folio dos queda marcado como cancelado en la lista. Esto fue SAR Solutions."
+ }
+]

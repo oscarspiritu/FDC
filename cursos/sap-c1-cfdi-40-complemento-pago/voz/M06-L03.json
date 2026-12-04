@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En F-28 capturamos la cabecera: banco 113100, importe ciento cincuenta, cliente 139504. Damos Tratar partidas."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "Aparecen dos facturas. Desactivamos la 1400000008 con doble clic en su importe."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En la factura 1400000004, en la pestaña Pago parcial, ponemos Importe de pago ciento cincuenta. Sin asignar: cero."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "Al simular: banco, ciento cincuenta; cliente, ciento cincuenta. Contabilizamos: documento 1400000011."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En FBL5N, partidas abiertas: la factura de trescientos trece con veinte y el pago de menos ciento cincuenta, ambos con referencia 90041254. El saldo insoluto es ciento sesenta y tres con veinte."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 85,
+  "text": "En F-28, segundo pago de ciento sesenta y tres con veinte. Desactivamos la 1400000008; quedan la factura y el pago parcial. Sin asignar: cero."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "Simulamos y contabilizamos: banco y cliente, ciento sesenta y tres con veinte. Documento 1400000012."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 145,
+  "text": "En partidas compensadas: la factura de trescientos trece con veinte, el pago de ciento cincuenta y el de ciento sesenta y tres con veinte, en verde. Saldo cero. Esto fue SAR Solutions."
+ }
+]

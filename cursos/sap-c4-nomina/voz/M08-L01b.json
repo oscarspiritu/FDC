@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PA20, para el 99138, infotipo cero trescientos setenta y dos, todo: ya está el registro de alta del primero de noviembre de dos mil veintiséis, con cuatrocientos y cuatrocientos dieciséis con cuarenta y cuatro, y la baja del primero de diciembre."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 23,
+  "text": "Así se generó la alta: simulando el periodo de la contratación con el área en corrección. En PC00_M32_CALC_SIMU, área DL, otro periodo, veintiuno de dos mil veintiséis, empleado 99138, log y Cálculo de salario diario integrado. El log muestra al empleado en Números de personal con éxito, con un aviso de prima vacacional que no bloquea."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "En PA03, área DL, de Corrección a Libre para cálculo de nómina. Registro modificado."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "En PC00_M32_CALC, productiva, área DL, periodo actual, con log, calcula el veintidós de dos mil veintiséis, con retroactivo al veintiuno del 99138. Se recortó la espera del cálculo."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 115,
+  "text": "El 99137 y el 99138 están en Números de personal con éxito. Estadísticas: seleccionados dos, correctos dos, rechazados cero. Un aviso: el alta del infotipo cero trescientos setenta y dos todavía no se notificó al IMSS; no bloquea."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 145,
+  "text": "En PA03, Fin de cálculo de nómina, grabamos. Ya no sale el aviso de que el cálculo de nómina todavía no se efectuó para todos los números de personal."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 170,
+  "text": "En PA03, Visualizar: estatus Final de la nómina, periodo veintidós de dos mil veintiséis. Esto fue SAR Solutions."
+ }
+]

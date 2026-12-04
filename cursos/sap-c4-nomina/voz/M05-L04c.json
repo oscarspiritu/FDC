@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En Excel, hoja Datos SAP: la cuenta de cargo, la fecha de pago, la corrida del diecisiete de noviembre de dos mil veintiséis, y el renglón del empleado 99137 con banco, cuenta e importe de once mil seiscientos diecisiete."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 14,
+  "text": "En la hoja Layout están los campos del encabezado, H, el detalle, D, y el pie, T: posición inicial, final, largo y relleno."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 26,
+  "text": "En la hoja Archivo, la fórmula del encabezado arma la línea H con la fecha, la cuenta de cargo a dieciocho posiciones, el número de registros y el importe sin punto."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "La fórmula del detalle arma la línea D: consecutivo, banco, cuenta de abono, importe, beneficiario en mayúsculas y referencia."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 42,
+  "text": "El pie lleva el número de registros y el importe total."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 47,
+  "text": "Las tres líneas miden ochenta y el control dice OK. Esto fue SAR Solutions."
+ }
+]

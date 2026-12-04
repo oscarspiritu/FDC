@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En Excel, en la hoja Movimientos, están el registro patronal, la fecha de presentación y los cuatro movimientos con NSS, nombre, CURP, tipo, fecha y SBC."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 4,
+  "text": "La fecha límite es de cinco días hábiles. Las altas del primero de noviembre salen extemporáneas, la modificación está en plazo y la baja todavía no se puede presentar."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En la hoja Layout IDSE están los diecinueve campos con su posición y largo: registro patronal, NSS, nombres, SBC sin punto, tipo de trabajador, tipo de salario, fecha, UMF, tipo de movimiento, guía, clave del trabajador, causa de baja, CURP e identificador nueve. El total es ciento sesenta y ocho."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 39,
+  "text": "En la hoja Archivo IDSE, las cuatro líneas están armadas con fórmulas; en la barra de fórmulas vemos cómo se rellena cada campo."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 52,
+  "text": "En la línea de la baja, el SBC va en ceros y la causa es ocho."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 58,
+  "text": "Las cuatro líneas miden ciento sesenta y ocho y el control dice OK. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VA01 elegimos la clase L dos, Solicitud de nota de cargo, y damos Crear con referencia. Escribimos la factura 90041257 y damos Tomar."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "Se copia la cabecera, cliente y condición de pago, con el bloqueo cero nueve, Verificar nota de cargo. Número de pedido del cliente: ND-90041257."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "En la posición, DLM-COM-06, doce piezas. En Condiciones, PR cero cero a uno con cincuenta: valor neto dieciocho pesos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "En Ventas, el motivo es doscientos. Grabamos: la solicitud de nota de cargo 70000428 se ha grabado."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "En VA02, con la 70000428, vemos el bloqueo cero nueve. En la lista no hay una opción vacía para quitarlo aquí."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 165,
+  "text": "Lo liberamos en V.23, Liberar pedidos para su facturación: organización de ventas DLM1, documento 70000428, Borrar bloqueos de factura. Consulta de seguridad: Sí. En la lista marcamos la línea y damos Borrar bloqueo. Si damos clic sin marcar la línea, SAP dice: seleccione una línea válida."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 245,
+  "text": "En VF01, con el 70000428: Nota de cargo L dos, dieciocho pesos. Documento 90041271 grabado."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 275,
+  "text": "En VF03, Finanzas: documento 1400000028, cliente 139504 por dieciocho al debe y la 809000 por dieciocho al haber. Esto fue SAR Solutions."
+ }
+]

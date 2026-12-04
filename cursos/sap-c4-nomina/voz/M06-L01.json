@@ -1,0 +1,82 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo cero cero catorce, resumen: los descuentos actuales son la despensa, mil trescientos, y el seis mil doscientos uno, por ciento cincuenta."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Creamos otro cero cero catorce: seis mil doscientos dos, Deducción con demora, del dieciséis al treinta de noviembre, por veinte mil pesos. Grabamos; el aviso dice que el periodo está en corrección."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "En PC00_M32_CALC_SIMU capturamos el empleado 99137, periodo actual y Visualizar log, y ejecutamos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "En el log aparece una advertencia de que las deducciones no se tomaron en el ciclo. En la tabla DDNTK: el seis mil doscientos dos, ocho mil seiscientos cuarenta y uno con cincuenta y ocho, no tomado."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "En Tratamiento final, RT: la transferencia, barra quinientos sesenta, es doscientos cincuenta y ocho con cincuenta, y el seis mil doscientos dos descuenta once mil trescientos cincuenta y ocho con cuarenta y dos, no veinte mil. No cuadra."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "En las tablas ARRRS y DDNTK, el seis mil doscientos dos, de ocho mil seiscientos cuarenta y uno con cincuenta y ocho, pasa como adeudo a la siguiente quincena."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 140,
+  "text": "En PA30, modificamos el seis mil doscientos dos como un préstamo en cuatro quincenas: cinco mil pesos hasta el quince de enero de dos mil veintisiete. Grabamos."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 175,
+  "text": "Corremos otra vez la simulación con log."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 200,
+  "text": "Ahora, en la RT, la transferencia es seis mil seiscientos diecisiete y el seis mil doscientos dos descuenta cinco mil pesos. Cuadra."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 235,
+  "text": "En ARRRS y DDNTK: no existen entradas en esta tabla. Esto fue SAR Solutions."
+ }
+]

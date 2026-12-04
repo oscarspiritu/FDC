@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VA01, Crear pedido, elegimos la clase TA y el área de ventas DLM1, diez, cero cero."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "Como solicitante ponemos el cliente 139501 y como número de pedido del cliente OC-AES-cero cero veintiuno. La condición de pago es DL treinta."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En la posición capturamos DLM-COM-08, cinco piezas. SAP avisa: falta la condición obligatoria PR cero cero."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "Escribimos el precio, cuarenta y cinco pesos, en la columna Importe. El valor neto es doscientos veinticinco."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 42,
+  "text": "Grabamos: el pedido estándar 20923 se ha grabado. El aviso de sesión remota está difuminado."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En VL01N, con el pedido 20923, ponemos cinco en el picking y damos Contabilizar salida de mercancías: la entrega 80019904 se grabó."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 96,
+  "text": "En VF01 facturamos la entrega 80019904: valor neto doscientos veinticinco, impuesto treinta y seis. El documento 90041258 se grabó."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 128,
+  "text": "En VF03 abrimos la factura 90041258 en modo visualizar. Esto fue SAR Solutions."
+ }
+]

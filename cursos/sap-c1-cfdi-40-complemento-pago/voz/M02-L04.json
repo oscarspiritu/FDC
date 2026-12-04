@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En XD02, Modificar cliente, escribimos el deudor 139511, sociedad DLM1, área DLM1, diez, cero cero."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 5,
+  "text": "En Dirección, el nombre trae el régimen societario escrito como SA de CV. Lo corregimos y damos Grabar: se han efectuado modificaciones."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En el 139512, en Dirección, el código postal cero mil mil cambia a sesenta y cuatro mil. Grabamos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "En el 139513, en Dirección, la región JAL se cambia a NL, y aparece Nuevo León. Grabamos."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "En el 139514, en Datos de control, tenía el RFC genérico y persona física marcada. Escribimos el RFC FLP cero cuatro cero cuatro cero cuatro DE cuatro, desmarcamos Persona física y grabamos."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 110,
+  "text": "En el 139515, en Datos de área de ventas, pestaña Factura, el IVA repercutido tenía clasificación cero, Exento; lo cambiamos a uno, Sujeto a impuestos, y grabamos. Esto fue SAR Solutions."
+ }
+]

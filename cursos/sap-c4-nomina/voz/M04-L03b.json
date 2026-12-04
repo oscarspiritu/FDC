@@ -1,0 +1,82 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En SM30, vista V_512W_O, damos Visualizar con agrupación treinta y dos: la lista de conceptos de nómina."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Posicionamos el concepto M415, Prima vacacional, y abrimos el detalle: base cero cuatro, por veinticinco por ciento."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Posicionamos el nueve mil ciento veinte, Horas extra dobles: base cero cuatro por veinticinco por ciento, con clase de tratamiento sesenta y uno en blanco, es decir, exento."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "En el nueve mil ciento treinta, Horas extra triples: base cero cuatro por treinta y siete con cincuenta por ciento, y clase sesenta y uno igual a B, gravado."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "En PC00_M32_CALC_SIMU capturamos el periodo veintiuno, el empleado 99137, proceso de test y log, y ejecutamos."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "Aparece un aviso del SDI del infotipo cero trescientos setenta y dos, que no afecta al ejercicio. Con Control Fin vamos a Tratamiento final, PRINT NP RT, Salida."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 115,
+  "text": "En la primera hoja, el bruto total es ocho mil doscientos cincuenta."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "La base gravada es seis mil ochocientos setenta y cinco, el ISR bruto, quinientos treinta y tres con sesenta y ocho, y el exento de la prima, doscientos cincuenta."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 150,
+  "text": "El impuesto, quinientos treinta y tres con sesenta y ocho; la prima vacacional, doscientos cincuenta; y el neto legal, siete mil quinientos cincuenta y cinco con noventa y cuatro."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 170,
+  "text": "En la cuarta hoja: nueve mil ciento veinte, ciento veinticinco por nueve, mil ciento veinticinco; nueve mil ciento treinta, ciento ochenta y siete con cincuenta por dos, trescientos setenta y cinco; y M415, ciento veinticinco por dos, doscientos cincuenta. Esto fue SAR Solutions."
+ }
+]

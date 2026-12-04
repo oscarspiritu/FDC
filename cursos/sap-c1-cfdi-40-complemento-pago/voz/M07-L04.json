@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VA01, clase TA, área DLM1, diez, cero cero, el solicitante es el 139510. Se copian del cliente la moneda USD, la condición DL treinta y el Incoterm FCA Nuevo Laredo."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "La posición: DLM-COM-01, cien piezas, con el precio PR cero cero de cero con cincuenta y cinco dólares capturado a mano. El valor neto es cincuenta y cinco dólares."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "Grabamos: el pedido estándar 20924 se ha grabado."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 47,
+  "text": "En VL01N, con el pedido 20924, ponemos cien en el picking y damos Contabilizar salida de mercancías: la entrega 80019905 se grabó."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "En VF01 facturamos la entrega 80019905: factura F dos, cincuenta y cinco dólares, impuesto cero. SAP avisa: documento 90041262 grabado, con datos de comercio exterior incompletos."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "En VF02, con el 90041262, en Pasar a, Cabecera, Comercio exterior y Aduana, el semáforo está en rojo. Capturamos modo de transporte en la frontera, tres, y nacional, tres: el semáforo pasa a verde."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 175,
+  "text": "Grabamos: documento 90041262 grabado."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 185,
+  "text": "En Finanzas, el documento 1400000016: cliente 139510 por cincuenta y cinco dólares, mil diecisiete con cincuenta pesos, contra la cuenta 800000, Ingresos ventas internacional, cincuenta y cinco dólares. Esto fue SAR Solutions."
+ }
+]

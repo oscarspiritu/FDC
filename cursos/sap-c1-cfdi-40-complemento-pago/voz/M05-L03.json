@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VA01 elegimos la clase G dos, Solicitud de abono, área DLM1, diez, cero cero. Damos Crear con referencia, en la pestaña Factura escribimos 90041256 y damos Tomar."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "Se copian el cliente, la condición de pago y el bloqueo de factura cero ocho, Verificar abono. Número de pedido del cliente: NC-90041256."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "En la posición, DLM-COM-06, dos piezas. En el detalle de la posición, Condiciones, PR cero cero a veinticinco pesos: valor neto cincuenta."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "En Ventas, el motivo de pedido es ciento cuatro, Mercancías deterioradas. Grabamos: la solicitud de abono 60000265 se ha grabado."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "En VA02, con la solicitud 60000265, revisamos el bloqueo de factura: queda libre."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "En VF01, con el documento 60000265: Abono G dos, dos piezas, cincuenta pesos, impuesto cero. Grabamos: documento 90041270."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 155,
+  "text": "En VF03, Finanzas, el documento contable 1400000027: cliente 139505 por cincuenta al haber y la cuenta 809000 por cincuenta al debe. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PC00_M99_CIPE, Crear ejecución contable, capturamos el área DL, periodo actual veintidós de dos mil veintiséis, del dieciséis al treinta de noviembre, empleado 99137, clase de comprobante S, de simulación, salida de log y fecha de contabilización manual, treinta de noviembre."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En la evaluación de la posición contable: ejecución de tipo PP, uno seleccionado y uno rechazado."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "En el árbol DL, veintiuno, dos mil veintiséis, la cuenta de gastos suma ocho mil ochocientos veintiséis con setenta y cinco: sueldos, mil cien, seis mil; otros gastos, mil ciento noventa, trescientos; plus por turno, mil doscientos veinte, mil; plus de puesto, mil doscientos veintiuno, quinientos; y gastos del empresario, mil trescientos diez, mil veintiséis con setenta y cinco."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "La cuenta de balance suma menos diez mil ciento setenta y tres con cuarenta y nueve: sueldos a pagar, dos mil ciento diez; seguridad social, dos mil doscientos diez; pagos a asociaciones, dos mil doscientos cincuenta; y diferencias de recálculo, nueve mil cien."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "En Mensajes de error: el saldo contable no está compensado, periodo veintiuno de dos mil veintiséis. Gastos y balance no suman cero: la diferencia es mil trescientos cuarenta y seis con setenta y cuatro."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "En PC00_M99_DKON, agrupación treinta y dos, sociedad DLM1, está la lista de cada concepto, su cuenta simbólica y su cuenta de mayor. Por ejemplo, de la barra trescientos cuarenta a la trescientos cincuenta y nueve van a dos mil ciento diez y dos mil doscientos diez, y el ISR, barra cuatrocientos uno, a Impuestos a pagar, dos mil doscientos veinte. Esto fue SAR Solutions."
+ }
+]

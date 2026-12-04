@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo cero doscientos sesenta y siete, subtipo mil doscientos, damos Crear. Importe siete mil quinientos pesos, fecha de pago catorce de noviembre de dos mil veintiséis, motivo AG cero uno, identificador uno. Grabamos: registro creado."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En PC00_M32_CALC_SIMU, con DL y el empleado 99137, ponemos el motivo de liquidación especial AG cero uno, liquidación especial A, uno, catorce de noviembre de dos mil veintiséis, proceso de test y log. No se marca el cálculo de SDI: no se permite en liquidación especial."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "El log dice pago de nómina extra uno el catorce de noviembre: ya no es el periodo veintiuno."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "En Tratamiento final, PRINT NP RT: mil doscientos, Aguinaldo, siete mil quinientos; exento, barra cuatrocientos veintitrés, tres mil doscientos cincuenta y siete con diez; base gravada, barra cuatrocientos diez, cuatro mil doscientos cuarenta y dos con noventa; impuesto del aguinaldo, ochenta y uno con cuarenta; y neto legal, siete mil cuatrocientos dieciocho con sesenta. Esto fue SAR Solutions."
+ }
+]

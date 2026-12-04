@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En SAP, FB03, el documento 1400000021: el cobro de doscientos veinte con cuarenta con referencia DEP-AES-NOV."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 12,
+  "text": "Y el 1400000022: el cobro de trescientos treinta con sesenta, banco y cliente 139504."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En el portal de pruebas, en Consultar, el folio veinticuatro: Pagar cuatro punto cero, Pagar esta factura."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Fecha once de noviembre de dos mil veintiséis, forma cero tres, monto doscientos veinte con cuarenta, operación DEP-AES-NOV."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "Parcialidad uno, saldo anterior doscientos veinte con cuarenta, pagado doscientos veinte con cuarenta, insoluto cero. IVA treinta con cuarenta."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "Se timbra el complemento: folio veintiséis."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 135,
+  "text": "Mismo proceso con el folio veinticinco: trescientos treinta con sesenta y DEP-MLP-NOV. Folio veintisiete."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 240,
+  "text": "En Consultar, los folios veintiséis y veintisiete dicen Complemento de pago, efecto P, Pago, total cero. Esto fue SAR Solutions."
+ }
+]

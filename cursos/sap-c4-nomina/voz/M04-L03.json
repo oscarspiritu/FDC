@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo dos mil diez, subtipo nueve mil ciento veinte, periodo diez de noviembre de dos mil veintiséis. Damos Crear."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "En Crear recibos de salarios ponemos nueve horas. El aviso de pasado de nómina, con cálculo retroactivo, es normal. Grabamos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Otra vez PA30, ahora subtipo nueve mil ciento treinta, periodo once de noviembre, y Crear."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "Ponemos dos horas y grabamos: registro creado."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "En PC00_M32_CALC_SIMU, con DL, el empleado, proceso de test, log, y Cálculo de SDI con Prueba de SDI, damos Ejecutar."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "El log dice un empleado procesado correctamente, periodo veintiuno de dos mil veintiséis. En Tratamiento final, PRINT NP RT, Salida."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "Arriba, el bruto total, barra uno cero uno, es nueve mil."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "Abajo: concepto nueve mil ciento veinte, Horas extra, ciento veinticinco por nueve horas, mil ciento veinticinco; y nueve mil ciento treinta, Horas extra, ciento ochenta y siete con cincuenta por dos horas, trescientos setenta y cinco. Esto fue SAR Solutions."
+ }
+]

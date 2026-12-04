@@ -1,0 +1,82 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo dos mil seis, subtipo cero uno, periodo Todo, damos Visualizar."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 11,
+  "text": "En Visualizar contingente: cantidad del contingente doce, liquidación cero."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 16,
+  "text": "En PA30, del doce al trece de noviembre de dos mil veintiséis, infotipo dos mil uno, subtipo cero doscientos, damos Crear."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "El sistema calcula dieciséis horas, dos días, con consumo del contingente de dos. Grabamos: registro creado."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Al visualizar el contingente, la liquidación es dos de doce días."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 57,
+  "text": "En PA30, infotipo cero cero quince, concepto M415, Crear: cantidad dos días y fecha de origen trece de noviembre. Grabamos. En el video primero se tecleó la fecha en el campo equivocado y se corrigió; el aviso de pasado de nómina es normal."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 103,
+  "text": "En PC00_M32_CALC_SIMU, con DL, el empleado, proceso de test, log, y Cálculo de SDI con Prueba de SDI, damos Ejecutar."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "Un empleado procesado correctamente, periodo veintiuno. En Tratamiento final, PRINT NP RT, Salida."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 160,
+  "text": "Arriba, el bruto total es siete mil quinientos."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 175,
+  "text": "Abajo: M415, Prima vacacional, quinientos por dos, mil pesos, y el neto legal, seis mil ochocientos treinta y cuatro con dieciocho. Esto fue SAR Solutions."
+ }
+]
