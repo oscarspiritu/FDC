@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En MIGO, con Salida de mercancías y la referencia Orden, escribimos 60006846. El sistema propone los componentes: MP-01, dos punto seis kilos; MP-02, cien piezas; MP-03, cien piezas."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En cada línea ponemos el almacén cero cero cero uno y el lote de importación. En la primera línea cambiamos la cantidad real a dos punto nueve kilos, en las pestañas Cantidad, Se y Lote del detalle, y marcamos Posición OK."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "Damos Verificar y luego Contabilizar. SAP avisa: documento de material 4900000615 contabilizado."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "En CO03, orden 60006846, Componentes, doble clic en MP-01: la cantidad necesaria es dos punto seiscientos y la cantidad tomada dos punto novecientos, con la salida final marcada. Son tres décimas de kilo de más: una merma no planeada. Esto fue SAR Solutions."
+ }
+]

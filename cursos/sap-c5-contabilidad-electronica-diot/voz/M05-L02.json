@@ -1,0 +1,18 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En FAGLB03, cuenta 175000, damos F8. En el periodo once: debe sesenta con ochenta, haber trescientos cuarenta y tres con sesenta y ocho, y saldo de doscientos ochenta y dos con ochenta y ocho al haber. Es el IVA trasladado neto."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Con F3 regresamos y consultamos la 154000. En el periodo once, debe de ciento sesenta y seis con cuarenta: el IVA acreditable. Con estas dos cuentas se compara contra la declaración. Esto fue SAR Solutions."
+ }
+]

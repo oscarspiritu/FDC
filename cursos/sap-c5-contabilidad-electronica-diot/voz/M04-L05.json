@@ -1,0 +1,26 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En la hoja cuatro, Validaciones, hay seis renglones en rojo, cada uno con su causa. Son nuestras validaciones, no mensajes oficiales del SAT."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "Corregimos celda por celda y cada renglón pasa a OK en verde."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "Al final todo está en OK, con una nota de lo que se revisa fuera de Excel: el archivo en UTF-8, sin renglones vacíos, y sin editar el texto en Excel. Esto fue SAR Solutions."
+ }
+]

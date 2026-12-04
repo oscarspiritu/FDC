@@ -1,0 +1,74 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En la transacción FIGLMX_EACCT, Generar archivos XML para contabilidad electrónica, elegimos el tipo Plan de cuentas."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Capturamos DLM1, año dos mil veintiséis, mes once, la estructura ZDLM y la ruta del archivo en el servidor. La firma digital se deja vacía: el sello se pone fuera de SAP."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "El catálogo sale en versión uno punto tres, con el RFC del emisor y quinientas cincuenta y una cuentas. La 100000 va con el ciento uno punto cero uno y la 113100 con el ciento dos punto cero uno. Mensaje: archivo creado correctamente."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "Ahora el tipo Saldo de cuenta: mes once, año dos mil veintiséis, tipo de archivo N, normal."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Vemos saldo inicial, debe y haber por nodo; el total del debe es igual al del haber: doscientos sesenta y cinco mil quinientos cuarenta y nueve con ochenta y cuatro."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "Para pólizas, ejercicio dos mil veintiséis, fechas de noviembre y tipo de solicitud AF; con F4 se ven AF, FC, DE y CO. Más el número de orden."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "Cada documento sale con sus partidas, cuenta, concepto e importe."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 150,
+  "text": "Con CG3Y descargamos el archivo DLM1_202611_BN.xml del servidor a la computadora. SAP GUI pide permiso: damos Permitir, sin marcar recordar."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 180,
+  "text": "SAP confirma que el fichero se transmitió. El SAT espera el haber en positivo y aquí sale con signo negativo: hay que corregirlo antes de enviar. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En la transacción COGI escribimos la orden 60006846 y damos F8. Aparece el movimiento erróneo: el MP-06, clase doscientos sesenta y uno, un kilo, con el error M7 cero veintiuno, porque faltaba stock al notificar."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Marcamos la línea y damos Grabar. SAP avisa que se ejecutó un movimiento de mercancía, porque ya había stock del cartón."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En MB51, para el material DLM-MP-06, vemos el doscientos sesenta y uno, documento 4900000614, por un kilo: el consumo automático de la orden. También la entrada quinientos sesenta y uno de cincuenta kilos. Esto fue SAR Solutions."
+ }
+]

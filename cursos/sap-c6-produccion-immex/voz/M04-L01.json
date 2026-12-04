@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En MIGO elegimos Entrada de mercancías, referencia Pedido, y escribimos 4700003388. Se propone la posición diez: MP-01, mil kilos."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "En la cabecera ponemos la nota de entrega REM-IMP-03 y el texto: pedimento A1 veintiséis, veinticuatro, tres mil siete, seis millones ciento veintitrés, ficticio."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En la pestaña Se, almacén cero cero cero uno y el texto: Importación temporal IMMEX, pedimento A1 ficticio."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En Lote creamos el lote nuevo MP01-2611P, y como lote de proveedor ponemos el número de pedimento. Marcamos Posición OK."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Al verificar, aviso: el lote tiene el estado no libre. Los lotes nuevos entran restringidos."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "Contabilizamos: documento de material 5000000384 contabilizado."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En MSC2N, material DLM-MP-01, lote MP01-2611P: vemos el proveedor, el lote del proveedor, que es el pedimento, la última entrada y el país de origen US. Cambiamos el estado del lote a Libre utilización y grabamos."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "En MMBE, el lote MP01-2611P ya tiene mil kilos libres en DLM1, almacén cero cero cero uno. Esto fue SAR Solutions."
+ }
+]

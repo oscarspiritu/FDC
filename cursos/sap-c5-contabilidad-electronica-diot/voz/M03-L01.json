@@ -1,0 +1,18 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En S_ALR_87012277 escribimos la sociedad DLM1 y el ejercicio dos mil veintiséis. En Periodos del informe ponemos once a once."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Damos F8. El encabezado dice periodos de arrastre uno a diez y periodo del informe once. Por cuenta vemos el saldo inicial, los cargos y abonos del mes y el saldo final, de diecinueve cuentas, con totales iguales de doscientos quince mil trescientos once con setenta y cinco. Son las mismas columnas de la balanza XML. Esto fue SAR Solutions."
+ }
+]

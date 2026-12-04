@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En Easy Access entramos a la transacción FSE3, Visualizar estructura de cuentas. Escribimos la estructura ZDLM y damos F8."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Vemos la raíz, DLM1 Código agrupador SAT, con los nodos de Activo, Pasivo y Resultado y los códigos de ingresos y costo."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Abrimos los nodos. Debajo del cuatrocientos uno punto cero uno, el cuatrocientos uno punto cero cuatro y el quinientos uno punto cero uno aparece la cuenta asignada a cada código."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "En Pasivo están el trescientos cinco punto cero uno, el doscientos uno punto cero uno, el doscientos cinco punto cero uno y los dos doscientos nueve, cada uno con su cuenta."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "Bajamos a Activo: ciento cinco punto cero uno, clientes, cuenta 140000; ciento quince punto cero uno, inventario, cuenta 310000; y ciento dieciocho punto cero uno, IVA acreditable, cuenta 154000."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "En total son once cuentas con su código agrupador. En SAP ECC el código no es un campo de la cuenta: se maneja como una estructura. Esto fue SAR Solutions."
+ }
+]

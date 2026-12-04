@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En MIGO elegimos Entrada de mercancías, referencia Otros, clase quinientos treinta y uno, Entrada de subproducto. En el texto de cabecera: Desperdicio PET, orden 60006846, a SL02."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Capturamos DLM-DES-01, medio kilo, centro DLM1 y almacén SL02, que usamos como almacén de desperdicios. En el texto escribimos el destino: venta a reciclador."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En Imputación ponemos la orden 60006846."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Damos Verificar y Contabilizar: documento de material 4900000617 contabilizado."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "En MMBE vemos el stock libre de cero punto quinientos kilos en el almacén SL02. El destino del desperdicio, venta, destrucción con aviso o retorno, se documenta fuera de SAP. Esto fue SAR Solutions."
+ }
+]

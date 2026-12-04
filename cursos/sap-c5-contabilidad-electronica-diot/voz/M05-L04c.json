@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En FIGLMX_EACCT elegimos el tipo de fichero Contabilidad auxiliar: sociedad DLM1, año dos mil veintiséis, mes once, estructura ZDLM, libro cero L, tipo de necesidad AF, número de pedido ABC6912345 diagonal veintiséis, y la cuenta 809000."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "Escribimos la ruta del XML en el servidor y damos F8."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "El resultado trae la versión uno punto tres, una cuenta, 809000, con debe de quinientos noventa y nueve, haber de doce mil ochocientos treinta y nueve y saldo final de doce mil doscientos cuarenta al haber. Archivo creado correctamente. Se abre el detalle por póliza, con veintinueve movimientos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Con CG3Y descargamos DLM1_202611_XC.xml a la computadora, con Permitir una vez, y luego el XML de pólizas, DLM1_202611_PL.xml, generado el dieciséis de noviembre."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 117,
+  "text": "En el validador: ochenta y siete pólizas, que cuadran. Auxiliar: saldo final correcto. Pero el cruce marca error: el auxiliar trae diez mil pesos más de haber que las pólizas."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 149,
+  "text": "La causa: el XML de pólizas era del dieciséis y le falta la póliza 1800000000 del diecisiete de noviembre. Lo regeneramos con Asientos o registros de diario, fechas del uno al treinta de noviembre, tipo AF y la misma orden. Sale la lista de pólizas con sus partidas y el mensaje de archivo creado correctamente."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 180,
+  "text": "Con CG3Y bajamos otra vez el XML de pólizas, sobrescribiendo. SAP GUI pide permiso dos veces: acceder y sustituir."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 210,
+  "text": "Ahora el validador reporta cien pólizas y doscientas ochenta y una transacciones que cuadran, con debe igual a haber: un millón treinta y cuatro mil ochocientos setenta y ocho con ochenta y cuatro. El cruce está bien. Quedan tres avisos. Se revisan estructura y cuadre, no el sello. Esto fue SAR Solutions."
+ }
+]

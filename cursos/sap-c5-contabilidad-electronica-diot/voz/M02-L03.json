@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En la balanza de DLM1, año dos mil veintiséis, hay diecinueve cuentas con movimientos. Fíjate en dos: 100000, Caja de gastos menores, con quinientos pesos, y 113100, Banco Interior Deutsche, con dos mil quinientos cuarenta y ocho con ochenta."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "En FSE3 abrimos otra vez la estructura ZDLM con F8 para ver sus códigos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "En la estructura damos Verificar, con el plan INT y la sociedad DLM1. SAP dice: todas las cuentas están asignadas bilateralmente, y muestra la lista de cuentas del plan INT que no están asignadas a la estructura."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "En la lista aparecen 100000 y 113100: tienen saldo, pero no tienen código agrupador. Ese es el error típico: una cuenta con movimientos sin código del SAT. En esta práctica solo lo diagnosticamos. Esto fue SAR Solutions."
+ }
+]

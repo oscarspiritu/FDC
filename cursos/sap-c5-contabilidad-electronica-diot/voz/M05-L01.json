@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En la transacción FAGLB03, Saldos de cuenta, escribimos la cuenta 154000, sociedad DLM1, ejercicio dos mil veintiséis, y damos F8."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "En el periodo once hay un cargo de ciento sesenta y seis con cuarenta, y el saldo acumulado es el mismo."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Con doble clic en el debe del periodo once vemos las partidas: 5100000000 por ciento cuatro y 5100000001 por sesenta y dos con cuarenta, con indicador B3. Total: ciento sesenta y seis con cuarenta."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "Con doble clic en una partida vemos su detalle: sociedad, documento, periodo once e importe. Este es el IVA acreditable que debe coincidir con la DIOT. Esto fue SAR Solutions."
+ }
+]

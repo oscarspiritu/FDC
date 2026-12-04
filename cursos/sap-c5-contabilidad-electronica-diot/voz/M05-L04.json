@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En FBL3N capturamos la cuenta 809000, sociedad DLM1, Todas las partidas, con fechas de noviembre, y damos F8."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Salen veintitrés partidas del mes, facturas RV y cobros AB, con total de dos mil cuatrocientos cuarenta y uno pesos al haber. Si un doble clic cae fuera de la lista, SAP avisa que posiciones el cursor en una partida; se repite sobre la última partida."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Con doble clic en el documento 1400000026 vemos la posición cero cero dos: ciento treinta y cinco pesos, indicador A6."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "En Pasar a, Resumen de documentos, está la póliza completa: cliente 139505 al cargo por ciento cincuenta y seis con sesenta, 809000 al abono por ciento treinta y cinco y 175000, IVA, al abono por veintiuno con sesenta. Referencia 0090041269. Esto fue SAR Solutions."
+ }
+]

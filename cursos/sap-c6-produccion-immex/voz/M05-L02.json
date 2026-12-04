@@ -1,0 +1,26 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En MB51, para DLM-MP-01, con las clases doscientos sesenta y uno y doscientos sesenta y dos, vemos los consumos de resina de la orden 60006846: el documento 4900000615, dos punto novecientos kilos, y el 4900000616, cero punto dos kilos, la merma."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En MB52, de DLM-MP-01 a DLM-MP-06, centro DLM1, almacén cero cero cero uno, con lotes y sin líneas en cero, vemos el stock por lote: MP01-2611P con mil kilos libres, MP-02 con veinte bloqueadas y MP04-2611B con noventa litros de stock no libre."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En COOIS, con la vista de Componentes de la orden 60006846, la cantidad necesaria de MP-01 es dos punto seiscientos y pendiente cero; MP-02 y MP-03, cien; y MP-06, uno, por toma retrógrada. Este SAP no tiene el reporte del Anexo 24, por eso el control se hace con estos reportes por lote. Esto fue SAR Solutions."
+ }
+]

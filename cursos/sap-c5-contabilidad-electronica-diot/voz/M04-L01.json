@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Con la transacción S_ALR_87012357, Declaración de IVA, capturamos la sociedad DLM1, el ejercicio dos mil veintiséis y las fechas de noviembre. Es una ejecución de prueba sin batch input: no se contabiliza nada."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Con F8 vemos el IVA repercutido por partidas: indicador A0, base de mil ochocientos seis con veinticinco, de seis documentos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En la siguiente página, el total del IVA repercutido: A0, cero por ciento."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Luego el IVA soportado por partidas: indicador B3, base de mil cuarenta pesos, con referencias FAC-PROV cero cero cero uno y cero cero cero dos. Este sistema no genera el archivo de la DIOT. Esto fue SAR Solutions."
+ }
+]

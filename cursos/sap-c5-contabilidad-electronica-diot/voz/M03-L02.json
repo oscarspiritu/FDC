@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Esta práctica usa el portal de pruebas. En Consultar, en el folio veintitrés, ubicamos el folio fiscal, el UUID del CFDI, y lo seleccionamos para copiarlo."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 31,
+  "text": "En SAP, en FB02, abrimos el documento 1400000005 de DLM1, año dos mil veintiséis, y entramos a las posiciones: cliente 139503, ingresos 809000 e IVA 175000."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "En la posición cero cero uno, en el campo Texto, escribimos UUID y pegamos el folio fiscal."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "Grabamos con Control S. SAP avisa que las modificaciones han sido grabadas."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "En FB03 abrimos el mismo documento: el texto con el UUID quedó en la póliza. Así se relaciona manualmente póliza y CFDI. Esto fue SAR Solutions."
+ }
+]

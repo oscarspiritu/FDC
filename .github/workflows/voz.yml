@@ -77,4 +77,8 @@ jobs:
           git add "cursos/${{ inputs.curso }}/public"
           git reset -q -- '*.log' || true
           git commit -m "Voz ${{ inputs.curso }} ${{ inputs.lecciones }} (Modal)" || echo "nada que guardar"
-          git push
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep $((RANDOM % 20 + 5))
+          done
+          exit 1

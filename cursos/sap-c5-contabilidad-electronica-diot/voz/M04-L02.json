@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En FBL1N, sociedad DLM1, todas las partidas y fechas de noviembre, vemos las partidas del proveedor DLMPROV03: cuatro abiertas y dos compensadas."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "En el detalle del documento 1900005001: una factura de mil ciento sesenta pesos por comidas sin requisitos fiscales, con IVA no acreditable."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "En Excel, hoja uno, Fuente SAP, cada documento trae su base, IVA y tratamiento para la DIOT, el total del proveedor y terceros de ejemplo."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 115,
+  "text": "En la hoja dos está el formato de cincuenta y cuatro campos del instructivo oficial, por bloques: identificación, del uno al siete; valor de los actos pagados y sus devoluciones, del ocho al diecisiete; IVA acreditable, del dieciocho al veintisiete; IVA no acreditable, del veintiocho al cuarenta y siete; datos adicionales, del cuarenta y ocho al cincuenta y tres; y el manifiesto, el cincuenta y cuatro."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 160,
+  "text": "En la hoja tres, tres renglones. Nacional: campo doce, dos mil cuarenta; devoluciones, doscientos; IVA acreditable, ciento sesenta y seis; IVA no acreditable, ciento sesenta. Extranjero: campo catorce, cinco mil, e IVA de ochocientos. Y global: campo doce, trescientos, e IVA de cuarenta y ocho. Con manifiesto cero uno, la columna del TXT y el conteo de cincuenta y cuatro campos. Esto fue SAR Solutions."
+ }
+]

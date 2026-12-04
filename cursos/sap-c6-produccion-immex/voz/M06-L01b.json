@@ -1,0 +1,74 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En MB52 escribimos el material DLM-MP-02 y el centro DLM1. Al primer intento el material no se toma y salen todos; regresamos y corregimos."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "El lote MP02-2611 tiene nueve mil seiscientas setenta y cinco piezas libres y veinte bloqueadas, por siete pesos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "En MIGO, Salida de mercancías, referencia Otros, clase quinientos cincuenta y cinco, que da de baja stock bloqueado. Escribimos el texto de cabecera."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "Capturamos DLM-MP-02, veinte piezas, centro DLM1, almacén cero cero cero uno, lote MP02-2611, y como imputación el centro de coste DLMCC001."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "Verificamos: documento es O.K."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 107,
+  "text": "Contabilizamos: documento de material 4900000630."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 128,
+  "text": "En MB03, documento 4900000630, Documento financiero: aparece la posición con la clase quinientos cincuenta y cinco y la lista de documentos de Finanzas."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 150,
+  "text": "En el documento contable: cargo a Desguace de material aprovechable y abono a Mercaderías, siete pesos, con el centro de coste DLMCC001."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 162,
+  "text": "En MB52 el lote queda con nueve mil seiscientas setenta y cinco piezas libres y cero bloqueadas. La quinientos cincuenta y cinco da de baja stock bloqueado y la quinientos cincuenta y uno, stock libre. Esto fue SAR Solutions."
+ }
+]

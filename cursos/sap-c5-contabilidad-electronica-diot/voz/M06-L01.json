@@ -1,0 +1,82 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En este taller cerramos el mes. En OB58, pantalla de partida de ZDLM, la 154000 está colgada de la posición diez."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "En FBL3N, cuenta 113100, sociedad DLM1, todas las partidas, marcamos el documento duplicado, 100000004 y 100000005, y la póliza con asignación 20261201."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Con FB08 anulamos el duplicado: documento 100000007."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Con FB08 anulamos el 100000006 con fecha uno de diciembre de dos mil veintiséis: documento 100000008."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 85,
+  "text": "En F-02 hacemos la reposición de caja correcta: documento del veintiocho de noviembre, contabilización del treinta, clave cuarenta a la 100000 y clave cincuenta a la 113100, por doscientos cincuenta pesos: documento 100000009."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "De vuelta en OB58 borramos la asignación de la 154000 en la posición diez, borramos la diez, creamos la ciento dieciocho punto cero uno bajo Activo y le asignamos la 154000. Grabamos en la orden ER1K902510."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 190,
+  "text": "En FBL3N, las diecisiete partidas ya tienen el duplicado y el periodo corregidos."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 210,
+  "text": "En FIGLMX_EACCT, Plan de cuentas, mes once: la 154000 ya sale con el ciento dieciocho punto cero uno. Archivo creado correctamente."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 245,
+  "text": "En OB52, variante DLM1, cambiamos Del periodo uno de uno a doce y grabamos: los datos han sido grabados."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 285,
+  "text": "Como prueba, en F-02 con fecha treinta de noviembre: el error dice que el periodo contable cero once, dos mil veintiséis, no está abierto. Así queda cerrado el mes. Esto fue SAR Solutions."
+ }
+]

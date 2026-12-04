@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En la transacción CO01, Crear orden de producción, escribimos el material DLM-PT-01, el centro DLM1 y el tipo de orden PP01. Capturamos cien piezas y la fecha de fin del trece de noviembre de dos mil veintiséis."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "Elegimos la versión de fabricación cero cero cero dos, la que tiene la lista de materiales con merma, y el sistema programa la orden."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Con el botón Material revisamos la disponibilidad. En la lista de faltas, falta el MP-06, el cartón nacional: se necesita un kilo y hay cero. La orden queda con el estatus FMAT."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Damos Liberar. SAP avisa Liberación ejecutada y el estatus cambia a LIB."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Grabamos, confirmamos el aviso de costes con Sí, y SAP avisa que se ha grabado la orden con el número 60006846."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "Ahora en CO11N, Notificación, abrimos la orden 60006846, operación cero cero diez. Es una notificación final con cantidad buena de cien piezas."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 115,
+  "text": "Al grabar sale un aviso de costes reales, porque el puesto de trabajo no tiene centro de coste. Revisamos el log y se graba de todos modos."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 190,
+  "text": "El resultado dice: notificación grabada, movimientos de mercancía cero, erróneos uno. Ese error es el consumo automático que no se pudo contabilizar y lo corregimos en la siguiente lección. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En Excel, hoja tres, en la columna BC, la fórmula UNIRCADENAS une los cincuenta y cuatro campos con el carácter pipe y conserva los vacíos."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "En la columna BD, una fórmula cuenta los campos: cincuenta y cuatro en los tres renglones."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 24,
+  "text": "Con Control F12 abrimos el archivo de texto. Excel muestra el asistente para importar texto."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 36,
+  "text": "En el paso uno, Excel lo detecta como MS-DOS. Cambiamos el origen del archivo a sesenta y cinco mil uno, Unicode UTF-8, que es lo que pide el instructivo."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 100,
+  "text": "En el paso dos, el separador es Otro: pipe, sin tabulación. La vista previa muestra cada campo en su columna."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "Aquí está el error típico: Excel convierte cero cuatro en cuatro, cero dos en dos y el manifiesto cero uno en uno; al tocar la celda aparece como fecha. Por eso el archivo de texto no se abre ni se guarda desde Excel."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 160,
+  "text": "Cerramos sin guardar y regresamos a la hoja tres. El archivo de texto no se toca. Esto fue SAR Solutions."
+ }
+]

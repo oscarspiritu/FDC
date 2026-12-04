@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En este taller conciliamos el mes. En MB52, de DLM-MP-01 a DLM-MP-06, con lotes y sin ceros, vemos la foto: el lote MP04-2611B con noventa litros de stock no libre y MP-02 con veinte piezas bloqueadas. Lo demás está libre."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "Empezamos por el insumo sin pedimento. En MSC2N, DLM-MP-04, lote MP04-2611B: como lote del proveedor capturamos el pedimento ficticio, país de origen US, estado Libre utilización, y grabamos. SAP avisa: el lote MP04-2611B se está modificando."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "Ahora cerramos la orden. En CO02, orden 60006846, en Funciones, Limitar tratamiento, elegimos Cierre técnico. El estado cambia a CTEC y ya no admite más consumos. Grabamos: se ha grabado la orden con el número 60006846."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 175,
+  "text": "En MB52, el lote MP04-2611B ya aparece con noventa litros libres. En la vida real, la regularización de un insumo sin pedimento se hace con comercio exterior y el agente aduanal. Esto fue SAR Solutions."
+ }
+]

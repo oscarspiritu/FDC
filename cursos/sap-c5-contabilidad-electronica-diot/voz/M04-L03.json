@@ -1,0 +1,82 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En FB60 capturamos una factura de comidas sin requisitos fiscales, con indicador B3. Es un error: ese IVA no es acreditable."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Al simular: proveedor, mil ciento sesenta; gasto, mil; y la cuenta 154000, IVA soportado, ciento sesenta."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "Grabamos: documento 1900005000."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Con FB08 lo anulamos, con motivo cero uno: documento 1700000000."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "Capturamos la misma factura, pero en el detalle de la posición cambiamos el indicador a BN."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "Ahora el proveedor queda en mil ciento sesenta y el gasto en mil ciento sesenta con BN, sin IVA acreditable. Documento 1900005001."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 150,
+  "text": "En FB65 capturamos la nota de crédito NC-DEV-0101 por doscientos treinta y dos pesos, con indicador B3."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 175,
+  "text": "Al simular: proveedor al debe por doscientos treinta y dos, gasto por doscientos y la 154000 al haber por treinta y dos. Documento 1700000001."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 200,
+  "text": "En FBL3N, cuenta 154000, SAP dice que no es posible visualizar partidas individuales: la cuenta de IVA no lleva partidas individuales."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 220,
+  "text": "En FBL1N, del proveedor DLMPROV03: cuatro partidas. La factura y su anulación, compensadas; la factura correcta y la nota de crédito, abiertas; saldo de novecientos veintiocho. Esto fue SAR Solutions."
+ }
+]

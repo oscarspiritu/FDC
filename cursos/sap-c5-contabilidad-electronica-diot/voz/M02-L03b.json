@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En OB58, detalle de la estructura ZDLM, está activada la posición automática: SAP numera las posiciones uno, dos, tres, y esas claves viajan al XML como código del SAT."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "Desmarcamos Posición automática y grabamos en la orden ER1K902510."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "Ahora vemos la clave de cada nodo. El ciento cinco punto cero uno, Clientes nacionales, tiene la clave ocho; por eso el XML mandaba ocho y no el código real."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Creamos bajo Activo las posiciones con claves ciento uno punto cero uno y ciento dos punto cero uno, con su texto."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "Asignamos al ciento uno punto cero uno la cuenta 100000, en debe y haber, y al ciento dos punto cero uno la 113100, también en debe y haber."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "Grabamos: no se encontraron intersecciones de cuentas y la estructura ZDLM quedó grabada."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 135,
+  "text": "En FIGLMX_EACCT, con Plan de cuentas, sociedad DLM1, año dos mil veintiséis, mes once y estructura ZDLM, generamos: Archivo creado correctamente."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 160,
+  "text": "La 100000 sale con código ciento uno punto cero uno y la 113100 con ciento dos punto cero uno. La 154000 sigue con diez, un nodo viejo que falta corregir. La regla práctica: la clave de la posición debe ser el código agrupador del SAT. Esto fue SAR Solutions."
+ }
+]

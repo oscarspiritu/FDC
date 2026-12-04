@@ -1,0 +1,34 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Descuadre uno: insumo sin pedimento. En MMBE, material DLM-MP-04, con doble clic en el centro vemos quinientos litros libres del lote MP04-2611 y noventa litros de utilización restringida: lo que queda del lote MP04-2611B, que entró sin pedimento. También hay diez litros en stock en curso, de un movimiento en dos pasos todavía no recibido."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Descuadre dos: consumo real contra teórico. En CO03, orden 60006846, Componentes, MP-01: cantidad necesaria dos punto seiscientos kilos contra cantidad tomada dos punto novecientos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En MI20, los documentos 100000161 a 100000162 dicen que la lista no contiene datos: MI20 solo muestra diferencias pendientes y estas ya se contabilizaron."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "Descuadre tres: faltantes y sobrantes. En MB51, clases setecientos uno y setecientos dos, fecha once de noviembre: MP-02, menos cinco piezas; MP-03, menos dos piezas; y MP-06, más un kilo. Esto fue SAR Solutions."
+ }
+]

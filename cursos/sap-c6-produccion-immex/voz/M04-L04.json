@@ -1,0 +1,90 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En AS01, Crear activo fijo, elegimos la clase dos mil ciento diez y la sociedad DLM1. Capturamos la denominación, el modelo y el número de inventario, donde va el pedimento."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En la pestaña Dependiente del tiempo ponemos el centro de coste DLMCC001."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En Origen: el acreedor DLMPROV07, comprado nuevo, país de origen US y el tipo OPM-500."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 50,
+  "text": "En Valoración vemos las áreas cero uno, contable, y dieciséis, de impuestos, en pesos, y las treinta y dos y treinta y tres en dólares. Todas con método lineal LINI y diez años."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Grabamos: el activo fijo 2000000 se ha creado."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "En Excel, hoja uno, calculamos el costo de importación. El valor en aduana es la factura más flete y seguro. Sobre él se calculan el impuesto general de importación, con una tasa de ejemplo, y el derecho de trámite aduanero. El IVA de importación no se capitaliza, porque es acreditable. El monto original de la inversión da ochocientos sesenta y siete mil ochocientos cincuenta y dos pesos con cincuenta centavos."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 115,
+  "text": "En la hoja dos está la depreciación mensual de siete mil doscientos treinta y dos pesos con diez centavos y la tabla de dos mil veintiséis a dos mil treinta y seis, en pesos y en dólares."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 150,
+  "text": "En SAP, F-90: sociedad DLM1, fecha dieciocho de noviembre, referencia INV-OPM-26-001, dólares con tipo de cambio dieciocho cincuenta. Abonamos al acreedor DLMPROV07 cuarenta mil dólares y cargamos el activo 2000000 con la clase de movimiento cien, indicador V0."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 200,
+  "text": "Simulamos: el resumen en dólares y en moneda local da setecientos cuarenta mil pesos. Contabilizamos: documento 1900005002 contabilizado en la sociedad DLM1."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 235,
+  "text": "En AW01N, el Explorador de activos: área cero uno, valor de adquisición de setecientos cuarenta mil pesos, y área treinta y dos, cuarenta mil dólares."
+ },
+ {
+  "id": "11",
+  "file": "11.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 282,
+  "text": "En la hoja tres, los asientos esperados con su estado en SAP: la factura ya está contabilizada; pedimento, IVA y gastos nacionales quedan como práctica. Total capitalizado: ochocientos sesenta y siete mil ochocientos cincuenta y dos con cincuenta. Esto fue SAR Solutions."
+ }
+]

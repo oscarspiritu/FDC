@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En MIGO, Entrada de mercancías, referencia Orden de fabricación, escribimos 60006846. El sistema propone cien piezas; las cambiamos a noventa y cinco, porque cinco están en retrabajo. SAP avisa de la cantidad por debajo, y contabilizamos: documento de material 5000000385."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "Ahora el traspaso: MIGO, Traspaso, clase tres uno uno. DLM-PT-01, centro DLM1, de almacén cero cero cero uno al CEDIS, cero cero cero dos, noventa y cinco piezas. Documento es O.K. y se contabiliza el documento de material 4900000622."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "Ahora el retorno de un insumo importado. En MIGO, Devolución, referencia el documento 5000000383, clase ciento veintidós: diez litros, motivo cero cero cero uno, Calidad deficiente, y el texto Retorno de diez litros por calidad deficiente. El aviso de lote no libre es esperado. Se contabiliza el documento 5000000386."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 140,
+  "text": "En MMBE, el filtro de almacén recordado oculta el cero cero cero dos, así que pasamos a MB51."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 160,
+  "text": "En MB51, con fecha once de noviembre, vemos de DLM-MP-04 el movimiento ciento veintidós, documento 5000000386, diez litros; y de DLM-PT-01 el ciento uno, 5000000385, y el tres uno uno, 4900000622, de noventa y cinco piezas. El pedimento de retorno lo tramita el agente aduanal. Esto fue SAR Solutions."
+ }
+]

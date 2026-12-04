@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En CO11N abrimos la orden 60006846, operación cero cero veinte. El sistema propone cien piezas como cantidad buena, notificación final."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Cambiamos la cantidad buena a noventa y cinco, ponemos cinco en Trabajo de repaso y como causa de desviación elegimos cero cero cero dos, Error de manejo."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "Al grabar sale el aviso de costes reales: el puesto no tiene centro de coste. Revisamos el log y se graba de todos modos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "SAP avisa: notificación para la orden 60006846 grabada."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En CO14, orden 60006846, operación cero cero veinte, vemos el detalle de la notificación 210949: buena, noventa y cinco; rechazo, cero; trabajo de repaso, cinco; causa cero cero cero dos. Las cinco piezas de retrabajo no cuentan como producción buena. Esto fue SAR Solutions."
+ }
+]

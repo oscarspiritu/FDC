@@ -1,0 +1,18 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Regresamos a la selección de la balanza, cambiamos los periodos del informe a trece a dieciséis y marcamos Incluir contabilizaciones de cierre e iniciales."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Damos F8. Arrastre de uno a doce, informe de trece a dieciséis. Los saldos de las diecinueve cuentas aparecen como saldo de periodos anteriores y no hay cargos ni abonos en los periodos de cierre, porque aún no hay pólizas de cierre. Esto fue SAR Solutions."
+ }
+]

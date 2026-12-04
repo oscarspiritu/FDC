@@ -1,0 +1,66 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En OB52, variante DLM1, solo consultamos: el intervalo uno tiene los periodos uno a doce de dos mil veintiséis y el intervalo dos, trece a dieciséis, abiertos. Salimos sin grabar."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En F-02 capturamos la cabecera: fecha treinta y uno de diciembre de dos mil veintiséis, clase SA, periodo trece, sociedad DLM1, pesos, con referencia y texto."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "Sale el aviso de que la fecha del documento es futura, normal al preparar el cierre. Damos Enter."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Dos posiciones: clave cuarenta, cuenta 100000, trescientos cincuenta pesos; y clave cincuenta, cuenta 113100, trescientos cincuenta, con texto."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "Grabamos: el documento 100000003 se contabilizó en la sociedad DLM1."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "En FB03 vemos el documento con periodo trece, fecha treinta y uno de diciembre y dos posiciones."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 125,
+  "text": "En la balanza ponemos DLM1, dos mil veintiséis, periodos de informe trece a dieciséis, e incluimos las contabilizaciones de cierre."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 145,
+  "text": "Con arrastre de uno a doce, la cuenta 100000 muestra debe de trescientos cincuenta y la 113100, haber de trescientos cincuenta; los totales son trescientos cincuenta de cada lado. Esto fue SAR Solutions."
+ }
+]

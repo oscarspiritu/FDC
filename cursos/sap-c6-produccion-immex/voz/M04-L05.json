@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En MB52 vemos el stock de DLM1: noventa y cinco piezas de DLM-PT-01 en el almacén cero cero cero dos y los lotes de insumos importados."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "En la hoja uno, el esquema de la operación virtual en cinco pasos: la venta, el retorno virtual de quien transfiere, la importación temporal virtual de quien recibe el mismo día, la pareja de pedimentos coincidente y el descargo de insumos. En este SAP no existe el pedimento."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En la hoja dos se comparan los pedimentos campo por campo. La cantidad, noventa y cinco contra noventa, y el valor salen en REVISAR, con el aviso: hay diferencias, no transmitir. Se corrige a noventa y cinco y dice: pareja correcta, se puede transmitir."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En la hoja tres, el descargo de insumos: consumo por botella por noventa y cinco piezas y el saldo por lote con pedimento. El lote MP04-2611B, de noventa litros sin pedimento, no se usa, y el cartón nacional no se descarga."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "En la hoja cuatro, qué registra SAP: las entradas, los traspasos, la entrega y la factura; y qué va por fuera: los pedimentos y el control de inventarios. Confirma siempre los cambios del año con tu agente aduanal. Esto fue SAR Solutions."
+ }
+]

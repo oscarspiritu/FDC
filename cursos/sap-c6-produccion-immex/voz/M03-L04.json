@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Caso uno, daño. En MIGO elegimos Traspaso, referencia Otros, clase trescientos cuarenta y cuatro, que mueve de libre a bloqueado. En el texto: tapas golpeadas a bloqueado. Material DLM-MP-02, lote MP02-2611 en los dos lados, veinte piezas. Verificamos y contabilizamos: documento 4900000618."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Caso dos, devolución de línea al almacén. En MIGO, Salida, referencia Otros, clase doscientos sesenta y dos. Material DLM-MP-03, diez piezas, almacén cero cero cero uno, lote MP03-2611, orden 60006846. El aviso de que el lote ya está en stock es normal. Contabilizamos: documento 4900000619."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 110,
+  "text": "Casos tres y cuatro, faltante y sobrante. En MI10, centro DLM1, almacén cero cero cero uno, con la denominación Casos 3 y 4 faltante sobrante, capturamos DLM-MP-02, lote MP02-2611, contado nueve mil seiscientos setenta y cinco, y DLM-MP-06, contado cincuenta."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 140,
+  "text": "Grabamos: diferencias del documento de inventario 100000161 contabilizadas con el documento de material 4900000620."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 155,
+  "text": "En MMBE, de DLM-MP-02, con doble clic en el lote vemos libre utilización nueve mil seiscientos setenta y cinco y bloqueado veinte. En IMMEX, los faltantes de insumo importado pueden generar problemas si no se justifican. Esto fue SAR Solutions."
+ }
+]
