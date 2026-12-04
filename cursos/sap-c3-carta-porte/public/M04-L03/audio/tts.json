@@ -1,0 +1,10 @@
+{
+ "01": "Esta práctica es en ambiente de pruebas. Abrimos en Facturama, en Consultar, el folio diecisiete. En Ubicaciones, la llegada al destino dice catorce de noviembre, ocho de la mañana: ese es el dato a corregir.",
+ "02": "En Crear Factura elegimos al mismo cliente y el tipo Complemento Carta Porte tres punto uno, y damos clic en Ver opciones adicionales.",
+ "03": "En ce, efe, de, i Relacionados elegimos cero cuatro, Sustitución de los ce, efe, de, i previos, y pegamos el folio fiscal del folio diecisiete.",
+ "04": "Hay que recapturar toda la Carta Porte, porque Duplicar no la copia. El destino lleva la llegada corregida: dieciocho horas. Elegimos los códigos postales de la lista, la mercancía con su peso, el autotransporte, el seguro y el operador.",
+ "05": "Agregamos el concepto de, ele, eme com cero uno por diez piezas y damos Crear Factura.",
+ "06": "En Consultar, el folio dieciocho muestra el folio relacionado del diecisiete y el concepto de relación cero cuatro. En Ubicaciones, el destino ya dice dieciocho horas.",
+ "07": "Ahora cancelamos el original: en Consultar, folio diecisiete, damos Cancelar. El motivo es cero uno, comprobante emitido con errores con relación, y en el ce, efe, de, i que sustituye buscamos el folio dieciocho y elegimos su folio fiscal. Confirmamos con Sí.",
+ "08": "Aparece Factura cancelada sin autorización, y el folio diecisiete queda marcado como cancelado. El orden correcto con el motivo cero uno es: primero se timbra el sustituto y después se cancela el original. Esto fue Sar Solutions."
+}
