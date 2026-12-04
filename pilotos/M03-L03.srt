@@ -1,0 +1,148 @@
+1
+00:00:03,600 --> 00:00:09,030
+Bienvenido a SAR Solutions. Recorrerás la venta completa: pedido,
+
+2
+00:00:09,030 --> 00:00:13,790
+entrega, factura y partida abierta. En VA01 escribimos la
+
+3
+00:00:13,790 --> 00:00:18,060
+clase de pedido TA, la organización de ventas DLM1,
+
+4
+00:00:18,060 --> 00:00:21,650
+el canal de distribución 10 y el sector 00.
+
+5
+00:00:22,150 --> 00:00:27,990
+En Solicitante escribimos el cliente 139505, Distribuciones Bajío, y
+
+6
+00:00:27,990 --> 00:00:32,370
+en Nº pedido cliente su orden de compra OC-DB-1105.
+
+7
+00:00:32,370 --> 00:00:36,320
+SAP trae solo del maestro la condición de pago
+
+8
+00:00:36,320 --> 00:00:40,440
+DL30, crédito a treinta días, y el Incoterm EXW.
+
+9
+00:00:40,940 --> 00:00:45,260
+En la tabla de posiciones, en la columna Material,
+
+10
+00:00:45,260 --> 00:00:49,750
+escribimos DLM-COM-06, arroz blanco de un kilo, y en
+
+11
+00:00:49,750 --> 00:00:54,770
+Cantidad, diez piezas. SAP advierte que falta la condición
+
+12
+00:00:54,770 --> 00:00:57,790
+obligatoria PR00, que es el precio.
+
+13
+00:00:58,290 --> 00:01:01,470
+En este sistema de prácticas el precio no se
+
+14
+00:01:01,470 --> 00:01:05,000
+propone solo, así que lo capturamos en la columna
+
+15
+00:01:05,000 --> 00:01:09,480
+Importe: veinticinco pesos. La condición PR00 queda correcta y
+
+16
+00:01:09,480 --> 00:01:13,090
+el valor neto es de doscientos cincuenta pesos. En
+
+17
+00:01:13,090 --> 00:01:16,200
+una empresa real el precio sale de la lista
+
+18
+00:01:16,200 --> 00:01:16,990
+de precios.
+
+19
+00:01:17,490 --> 00:01:22,540
+Grabamos. Si aparece la ventana Remote Logon, solo damos
+
+20
+00:01:22,540 --> 00:01:27,230
+clic en Log off. SAP confirma: pedido estándar 20921
+
+21
+00:01:27,230 --> 00:01:27,950
+grabado.
+
+22
+00:01:28,450 --> 00:01:34,130
+Segundo paso, la entrega, en VL01N. Escribimos el puesto
+
+23
+00:01:34,130 --> 00:01:38,690
+de expedición DLM1 y el pedido 20921, y damos
+
+24
+00:01:38,690 --> 00:01:39,300
+Enter.
+
+25
+00:01:39,800 --> 00:01:43,790
+En la pestaña Picking escribimos la cantidad de picking,
+
+26
+00:01:43,790 --> 00:01:47,290
+diez. El estatus de picking cambia a C, completo.
+
+27
+00:01:47,790 --> 00:01:52,540
+Damos clic en Contabilizar SM, que da salida a
+
+28
+00:01:52,540 --> 00:01:58,010
+la mercancía. SAP responde: entrega 80019902 grabada.
+
+29
+00:01:58,510 --> 00:02:02,480
+Tercer paso, la factura, en VF01. SAP propone la
+
+30
+00:02:02,480 --> 00:02:06,690
+entrega 80019902; damos Enter. Es una factura F2 de
+
+31
+00:02:06,690 --> 00:02:11,730
+diez piezas por doscientos cincuenta pesos, con impuesto cero
+
+32
+00:02:11,730 --> 00:02:15,450
+porque el arroz es un alimento con tasa cero.
+
+33
+00:02:15,950 --> 00:02:21,040
+Grabamos: documento 90041256.
+
+34
+00:02:21,540 --> 00:02:25,480
+Por último, en FBL5N vemos lo que el cliente
+
+35
+00:02:25,480 --> 00:02:30,860
+139505 nos debe: la partida abierta por doscientos cincuenta
+
+36
+00:02:30,860 --> 00:02:35,260
+pesos, con la referencia a la factura 90041256, y
+
+37
+00:02:35,260 --> 00:02:39,830
+vence el diez de diciembre. Esto fue SAR Solutions.
+
