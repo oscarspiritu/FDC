@@ -1,0 +1,82 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Esta práctica es en ambiente de pruebas, sin validez fiscal. Vamos a timbrar el CFDI de traslado del transporte 1735. En Crear Factura elegimos el tipo Complemento Carta Porte tres punto uno, que genera un comprobante de traslado. El receptor es el mismo emisor y el transporte es Autotransporte."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "En Ubicaciones, capturamos el origen con el RFC, la fecha y hora de salida y el código postal cero seis mil. Al elegirlo de la lista, se llenan estado, municipio y localidad."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 150,
+  "text": "Con el botón de más agregamos el primer destino, Monterrey, código postal sesenta y cuatro mil, a novecientos diez kilómetros, y el segundo, Guadalajara, código postal cuarenta y cuatro mil cien, a setecientos noventa kilómetros. Cada parada lleva su fecha de llegada."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 300,
+  "text": "En Mercancías agregamos el arroz y el frijol, con su clave, peso, valor y moneda. En cada una, el campo Cantidad Transporta indica su origen y su destino: el arroz baja en Monterrey y el frijol en Guadalajara."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 480,
+  "text": "En Autotransporte capturamos el permiso TPAF02, la configuración C3, la placa, el año y la póliza de responsabilidad civil."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 570,
+  "text": "En Figura de transporte agregamos al operador con su RFC y su número de licencia."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 630,
+  "text": "En Conceptos agregamos los dos productos del traslado, con cantidades cinco y cuatro."
+ },
+ {
+  "id": "08",
+  "file": "08.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 660,
+  "text": "Al crear la factura, la pantalla pide un precio mayor o igual a cero punto cero uno. En un traslado el valor es cero, así que se ajusta la validación del formulario y se vuelve a enviar."
+ },
+ {
+  "id": "09",
+  "file": "09.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 700,
+  "text": "Aparece que la factura se generó exitosamente. Damos Ver en consultar."
+ },
+ {
+  "id": "10",
+  "file": "10.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 740,
+  "text": "El folio cincuenta es de tipo T, Traslado, con su folio fiscal y su identificador de Carta Porte. Vemos las ubicaciones, con una de origen y una de destino por parada, las distancias, las mercancías con su Cantidad Transporta, y el autotransporte, el seguro y la figura. Esto fue SAR Solutions."
+ }
+]

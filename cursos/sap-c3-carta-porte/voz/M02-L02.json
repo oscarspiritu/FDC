@@ -1,0 +1,26 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Abrimos con MM03 el material DLM-COM-10, Thinner estándar de un litro, con centro DLM1, almacén cero cero cero uno, organización de ventas DLM1 y canal diez."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En Datos básicos 1 vemos la unidad PI, el peso bruto de cero punto novecientos cincuenta kilos y el neto de cero punto ochocientos setenta."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En la vista de Datos generales del centro, Almacenamiento 1, está el campo Número de sustancia peligrosa, junto con condiciones de temperatura y almacenaje. Aquí se liga el material con su ficha de sustancia peligrosa. En esta empresa de práctica están vacíos. Esto fue SAR Solutions."
+ }
+]

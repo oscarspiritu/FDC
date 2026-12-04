@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Primero revisamos el stock con MMBE del material DLM-COM-01: en total hay trescientas cincuenta y tres piezas, doscientas veintinueve en el almacén cero cero cero uno y ciento veinticuatro en el CEDIS, cero cero cero dos."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Con la transacción MB1B escribimos el texto de cabecera, la clase de movimiento tres uno uno, el centro DLM1 y el almacén cero cero cero uno, y damos Enter."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En las posiciones ponemos el almacén receptor cero cero cero dos, con veinticuatro piezas de agua y doce de refresco."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "Damos Grabar: el documento 4900000611 se contabilizó."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Volvemos a MMBE: el total sigue en trescientas cincuenta y tres, el almacén cero cero cero uno baja a doscientos cinco y el CEDIS sube a ciento cuarenta y ocho. Esto fue SAR Solutions."
+ }
+]

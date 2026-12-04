@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VT03N abrimos el transporte 1734 y vamos a Gestión. Aparece el transportista DLMPROV06 y los campos Conductor uno, Conductor dos, Tractor y Remolque, vacíos en este transporte."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En la pestaña Identificador, el identificador externo uno es PLACA-FICT-01: ahí guardamos la placa del camión. La denominación es Reparto Monterrey."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "En la pestaña de mercancía peligrosa dice que el transporte no contiene mercancía peligrosa."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Con XK03 consultamos al transportista DLMPROV06: su nombre y su domicilio en Celaya, Guanajuato."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En la pantalla de Control, el número de identificación fiscal uno es el RFC del transportista, que aquí es ficticio. Esto fue SAR Solutions."
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VT01N elegimos el puesto DLM1 y la clase cero cero cero uno. El transportista es DLMPROV06, y en Identificador ponemos PLACA-FICT-03 y la denominación Reparto León."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "En Entregas, seleccionamos por la ruta ZDLM01 y damos F8: se encuentra una entrega, la 80019917, a León, de tres punto ciento cincuenta kilos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "Grabamos: se grabó el transporte 1736."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "En VL02N, con la entrega 80019917, damos Contabilizar salida de mercancías. Picking completo y la entrega se grabó con su salida."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "En VF01 facturamos la entrega: ciento treinta y cinco pesos con veintiuno sesenta de impuesto. Se grabó el documento 90041269."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "En VL03N, Flujo de documentos: pedido 20936, entrega, picking, transporte 1736, salida 4900000612, factura 90041269 y documento contable. Con transportista externo, la Carta Porte la emite normalmente el transportista en su CFDI de ingreso. Esto fue SAR Solutions."
+ }
+]

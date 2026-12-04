@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VA01 creamos un pedido clase TA. Escribimos como solicitante el cliente 139505 y como número de pedido del cliente CP-TRANSP-01."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "La posición es DLM-COM-08, tres piezas, con el importe PR00 de cuarenta y cinco pesos capturado a mano en este sistema."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "En Datos de posición, Expedición, confirmamos el centro y el puesto de expedición DLM1, la ruta ZDLM01 y el peso bruto de tres punto ciento cincuenta kilos."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 55,
+  "text": "Grabamos: el pedido estándar 20936 se ha grabado."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "En VL01N, con el pedido 20936, la pestaña Transporte hereda la ruta ZDLM01."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "Ponemos tres piezas en el picking y grabamos: la entrega 80019917 se grabó, todavía sin salida de mercancías. Esto fue SAR Solutions."
+ }
+]

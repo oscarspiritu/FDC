@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VL03N abrimos la entrega 80019899 y vamos a la vista de Picking. El destinatario es el cliente 139502, en Monterrey, y la posición sale del centro DLM1, almacén cero cero cero uno: ese es el origen."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En la pestaña Transporte vemos la ruta ZDLM01, DLM CDMX-Monterrey camión."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "Con XD03 consultamos al cliente 139502, en Expedición, Datos generales, Dirección: Avenida Constitución doscientos, código postal sesenta y cuatro mil, Monterrey, Nuevo León. Es el destino."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 70,
+  "text": "Con SM30, en la vista V_TVRO_COM, damos Visualizar y posicionamos la ruta ZDLM01. Muestra el agente de transporte DLMPROV06 y la distancia de novecientos kilómetros."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "En VT03N, en el transporte 1734, la pestaña Duración y distancia muestra la distancia en cero: no se calculó automáticamente. La distancia que usa la Carta Porte está en la ruta. Esto fue SAR Solutions."
+ }
+]

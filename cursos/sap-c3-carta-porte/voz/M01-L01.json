@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. Empezamos en la transacción VL03N, Visualizar entrega. Escribimos el número 80019899 en el campo de entrega y damos Enter: es una entrega al cliente 139502, Comercializadora Del Norte, en Monterrey."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 10,
+  "text": "En la pestaña Picking vemos diez piezas de agua. Pasamos a la pestaña Transporte: aquí están el peso bruto, diez punto cinco kilos, y la ruta ZDLM01, de la Ciudad de México a Monterrey, con la planificación de transporte completa."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 25,
+  "text": "En el menú Entorno damos clic en Flujo de documentos. Del pedido 20918 sale la entrega, luego el transporte 1734 y después la salida de mercancías 4900000588. De la entrega con su transporte nace el CFDI de traslado con Carta Porte."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Ahora la transacción VF03, Visualizar factura, con el documento 90041254: seis piezas de detergente por doscientos setenta pesos más cuarenta y tres con veinte de impuesto."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 60,
+  "text": "En Entorno, Visualizar flujo de documentos, vemos pedido, entrega, la factura 90041254 y su documento contable 1400000004. De la factura sale el CFDI de ingreso. En este sistema de prácticas no se ve el CFDI en pantalla, pero en una empresa real así se ligan. Esto fue SAR Solutions."
+ }
+]

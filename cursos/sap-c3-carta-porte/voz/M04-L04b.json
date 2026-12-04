@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Esta práctica es en ambiente de pruebas. Primero necesitamos una factura de origen. En Crear Factura elegimos tipo Factura, el cliente de prueba, forma de pago cero tres y método PUE."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "Con el botón de más damos de alta Arroz blanco de un kilo: clave cincuenta millones doscientos veintiún mil ciento uno, unidad H87, precio veinticinco pesos, IVA cero por ciento y objeto de impuesto cero dos. Guardamos."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 75,
+  "text": "Cantidad diez: subtotal doscientos cincuenta, IVA cero, total doscientos cincuenta. Damos Crear Factura."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 90,
+  "text": "En Consultar, el folio cincuenta y uno es la factura de origen timbrada. De aquí tomamos su folio fiscal."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "Creamos otra con tipo Nota de Crédito. En opciones adicionales ponemos el pedido DEV-90041256, el CFDI relacionado cero tres, devolución de mercancía, y el folio fiscal del folio cincuenta y uno."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 160,
+  "text": "El arroz a tasa cero, con cantidad tres y la descripción de la devolución: total setenta y cinco pesos, igual que en SAP. Damos Crear Factura."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 200,
+  "text": "El folio cincuenta y dos es una nota de crédito, de efecto Egreso, relacionada con tipo cero tres a la factura de origen, por tres por veinticinco, setenta y cinco pesos. Se usa cero tres porque la mercancía regresó físicamente. Esto fue SAR Solutions."
+ }
+]

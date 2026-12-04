@@ -1,0 +1,50 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VT01N, Crear transporte, ponemos el puesto de planificación DLM1 y la clase de transporte cero cero cero uno, transporte industrial por carretera, y damos Enter."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "Capturamos el transportista DLMPROV06, el identificador externo PLACA-FICT-02 y la denominación Reparto MTY y GDL."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 40,
+  "text": "En Planificación de transporte filtramos por la ruta ZDLM01 y ejecutamos con F8, con estado de salida de mercancías A: aún no salen."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 80,
+  "text": "SAP encuentra dos entregas: 80019914 a Guadalajara, cuatro punto cero ochenta kilos, y 80019915 a Monterrey, cinco punto cien kilos. El peso total es nueve punto ciento ochenta kilos."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 95,
+  "text": "Damos Grabar: se grabó el transporte 1735."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 105,
+  "text": "En VT03N, en Pasar a, Transportes y entregas, vemos el transporte con sus dos paradas. Esto fue SAR Solutions."
+ }
+]

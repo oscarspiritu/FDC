@@ -1,0 +1,58 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VA01 elegimos la clase Devolución, con área de ventas DLM1, canal diez y sector cero cero. Damos Crear con referencia, escribimos la factura 90041256 y damos Tomar."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 35,
+  "text": "La cabecera se copia con el bloqueo cero ocho, Verificar abono. Escribimos el número de pedido del cliente DEV-90041256. El motivo de pedido es obligatorio: elegimos cero uno cero uno, Mala calidad."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "Capturamos DLM-COM-06, tres piezas, tipo de posición REN, centro DLM1. El precio de veinticinco pesos da setenta y cinco pesos. Grabamos: la devolución 60000267 se ha grabado."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 65,
+  "text": "En VL01N ponemos el puesto de expedición DLM1 y el pedido 60000267, y damos Entrega devoluciones, Crear. En Picking, almacén cero cero cero uno, y damos Contabilizar entrada de mercancías: la entrega de devolución 84000255 se grabó."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 120,
+  "text": "En la transacción V.23 escribimos la organización de ventas DLM1 y el documento 60000267, damos Borrar bloqueo de factura, marcamos la línea y damos Borrar bloqueo."
+ },
+ {
+  "id": "06",
+  "file": "06.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 155,
+  "text": "En VF01 facturamos la entrega 84000255. Es un Crédito por devolución de setenta y cinco pesos, y el documento 90041273 se grabó."
+ },
+ {
+  "id": "07",
+  "file": "07.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 185,
+  "text": "En VA03, Entorno, Visualizar flujo de documentos: devolución, entrega de devolución, entrada de mercancías a libre utilización, crédito por devolución y documento contable. En la vida real, el crédito se ampara con un CFDI de egreso. Esto fue SAR Solutions."
+ }
+]

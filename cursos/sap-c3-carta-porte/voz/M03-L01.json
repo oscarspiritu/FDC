@@ -1,0 +1,42 @@
+[
+ {
+  "id": "01",
+  "file": "01.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 0,
+  "text": "Bienvenido a SAR Solutions. En VL01N, Crear entrega, escribimos el puesto de expedición DLM1 y el pedido 20933, y damos Enter."
+ },
+ {
+  "id": "02",
+  "file": "02.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 15,
+  "text": "En la pestaña Transporte vemos que la entrega heredó del pedido la ruta ZDLM01, de la Ciudad de México a Monterrey."
+ },
+ {
+  "id": "03",
+  "file": "03.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 20,
+  "text": "En Picking escribimos seis piezas en la cantidad de picking y el estado cambia a Picking completo."
+ },
+ {
+  "id": "04",
+  "file": "04.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 30,
+  "text": "Damos clic en Contabilizar salida de mercancías. SAP avisa que la entrega 80019916 se grabó, ya con salida de mercancías. Ese es el momento en que la mercancía sale y nace la obligación de amparar el traslado."
+ },
+ {
+  "id": "05",
+  "file": "05.mp3",
+  "brand": "sar-solutions",
+  "voz": "H3",
+  "inicio_seg": 45,
+  "text": "En VL03N, en Entorno, Flujo de documentos: pedido 20933, entrega 80019916, orden de picking y salida de mercancías 4900000610. Esto fue SAR Solutions."
+ }
+]
