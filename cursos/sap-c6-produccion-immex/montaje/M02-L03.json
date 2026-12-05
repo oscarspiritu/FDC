@@ -1,0 +1,85 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 25.0,
+   "way": [],
+   "hl": [
+    [
+     "DLM-PT-01",
+     [
+      169,
+      192,
+      97,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 25.0,
+   "srcEnd": 40.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 40.0,
+   "srcEnd": 65.0,
+   "way": [],
+   "hl": [
+    [
+     "Material",
+     [
+      1,
+      165,
+      73,
+      33
+     ],
+     true
+    ],
+    [
+     "MP-06",
+     [
+      70,
+      255,
+      60,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 65.0,
+   "srcEnd": 75.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 75.0,
+   "srcEnd": 95.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 95.0,
+   "srcEnd": 115.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 115.0,
+   "srcEnd": 190.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 190.0,
+   "srcEnd": 200.7,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

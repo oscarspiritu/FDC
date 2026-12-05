@@ -1,0 +1,60 @@
+1
+00:00:03,600 --> 00:00:07,780
+Bienvenido a SAR Solutions. En CO11N abrimos la orden
+
+2
+00:00:07,780 --> 00:00:12,590
+60006846, operación cero cero veinte. El sistema propone cien
+
+3
+00:00:12,590 --> 00:00:16,300
+piezas como cantidad buena, notificación final.
+
+4
+00:00:16,800 --> 00:00:20,260
+Cambiamos la cantidad buena a noventa y cinco, ponemos
+
+5
+00:00:20,260 --> 00:00:22,950
+cinco en Trabajo de repaso y como causa de
+
+6
+00:00:22,950 --> 00:00:26,540
+desviación elegimos cero cero cero dos, Error de manejo.
+
+7
+00:00:27,040 --> 00:00:30,250
+Al grabar sale el aviso de costes reales: el
+
+8
+00:00:30,250 --> 00:00:33,830
+puesto no tiene centro de coste. Revisamos el log
+
+9
+00:00:33,830 --> 00:00:35,730
+y se graba de todos modos.
+
+10
+00:00:36,230 --> 00:00:42,930
+SAP avisa: notificación para la orden 60006846 grabada.
+
+11
+00:00:43,430 --> 00:00:48,560
+En CO14, orden 60006846, operación cero cero veinte, vemos
+
+12
+00:00:48,560 --> 00:00:53,340
+el detalle de la notificación 210949: buena, noventa y
+
+13
+00:00:53,340 --> 00:00:58,470
+cinco; rechazo, cero; trabajo de repaso, cinco; causa cero
+
+14
+00:00:58,470 --> 00:01:02,630
+cero cero dos. Las cinco piezas de retrabajo no
+
+15
+00:01:02,630 --> 00:01:07,410
+cuentan como producción buena. Esto fue SAR Solutions.
+

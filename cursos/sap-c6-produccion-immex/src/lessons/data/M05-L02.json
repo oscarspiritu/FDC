@@ -1,0 +1,213 @@
+{
+ "id": "M05-L02",
+ "curso": "Producción y maquila IMMEX",
+ "modulo": "Módulo 5",
+ "titulo": "Reportes para encontrarlas",
+ "videoSeg": 79.5,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En MB51, para DLM-MP-01, con las clases doscientos sesenta y uno y doscientos sesenta y dos, vemos los consumos de resina de la orden 60006846: el documento 4900000615, dos punto novecientos kilos, y el 4900000616, cero punto dos kilos, la merma.",
+   "file": "M05-L02/audio/takes/01_v1.mp3",
+   "dur": 25.58,
+   "slot": 26.08,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 26.08,
+     "src": 0.0,
+     "rate": 1.342
+    }
+   ],
+   "hl": [
+    {
+     "at": 16.87,
+     "dur": 3.4,
+     "rect": [
+      96,
+      239,
+      103,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 21.17,
+     "dur": 3.4,
+     "rect": [
+      99,
+      257,
+      100,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En MB52, de DLM-MP-01 a DLM-MP-06, centro DLM1, almacén cero cero cero uno, con lotes y sin líneas en cero, vemos el stock por lote: MP01-2611P con mil kilos libres, MP-02 con veinte bloqueadas y MP04-2611B con noventa litros de stock no libre.",
+   "file": "M05-L02/audio/takes/02_v1.mp3",
+   "dur": 26.69,
+   "slot": 27.19,
+   "start": 26.08,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 27.19,
+     "src": 35.0,
+     "rate": 1.103
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.91,
+     "dur": 3.4,
+     "rect": [
+      273,
+      161,
+      94,
+      38
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En COOIS, con la vista de Componentes de la orden 60006846, la cantidad necesaria de MP-01 es dos punto seiscientos y pendiente cero; MP-02 y MP-03, cien; y MP-06, uno, por toma retrógrada. Este SAP no tiene el reporte del Anexo 24, por eso el control se hace con estos reportes por lote. Esto fue SAR Solutions.",
+   "file": "M05-L02/audio/takes/03_v1.mp3",
+   "dur": 25.73,
+   "slot": 26.23,
+   "start": 53.27,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 26.23,
+     "src": 65.0,
+     "rate": 1.14
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.72,
+     "dur": 3.4,
+     "rect": [
+      456,
+      206,
+      87,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 6.61,
+     "dur": 3.4,
+     "rect": [
+      294,
+      206,
+      57,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 10.65,
+     "dur": 3.4,
+     "rect": [
+      295,
+      233,
+      58,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En MB51, para DLM-MP-01, con",
+   "s": 0.0,
+   "e": 5.31
+  },
+  {
+   "text": "las clases doscientos sesenta y uno y doscientos sesenta",
+   "s": 5.31,
+   "e": 10.61
+  },
+  {
+   "text": "y dos, vemos los consumos de resina de la",
+   "s": 10.61,
+   "e": 14.5
+  },
+  {
+   "text": "orden 60006846: el documento 4900000615, dos punto novecientos kilos,",
+   "s": 14.5,
+   "e": 21.03
+  },
+  {
+   "text": "y el 4900000616, cero punto dos kilos, la merma.",
+   "s": 21.03,
+   "e": 25.58
+  },
+  {
+   "text": "En MB52, de DLM-MP-01 a DLM-MP-06, centro DLM1, almacén",
+   "s": 26.08,
+   "e": 32.2
+  },
+  {
+   "text": "cero cero cero uno, con lotes y sin líneas",
+   "s": 32.2,
+   "e": 36.87
+  },
+  {
+   "text": "en cero, vemos el stock por lote: MP01-2611P con",
+   "s": 36.87,
+   "e": 42.21
+  },
+  {
+   "text": "mil kilos libres, MP-02 con veinte bloqueadas y MP04-2611B",
+   "s": 42.21,
+   "e": 48.66
+  },
+  {
+   "text": "con noventa litros de stock no libre.",
+   "s": 48.66,
+   "e": 52.77
+  },
+  {
+   "text": "En COOIS, con la vista de Componentes de la",
+   "s": 53.27,
+   "e": 56.89
+  },
+  {
+   "text": "orden 60006846, la cantidad necesaria de MP-01 es dos",
+   "s": 56.89,
+   "e": 61.34
+  },
+  {
+   "text": "punto seiscientos y pendiente cero; MP-02 y MP-03, cien;",
+   "s": 61.34,
+   "e": 66.05
+  },
+  {
+   "text": "y MP-06, uno, por toma retrógrada. Este SAP no",
+   "s": 66.05,
+   "e": 69.92
+  },
+  {
+   "text": "tiene el reporte del Anexo 24, por eso el",
+   "s": 69.92,
+   "e": 73.37
+  },
+  {
+   "text": "control se hace con estos reportes por lote. Esto",
+   "s": 73.37,
+   "e": 77.49
+  },
+  {
+   "text": "fue SAR Solutions.",
+   "s": 77.49,
+   "e": 79.0
+  }
+ ]
+}

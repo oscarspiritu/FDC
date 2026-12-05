@@ -1,0 +1,445 @@
+{
+ "id": "M04-L04",
+ "curso": "Producción y maquila IMMEX",
+ "modulo": "Módulo 4",
+ "titulo": "Activo fijo importado",
+ "videoSeg": 156.37,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En AS01, Crear activo fijo, elegimos la clase dos mil ciento diez y la sociedad DLM1. Capturamos la denominación, el modelo y el número de inventario, donde va el pedimento.",
+   "file": "M04-L04/audio/takes/01_v1.mp3",
+   "dur": 16.54,
+   "slot": 17.04,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.04,
+     "src": 0.0,
+     "rate": 1.174
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la pestaña Dependiente del tiempo ponemos el centro de coste DLMCC001.",
+   "file": "M04-L04/audio/takes/02_v1.mp3",
+   "dur": 5.74,
+   "slot": 6.24,
+   "start": 17.04,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.24,
+     "src": 20.0,
+     "rate": 1.603
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.7,
+     "dur": 3.4,
+     "rect": [
+      93,
+      227,
+      112,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Origen: el acreedor DLMPROV07, comprado nuevo, país de origen US y el tipo OPM-500.",
+   "file": "M04-L04/audio/takes/03_v1.mp3",
+   "dur": 11.33,
+   "slot": 11.83,
+   "start": 23.28,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.83,
+     "src": 30.0,
+     "rate": 1.691
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.88,
+     "dur": 3.4,
+     "rect": [
+      195,
+      461,
+      73,
+      35
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Valoración vemos las áreas cero uno, contable, y dieciséis, de impuestos, en pesos, y las treinta y dos y treinta y tres en dólares. Todas con método lineal LINI y diez años.",
+   "file": "M04-L04/audio/takes/04_v1.mp3",
+   "dur": 12.38,
+   "slot": 12.88,
+   "start": 35.11,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.88,
+     "src": 50.0,
+     "rate": 1.165
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Grabamos: el activo fijo 2000000 se ha creado.",
+   "file": "M04-L04/audio/takes/05_v1.mp3",
+   "dur": 3.82,
+   "slot": 4.32,
+   "start": 47.99,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.32,
+     "src": 65.0,
+     "rate": 1.157
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.68,
+     "dur": 3.4,
+     "rect": [
+      70,
+      996,
+      72,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Excel, hoja uno, calculamos el costo de importación. El valor en aduana es la factura más flete y seguro. Sobre él se calculan el impuesto general de importación, con una tasa de ejemplo, y el derecho de trámite aduanero. El IVA de importación no se capitaliza, porque es acreditable. El monto original de la inversión da ochocientos sesenta y siete mil ochocientos cincuenta y dos pesos con cincuenta centavos.",
+   "file": "M04-L04/audio/takes/06_v1.mp3",
+   "dur": 24.53,
+   "slot": 25.03,
+   "start": 52.31,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 25.03,
+     "src": 70.0,
+     "rate": 1.798
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la hoja dos está la depreciación mensual de siete mil doscientos treinta y dos pesos con diez centavos y la tabla de dos mil veintiséis a dos mil treinta y seis, en pesos y en dólares.",
+   "file": "M04-L04/audio/takes/07_v1.mp3",
+   "dur": 9.82,
+   "slot": 10.32,
+   "start": 77.34,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.32,
+     "src": 115.0,
+     "rate": 3.391
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En SAP, F-90: sociedad DLM1, fecha dieciocho de noviembre, referencia INV-OPM-26-001, dólares con tipo de cambio dieciocho cincuenta. Abonamos al acreedor DLMPROV07 cuarenta mil dólares y cargamos el activo 2000000 con la clase de movimiento cien, indicador V0.",
+   "file": "M04-L04/audio/takes/08_v1.mp3",
+   "dur": 26.14,
+   "slot": 26.64,
+   "start": 87.66,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 26.64,
+     "src": 150.0,
+     "rate": 1.877
+    }
+   ],
+   "hl": [
+    {
+     "at": 15.12,
+     "dur": 3.4,
+     "rect": [
+      115,
+      138,
+      103,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Simulamos: el resumen en dólares y en moneda local da setecientos cuarenta mil pesos. Contabilizamos: documento 1900005002 contabilizado en la sociedad DLM1.",
+   "file": "M04-L04/audio/takes/09_v1.mp3",
+   "dur": 12.29,
+   "slot": 12.79,
+   "start": 114.3,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.79,
+     "src": 200.0,
+     "rate": 2.737
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En AW01N, el Explorador de activos: área cero uno, valor de adquisición de setecientos cuarenta mil pesos, y área treinta y dos, cuarenta mil dólares.",
+   "file": "M04-L04/audio/takes/10_v1.mp3",
+   "dur": 12.22,
+   "slot": 12.72,
+   "start": 127.09,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.72,
+     "src": 235.0,
+     "rate": 3.695
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la hoja tres, los asientos esperados con su estado en SAP: la factura ya está contabilizada; pedimento, IVA y gastos nacionales quedan como práctica. Total capitalizado: ochocientos sesenta y siete mil ochocientos cincuenta y dos con cincuenta. Esto fue SAR Solutions.",
+   "file": "M04-L04/audio/takes/11_v1.mp3",
+   "dur": 16.06,
+   "slot": 16.56,
+   "start": 139.81,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.56,
+     "src": 282.0,
+     "rate": 1.872
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En AS01, Crear activo fijo,",
+   "s": 0.0,
+   "e": 4.59
+  },
+  {
+   "text": "elegimos la clase dos mil ciento diez y la",
+   "s": 4.59,
+   "e": 8.1
+  },
+  {
+   "text": "sociedad DLM1. Capturamos la denominación, el modelo y el",
+   "s": 8.1,
+   "e": 12.86
+  },
+  {
+   "text": "número de inventario, donde va el pedimento.",
+   "s": 12.86,
+   "e": 16.54
+  },
+  {
+   "text": "En la pestaña Dependiente del tiempo ponemos el centro",
+   "s": 17.04,
+   "e": 21.34
+  },
+  {
+   "text": "de coste DLMCC001.",
+   "s": 21.34,
+   "e": 22.78
+  },
+  {
+   "text": "En Origen: el acreedor DLMPROV07, comprado nuevo, país de",
+   "s": 23.28,
+   "e": 30.88
+  },
+  {
+   "text": "origen US y el tipo OPM-500.",
+   "s": 30.88,
+   "e": 34.61
+  },
+  {
+   "text": "En Valoración vemos las áreas cero uno, contable, y",
+   "s": 35.11,
+   "e": 38.74
+  },
+  {
+   "text": "dieciséis, de impuestos, en pesos, y las treinta y",
+   "s": 38.74,
+   "e": 42.3
+  },
+  {
+   "text": "dos y treinta y tres en dólares. Todas con",
+   "s": 42.3,
+   "e": 45.28
+  },
+  {
+   "text": "método lineal LINI y diez años.",
+   "s": 45.28,
+   "e": 47.49
+  },
+  {
+   "text": "Grabamos: el activo fijo 2000000 se ha creado.",
+   "s": 47.99,
+   "e": 51.81
+  },
+  {
+   "text": "En Excel, hoja uno, calculamos el costo de importación.",
+   "s": 52.31,
+   "e": 55.62
+  },
+  {
+   "text": "El valor en aduana es la factura más flete",
+   "s": 55.62,
+   "e": 58.16
+  },
+  {
+   "text": "y seguro. Sobre él se calculan el impuesto general",
+   "s": 58.16,
+   "e": 61.17
+  },
+  {
+   "text": "de importación, con una tasa de ejemplo, y el",
+   "s": 61.17,
+   "e": 63.88
+  },
+  {
+   "text": "derecho de trámite aduanero. El IVA de importación no",
+   "s": 63.88,
+   "e": 67.08
+  },
+  {
+   "text": "se capitaliza, porque es acreditable. El monto original de",
+   "s": 67.08,
+   "e": 70.57
+  },
+  {
+   "text": "la inversión da ochocientos sesenta y siete mil ochocientos",
+   "s": 70.57,
+   "e": 74.13
+  },
+  {
+   "text": "cincuenta y dos pesos con cincuenta centavos.",
+   "s": 74.13,
+   "e": 76.84
+  },
+  {
+   "text": "En la hoja dos está la depreciación mensual de",
+   "s": 77.34,
+   "e": 79.81
+  },
+  {
+   "text": "siete mil doscientos treinta y dos pesos con diez",
+   "s": 79.81,
+   "e": 82.44
+  },
+  {
+   "text": "centavos y la tabla de dos mil veintiséis a",
+   "s": 82.44,
+   "e": 84.75
+  },
+  {
+   "text": "dos mil treinta y seis, en pesos y en",
+   "s": 84.75,
+   "e": 86.73
+  },
+  {
+   "text": "dólares.",
+   "s": 86.73,
+   "e": 87.16
+  },
+  {
+   "text": "En SAP, F-90: sociedad DLM1, fecha dieciocho de noviembre,",
+   "s": 87.66,
+   "e": 93.56
+  },
+  {
+   "text": "referencia INV-OPM-26-001, dólares con tipo de cambio dieciocho cincuenta.",
+   "s": 93.56,
+   "e": 101.09
+  },
+  {
+   "text": "Abonamos al acreedor DLMPROV07 cuarenta mil dólares y cargamos",
+   "s": 101.09,
+   "e": 107.39
+  },
+  {
+   "text": "el activo 2000000 con la clase de movimiento cien,",
+   "s": 107.39,
+   "e": 112.48
+  },
+  {
+   "text": "indicador V0.",
+   "s": 112.48,
+   "e": 113.8
+  },
+  {
+   "text": "Simulamos: el resumen en dólares y en moneda local",
+   "s": 114.3,
+   "e": 118.26
+  },
+  {
+   "text": "da setecientos cuarenta mil pesos. Contabilizamos: documento 1900005002 contabilizado",
+   "s": 118.26,
+   "e": 125.0
+  },
+  {
+   "text": "en la sociedad DLM1.",
+   "s": 125.0,
+   "e": 126.59
+  },
+  {
+   "text": "En AW01N, el Explorador de activos: área cero uno,",
+   "s": 127.09,
+   "e": 131.22
+  },
+  {
+   "text": "valor de adquisición de setecientos cuarenta mil pesos, y",
+   "s": 131.22,
+   "e": 135.92
+  },
+  {
+   "text": "área treinta y dos, cuarenta mil dólares.",
+   "s": 135.92,
+   "e": 139.31
+  },
+  {
+   "text": "En la hoja tres, los asientos esperados con su",
+   "s": 139.81,
+   "e": 142.58
+  },
+  {
+   "text": "estado en SAP: la factura ya está contabilizada; pedimento,",
+   "s": 142.58,
+   "e": 146.13
+  },
+  {
+   "text": "IVA y gastos nacionales quedan como práctica. Total capitalizado:",
+   "s": 146.13,
+   "e": 150.04
+  },
+  {
+   "text": "ochocientos sesenta y siete mil ochocientos cincuenta y dos",
+   "s": 150.04,
+   "e": 153.58
+  },
+  {
+   "text": "con cincuenta. Esto fue SAR Solutions.",
+   "s": 153.58,
+   "e": 155.87
+  }
+ ]
+}

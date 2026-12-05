@@ -1,0 +1,78 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 15.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 15.0,
+   "srcEnd": 35.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 35.0,
+   "srcEnd": 45.0,
+   "way": [],
+   "hl": [
+    [
+     "Lote",
+     [
+      1257,
+      360,
+      52,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 45.0,
+   "srcEnd": 55.0,
+   "way": [],
+   "hl": [
+    [
+     "60006846",
+     [
+      39,
+      311,
+      87,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 55.0,
+   "srcEnd": 78.4,
+   "way": [],
+   "hl": [
+    [
+     "Contabilizar",
+     [
+      585,
+      92,
+      94,
+      27
+     ],
+     true
+    ],
+    [
+     "4900000616",
+     [
+      39,
+      434,
+      102,
+      26
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

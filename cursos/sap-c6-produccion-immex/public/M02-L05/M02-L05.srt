@@ -1,0 +1,64 @@
+1
+00:00:03,600 --> 00:00:08,230
+Bienvenido a SAR Solutions. En MIGO, con Salida de
+
+2
+00:00:08,230 --> 00:00:14,260
+mercancías y la referencia Orden, escribimos 60006846. El sistema
+
+3
+00:00:14,260 --> 00:00:19,810
+propone los componentes: MP-01, dos punto seis kilos; MP-02,
+
+4
+00:00:19,810 --> 00:00:22,780
+cien piezas; MP-03, cien piezas.
+
+5
+00:00:23,280 --> 00:00:26,310
+En cada línea ponemos el almacén cero cero cero
+
+6
+00:00:26,310 --> 00:00:29,080
+uno y el lote de importación. En la primera
+
+7
+00:00:29,080 --> 00:00:32,310
+línea cambiamos la cantidad real a dos punto nueve
+
+8
+00:00:32,310 --> 00:00:35,280
+kilos, en las pestañas Cantidad, Se y Lote del
+
+9
+00:00:35,280 --> 00:00:37,340
+detalle, y marcamos Posición OK.
+
+10
+00:00:37,840 --> 00:00:43,530
+Damos Verificar y luego Contabilizar. SAP avisa: documento de
+
+11
+00:00:43,530 --> 00:00:46,700
+material 4900000615 contabilizado.
+
+12
+00:00:47,200 --> 00:00:51,980
+En CO03, orden 60006846, Componentes, doble clic en MP-01:
+
+13
+00:00:51,980 --> 00:00:56,180
+la cantidad necesaria es dos punto seiscientos y la
+
+14
+00:00:56,180 --> 00:01:00,960
+cantidad tomada dos punto novecientos, con la salida final
+
+15
+00:01:00,960 --> 00:01:04,670
+marcada. Son tres décimas de kilo de más: una
+
+16
+00:01:04,670 --> 00:01:08,130
+merma no planeada. Esto fue SAR Solutions.
+

@@ -1,0 +1,124 @@
+{
+ "id": "M02-L04",
+ "curso": "Producción y maquila IMMEX",
+ "modulo": "Módulo 2",
+ "titulo": "Backflush",
+ "videoSeg": 45.42,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En la transacción COGI escribimos la orden 60006846 y damos F8. Aparece el movimiento erróneo: el MP-06, clase doscientos sesenta y uno, un kilo, con el error M7 cero veintiuno, porque faltaba stock al notificar.",
+   "file": "M02-L04/audio/takes/01_v1.mp3",
+   "dur": 18.53,
+   "slot": 19.03,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.03,
+     "src": 0.0,
+     "rate": 1.051
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Marcamos la línea y damos Grabar. SAP avisa que se ejecutó un movimiento de mercancía, porque ya había stock del cartón.",
+   "file": "M02-L04/audio/takes/02_v1.mp3",
+   "dur": 7.49,
+   "slot": 7.99,
+   "start": 19.03,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.99,
+     "src": 20.0,
+     "rate": 1.877
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En MB51, para el material DLM-MP-06, vemos el doscientos sesenta y uno, documento 4900000614, por un kilo: el consumo automático de la orden. También la entrada quinientos sesenta y uno de cincuenta kilos. Esto fue SAR Solutions.",
+   "file": "M02-L04/audio/takes/03_v1.mp3",
+   "dur": 17.9,
+   "slot": 18.4,
+   "start": 27.02,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.4,
+     "src": 35.0,
+     "rate": 2.245
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En la transacción COGI escribimos",
+   "s": 0.0,
+   "e": 4.79
+  },
+  {
+   "text": "la orden 60006846 y damos F8. Aparece el movimiento",
+   "s": 4.79,
+   "e": 8.79
+  },
+  {
+   "text": "erróneo: el MP-06, clase doscientos sesenta y uno, un",
+   "s": 8.79,
+   "e": 12.96
+  },
+  {
+   "text": "kilo, con el error M7 cero veintiuno, porque faltaba",
+   "s": 12.96,
+   "e": 17.04
+  },
+  {
+   "text": "stock al notificar.",
+   "s": 17.04,
+   "e": 18.53
+  },
+  {
+   "text": "Marcamos la línea y damos Grabar. SAP avisa que",
+   "s": 19.03,
+   "e": 22.01
+  },
+  {
+   "text": "se ejecutó un movimiento de mercancía, porque ya había",
+   "s": 22.01,
+   "e": 25.44
+  },
+  {
+   "text": "stock del cartón.",
+   "s": 25.44,
+   "e": 26.52
+  },
+  {
+   "text": "En MB51, para el material DLM-MP-06, vemos el doscientos",
+   "s": 27.02,
+   "e": 31.48
+  },
+  {
+   "text": "sesenta y uno, documento 4900000614, por un kilo: el",
+   "s": 31.48,
+   "e": 35.61
+  },
+  {
+   "text": "consumo automático de la orden. También la entrada quinientos",
+   "s": 35.61,
+   "e": 40.46
+  },
+  {
+   "text": "sesenta y uno de cincuenta kilos. Esto fue SAR",
+   "s": 40.46,
+   "e": 44.12
+  },
+  {
+   "text": "Solutions.",
+   "s": 44.12,
+   "e": 44.92
+  }
+ ]
+}

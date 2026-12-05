@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:08,840
+Bienvenido a SAR Solutions. Descuadre uno: insumo sin pedimento.
+
+2
+00:00:08,840 --> 00:00:12,860
+En MMBE, material DLM-MP-04, con doble clic en el
+
+3
+00:00:12,860 --> 00:00:17,610
+centro vemos quinientos litros libres del lote MP04-2611 y
+
+4
+00:00:17,610 --> 00:00:22,440
+noventa litros de utilización restringida: lo que queda del
+
+5
+00:00:22,440 --> 00:00:27,200
+lote MP04-2611B, que entró sin pedimento. También hay diez
+
+6
+00:00:27,200 --> 00:00:30,880
+litros en stock en curso, de un movimiento en
+
+7
+00:00:30,880 --> 00:00:33,340
+dos pasos todavía no recibido.
+
+8
+00:00:33,840 --> 00:00:39,200
+Descuadre dos: consumo real contra teórico. En CO03, orden
+
+9
+00:00:39,200 --> 00:00:46,220
+60006846, Componentes, MP-01: cantidad necesaria dos punto seiscientos kilos
+
+10
+00:00:46,220 --> 00:00:50,380
+contra cantidad tomada dos punto novecientos.
+
+11
+00:00:50,880 --> 00:00:56,400
+En MI20, los documentos 100000161 a 100000162 dicen que
+
+12
+00:00:56,400 --> 00:01:02,120
+la lista no contiene datos: MI20 solo muestra diferencias
+
+13
+00:01:02,120 --> 00:01:06,140
+pendientes y estas ya se contabilizaron.
+
+14
+00:01:06,640 --> 00:01:12,440
+Descuadre tres: faltantes y sobrantes. En MB51, clases setecientos
+
+15
+00:01:12,440 --> 00:01:17,190
+uno y setecientos dos, fecha once de noviembre: MP-02,
+
+16
+00:01:17,190 --> 00:01:21,850
+menos cinco piezas; MP-03, menos dos piezas; y MP-06,
+
+17
+00:01:21,850 --> 00:01:25,020
+más un kilo. Esto fue SAR Solutions.
+

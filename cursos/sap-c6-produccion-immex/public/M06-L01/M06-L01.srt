@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:09,400
+Bienvenido a SAR Solutions. En este taller conciliamos el
+
+2
+00:00:09,400 --> 00:00:14,380
+mes. En MB52, de DLM-MP-01 a DLM-MP-06, con lotes
+
+3
+00:00:14,380 --> 00:00:19,050
+y sin ceros, vemos la foto: el lote MP04-2611B
+
+4
+00:00:19,050 --> 00:00:23,530
+con noventa litros de stock no libre y MP-02
+
+5
+00:00:23,530 --> 00:00:28,610
+con veinte piezas bloqueadas. Lo demás está libre.
+
+6
+00:00:29,110 --> 00:00:35,270
+Empezamos por el insumo sin pedimento. En MSC2N, DLM-MP-04,
+
+7
+00:00:35,270 --> 00:00:41,950
+lote MP04-2611B: como lote del proveedor capturamos el pedimento
+
+8
+00:00:41,950 --> 00:00:47,790
+ficticio, país de origen US, estado Libre utilización, y
+
+9
+00:00:47,790 --> 00:00:54,050
+grabamos. SAP avisa: el lote MP04-2611B se está modificando.
+
+10
+00:00:54,550 --> 00:00:59,420
+Ahora cerramos la orden. En CO02, orden 60006846, en
+
+11
+00:00:59,420 --> 00:01:06,250
+Funciones, Limitar tratamiento, elegimos Cierre técnico. El estado cambia
+
+12
+00:01:06,250 --> 00:01:10,460
+a CTEC y ya no admite más consumos. Grabamos:
+
+13
+00:01:10,460 --> 00:01:14,760
+se ha grabado la orden con el número 60006846.
+
+14
+00:01:15,260 --> 00:01:19,250
+En MB52, el lote MP04-2611B ya aparece con noventa
+
+15
+00:01:19,250 --> 00:01:23,400
+litros libres. En la vida real, la regularización de
+
+16
+00:01:23,400 --> 00:01:27,640
+un insumo sin pedimento se hace con comercio exterior
+
+17
+00:01:27,640 --> 00:01:31,150
+y el agente aduanal. Esto fue SAR Solutions.
+

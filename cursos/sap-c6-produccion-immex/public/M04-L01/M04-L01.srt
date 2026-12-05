@@ -1,0 +1,84 @@
+1
+00:00:03,600 --> 00:00:09,030
+Bienvenido a SAR Solutions. En MIGO elegimos Entrada de
+
+2
+00:00:09,030 --> 00:00:15,850
+mercancías, referencia Pedido, y escribimos 4700003388. Se propone la
+
+3
+00:00:15,850 --> 00:00:19,010
+posición diez: MP-01, mil kilos.
+
+4
+00:00:19,510 --> 00:00:24,310
+En la cabecera ponemos la nota de entrega REM-IMP-03
+
+5
+00:00:24,310 --> 00:00:29,760
+y el texto: pedimento A1 veintiséis, veinticuatro, tres mil
+
+6
+00:00:29,760 --> 00:00:34,290
+siete, seis millones ciento veintitrés, ficticio.
+
+7
+00:00:34,790 --> 00:00:38,430
+En la pestaña Se, almacén cero cero cero uno
+
+8
+00:00:38,430 --> 00:00:43,570
+y el texto: Importación temporal IMMEX, pedimento A1 ficticio.
+
+9
+00:00:44,070 --> 00:00:48,290
+En Lote creamos el lote nuevo MP01-2611P, y como
+
+10
+00:00:48,290 --> 00:00:53,390
+lote de proveedor ponemos el número de pedimento. Marcamos
+
+11
+00:00:53,390 --> 00:00:54,440
+Posición OK.
+
+12
+00:00:54,940 --> 00:00:58,110
+Al verificar, aviso: el lote tiene el estado no
+
+13
+00:00:58,110 --> 00:01:01,080
+libre. Los lotes nuevos entran restringidos.
+
+14
+00:01:01,580 --> 00:01:08,200
+Contabilizamos: documento de material 5000000384 contabilizado.
+
+15
+00:01:08,700 --> 00:01:14,650
+En MSC2N, material DLM-MP-01, lote MP01-2611P: vemos el proveedor,
+
+16
+00:01:14,650 --> 00:01:18,800
+el lote del proveedor, que es el pedimento, la
+
+17
+00:01:18,800 --> 00:01:23,130
+última entrada y el país de origen US. Cambiamos
+
+18
+00:01:23,130 --> 00:01:27,640
+el estado del lote a Libre utilización y grabamos.
+
+19
+00:01:28,140 --> 00:01:32,960
+En MMBE, el lote MP01-2611P ya tiene mil kilos
+
+20
+00:01:32,960 --> 00:01:37,990
+libres en DLM1, almacén cero cero cero uno. Esto
+
+21
+00:01:37,990 --> 00:01:39,880
+fue SAR Solutions.
+

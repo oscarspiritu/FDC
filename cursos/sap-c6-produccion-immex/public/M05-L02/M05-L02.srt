@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:08,910
+Bienvenido a SAR Solutions. En MB51, para DLM-MP-01, con
+
+2
+00:00:08,910 --> 00:00:14,210
+las clases doscientos sesenta y uno y doscientos sesenta
+
+3
+00:00:14,210 --> 00:00:18,100
+y dos, vemos los consumos de resina de la
+
+4
+00:00:18,100 --> 00:00:24,630
+orden 60006846: el documento 4900000615, dos punto novecientos kilos,
+
+5
+00:00:24,630 --> 00:00:29,180
+y el 4900000616, cero punto dos kilos, la merma.
+
+6
+00:00:29,680 --> 00:00:35,800
+En MB52, de DLM-MP-01 a DLM-MP-06, centro DLM1, almacén
+
+7
+00:00:35,800 --> 00:00:40,470
+cero cero cero uno, con lotes y sin líneas
+
+8
+00:00:40,470 --> 00:00:45,810
+en cero, vemos el stock por lote: MP01-2611P con
+
+9
+00:00:45,810 --> 00:00:52,260
+mil kilos libres, MP-02 con veinte bloqueadas y MP04-2611B
+
+10
+00:00:52,260 --> 00:00:56,370
+con noventa litros de stock no libre.
+
+11
+00:00:56,870 --> 00:01:00,490
+En COOIS, con la vista de Componentes de la
+
+12
+00:01:00,490 --> 00:01:04,940
+orden 60006846, la cantidad necesaria de MP-01 es dos
+
+13
+00:01:04,940 --> 00:01:09,650
+punto seiscientos y pendiente cero; MP-02 y MP-03, cien;
+
+14
+00:01:09,650 --> 00:01:13,520
+y MP-06, uno, por toma retrógrada. Este SAP no
+
+15
+00:01:13,520 --> 00:01:16,970
+tiene el reporte del Anexo 24, por eso el
+
+16
+00:01:16,970 --> 00:01:21,090
+control se hace con estos reportes por lote. Esto
+
+17
+00:01:21,090 --> 00:01:22,600
+fue SAR Solutions.
+

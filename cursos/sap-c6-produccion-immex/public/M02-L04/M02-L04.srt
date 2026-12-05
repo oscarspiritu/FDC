@@ -1,0 +1,52 @@
+1
+00:00:03,600 --> 00:00:08,390
+Bienvenido a SAR Solutions. En la transacción COGI escribimos
+
+2
+00:00:08,390 --> 00:00:12,390
+la orden 60006846 y damos F8. Aparece el movimiento
+
+3
+00:00:12,390 --> 00:00:16,560
+erróneo: el MP-06, clase doscientos sesenta y uno, un
+
+4
+00:00:16,560 --> 00:00:20,640
+kilo, con el error M7 cero veintiuno, porque faltaba
+
+5
+00:00:20,640 --> 00:00:22,130
+stock al notificar.
+
+6
+00:00:22,630 --> 00:00:25,610
+Marcamos la línea y damos Grabar. SAP avisa que
+
+7
+00:00:25,610 --> 00:00:29,040
+se ejecutó un movimiento de mercancía, porque ya había
+
+8
+00:00:29,040 --> 00:00:30,120
+stock del cartón.
+
+9
+00:00:30,620 --> 00:00:35,080
+En MB51, para el material DLM-MP-06, vemos el doscientos
+
+10
+00:00:35,080 --> 00:00:39,210
+sesenta y uno, documento 4900000614, por un kilo: el
+
+11
+00:00:39,210 --> 00:00:44,060
+consumo automático de la orden. También la entrada quinientos
+
+12
+00:00:44,060 --> 00:00:47,720
+sesenta y uno de cincuenta kilos. Esto fue SAR
+
+13
+00:00:47,720 --> 00:00:48,520
+Solutions.
+

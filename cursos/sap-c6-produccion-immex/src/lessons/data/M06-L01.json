@@ -1,0 +1,219 @@
+{
+ "id": "M06-L01",
+ "curso": "Producción y maquila IMMEX",
+ "modulo": "Módulo 6",
+ "titulo": "Taller: conciliar el mes",
+ "videoSeg": 88.05,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En este taller conciliamos el mes. En MB52, de DLM-MP-01 a DLM-MP-06, con lotes y sin ceros, vemos la foto: el lote MP04-2611B con noventa litros de stock no libre y MP-02 con veinte piezas bloqueadas. Lo demás está libre.",
+   "file": "M06-L01/audio/takes/01_v1.mp3",
+   "dur": 25.01,
+   "slot": 25.51,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 25.51,
+     "src": 0.0,
+     "rate": 1.372
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.1,
+     "dur": 3.4,
+     "rect": [
+      261,
+      206,
+      91,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 19.01,
+     "dur": 3.4,
+     "rect": [
+      45,
+      329,
+      55,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Empezamos por el insumo sin pedimento. En MSC2N, DLM-MP-04, lote MP04-2611B: como lote del proveedor capturamos el pedimento ficticio, país de origen US, estado Libre utilización, y grabamos. SAP avisa: el lote MP04-2611B se está modificando.",
+   "file": "M06-L01/audio/takes/02_v1.mp3",
+   "dur": 24.94,
+   "slot": 25.44,
+   "start": 25.51,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 25.44,
+     "src": 35.0,
+     "rate": 2.752
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.65,
+     "dur": 3.4,
+     "rect": [
+      130,
+      138,
+      94,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ahora cerramos la orden. En CO02, orden 60006846, en Funciones, Limitar tratamiento, elegimos Cierre técnico. El estado cambia a CTEC y ya no admite más consumos. Grabamos: se ha grabado la orden con el número 60006846.",
+   "file": "M06-L01/audio/takes/03_v1.mp3",
+   "dur": 20.21,
+   "slot": 20.71,
+   "start": 50.95,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.71,
+     "src": 105.0,
+     "rate": 3.38
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.29,
+     "dur": 3.4,
+     "rect": [
+      278,
+      996,
+      86,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En MB52, el lote MP04-2611B ya aparece con noventa litros libres. En la vida real, la regularización de un insumo sin pedimento se hace con comercio exterior y el agente aduanal. Esto fue SAR Solutions.",
+   "file": "M06-L01/audio/takes/04_v1.mp3",
+   "dur": 15.89,
+   "slot": 16.39,
+   "start": 71.66,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.39,
+     "src": 175.0,
+     "rate": 1.159
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.94,
+     "dur": 3.4,
+     "rect": [
+      276,
+      246,
+      103,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En este taller conciliamos el",
+   "s": 0.0,
+   "e": 5.8
+  },
+  {
+   "text": "mes. En MB52, de DLM-MP-01 a DLM-MP-06, con lotes",
+   "s": 5.8,
+   "e": 10.78
+  },
+  {
+   "text": "y sin ceros, vemos la foto: el lote MP04-2611B",
+   "s": 10.78,
+   "e": 15.45
+  },
+  {
+   "text": "con noventa litros de stock no libre y MP-02",
+   "s": 15.45,
+   "e": 19.93
+  },
+  {
+   "text": "con veinte piezas bloqueadas. Lo demás está libre.",
+   "s": 19.93,
+   "e": 25.01
+  },
+  {
+   "text": "Empezamos por el insumo sin pedimento. En MSC2N, DLM-MP-04,",
+   "s": 25.51,
+   "e": 31.67
+  },
+  {
+   "text": "lote MP04-2611B: como lote del proveedor capturamos el pedimento",
+   "s": 31.67,
+   "e": 38.35
+  },
+  {
+   "text": "ficticio, país de origen US, estado Libre utilización, y",
+   "s": 38.35,
+   "e": 44.19
+  },
+  {
+   "text": "grabamos. SAP avisa: el lote MP04-2611B se está modificando.",
+   "s": 44.19,
+   "e": 50.45
+  },
+  {
+   "text": "Ahora cerramos la orden. En CO02, orden 60006846, en",
+   "s": 50.95,
+   "e": 55.82
+  },
+  {
+   "text": "Funciones, Limitar tratamiento, elegimos Cierre técnico. El estado cambia",
+   "s": 55.82,
+   "e": 62.65
+  },
+  {
+   "text": "a CTEC y ya no admite más consumos. Grabamos:",
+   "s": 62.65,
+   "e": 66.86
+  },
+  {
+   "text": "se ha grabado la orden con el número 60006846.",
+   "s": 66.86,
+   "e": 71.16
+  },
+  {
+   "text": "En MB52, el lote MP04-2611B ya aparece con noventa",
+   "s": 71.66,
+   "e": 75.65
+  },
+  {
+   "text": "litros libres. En la vida real, la regularización de",
+   "s": 75.65,
+   "e": 79.8
+  },
+  {
+   "text": "un insumo sin pedimento se hace con comercio exterior",
+   "s": 79.8,
+   "e": 84.04
+  },
+  {
+   "text": "y el agente aduanal. Esto fue SAR Solutions.",
+   "s": 84.04,
+   "e": 87.55
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+1
+00:00:03,600 --> 00:00:08,790
+Bienvenido a SAR Solutions. En la transacción MM03, Visualizar
+
+2
+00:00:08,790 --> 00:00:14,310
+material, escribimos DLM-MP-02, la tapa, elegimos todas las vistas
+
+3
+00:00:14,310 --> 00:00:17,730
+y el centro DLM1 con el almacén cero cero
+
+4
+00:00:17,730 --> 00:00:21,580
+cero uno. En Datos básicos uno, la unidad base
+
+5
+00:00:21,580 --> 00:00:25,010
+es PI, pieza, y los pesos están en kilos.
+
+6
+00:00:25,510 --> 00:00:28,440
+En Datos básicos dos, en la vista de Compras,
+
+7
+00:00:28,440 --> 00:00:31,490
+el material está sujeto a lote: cada entrada de
+
+8
+00:00:31,490 --> 00:00:33,960
+importación se identifica por su lote.
+
+9
+00:00:34,460 --> 00:00:39,050
+En Comercio exterior, Importación, está la fracción arancelaria tres
+
+10
+00:00:39,050 --> 00:00:43,580
+mil novecientos veintitrés, cincuenta, cero uno, cero cero, Tapones
+
+11
+00:00:43,580 --> 00:00:46,680
+y tapas de plástico, con unidad de la fracción
+
+12
+00:00:46,680 --> 00:00:49,450
+en kilos y país de origen US. La fracción
+
+13
+00:00:49,450 --> 00:00:51,070
+es ficticia de práctica.
+
+14
+00:00:51,570 --> 00:00:55,950
+En Datos adicionales, Unidades de medida, vemos la conversión:
+
+15
+00:00:55,950 --> 00:00:59,620
+un kilo equivale a quinientas piezas. La fracción se
+
+16
+00:00:59,620 --> 00:01:02,720
+declara en kilos y el inventario se lleva en
+
+17
+00:01:02,720 --> 00:01:06,320
+piezas, y de ahí nacen descuadres típicos. Esto fue
+
+18
+00:01:06,320 --> 00:01:07,310
+SAR Solutions.
+

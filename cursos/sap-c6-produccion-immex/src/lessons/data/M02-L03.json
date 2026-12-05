@@ -1,0 +1,309 @@
+{
+ "id": "M02-L03",
+ "curso": "Producción y maquila IMMEX",
+ "modulo": "Módulo 2",
+ "titulo": "Orden de producción",
+ "videoSeg": 96.36,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En la transacción CO01, Crear orden de producción, escribimos el material DLM-PT-01, el centro DLM1 y el tipo de orden PP01. Capturamos cien piezas y la fecha de fin del trece de noviembre de dos mil veintiséis.",
+   "file": "M02-L03/audio/takes/01_v1.mp3",
+   "dur": 17.9,
+   "slot": 18.4,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.4,
+     "src": 0.0,
+     "rate": 1.359
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.24,
+     "dur": 3.4,
+     "rect": [
+      169,
+      192,
+      97,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Elegimos la versión de fabricación cero cero cero dos, la que tiene la lista de materiales con merma, y el sistema programa la orden.",
+   "file": "M02-L03/audio/takes/02_v1.mp3",
+   "dur": 8.69,
+   "slot": 9.19,
+   "start": 18.4,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.19,
+     "src": 25.0,
+     "rate": 1.632
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con el botón Material revisamos la disponibilidad. En la lista de faltas, falta el MP-06, el cartón nacional: se necesita un kilo y hay cero. La orden queda con el estatus FMAT.",
+   "file": "M02-L03/audio/takes/03_v1.mp3",
+   "dur": 13.42,
+   "slot": 13.92,
+   "start": 27.59,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.92,
+     "src": 40.0,
+     "rate": 1.796
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.59,
+     "dur": 3.4,
+     "rect": [
+      1,
+      165,
+      73,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 5.89,
+     "dur": 3.4,
+     "rect": [
+      70,
+      255,
+      60,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Damos Liberar. SAP avisa Liberación ejecutada y el estatus cambia a LIB.",
+   "file": "M02-L03/audio/takes/04_v1.mp3",
+   "dur": 6.77,
+   "slot": 7.27,
+   "start": 41.51,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.27,
+     "src": 65.0,
+     "rate": 1.376
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Grabamos, confirmamos el aviso de costes con Sí, y SAP avisa que se ha grabado la orden con el número 60006846.",
+   "file": "M02-L03/audio/takes/05_v1.mp3",
+   "dur": 9.98,
+   "slot": 10.48,
+   "start": 48.78,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.48,
+     "src": 75.0,
+     "rate": 1.908
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ahora en CO11N, Notificación, abrimos la orden 60006846, operación cero cero diez. Es una notificación final con cantidad buena de cien piezas.",
+   "file": "M02-L03/audio/takes/06_v1.mp3",
+   "dur": 13.25,
+   "slot": 13.75,
+   "start": 59.26,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.75,
+     "src": 95.0,
+     "rate": 1.455
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Al grabar sale un aviso de costes reales, porque el puesto de trabajo no tiene centro de coste. Revisamos el log y se graba de todos modos.",
+   "file": "M02-L03/audio/takes/07_v1.mp3",
+   "dur": 8.93,
+   "slot": 9.43,
+   "start": 73.01,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.43,
+     "src": 115.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El resultado dice: notificación grabada, movimientos de mercancía cero, erróneos uno. Ese error es el consumo automático que no se pudo contabilizar y lo corregimos en la siguiente lección. Esto fue SAR Solutions.",
+   "file": "M02-L03/audio/takes/08_v1.mp3",
+   "dur": 13.42,
+   "slot": 13.92,
+   "start": 82.44,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.92,
+     "src": 190.0,
+     "rate": 0.769
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En la transacción CO01, Crear",
+   "s": 0.0,
+   "e": 4.34
+  },
+  {
+   "text": "orden de producción, escribimos el material DLM-PT-01, el centro",
+   "s": 4.34,
+   "e": 9.22
+  },
+  {
+   "text": "DLM1 y el tipo de orden PP01. Capturamos cien",
+   "s": 9.22,
+   "e": 12.64
+  },
+  {
+   "text": "piezas y la fecha de fin del trece de",
+   "s": 12.64,
+   "e": 15.46
+  },
+  {
+   "text": "noviembre de dos mil veintiséis.",
+   "s": 15.46,
+   "e": 17.9
+  },
+  {
+   "text": "Elegimos la versión de fabricación cero cero cero dos,",
+   "s": 18.4,
+   "e": 21.98
+  },
+  {
+   "text": "la que tiene la lista de materiales con merma,",
+   "s": 21.98,
+   "e": 25.03
+  },
+  {
+   "text": "y el sistema programa la orden.",
+   "s": 25.03,
+   "e": 27.09
+  },
+  {
+   "text": "Con el botón Material revisamos la disponibilidad. En la",
+   "s": 27.59,
+   "e": 31.91
+  },
+  {
+   "text": "lista de faltas, falta el MP-06, el cartón nacional:",
+   "s": 31.91,
+   "e": 35.92
+  },
+  {
+   "text": "se necesita un kilo y hay cero. La orden",
+   "s": 35.92,
+   "e": 39.0
+  },
+  {
+   "text": "queda con el estatus FMAT.",
+   "s": 39.0,
+   "e": 41.01
+  },
+  {
+   "text": "Damos Liberar. SAP avisa Liberación ejecutada y el estatus",
+   "s": 41.51,
+   "e": 47.04
+  },
+  {
+   "text": "cambia a LIB.",
+   "s": 47.04,
+   "e": 48.28
+  },
+  {
+   "text": "Grabamos, confirmamos el aviso de costes con Sí, y",
+   "s": 48.78,
+   "e": 53.36
+  },
+  {
+   "text": "SAP avisa que se ha grabado la orden con",
+   "s": 53.36,
+   "e": 57.02
+  },
+  {
+   "text": "el número 60006846.",
+   "s": 57.02,
+   "e": 58.76
+  },
+  {
+   "text": "Ahora en CO11N, Notificación, abrimos la orden 60006846, operación",
+   "s": 59.26,
+   "e": 65.46
+  },
+  {
+   "text": "cero cero diez. Es una notificación final con cantidad",
+   "s": 65.46,
+   "e": 70.54
+  },
+  {
+   "text": "buena de cien piezas.",
+   "s": 70.54,
+   "e": 72.51
+  },
+  {
+   "text": "Al grabar sale un aviso de costes reales, porque",
+   "s": 73.01,
+   "e": 76.14
+  },
+  {
+   "text": "el puesto de trabajo no tiene centro de coste.",
+   "s": 76.14,
+   "e": 79.14
+  },
+  {
+   "text": "Revisamos el log y se graba de todos modos.",
+   "s": 79.14,
+   "e": 81.94
+  },
+  {
+   "text": "El resultado dice: notificación grabada, movimientos de mercancía cero,",
+   "s": 82.44,
+   "e": 86.98
+  },
+  {
+   "text": "erróneos uno. Ese error es el consumo automático que",
+   "s": 86.98,
+   "e": 90.3
+  },
+  {
+   "text": "no se pudo contabilizar y lo corregimos en la",
+   "s": 90.3,
+   "e": 93.18
+  },
+  {
+   "text": "siguiente lección. Esto fue SAR Solutions.",
+   "s": 93.18,
+   "e": 95.86
+  }
+ ]
+}

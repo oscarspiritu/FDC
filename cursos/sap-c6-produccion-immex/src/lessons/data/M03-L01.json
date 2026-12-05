@@ -1,0 +1,190 @@
+{
+ "id": "M03-L01",
+ "curso": "Producción y maquila IMMEX",
+ "modulo": "Módulo 3",
+ "titulo": "Retrabajo",
+ "videoSeg": 64.31,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En CO11N abrimos la orden 60006846, operación cero cero veinte. El sistema propone cien piezas como cantidad buena, notificación final.",
+   "file": "M03-L01/audio/takes/01_v1.mp3",
+   "dur": 12.7,
+   "slot": 13.2,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.2,
+     "src": 0.0,
+     "rate": 1.136
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Cambiamos la cantidad buena a noventa y cinco, ponemos cinco en Trabajo de repaso y como causa de desviación elegimos cero cero cero dos, Error de manejo.",
+   "file": "M03-L01/audio/takes/02_v1.mp3",
+   "dur": 9.74,
+   "slot": 10.24,
+   "start": 13.2,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.24,
+     "src": 15.0,
+     "rate": 1.465
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Al grabar sale el aviso de costes reales: el puesto no tiene centro de coste. Revisamos el log y se graba de todos modos.",
+   "file": "M03-L01/audio/takes/03_v1.mp3",
+   "dur": 8.69,
+   "slot": 9.19,
+   "start": 23.44,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.19,
+     "src": 30.0,
+     "rate": 2.72
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "SAP avisa: notificación para la orden 60006846 grabada.",
+   "file": "M03-L01/audio/takes/04_v1.mp3",
+   "dur": 6.7,
+   "slot": 7.2,
+   "start": 32.63,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.2,
+     "src": 55.0,
+     "rate": 1.389
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.23,
+     "dur": 3.4,
+     "rect": [
+      211,
+      996,
+      72,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En CO14, orden 60006846, operación cero cero veinte, vemos el detalle de la notificación 210949: buena, noventa y cinco; rechazo, cero; trabajo de repaso, cinco; causa cero cero cero dos. Las cinco piezas de retrabajo no cuentan como producción buena. Esto fue SAR Solutions.",
+   "file": "M03-L01/audio/takes/05_v1.mp3",
+   "dur": 23.98,
+   "slot": 24.48,
+   "start": 39.83,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 24.48,
+     "src": 65.0,
+     "rate": 1.201
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.91,
+     "dur": 3.4,
+     "rect": [
+      211,
+      996,
+      72,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En CO11N abrimos la orden",
+   "s": 0.0,
+   "e": 4.18
+  },
+  {
+   "text": "60006846, operación cero cero veinte. El sistema propone cien",
+   "s": 4.18,
+   "e": 8.99
+  },
+  {
+   "text": "piezas como cantidad buena, notificación final.",
+   "s": 8.99,
+   "e": 12.7
+  },
+  {
+   "text": "Cambiamos la cantidad buena a noventa y cinco, ponemos",
+   "s": 13.2,
+   "e": 16.66
+  },
+  {
+   "text": "cinco en Trabajo de repaso y como causa de",
+   "s": 16.66,
+   "e": 19.35
+  },
+  {
+   "text": "desviación elegimos cero cero cero dos, Error de manejo.",
+   "s": 19.35,
+   "e": 22.94
+  },
+  {
+   "text": "Al grabar sale el aviso de costes reales: el",
+   "s": 23.44,
+   "e": 26.65
+  },
+  {
+   "text": "puesto no tiene centro de coste. Revisamos el log",
+   "s": 26.65,
+   "e": 30.23
+  },
+  {
+   "text": "y se graba de todos modos.",
+   "s": 30.23,
+   "e": 32.13
+  },
+  {
+   "text": "SAP avisa: notificación para la orden 60006846 grabada.",
+   "s": 32.63,
+   "e": 39.33
+  },
+  {
+   "text": "En CO14, orden 60006846, operación cero cero veinte, vemos",
+   "s": 39.83,
+   "e": 44.96
+  },
+  {
+   "text": "el detalle de la notificación 210949: buena, noventa y",
+   "s": 44.96,
+   "e": 49.74
+  },
+  {
+   "text": "cinco; rechazo, cero; trabajo de repaso, cinco; causa cero",
+   "s": 49.74,
+   "e": 54.87
+  },
+  {
+   "text": "cero cero dos. Las cinco piezas de retrabajo no",
+   "s": 54.87,
+   "e": 59.03
+  },
+  {
+   "text": "cuentan como producción buena. Esto fue SAR Solutions.",
+   "s": 59.03,
+   "e": 63.81
+  }
+ ]
+}

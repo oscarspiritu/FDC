@@ -1,0 +1,177 @@
+{
+ "id": "M02-L01",
+ "curso": "Producción y maquila IMMEX",
+ "modulo": "Módulo 2",
+ "titulo": "Datos maestros para IMMEX",
+ "videoSeg": 64.21,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En la transacción MM03, Visualizar material, escribimos DLM-MP-02, la tapa, elegimos todas las vistas y el centro DLM1 con el almacén cero cero cero uno. En Datos básicos uno, la unidad base es PI, pieza, y los pesos están en kilos.",
+   "file": "M02-L01/audio/takes/01_v1.mp3",
+   "dur": 21.41,
+   "slot": 21.91,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 21.91,
+     "src": 0.0,
+     "rate": 1.141
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.52,
+     "dur": 3.4,
+     "rect": [
+      947,
+      39,
+      95,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Datos básicos dos, en la vista de Compras, el material está sujeto a lote: cada entrada de importación se identifica por su lote.",
+   "file": "M02-L01/audio/takes/02_v1.mp3",
+   "dur": 8.45,
+   "slot": 8.95,
+   "start": 21.91,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.95,
+     "src": 25.0,
+     "rate": 1.117
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Comercio exterior, Importación, está la fracción arancelaria tres mil novecientos veintitrés, cincuenta, cero uno, cero cero, Tapones y tapas de plástico, con unidad de la fracción en kilos y país de origen US. La fracción es ficticia de práctica.",
+   "file": "M02-L01/audio/takes/03_v1.mp3",
+   "dur": 16.61,
+   "slot": 17.11,
+   "start": 30.86,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.11,
+     "src": 35.0,
+     "rate": 0.877
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Datos adicionales, Unidades de medida, vemos la conversión: un kilo equivale a quinientas piezas. La fracción se declara en kilos y el inventario se lleva en piezas, y de ahí nacen descuadres típicos. Esto fue SAR Solutions.",
+   "file": "M02-L01/audio/takes/04_v1.mp3",
+   "dur": 15.74,
+   "slot": 16.24,
+   "start": 47.97,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.24,
+     "src": 50.0,
+     "rate": 1.398
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En la transacción MM03, Visualizar",
+   "s": 0.0,
+   "e": 5.19
+  },
+  {
+   "text": "material, escribimos DLM-MP-02, la tapa, elegimos todas las vistas",
+   "s": 5.19,
+   "e": 10.71
+  },
+  {
+   "text": "y el centro DLM1 con el almacén cero cero",
+   "s": 10.71,
+   "e": 14.13
+  },
+  {
+   "text": "cero uno. En Datos básicos uno, la unidad base",
+   "s": 14.13,
+   "e": 17.98
+  },
+  {
+   "text": "es PI, pieza, y los pesos están en kilos.",
+   "s": 17.98,
+   "e": 21.41
+  },
+  {
+   "text": "En Datos básicos dos, en la vista de Compras,",
+   "s": 21.91,
+   "e": 24.84
+  },
+  {
+   "text": "el material está sujeto a lote: cada entrada de",
+   "s": 24.84,
+   "e": 27.89
+  },
+  {
+   "text": "importación se identifica por su lote.",
+   "s": 27.89,
+   "e": 30.36
+  },
+  {
+   "text": "En Comercio exterior, Importación, está la fracción arancelaria tres",
+   "s": 30.86,
+   "e": 35.45
+  },
+  {
+   "text": "mil novecientos veintitrés, cincuenta, cero uno, cero cero, Tapones",
+   "s": 35.45,
+   "e": 39.98
+  },
+  {
+   "text": "y tapas de plástico, con unidad de la fracción",
+   "s": 39.98,
+   "e": 43.08
+  },
+  {
+   "text": "en kilos y país de origen US. La fracción",
+   "s": 43.08,
+   "e": 45.85
+  },
+  {
+   "text": "es ficticia de práctica.",
+   "s": 45.85,
+   "e": 47.47
+  },
+  {
+   "text": "En Datos adicionales, Unidades de medida, vemos la conversión:",
+   "s": 47.97,
+   "e": 52.35
+  },
+  {
+   "text": "un kilo equivale a quinientas piezas. La fracción se",
+   "s": 52.35,
+   "e": 56.02
+  },
+  {
+   "text": "declara en kilos y el inventario se lleva en",
+   "s": 56.02,
+   "e": 59.12
+  },
+  {
+   "text": "piezas, y de ahí nacen descuadres típicos. Esto fue",
+   "s": 59.12,
+   "e": 62.72
+  },
+  {
+   "text": "SAR Solutions.",
+   "s": 62.72,
+   "e": 63.71
+  }
+ ]
+}

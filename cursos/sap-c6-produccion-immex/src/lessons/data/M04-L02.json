@@ -1,0 +1,291 @@
+{
+ "id": "M04-L02",
+ "curso": "Producción y maquila IMMEX",
+ "modulo": "Módulo 4",
+ "titulo": "Traspasos y retornos",
+ "videoSeg": 109.26,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En MIGO, Entrada de mercancías, referencia Orden de fabricación, escribimos 60006846. El sistema propone cien piezas; las cambiamos a noventa y cinco, porque cinco están en retrabajo. SAP avisa de la cantidad por debajo, y contabilizamos: documento de material 5000000385.",
+   "file": "M04-L02/audio/takes/01_v1.mp3",
+   "dur": 23.9,
+   "slot": 24.4,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 24.4,
+     "src": 0.0,
+     "rate": 2.254
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.89,
+     "dur": 3.4,
+     "rect": [
+      40,
+      314,
+      84,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 22.62,
+     "dur": 3.4,
+     "rect": [
+      39,
+      434,
+      100,
+      26
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ahora el traspaso: MIGO, Traspaso, clase tres uno uno. DLM-PT-01, centro DLM1, de almacén cero cero cero uno al CEDIS, cero cero cero dos, noventa y cinco piezas. Documento es O.K. y se contabiliza el documento de material 4900000622.",
+   "file": "M04-L02/audio/takes/02_v1.mp3",
+   "dur": 19.73,
+   "slot": 20.23,
+   "start": 24.4,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.23,
+     "src": 55.0,
+     "rate": 1.977
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.24,
+     "dur": 3.4,
+     "rect": [
+      292,
+      435,
+      94,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 9.04,
+     "dur": 3.4,
+     "rect": [
+      706,
+      275,
+      62,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 18.4,
+     "dur": 3.4,
+     "rect": [
+      39,
+      432,
+      102,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ahora el retorno de un insumo importado. En MIGO, Devolución, referencia el documento 5000000383, clase ciento veintidós: diez litros, motivo cero cero cero uno, Calidad deficiente, y el texto Retorno de diez litros por calidad deficiente. El aviso de lote no libre es esperado. Se contabiliza el documento 5000000386.",
+   "file": "M04-L02/audio/takes/03_v1.mp3",
+   "dur": 24.94,
+   "slot": 25.44,
+   "start": 44.63,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 25.44,
+     "src": 95.0,
+     "rate": 1.769
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.34,
+     "dur": 3.4,
+     "rect": [
+      486,
+      141,
+      97,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 23.68,
+     "dur": 3.4,
+     "rect": [
+      37,
+      432,
+      105,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En MMBE, el filtro de almacén recordado oculta el cero cero cero dos, así que pasamos a MB51.",
+   "file": "M04-L02/audio/takes/04_v1.mp3",
+   "dur": 9.1,
+   "slot": 9.6,
+   "start": 70.07,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.6,
+     "src": 140.0,
+     "rate": 2.083
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En MB51, con fecha once de noviembre, vemos de DLM-MP-04 el movimiento ciento veintidós, documento 5000000386, diez litros; y de DLM-PT-01 el ciento uno, 5000000385, y el tres uno uno, 4900000622, de noventa y cinco piezas. El pedimento de retorno lo tramita el agente aduanal. Esto fue SAR Solutions.",
+   "file": "M04-L02/audio/takes/05_v1.mp3",
+   "dur": 29.09,
+   "slot": 29.59,
+   "start": 79.67,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 29.59,
+     "src": 160.0,
+     "rate": 1.413
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En MIGO, Entrada de mercancías,",
+   "s": 0.0,
+   "e": 4.76
+  },
+  {
+   "text": "referencia Orden de fabricación, escribimos 60006846. El sistema propone",
+   "s": 4.76,
+   "e": 10.58
+  },
+  {
+   "text": "cien piezas; las cambiamos a noventa y cinco, porque",
+   "s": 10.58,
+   "e": 14.78
+  },
+  {
+   "text": "cinco están en retrabajo. SAP avisa de la cantidad",
+   "s": 14.78,
+   "e": 18.81
+  },
+  {
+   "text": "por debajo, y contabilizamos: documento de material 5000000385.",
+   "s": 18.81,
+   "e": 23.9
+  },
+  {
+   "text": "Ahora el traspaso: MIGO, Traspaso, clase tres uno uno.",
+   "s": 24.4,
+   "e": 29.03
+  },
+  {
+   "text": "DLM-PT-01, centro DLM1, de almacén cero cero cero uno",
+   "s": 29.03,
+   "e": 33.58
+  },
+  {
+   "text": "al CEDIS, cero cero cero dos, noventa y cinco",
+   "s": 33.58,
+   "e": 37.44
+  },
+  {
+   "text": "piezas. Documento es O.K. y se contabiliza el documento",
+   "s": 37.44,
+   "e": 42.16
+  },
+  {
+   "text": "de material 4900000622.",
+   "s": 42.16,
+   "e": 44.13
+  },
+  {
+   "text": "Ahora el retorno de un insumo importado. En MIGO,",
+   "s": 44.63,
+   "e": 48.53
+  },
+  {
+   "text": "Devolución, referencia el documento 5000000383, clase ciento veintidós: diez",
+   "s": 48.53,
+   "e": 54.59
+  },
+  {
+   "text": "litros, motivo cero cero cero uno, Calidad deficiente, y",
+   "s": 54.59,
+   "e": 59.05
+  },
+  {
+   "text": "el texto Retorno de diez litros por calidad deficiente.",
+   "s": 59.05,
+   "e": 63.43
+  },
+  {
+   "text": "El aviso de lote no libre es esperado. Se",
+   "s": 63.43,
+   "e": 66.7
+  },
+  {
+   "text": "contabiliza el documento 5000000386.",
+   "s": 66.7,
+   "e": 69.57
+  },
+  {
+   "text": "En MMBE, el filtro de almacén recordado oculta el",
+   "s": 70.07,
+   "e": 74.92
+  },
+  {
+   "text": "cero cero cero dos, así que pasamos a MB51.",
+   "s": 74.92,
+   "e": 79.17
+  },
+  {
+   "text": "En MB51, con fecha once de noviembre, vemos de",
+   "s": 79.67,
+   "e": 84.19
+  },
+  {
+   "text": "DLM-MP-04 el movimiento ciento veintidós, documento 5000000386, diez litros;",
+   "s": 84.19,
+   "e": 91.66
+  },
+  {
+   "text": "y de DLM-PT-01 el ciento uno, 5000000385, y el",
+   "s": 91.66,
+   "e": 96.18
+  },
+  {
+   "text": "tres uno uno, 4900000622, de noventa y cinco piezas.",
+   "s": 96.18,
+   "e": 101.29
+  },
+  {
+   "text": "El pedimento de retorno lo tramita el agente aduanal.",
+   "s": 101.29,
+   "e": 106.5
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 106.5,
+   "e": 108.76
+  }
+ ]
+}

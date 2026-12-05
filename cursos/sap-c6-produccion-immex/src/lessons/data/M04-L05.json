@@ -1,0 +1,252 @@
+{
+ "id": "M04-L05",
+ "curso": "Producción y maquila IMMEX",
+ "modulo": "Módulo 4",
+ "titulo": "Operaciones virtuales",
+ "videoSeg": 82.05,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En MB52 vemos el stock de DLM1: noventa y cinco piezas de DLM-PT-01 en el almacén cero cero cero dos y los lotes de insumos importados.",
+   "file": "M04-L05/audio/takes/01_v1.mp3",
+   "dur": 14.45,
+   "slot": 14.95,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.95,
+     "src": 0.0,
+     "rate": 1.003
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.22,
+     "dur": 3.4,
+     "rect": [
+      12,
+      725,
+      90,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la hoja uno, el esquema de la operación virtual en cinco pasos: la venta, el retorno virtual de quien transfiere, la importación temporal virtual de quien recibe el mismo día, la pareja de pedimentos coincidente y el descargo de insumos. En este SAP no existe el pedimento.",
+   "file": "M04-L05/audio/takes/02_v1.mp3",
+   "dur": 17.98,
+   "slot": 18.48,
+   "start": 14.95,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.48,
+     "src": 15.0,
+     "rate": 1.082
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la hoja dos se comparan los pedimentos campo por campo. La cantidad, noventa y cinco contra noventa, y el valor salen en REVISAR, con el aviso: hay diferencias, no transmitir. Se corrige a noventa y cinco y dice: pareja correcta, se puede transmitir.",
+   "file": "M04-L05/audio/takes/03_v1.mp3",
+   "dur": 14.86,
+   "slot": 15.36,
+   "start": 33.43,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.36,
+     "src": 35.0,
+     "rate": 1.953
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.88,
+     "dur": 3.4,
+     "rect": [
+      511,
+      35,
+      64,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la hoja tres, el descargo de insumos: consumo por botella por noventa y cinco piezas y el saldo por lote con pedimento. El lote MP04-2611B, de noventa litros sin pedimento, no se usa, y el cartón nacional no se descarga.",
+   "file": "M04-L05/audio/takes/04_v1.mp3",
+   "dur": 16.13,
+   "slot": 16.63,
+   "start": 48.79,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.63,
+     "src": 65.0,
+     "rate": 1.503
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.08,
+     "dur": 3.4,
+     "rect": [
+      1314,
+      378,
+      106,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la hoja cuatro, qué registra SAP: las entradas, los traspasos, la entrega y la factura; y qué va por fuera: los pedimentos y el control de inventarios. Confirma siempre los cambios del año con tu agente aduanal. Esto fue SAR Solutions.",
+   "file": "M04-L05/audio/takes/05_v1.mp3",
+   "dur": 16.13,
+   "slot": 16.63,
+   "start": 65.42,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.63,
+     "src": 90.0,
+     "rate": 0.974
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En MB52 vemos el stock",
+   "s": 0.0,
+   "e": 4.52
+  },
+  {
+   "text": "de DLM1: noventa y cinco piezas de DLM-PT-01 en",
+   "s": 4.52,
+   "e": 8.76
+  },
+  {
+   "text": "el almacén cero cero cero dos y los lotes",
+   "s": 8.76,
+   "e": 12.46
+  },
+  {
+   "text": "de insumos importados.",
+   "s": 12.46,
+   "e": 14.45
+  },
+  {
+   "text": "En la hoja uno, el esquema de la operación",
+   "s": 14.95,
+   "e": 17.74
+  },
+  {
+   "text": "virtual en cinco pasos: la venta, el retorno virtual",
+   "s": 17.74,
+   "e": 21.19
+  },
+  {
+   "text": "de quien transfiere, la importación temporal virtual de quien",
+   "s": 21.19,
+   "e": 25.23
+  },
+  {
+   "text": "recibe el mismo día, la pareja de pedimentos coincidente",
+   "s": 25.23,
+   "e": 28.95
+  },
+  {
+   "text": "y el descargo de insumos. En este SAP no",
+   "s": 28.95,
+   "e": 31.6
+  },
+  {
+   "text": "existe el pedimento.",
+   "s": 31.6,
+   "e": 32.93
+  },
+  {
+   "text": "En la hoja dos se comparan los pedimentos campo",
+   "s": 33.43,
+   "e": 36.23
+  },
+  {
+   "text": "por campo. La cantidad, noventa y cinco contra noventa,",
+   "s": 36.23,
+   "e": 39.52
+  },
+  {
+   "text": "y el valor salen en REVISAR, con el aviso:",
+   "s": 39.52,
+   "e": 42.02
+  },
+  {
+   "text": "hay diferencias, no transmitir. Se corrige a noventa y",
+   "s": 42.02,
+   "e": 45.25
+  },
+  {
+   "text": "cinco y dice: pareja correcta, se puede transmitir.",
+   "s": 45.25,
+   "e": 48.29
+  },
+  {
+   "text": "En la hoja tres, el descargo de insumos: consumo",
+   "s": 48.79,
+   "e": 52.33
+  },
+  {
+   "text": "por botella por noventa y cinco piezas y el",
+   "s": 52.33,
+   "e": 55.49
+  },
+  {
+   "text": "saldo por lote con pedimento. El lote MP04-2611B, de",
+   "s": 55.49,
+   "e": 59.32
+  },
+  {
+   "text": "noventa litros sin pedimento, no se usa, y el",
+   "s": 59.32,
+   "e": 62.64
+  },
+  {
+   "text": "cartón nacional no se descarga.",
+   "s": 62.64,
+   "e": 64.92
+  },
+  {
+   "text": "En la hoja cuatro, qué registra SAP: las entradas,",
+   "s": 65.42,
+   "e": 68.87
+  },
+  {
+   "text": "los traspasos, la entrega y la factura; y qué",
+   "s": 68.87,
+   "e": 71.97
+  },
+  {
+   "text": "va por fuera: los pedimentos y el control de",
+   "s": 71.97,
+   "e": 75.0
+  },
+  {
+   "text": "inventarios. Confirma siempre los cambios del año con tu",
+   "s": 75.0,
+   "e": 78.86
+  },
+  {
+   "text": "agente aduanal. Esto fue SAR Solutions.",
+   "s": 78.86,
+   "e": 81.55
+  }
+ ]
+}

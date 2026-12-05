@@ -1,0 +1,40 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 25.0,
+   "way": [],
+   "hl": [
+    [
+     "DLM-MP-02",
+     [
+      947,
+      39,
+      95,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 25.0,
+   "srcEnd": 35.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 35.0,
+   "srcEnd": 50.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 50.0,
+   "srcEnd": 72.7,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

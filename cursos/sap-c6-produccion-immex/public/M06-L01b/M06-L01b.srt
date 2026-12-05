@@ -1,0 +1,100 @@
+1
+00:00:03,600 --> 00:00:09,050
+Bienvenido a SAR Solutions. En MB52 escribimos el material
+
+2
+00:00:09,050 --> 00:00:13,560
+DLM-MP-02 y el centro DLM1. Al primer intento el
+
+3
+00:00:13,560 --> 00:00:17,980
+material no se toma y salen todos; regresamos y
+
+4
+00:00:17,980 --> 00:00:19,010
+corregimos.
+
+5
+00:00:19,510 --> 00:00:24,210
+El lote MP02-2611 tiene nueve mil seiscientas setenta y
+
+6
+00:00:24,210 --> 00:00:29,090
+cinco piezas libres y veinte bloqueadas, por siete pesos.
+
+7
+00:00:29,590 --> 00:00:34,000
+En MIGO, Salida de mercancías, referencia Otros, clase quinientos
+
+8
+00:00:34,000 --> 00:00:37,400
+cincuenta y cinco, que da de baja stock bloqueado.
+
+9
+00:00:37,400 --> 00:00:39,570
+Escribimos el texto de cabecera.
+
+10
+00:00:40,070 --> 00:00:47,940
+Capturamos DLM-MP-02, veinte piezas, centro DLM1, almacén cero cero
+
+11
+00:00:47,940 --> 00:00:54,170
+cero uno, lote MP02-2611, y como imputación el centro
+
+12
+00:00:54,170 --> 00:00:56,290
+de coste DLMCC001.
+
+13
+00:00:56,790 --> 00:00:59,720
+Verificamos: documento es O.K.
+
+14
+00:01:00,220 --> 00:01:06,200
+Contabilizamos: documento de material 4900000630.
+
+15
+00:01:06,700 --> 00:01:12,760
+En MB03, documento 4900000630, Documento financiero: aparece la posición
+
+16
+00:01:12,760 --> 00:01:16,630
+con la clase quinientos cincuenta y cinco y la
+
+17
+00:01:16,630 --> 00:01:19,320
+lista de documentos de Finanzas.
+
+18
+00:01:19,820 --> 00:01:23,840
+En el documento contable: cargo a Desguace de material
+
+19
+00:01:23,840 --> 00:01:27,940
+aprovechable y abono a Mercaderías, siete pesos, con el
+
+20
+00:01:27,940 --> 00:01:29,800
+centro de coste DLMCC001.
+
+21
+00:01:30,300 --> 00:01:33,730
+En MB52 el lote queda con nueve mil seiscientas
+
+22
+00:01:33,730 --> 00:01:37,450
+setenta y cinco piezas libres y cero bloqueadas. La
+
+23
+00:01:37,450 --> 00:01:41,470
+quinientos cincuenta y cinco da de baja stock bloqueado
+
+24
+00:01:41,470 --> 00:01:45,120
+y la quinientos cincuenta y uno, stock libre. Esto
+
+25
+00:01:45,120 --> 00:01:46,430
+fue SAR Solutions.
+

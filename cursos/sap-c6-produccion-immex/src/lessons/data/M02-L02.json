@@ -1,0 +1,213 @@
+{
+ "id": "M02-L02",
+ "curso": "Producción y maquila IMMEX",
+ "modulo": "Módulo 2",
+ "titulo": "Lista de materiales",
+ "videoSeg": 66.87,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En la transacción CS03, Visualizar lista de materiales, escribimos DLM-PT-01, centro DLM1, utilización uno y alternativa dos. Vemos el resumen de posiciones.",
+   "file": "M02-L02/audio/takes/01_v1.mp3",
+   "dur": 15.34,
+   "slot": 15.84,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.84,
+     "src": 0.0,
+     "rate": 0.631
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.48,
+     "dur": 3.4,
+     "rect": [
+      129,
+      189,
+      96,
+      36
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Los componentes son: posición diez, MP-01 resina PET, cero punto cero veinticinco kilos; veinte, MP-02 tapa, una pieza; treinta, MP-03 etiqueta, una pieza; y cuarenta, MP-06 cartón nacional, cero punto cero diez kilos.",
+   "file": "M02-L02/audio/takes/02_v1.mp3",
+   "dur": 21.26,
+   "slot": 21.76,
+   "start": 15.84,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 21.76,
+     "src": 10.0,
+     "rate": 0.919
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.06,
+     "dur": 3.4,
+     "rect": [
+      132,
+      410,
+      58,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 12.18,
+     "dur": 3.4,
+     "rect": [
+      132,
+      438,
+      57,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 15.98,
+     "dur": 3.4,
+     "rect": [
+      132,
+      464,
+      58,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Con doble clic en la posición diez vemos la merma del componente: cuatro por ciento, en el campo Rechazo de componente. Para cien botellas, el sistema planea dos punto seis kilos de resina, no dos punto cinco.",
+   "file": "M02-L02/audio/takes/03_v1.mp3",
+   "dur": 13.97,
+   "slot": 14.47,
+   "start": 37.6,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.47,
+     "src": 30.0,
+     "rate": 1.037
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.08,
+     "dur": 3.4,
+     "rect": [
+      19,
+      599,
+      99,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Con F3 regresamos y damos doble clic en la cuarenta: es el cartón, un insumo nacional. En IMMEX, solo los insumos importados temporalmente se descargan contra pedimento. Esto fue SAR Solutions.",
+   "file": "M02-L02/audio/takes/04_v1.mp3",
+   "dur": 14.3,
+   "slot": 14.8,
+   "start": 52.07,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.8,
+     "src": 45.0,
+     "rate": 1.669
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En la transacción CS03, Visualizar",
+   "s": 0.0,
+   "e": 5.2
+  },
+  {
+   "text": "lista de materiales, escribimos DLM-PT-01, centro DLM1, utilización uno",
+   "s": 5.2,
+   "e": 11.15
+  },
+  {
+   "text": "y alternativa dos. Vemos el resumen de posiciones.",
+   "s": 11.15,
+   "e": 15.34
+  },
+  {
+   "text": "Los componentes son: posición diez, MP-01 resina PET, cero",
+   "s": 15.84,
+   "e": 21.58
+  },
+  {
+   "text": "punto cero veinticinco kilos; veinte, MP-02 tapa, una pieza;",
+   "s": 21.58,
+   "e": 27.51
+  },
+  {
+   "text": "treinta, MP-03 etiqueta, una pieza; y cuarenta, MP-06 cartón",
+   "s": 27.51,
+   "e": 33.44
+  },
+  {
+   "text": "nacional, cero punto cero diez kilos.",
+   "s": 33.44,
+   "e": 37.1
+  },
+  {
+   "text": "Con doble clic en la posición diez vemos la",
+   "s": 37.6,
+   "e": 40.53
+  },
+  {
+   "text": "merma del componente: cuatro por ciento, en el campo",
+   "s": 40.53,
+   "e": 44.07
+  },
+  {
+   "text": "Rechazo de componente. Para cien botellas, el sistema planea",
+   "s": 44.07,
+   "e": 48.16
+  },
+  {
+   "text": "dos punto seis kilos de resina, no dos punto",
+   "s": 48.16,
+   "e": 51.16
+  },
+  {
+   "text": "cinco.",
+   "s": 51.16,
+   "e": 51.57
+  },
+  {
+   "text": "Con F3 regresamos y damos doble clic en la",
+   "s": 52.07,
+   "e": 55.23
+  },
+  {
+   "text": "cuarenta: es el cartón, un insumo nacional. En IMMEX,",
+   "s": 55.23,
+   "e": 59.22
+  },
+  {
+   "text": "solo los insumos importados temporalmente se descargan contra pedimento.",
+   "s": 59.22,
+   "e": 64.64
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 64.64,
+   "e": 66.37
+  }
+ ]
+}

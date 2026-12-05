@@ -1,0 +1,92 @@
+1
+00:00:03,600 --> 00:00:07,860
+Bienvenido a SAR Solutions. Caso uno, daño. En MIGO
+
+2
+00:00:07,860 --> 00:00:13,950
+elegimos Traspaso, referencia Otros, clase trescientos cuarenta y cuatro,
+
+3
+00:00:13,950 --> 00:00:17,620
+que mueve de libre a bloqueado. En el texto:
+
+4
+00:00:17,620 --> 00:00:23,130
+tapas golpeadas a bloqueado. Material DLM-MP-02, lote MP02-2611 en
+
+5
+00:00:23,130 --> 00:00:28,890
+los dos lados, veinte piezas. Verificamos y contabilizamos: documento
+
+6
+00:00:28,890 --> 00:00:29,810
+4900000618.
+
+7
+00:00:30,310 --> 00:00:35,030
+Caso dos, devolución de línea al almacén. En MIGO,
+
+8
+00:00:35,030 --> 00:00:41,260
+Salida, referencia Otros, clase doscientos sesenta y dos. Material
+
+9
+00:00:41,260 --> 00:00:46,550
+DLM-MP-03, diez piezas, almacén cero cero cero uno, lote
+
+10
+00:00:46,550 --> 00:00:51,270
+MP03-2611, orden 60006846. El aviso de que el lote
+
+11
+00:00:51,270 --> 00:00:57,410
+ya está en stock es normal. Contabilizamos: documento 4900000619.
+
+12
+00:00:57,910 --> 00:01:02,860
+Casos tres y cuatro, faltante y sobrante. En MI10,
+
+13
+00:01:02,860 --> 00:01:07,510
+centro DLM1, almacén cero cero cero uno, con la
+
+14
+00:01:07,510 --> 00:01:13,950
+denominación Casos 3 y 4 faltante sobrante, capturamos DLM-MP-02,
+
+15
+00:01:13,950 --> 00:01:20,090
+lote MP02-2611, contado nueve mil seiscientos setenta y cinco,
+
+16
+00:01:20,090 --> 00:01:23,160
+y DLM-MP-06, contado cincuenta.
+
+17
+00:01:23,660 --> 00:01:30,710
+Grabamos: diferencias del documento de inventario 100000161 contabilizadas con
+
+18
+00:01:30,710 --> 00:01:33,960
+el documento de material 4900000620.
+
+19
+00:01:34,460 --> 00:01:37,560
+En MMBE, de DLM-MP-02, con doble clic en el
+
+20
+00:01:37,560 --> 00:01:41,900
+lote vemos libre utilización nueve mil seiscientos setenta y
+
+21
+00:01:41,900 --> 00:01:45,650
+cinco y bloqueado veinte. En IMMEX, los faltantes de
+
+22
+00:01:45,650 --> 00:01:50,130
+insumo importado pueden generar problemas si no se justifican.
+
+23
+00:01:50,130 --> 00:01:51,790
+Esto fue SAR Solutions.
+

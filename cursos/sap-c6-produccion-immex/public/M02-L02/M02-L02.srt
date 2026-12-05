@@ -1,0 +1,64 @@
+1
+00:00:03,600 --> 00:00:08,800
+Bienvenido a SAR Solutions. En la transacción CS03, Visualizar
+
+2
+00:00:08,800 --> 00:00:14,750
+lista de materiales, escribimos DLM-PT-01, centro DLM1, utilización uno
+
+3
+00:00:14,750 --> 00:00:18,940
+y alternativa dos. Vemos el resumen de posiciones.
+
+4
+00:00:19,440 --> 00:00:25,180
+Los componentes son: posición diez, MP-01 resina PET, cero
+
+5
+00:00:25,180 --> 00:00:31,110
+punto cero veinticinco kilos; veinte, MP-02 tapa, una pieza;
+
+6
+00:00:31,110 --> 00:00:37,040
+treinta, MP-03 etiqueta, una pieza; y cuarenta, MP-06 cartón
+
+7
+00:00:37,040 --> 00:00:40,700
+nacional, cero punto cero diez kilos.
+
+8
+00:00:41,200 --> 00:00:44,130
+Con doble clic en la posición diez vemos la
+
+9
+00:00:44,130 --> 00:00:47,670
+merma del componente: cuatro por ciento, en el campo
+
+10
+00:00:47,670 --> 00:00:51,760
+Rechazo de componente. Para cien botellas, el sistema planea
+
+11
+00:00:51,760 --> 00:00:54,760
+dos punto seis kilos de resina, no dos punto
+
+12
+00:00:54,760 --> 00:00:55,170
+cinco.
+
+13
+00:00:55,670 --> 00:00:58,830
+Con F3 regresamos y damos doble clic en la
+
+14
+00:00:58,830 --> 00:01:02,820
+cuarenta: es el cartón, un insumo nacional. En IMMEX,
+
+15
+00:01:02,820 --> 00:01:08,240
+solo los insumos importados temporalmente se descargan contra pedimento.
+
+16
+00:01:08,240 --> 00:01:09,970
+Esto fue SAR Solutions.
+

@@ -1,0 +1,115 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 20.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 20.0,
+   "srcEnd": 30.0,
+   "way": [],
+   "hl": [
+    [
+     "Dependiente",
+     [
+      93,
+      227,
+      112,
+      30
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 30.0,
+   "srcEnd": 50.0,
+   "way": [],
+   "hl": [
+    [
+     "OPM-500",
+     [
+      195,
+      461,
+      73,
+      35
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 50.0,
+   "srcEnd": 65.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 65.0,
+   "srcEnd": 70.0,
+   "way": [],
+   "hl": [
+    [
+     "2000000",
+     [
+      70,
+      996,
+      72,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 70.0,
+   "srcEnd": 115.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 115.0,
+   "srcEnd": 150.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 150.0,
+   "srcEnd": 200.0,
+   "way": [],
+   "hl": [
+    [
+     "DLMPROV07",
+     [
+      115,
+      138,
+      103,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 200.0,
+   "srcEnd": 235.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 235.0,
+   "srcEnd": 282.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 282.0,
+   "srcEnd": 313.0,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

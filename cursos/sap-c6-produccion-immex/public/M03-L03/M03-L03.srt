@@ -1,0 +1,52 @@
+1
+00:00:03,600 --> 00:00:08,620
+Bienvenido a SAR Solutions. En MIGO elegimos Entrada de
+
+2
+00:00:08,620 --> 00:00:14,920
+mercancías, referencia Otros, clase quinientos treinta y uno, Entrada
+
+3
+00:00:14,920 --> 00:00:20,120
+de subproducto. En el texto de cabecera: Desperdicio PET,
+
+4
+00:00:20,120 --> 00:00:22,220
+orden 60006846, a SL02.
+
+5
+00:00:22,720 --> 00:00:28,840
+Capturamos DLM-DES-01, medio kilo, centro DLM1 y almacén SL02,
+
+6
+00:00:28,840 --> 00:00:33,980
+que usamos como almacén de desperdicios. En el texto
+
+7
+00:00:33,980 --> 00:00:38,130
+escribimos el destino: venta a reciclador.
+
+8
+00:00:38,630 --> 00:00:44,370
+En Imputación ponemos la orden 60006846.
+
+9
+00:00:44,870 --> 00:00:52,360
+Damos Verificar y Contabilizar: documento de material 4900000617 contabilizado.
+
+10
+00:00:52,860 --> 00:00:56,350
+En MMBE vemos el stock libre de cero punto
+
+11
+00:00:56,350 --> 00:01:00,600
+quinientos kilos en el almacén SL02. El destino del
+
+12
+00:01:00,600 --> 00:01:06,000
+desperdicio, venta, destrucción con aviso o retorno, se documenta
+
+13
+00:01:06,000 --> 00:01:09,080
+fuera de SAP. Esto fue SAR Solutions.
+

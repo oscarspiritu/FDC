@@ -1,0 +1,168 @@
+1
+00:00:03,600 --> 00:00:08,190
+Bienvenido a SAR Solutions. En AS01, Crear activo fijo,
+
+2
+00:00:08,190 --> 00:00:11,700
+elegimos la clase dos mil ciento diez y la
+
+3
+00:00:11,700 --> 00:00:16,460
+sociedad DLM1. Capturamos la denominación, el modelo y el
+
+4
+00:00:16,460 --> 00:00:20,140
+número de inventario, donde va el pedimento.
+
+5
+00:00:20,640 --> 00:00:24,940
+En la pestaña Dependiente del tiempo ponemos el centro
+
+6
+00:00:24,940 --> 00:00:26,380
+de coste DLMCC001.
+
+7
+00:00:26,880 --> 00:00:34,480
+En Origen: el acreedor DLMPROV07, comprado nuevo, país de
+
+8
+00:00:34,480 --> 00:00:38,210
+origen US y el tipo OPM-500.
+
+9
+00:00:38,710 --> 00:00:42,340
+En Valoración vemos las áreas cero uno, contable, y
+
+10
+00:00:42,340 --> 00:00:45,900
+dieciséis, de impuestos, en pesos, y las treinta y
+
+11
+00:00:45,900 --> 00:00:48,880
+dos y treinta y tres en dólares. Todas con
+
+12
+00:00:48,880 --> 00:00:51,090
+método lineal LINI y diez años.
+
+13
+00:00:51,590 --> 00:00:55,410
+Grabamos: el activo fijo 2000000 se ha creado.
+
+14
+00:00:55,910 --> 00:00:59,220
+En Excel, hoja uno, calculamos el costo de importación.
+
+15
+00:00:59,220 --> 00:01:01,760
+El valor en aduana es la factura más flete
+
+16
+00:01:01,760 --> 00:01:04,770
+y seguro. Sobre él se calculan el impuesto general
+
+17
+00:01:04,770 --> 00:01:07,480
+de importación, con una tasa de ejemplo, y el
+
+18
+00:01:07,480 --> 00:01:10,680
+derecho de trámite aduanero. El IVA de importación no
+
+19
+00:01:10,680 --> 00:01:14,170
+se capitaliza, porque es acreditable. El monto original de
+
+20
+00:01:14,170 --> 00:01:17,730
+la inversión da ochocientos sesenta y siete mil ochocientos
+
+21
+00:01:17,730 --> 00:01:20,440
+cincuenta y dos pesos con cincuenta centavos.
+
+22
+00:01:20,940 --> 00:01:23,410
+En la hoja dos está la depreciación mensual de
+
+23
+00:01:23,410 --> 00:01:26,040
+siete mil doscientos treinta y dos pesos con diez
+
+24
+00:01:26,040 --> 00:01:28,350
+centavos y la tabla de dos mil veintiséis a
+
+25
+00:01:28,350 --> 00:01:30,330
+dos mil treinta y seis, en pesos y en
+
+26
+00:01:30,330 --> 00:01:30,760
+dólares.
+
+27
+00:01:31,260 --> 00:01:37,160
+En SAP, F-90: sociedad DLM1, fecha dieciocho de noviembre,
+
+28
+00:01:37,160 --> 00:01:44,690
+referencia INV-OPM-26-001, dólares con tipo de cambio dieciocho cincuenta.
+
+29
+00:01:44,690 --> 00:01:50,990
+Abonamos al acreedor DLMPROV07 cuarenta mil dólares y cargamos
+
+30
+00:01:50,990 --> 00:01:56,080
+el activo 2000000 con la clase de movimiento cien,
+
+31
+00:01:56,080 --> 00:01:57,400
+indicador V0.
+
+32
+00:01:57,900 --> 00:02:01,860
+Simulamos: el resumen en dólares y en moneda local
+
+33
+00:02:01,860 --> 00:02:08,600
+da setecientos cuarenta mil pesos. Contabilizamos: documento 1900005002 contabilizado
+
+34
+00:02:08,600 --> 00:02:10,190
+en la sociedad DLM1.
+
+35
+00:02:10,690 --> 00:02:14,820
+En AW01N, el Explorador de activos: área cero uno,
+
+36
+00:02:14,820 --> 00:02:19,520
+valor de adquisición de setecientos cuarenta mil pesos, y
+
+37
+00:02:19,520 --> 00:02:22,910
+área treinta y dos, cuarenta mil dólares.
+
+38
+00:02:23,410 --> 00:02:26,180
+En la hoja tres, los asientos esperados con su
+
+39
+00:02:26,180 --> 00:02:29,730
+estado en SAP: la factura ya está contabilizada; pedimento,
+
+40
+00:02:29,730 --> 00:02:33,640
+IVA y gastos nacionales quedan como práctica. Total capitalizado:
+
+41
+00:02:33,640 --> 00:02:37,180
+ochocientos sesenta y siete mil ochocientos cincuenta y dos
+
+42
+00:02:37,180 --> 00:02:39,470
+con cincuenta. Esto fue SAR Solutions.
+

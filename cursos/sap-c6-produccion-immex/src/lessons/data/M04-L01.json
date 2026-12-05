@@ -1,0 +1,316 @@
+{
+ "id": "M04-L01",
+ "curso": "Producción y maquila IMMEX",
+ "modulo": "Módulo 4",
+ "titulo": "Entradas con pedimento",
+ "videoSeg": 96.78,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En MIGO elegimos Entrada de mercancías, referencia Pedido, y escribimos 4700003388. Se propone la posición diez: MP-01, mil kilos.",
+   "file": "M04-L01/audio/takes/01_v1.mp3",
+   "dur": 15.41,
+   "slot": 15.91,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.91,
+     "src": 0.0,
+     "rate": 0.943
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.35,
+     "dur": 3.4,
+     "rect": [
+      39,
+      216,
+      103,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la cabecera ponemos la nota de entrega REM-IMP-03 y el texto: pedimento A1 veintiséis, veinticuatro, tres mil siete, seis millones ciento veintitrés, ficticio.",
+   "file": "M04-L01/audio/takes/02_v1.mp3",
+   "dur": 14.78,
+   "slot": 15.28,
+   "start": 15.91,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.28,
+     "src": 15.0,
+     "rate": 0.654
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.43,
+     "dur": 3.4,
+     "rect": [
+      595,
+      246,
+      102,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la pestaña Se, almacén cero cero cero uno y el texto: Importación temporal IMMEX, pedimento A1 ficticio.",
+   "file": "M04-L01/audio/takes/03_v1.mp3",
+   "dur": 8.78,
+   "slot": 9.28,
+   "start": 31.19,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.28,
+     "src": 25.0,
+     "rate": 1.078
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Lote creamos el lote nuevo MP01-2611P, y como lote de proveedor ponemos el número de pedimento. Marcamos Posición OK.",
+   "file": "M04-L01/audio/takes/04_v1.mp3",
+   "dur": 10.37,
+   "slot": 10.87,
+   "start": 40.47,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.87,
+     "src": 35.0,
+     "rate": 0.92
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.19,
+     "dur": 3.4,
+     "rect": [
+      886,
+      386,
+      100,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Al verificar, aviso: el lote tiene el estado no libre. Los lotes nuevos entran restringidos.",
+   "file": "M04-L01/audio/takes/05_v1.mp3",
+   "dur": 6.14,
+   "slot": 6.64,
+   "start": 51.34,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.64,
+     "src": 45.0,
+     "rate": 1.506
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Contabilizamos: documento de material 5000000384 contabilizado.",
+   "file": "M04-L01/audio/takes/06_v1.mp3",
+   "dur": 6.62,
+   "slot": 7.12,
+   "start": 57.98,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.12,
+     "src": 55.0,
+     "rate": 1.404
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.59,
+     "dur": 3.4,
+     "rect": [
+      37,
+      432,
+      105,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En MSC2N, material DLM-MP-01, lote MP01-2611P: vemos el proveedor, el lote del proveedor, que es el pedimento, la última entrada y el país de origen US. Cambiamos el estado del lote a Libre utilización y grabamos.",
+   "file": "M04-L01/audio/takes/07_v1.mp3",
+   "dur": 18.94,
+   "slot": 19.44,
+   "start": 65.1,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.44,
+     "src": 65.0,
+     "rate": 1.8
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.29,
+     "dur": 3.4,
+     "rect": [
+      129,
+      135,
+      96,
+      38
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En MMBE, el lote MP01-2611P ya tiene mil kilos libres en DLM1, almacén cero cero cero uno. Esto fue SAR Solutions.",
+   "file": "M04-L01/audio/takes/08_v1.mp3",
+   "dur": 11.74,
+   "slot": 12.24,
+   "start": 84.54,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.24,
+     "src": 100.0,
+     "rate": 1.397
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.35,
+     "dur": 3.4,
+     "rect": [
+      100,
+      510,
+      124,
+      26
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En MIGO elegimos Entrada de",
+   "s": 0.0,
+   "e": 5.43
+  },
+  {
+   "text": "mercancías, referencia Pedido, y escribimos 4700003388. Se propone la",
+   "s": 5.43,
+   "e": 12.25
+  },
+  {
+   "text": "posición diez: MP-01, mil kilos.",
+   "s": 12.25,
+   "e": 15.41
+  },
+  {
+   "text": "En la cabecera ponemos la nota de entrega REM-IMP-03",
+   "s": 15.91,
+   "e": 20.71
+  },
+  {
+   "text": "y el texto: pedimento A1 veintiséis, veinticuatro, tres mil",
+   "s": 20.71,
+   "e": 26.16
+  },
+  {
+   "text": "siete, seis millones ciento veintitrés, ficticio.",
+   "s": 26.16,
+   "e": 30.69
+  },
+  {
+   "text": "En la pestaña Se, almacén cero cero cero uno",
+   "s": 31.19,
+   "e": 34.83
+  },
+  {
+   "text": "y el texto: Importación temporal IMMEX, pedimento A1 ficticio.",
+   "s": 34.83,
+   "e": 39.97
+  },
+  {
+   "text": "En Lote creamos el lote nuevo MP01-2611P, y como",
+   "s": 40.47,
+   "e": 44.69
+  },
+  {
+   "text": "lote de proveedor ponemos el número de pedimento. Marcamos",
+   "s": 44.69,
+   "e": 49.79
+  },
+  {
+   "text": "Posición OK.",
+   "s": 49.79,
+   "e": 50.84
+  },
+  {
+   "text": "Al verificar, aviso: el lote tiene el estado no",
+   "s": 51.34,
+   "e": 54.51
+  },
+  {
+   "text": "libre. Los lotes nuevos entran restringidos.",
+   "s": 54.51,
+   "e": 57.48
+  },
+  {
+   "text": "Contabilizamos: documento de material 5000000384 contabilizado.",
+   "s": 57.98,
+   "e": 64.6
+  },
+  {
+   "text": "En MSC2N, material DLM-MP-01, lote MP01-2611P: vemos el proveedor,",
+   "s": 65.1,
+   "e": 71.05
+  },
+  {
+   "text": "el lote del proveedor, que es el pedimento, la",
+   "s": 71.05,
+   "e": 75.2
+  },
+  {
+   "text": "última entrada y el país de origen US. Cambiamos",
+   "s": 75.2,
+   "e": 79.53
+  },
+  {
+   "text": "el estado del lote a Libre utilización y grabamos.",
+   "s": 79.53,
+   "e": 84.04
+  },
+  {
+   "text": "En MMBE, el lote MP01-2611P ya tiene mil kilos",
+   "s": 84.54,
+   "e": 89.36
+  },
+  {
+   "text": "libres en DLM1, almacén cero cero cero uno. Esto",
+   "s": 89.36,
+   "e": 94.39
+  },
+  {
+   "text": "fue SAR Solutions.",
+   "s": 94.39,
+   "e": 96.28
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+1
+00:00:03,600 --> 00:00:07,840
+Bienvenido a SAR Solutions. En MIGO elegimos Salida de
+
+2
+00:00:07,840 --> 00:00:12,870
+mercancías, referencia Otros, clase doscientos sesenta y uno. En
+
+3
+00:00:12,870 --> 00:00:17,590
+el texto de cabecera escribimos: Merma purga arranque línea,
+
+4
+00:00:17,590 --> 00:00:18,770
+orden 60006846.
+
+5
+00:00:19,270 --> 00:00:24,400
+En la posición ponemos DLM-MP-01, cero punto dos kilos,
+
+6
+00:00:24,400 --> 00:00:28,600
+centro DLM1, almacén cero cero cero uno, y en
+
+7
+00:00:28,600 --> 00:00:31,490
+el texto el motivo de la merma.
+
+8
+00:00:31,990 --> 00:00:36,830
+En la pestaña Lote elegimos el lote de importación
+
+9
+00:00:36,830 --> 00:00:37,800
+MP01-2611.
+
+10
+00:00:38,300 --> 00:00:43,050
+En Imputación, la orden 60006846, para que el costo
+
+11
+00:00:43,050 --> 00:00:45,000
+se quede en la orden.
+
+12
+00:00:45,500 --> 00:00:51,570
+Damos Verificar: documento es O.K. Luego Contabilizar: documento de
+
+13
+00:00:51,570 --> 00:00:57,900
+material 4900000616 contabilizado. En IMMEX la merma debe documentarse
+
+14
+00:00:57,900 --> 00:01:02,610
+y descargarse contra el pedimento del lote. Esto fue
+
+15
+00:01:02,610 --> 00:01:03,880
+SAR Solutions.
+

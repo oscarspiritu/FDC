@@ -1,0 +1,180 @@
+{
+ "id": "M03-L03",
+ "curso": "Producción y maquila IMMEX",
+ "modulo": "Módulo 3",
+ "titulo": "Desperdicios y su destino",
+ "videoSeg": 65.98,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En MIGO elegimos Entrada de mercancías, referencia Otros, clase quinientos treinta y uno, Entrada de subproducto. En el texto de cabecera: Desperdicio PET, orden 60006846, a SL02.",
+   "file": "M03-L03/audio/takes/01_v1.mp3",
+   "dur": 18.62,
+   "slot": 19.12,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.12,
+     "src": 0.0,
+     "rate": 0.785
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Capturamos DLM-DES-01, medio kilo, centro DLM1 y almacén SL02, que usamos como almacén de desperdicios. En el texto escribimos el destino: venta a reciclador.",
+   "file": "M03-L03/audio/takes/02_v1.mp3",
+   "dur": 15.41,
+   "slot": 15.91,
+   "start": 19.12,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.91,
+     "src": 15.0,
+     "rate": 1.257
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Imputación ponemos la orden 60006846.",
+   "file": "M03-L03/audio/takes/03_v1.mp3",
+   "dur": 5.74,
+   "slot": 6.24,
+   "start": 35.03,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.24,
+     "src": 35.0,
+     "rate": 1.603
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.05,
+     "dur": 3.4,
+     "rect": [
+      39,
+      311,
+      87,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Damos Verificar y Contabilizar: documento de material 4900000617 contabilizado.",
+   "file": "M03-L03/audio/takes/04_v1.mp3",
+   "dur": 7.49,
+   "slot": 7.99,
+   "start": 41.27,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.99,
+     "src": 45.0,
+     "rate": 1.252
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.72,
+     "dur": 3.4,
+     "rect": [
+      39,
+      434,
+      100,
+      26
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En MMBE vemos el stock libre de cero punto quinientos kilos en el almacén SL02. El destino del desperdicio, venta, destrucción con aviso o retorno, se documenta fuera de SAP. Esto fue SAR Solutions.",
+   "file": "M03-L03/audio/takes/05_v1.mp3",
+   "dur": 16.22,
+   "slot": 16.72,
+   "start": 49.26,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.72,
+     "src": 55.0,
+     "rate": 1.495
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En MIGO elegimos Entrada de",
+   "s": 0.0,
+   "e": 5.02
+  },
+  {
+   "text": "mercancías, referencia Otros, clase quinientos treinta y uno, Entrada",
+   "s": 5.02,
+   "e": 11.32
+  },
+  {
+   "text": "de subproducto. En el texto de cabecera: Desperdicio PET,",
+   "s": 11.32,
+   "e": 16.52
+  },
+  {
+   "text": "orden 60006846, a SL02.",
+   "s": 16.52,
+   "e": 18.62
+  },
+  {
+   "text": "Capturamos DLM-DES-01, medio kilo, centro DLM1 y almacén SL02,",
+   "s": 19.12,
+   "e": 25.24
+  },
+  {
+   "text": "que usamos como almacén de desperdicios. En el texto",
+   "s": 25.24,
+   "e": 30.38
+  },
+  {
+   "text": "escribimos el destino: venta a reciclador.",
+   "s": 30.38,
+   "e": 34.53
+  },
+  {
+   "text": "En Imputación ponemos la orden 60006846.",
+   "s": 35.03,
+   "e": 40.77
+  },
+  {
+   "text": "Damos Verificar y Contabilizar: documento de material 4900000617 contabilizado.",
+   "s": 41.27,
+   "e": 48.76
+  },
+  {
+   "text": "En MMBE vemos el stock libre de cero punto",
+   "s": 49.26,
+   "e": 52.75
+  },
+  {
+   "text": "quinientos kilos en el almacén SL02. El destino del",
+   "s": 52.75,
+   "e": 57.0
+  },
+  {
+   "text": "desperdicio, venta, destrucción con aviso o retorno, se documenta",
+   "s": 57.0,
+   "e": 62.4
+  },
+  {
+   "text": "fuera de SAP. Esto fue SAR Solutions.",
+   "s": 62.4,
+   "e": 65.48
+  }
+ ]
+}

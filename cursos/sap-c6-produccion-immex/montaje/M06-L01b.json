@@ -1,0 +1,113 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 45.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 45.0,
+   "srcEnd": 60.0,
+   "way": [],
+   "hl": [
+    [
+     "MP02-2611",
+     [
+      57,
+      239,
+      93,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 60.0,
+   "srcEnd": 70.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 70.0,
+   "srcEnd": 100.0,
+   "way": [],
+   "hl": [
+    [
+     "MP02-2611",
+     [
+      1095,
+      386,
+      90,
+      29
+     ],
+     true
+    ],
+    [
+     "DLMCC001",
+     [
+      886,
+      386,
+      84,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 100.0,
+   "srcEnd": 107.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 107.0,
+   "srcEnd": 128.0,
+   "way": [],
+   "hl": [
+    [
+     "4900000630",
+     [
+      40,
+      434,
+      100,
+      27
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 128.0,
+   "srcEnd": 150.0,
+   "way": [],
+   "hl": [
+    [
+     "4900000630",
+     [
+      139,
+      189,
+      120,
+      38
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 150.0,
+   "srcEnd": 162.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 162.0,
+   "srcEnd": 192.4,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

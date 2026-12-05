@@ -1,0 +1,100 @@
+1
+00:00:03,600 --> 00:00:08,120
+Bienvenido a SAR Solutions. En MB52 vemos el stock
+
+2
+00:00:08,120 --> 00:00:12,360
+de DLM1: noventa y cinco piezas de DLM-PT-01 en
+
+3
+00:00:12,360 --> 00:00:16,060
+el almacén cero cero cero dos y los lotes
+
+4
+00:00:16,060 --> 00:00:18,050
+de insumos importados.
+
+5
+00:00:18,550 --> 00:00:21,340
+En la hoja uno, el esquema de la operación
+
+6
+00:00:21,340 --> 00:00:24,790
+virtual en cinco pasos: la venta, el retorno virtual
+
+7
+00:00:24,790 --> 00:00:28,830
+de quien transfiere, la importación temporal virtual de quien
+
+8
+00:00:28,830 --> 00:00:32,550
+recibe el mismo día, la pareja de pedimentos coincidente
+
+9
+00:00:32,550 --> 00:00:35,200
+y el descargo de insumos. En este SAP no
+
+10
+00:00:35,200 --> 00:00:36,530
+existe el pedimento.
+
+11
+00:00:37,030 --> 00:00:39,830
+En la hoja dos se comparan los pedimentos campo
+
+12
+00:00:39,830 --> 00:00:43,120
+por campo. La cantidad, noventa y cinco contra noventa,
+
+13
+00:00:43,120 --> 00:00:45,620
+y el valor salen en REVISAR, con el aviso:
+
+14
+00:00:45,620 --> 00:00:48,850
+hay diferencias, no transmitir. Se corrige a noventa y
+
+15
+00:00:48,850 --> 00:00:51,890
+cinco y dice: pareja correcta, se puede transmitir.
+
+16
+00:00:52,390 --> 00:00:55,930
+En la hoja tres, el descargo de insumos: consumo
+
+17
+00:00:55,930 --> 00:00:59,090
+por botella por noventa y cinco piezas y el
+
+18
+00:00:59,090 --> 00:01:02,920
+saldo por lote con pedimento. El lote MP04-2611B, de
+
+19
+00:01:02,920 --> 00:01:06,240
+noventa litros sin pedimento, no se usa, y el
+
+20
+00:01:06,240 --> 00:01:08,520
+cartón nacional no se descarga.
+
+21
+00:01:09,020 --> 00:01:12,470
+En la hoja cuatro, qué registra SAP: las entradas,
+
+22
+00:01:12,470 --> 00:01:15,570
+los traspasos, la entrega y la factura; y qué
+
+23
+00:01:15,570 --> 00:01:18,600
+va por fuera: los pedimentos y el control de
+
+24
+00:01:18,600 --> 00:01:22,460
+inventarios. Confirma siempre los cambios del año con tu
+
+25
+00:01:22,460 --> 00:01:25,150
+agente aduanal. Esto fue SAR Solutions.
+
