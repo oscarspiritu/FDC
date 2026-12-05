@@ -67,7 +67,7 @@ def run(job):
     r = subprocess.run(cmd, cwd=TOOLKIT, capture_output=True, text=True)
     (out.with_suffix(".log")).write_text(r.stdout + r.stderr)
     if r.returncode != 0 or not out.exists():
-        return f"{lid} {n:02} ERROR"
+        return f"{lid} {n:02} ERROR rc={r.returncode} :: {(r.stdout + r.stderr).strip()[-500:]}"
     try:
         d = json.loads(r.stdout[r.stdout.index("{"):])
         return f"{lid} {n:02} ok {d['duration_seconds']:.1f}s {d.get('wpm')}wpm"
