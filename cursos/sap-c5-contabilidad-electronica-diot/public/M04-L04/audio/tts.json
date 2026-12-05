@@ -1,0 +1,9 @@
+{
+ "01": "Bienvenido a Sar Solutions. En éxcel, hoja tres, en la columna be, ce, la fórmula unircadenas une los cincuenta y cuatro campos con el carácter pipe y conserva los vacíos.",
+ "02": "En la columna be, de, una fórmula cuenta los campos: cincuenta y cuatro en los tres renglones.",
+ "03": "Con Control efe uno dos abrimos el archivo de texto. éxcel muestra el asistente para importar texto.",
+ "04": "En el paso uno, éxcel lo detecta como eme, ese de, o, ese. Cambiamos el origen del archivo a sesenta y cinco mil uno, Unicode u, te, efe ocho, que es lo que pide el instructivo.",
+ "05": "En el paso dos, el separador es Otro: pipe, sin tabulación. La vista previa muestra cada campo en su columna.",
+ "06": "Aquí está el error típico: éxcel convierte cero cuatro en cuatro, cero dos en dos y el manifiesto cero uno en uno; al tocar la celda aparece como fecha. Por eso el archivo de texto no se abre ni se guarda desde éxcel.",
+ "07": "Cerramos sin guardar y regresamos a la hoja tres. El archivo de texto no se toca. Esto fue Sar Solutions."
+}

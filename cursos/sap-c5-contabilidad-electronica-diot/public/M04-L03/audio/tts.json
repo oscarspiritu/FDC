@@ -1,0 +1,12 @@
+{
+ "01": "Bienvenido a Sar Solutions. En efe, be seis cero capturamos una factura de comidas sin requisitos fiscales, con indicador be tres. Es un error: ese iva no es acreditable.",
+ "02": "Al simular: proveedor, mil ciento sesenta; gasto, mil; y la cuenta ciento cincuenta y cuatro mil, iva soportado, ciento sesenta.",
+ "03": "Grabamos: documento mil novecientos millones cinco mil.",
+ "04": "Con efe, be cero ocho lo anulamos, con motivo cero uno: documento mil setecientos millones.",
+ "05": "Capturamos la misma factura, pero en el detalle de la posición cambiamos el indicador a be, ene.",
+ "06": "Ahora el proveedor queda en mil ciento sesenta y el gasto en mil ciento sesenta con be, ene, sin iva acreditable. Documento mil novecientos millones cinco mil uno.",
+ "07": "En efe, be seis cinco capturamos la nota de crédito ene, ce de, e, uve cero uno cero uno por doscientos treinta y dos pesos, con indicador be tres.",
+ "08": "Al simular: proveedor al debe por doscientos treinta y dos, gasto por doscientos y la ciento cincuenta y cuatro mil al haber por treinta y dos. Documento mil setecientos millones uno.",
+ "09": "En efe, be, ele tres ene, cuenta ciento cincuenta y cuatro mil, sap dice que no es posible visualizar partidas individuales: la cuenta de iva no lleva partidas individuales.",
+ "10": "En efe, be, ele uno ene, del proveedor de, ele, eme prov cero tres: cuatro partidas. La factura y su anulación, compensadas; la factura correcta y la nota de crédito, abiertas; saldo de novecientos veintiocho. Esto fue Sar Solutions."
+}
