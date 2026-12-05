@@ -1,0 +1,56 @@
+1
+00:00:03,600 --> 00:00:08,070
+Bienvenido a SAR Solutions. Esta práctica usa el portal
+
+2
+00:00:08,070 --> 00:00:12,780
+de pruebas. En Consultar, en el folio veintitrés, ubicamos
+
+3
+00:00:12,780 --> 00:00:15,950
+el folio fiscal, el UUID del CFDI, y lo
+
+4
+00:00:15,950 --> 00:00:18,220
+seleccionamos para copiarlo.
+
+5
+00:00:18,720 --> 00:00:24,140
+En SAP, en FB02, abrimos el documento 1400000005 de
+
+6
+00:00:24,140 --> 00:00:29,030
+DLM1, año dos mil veintiséis, y entramos a las
+
+7
+00:00:29,030 --> 00:00:35,090
+posiciones: cliente 139503, ingresos 809000 e IVA 175000.
+
+8
+00:00:35,590 --> 00:00:39,260
+En la posición cero cero uno, en el campo
+
+9
+00:00:39,260 --> 00:00:43,650
+Texto, escribimos UUID y pegamos el folio fiscal.
+
+10
+00:00:44,150 --> 00:00:47,770
+Grabamos con Control S. SAP avisa que las modificaciones
+
+11
+00:00:47,770 --> 00:00:48,930
+han sido grabadas.
+
+12
+00:00:49,430 --> 00:00:53,990
+En FB03 abrimos el mismo documento: el texto con
+
+13
+00:00:53,990 --> 00:00:58,170
+el UUID quedó en la póliza. Así se relaciona
+
+14
+00:00:58,170 --> 00:01:02,920
+manualmente póliza y CFDI. Esto fue SAR Solutions.
+

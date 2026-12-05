@@ -1,0 +1,377 @@
+{
+ "id": "M05-L04c",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 5",
+ "titulo": "XML de pólizas y auxiliares",
+ "videoSeg": 135.25,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En FIGLMX_EACCT elegimos el tipo de fichero Contabilidad auxiliar: sociedad DLM1, año dos mil veintiséis, mes once, estructura ZDLM, libro cero L, tipo de necesidad AF, número de pedido ABC6912345 diagonal veintiséis, y la cuenta 809000.",
+   "file": "M05-L04c/audio/takes/01_v1.mp3",
+   "dur": 25.82,
+   "slot": 26.32,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 26.32,
+     "src": 0.0,
+     "rate": 1.14
+    }
+   ],
+   "hl": [
+    {
+     "at": 20.45,
+     "dur": 3.4,
+     "rect": [
+      276,
+      404,
+      107,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 24.74,
+     "dur": 3.4,
+     "rect": [
+      273,
+      702,
+      72,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Escribimos la ruta del XML en el servidor y damos F8.",
+   "file": "M05-L04c/audio/takes/02_v1.mp3",
+   "dur": 5.57,
+   "slot": 6.07,
+   "start": 26.32,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.07,
+     "src": 30.0,
+     "rate": 1.647
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El resultado trae la versión uno punto tres, una cuenta, 809000, con debe de quinientos noventa y nueve, haber de doce mil ochocientos treinta y nueve y saldo final de doce mil doscientos cuarenta al haber. Archivo creado correctamente. Se abre el detalle por póliza, con veintinueve movimientos.",
+   "file": "M05-L04c/audio/takes/03_v1.mp3",
+   "dur": 18.53,
+   "slot": 19.03,
+   "start": 32.39,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.03,
+     "src": 40.0,
+     "rate": 1.314
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.17,
+     "dur": 3.4,
+     "rect": [
+      62,
+      353,
+      64,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Con CG3Y descargamos DLM1_202611_XC.xml a la computadora, con Permitir una vez, y luego el XML de pólizas, DLM1_202611_PL.xml, generado el dieciséis de noviembre.",
+   "file": "M05-L04c/audio/takes/04_v1.mp3",
+   "dur": 18.22,
+   "slot": 18.72,
+   "start": 51.42,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.72,
+     "src": 65.0,
+     "rate": 2.778
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.96,
+     "dur": 3.4,
+     "rect": [
+      400,
+      299,
+      105,
+      30
+     ],
+     "zoom": true
+    },
+    {
+     "at": 11.63,
+     "dur": 3.4,
+     "rect": [
+      396,
+      299,
+      106,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el validador: ochenta y siete pólizas, que cuadran. Auxiliar: saldo final correcto. Pero el cruce marca error: el auxiliar trae diez mil pesos más de haber que las pólizas.",
+   "file": "M05-L04c/audio/takes/05_v1.mp3",
+   "dur": 11.74,
+   "slot": 12.24,
+   "start": 70.14,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.24,
+     "src": 117.0,
+     "rate": 2.614
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "La causa: el XML de pólizas era del dieciséis y le falta la póliza 1800000000 del diecisiete de noviembre. Lo regeneramos con Asientos o registros de diario, fechas del uno al treinta de noviembre, tipo AF y la misma orden. Sale la lista de pólizas con sus partidas y el mensaje de archivo creado correctamente.",
+   "file": "M05-L04c/audio/takes/06_v1.mp3",
+   "dur": 22.06,
+   "slot": 22.56,
+   "start": 82.38,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 22.56,
+     "src": 149.0,
+     "rate": 1.374
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con CG3Y bajamos otra vez el XML de pólizas, sobrescribiendo. SAP GUI pide permiso dos veces: acceder y sustituir.",
+   "file": "M05-L04c/audio/takes/07_v1.mp3",
+   "dur": 10.61,
+   "slot": 11.11,
+   "start": 104.94,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.11,
+     "src": 180.0,
+     "rate": 2.7
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ahora el validador reporta cien pólizas y doscientas ochenta y una transacciones que cuadran, con debe igual a haber: un millón treinta y cuatro mil ochocientos setenta y ocho con ochenta y cuatro. El cruce está bien. Quedan tres avisos. Se revisan estructura y cuadre, no el sello. Esto fue SAR Solutions.",
+   "file": "M05-L04c/audio/takes/08_v1.mp3",
+   "dur": 18.7,
+   "slot": 19.2,
+   "start": 116.05,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.2,
+     "src": 210.0,
+     "rate": 3.307
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En FIGLMX_EACCT elegimos el tipo",
+   "s": 0.0,
+   "e": 5.94
+  },
+  {
+   "text": "de fichero Contabilidad auxiliar: sociedad DLM1, año dos mil",
+   "s": 5.94,
+   "e": 11.87
+  },
+  {
+   "text": "veintiséis, mes once, estructura ZDLM, libro cero L, tipo",
+   "s": 11.87,
+   "e": 17.51
+  },
+  {
+   "text": "de necesidad AF, número de pedido ABC6912345 diagonal veintiséis,",
+   "s": 17.51,
+   "e": 23.94
+  },
+  {
+   "text": "y la cuenta 809000.",
+   "s": 23.94,
+   "e": 25.82
+  },
+  {
+   "text": "Escribimos la ruta del XML en el servidor y",
+   "s": 26.32,
+   "e": 30.93
+  },
+  {
+   "text": "damos F8.",
+   "s": 30.93,
+   "e": 31.89
+  },
+  {
+   "text": "El resultado trae la versión uno punto tres, una",
+   "s": 32.39,
+   "e": 35.45
+  },
+  {
+   "text": "cuenta, 809000, con debe de quinientos noventa y nueve,",
+   "s": 35.45,
+   "e": 38.95
+  },
+  {
+   "text": "haber de doce mil ochocientos treinta y nueve y",
+   "s": 38.95,
+   "e": 41.94
+  },
+  {
+   "text": "saldo final de doce mil doscientos cuarenta al haber.",
+   "s": 41.94,
+   "e": 45.32
+  },
+  {
+   "text": "Archivo creado correctamente. Se abre el detalle por póliza,",
+   "s": 45.32,
+   "e": 49.14
+  },
+  {
+   "text": "con veintinueve movimientos.",
+   "s": 49.14,
+   "e": 50.92
+  },
+  {
+   "text": "Con CG3Y descargamos DLM1_202611_XC.xml a la computadora, con Permitir",
+   "s": 51.42,
+   "e": 59.39
+  },
+  {
+   "text": "una vez, y luego el XML de pólizas, DLM1_202611_PL.xml,",
+   "s": 59.39,
+   "e": 65.65
+  },
+  {
+   "text": "generado el dieciséis de noviembre.",
+   "s": 65.65,
+   "e": 69.64
+  },
+  {
+   "text": "En el validador: ochenta y siete pólizas, que cuadran.",
+   "s": 70.14,
+   "e": 73.83
+  },
+  {
+   "text": "Auxiliar: saldo final correcto. Pero el cruce marca error:",
+   "s": 73.83,
+   "e": 77.78
+  },
+  {
+   "text": "el auxiliar trae diez mil pesos más de haber",
+   "s": 77.78,
+   "e": 80.79
+  },
+  {
+   "text": "que las pólizas.",
+   "s": 80.79,
+   "e": 81.88
+  },
+  {
+   "text": "La causa: el XML de pólizas era del dieciséis",
+   "s": 82.38,
+   "e": 85.63
+  },
+  {
+   "text": "y le falta la póliza 1800000000 del diecisiete de",
+   "s": 85.63,
+   "e": 89.18
+  },
+  {
+   "text": "noviembre. Lo regeneramos con Asientos o registros de diario,",
+   "s": 89.18,
+   "e": 93.59
+  },
+  {
+   "text": "fechas del uno al treinta de noviembre, tipo AF",
+   "s": 93.59,
+   "e": 96.99
+  },
+  {
+   "text": "y la misma orden. Sale la lista de pólizas",
+   "s": 96.99,
+   "e": 100.03
+  },
+  {
+   "text": "con sus partidas y el mensaje de archivo creado",
+   "s": 100.03,
+   "e": 103.43
+  },
+  {
+   "text": "correctamente.",
+   "s": 103.43,
+   "e": 104.44
+  },
+  {
+   "text": "Con CG3Y bajamos otra vez el XML de pólizas,",
+   "s": 104.94,
+   "e": 109.11
+  },
+  {
+   "text": "sobrescribiendo. SAP GUI pide permiso dos veces: acceder y",
+   "s": 109.11,
+   "e": 114.6
+  },
+  {
+   "text": "sustituir.",
+   "s": 114.6,
+   "e": 115.55
+  },
+  {
+   "text": "Ahora el validador reporta cien pólizas y doscientas ochenta",
+   "s": 116.05,
+   "e": 119.78
+  },
+  {
+   "text": "y una transacciones que cuadran, con debe igual a",
+   "s": 119.78,
+   "e": 122.82
+  },
+  {
+   "text": "haber: un millón treinta y cuatro mil ochocientos setenta",
+   "s": 122.82,
+   "e": 126.36
+  },
+  {
+   "text": "y ocho con ochenta y cuatro. El cruce está",
+   "s": 126.36,
+   "e": 128.97
+  },
+  {
+   "text": "bien. Quedan tres avisos. Se revisan estructura y cuadre,",
+   "s": 128.97,
+   "e": 132.51
+  },
+  {
+   "text": "no el sello. Esto fue SAR Solutions.",
+   "s": 132.51,
+   "e": 134.75
+  }
+ ]
+}

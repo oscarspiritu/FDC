@@ -1,0 +1,116 @@
+{
+ "id": "M04-L05",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 4",
+ "titulo": "Rechazos de la DIOT",
+ "videoSeg": 30.63,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En la hoja cuatro, Validaciones, hay seis renglones en rojo, cada uno con su causa. Son nuestras validaciones, no mensajes oficiales del SAT.",
+   "file": "M04-L05/audio/takes/01_v1.mp3",
+   "dur": 12.29,
+   "slot": 12.79,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.79,
+     "src": 0.0,
+     "rate": 0.782
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Corregimos celda por celda y cada renglón pasa a OK en verde.",
+   "file": "M04-L05/audio/takes/02_v1.mp3",
+   "dur": 4.46,
+   "slot": 4.96,
+   "start": 12.79,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.96,
+     "src": 10.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Al final todo está en OK, con una nota de lo que se revisa fuera de Excel: el archivo en UTF-8, sin renglones vacíos, y sin editar el texto en Excel. Esto fue SAR Solutions.",
+   "file": "M04-L05/audio/takes/03_v1.mp3",
+   "dur": 12.38,
+   "slot": 12.88,
+   "start": 17.75,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.88,
+     "src": 70.0,
+     "rate": 0.932
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.97,
+     "dur": 3.4,
+     "rect": [
+      344,
+      423,
+      52,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En la hoja cuatro, Validaciones,",
+   "s": 0.0,
+   "e": 4.42
+  },
+  {
+   "text": "hay seis renglones en rojo, cada uno con su",
+   "s": 4.42,
+   "e": 7.58
+  },
+  {
+   "text": "causa. Son nuestras validaciones, no mensajes oficiales del SAT.",
+   "s": 7.58,
+   "e": 12.29
+  },
+  {
+   "text": "Corregimos celda por celda y cada renglón pasa a",
+   "s": 12.79,
+   "e": 16.36
+  },
+  {
+   "text": "OK en verde.",
+   "s": 16.36,
+   "e": 17.25
+  },
+  {
+   "text": "Al final todo está en OK, con una nota",
+   "s": 17.75,
+   "e": 20.52
+  },
+  {
+   "text": "de lo que se revisa fuera de Excel: el",
+   "s": 20.52,
+   "e": 23.28
+  },
+  {
+   "text": "archivo en UTF-8, sin renglones vacíos, y sin editar",
+   "s": 23.28,
+   "e": 27.07
+  },
+  {
+   "text": "el texto en Excel. Esto fue SAR Solutions.",
+   "s": 27.07,
+   "e": 30.13
+  }
+ ]
+}

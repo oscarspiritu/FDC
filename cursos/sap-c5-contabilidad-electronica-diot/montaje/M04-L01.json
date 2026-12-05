@@ -1,0 +1,40 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 20.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 20.0,
+   "srcEnd": 30.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 30.0,
+   "srcEnd": 40.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 40.0,
+   "srcEnd": 52.6,
+   "way": [],
+   "hl": [
+    [
+     "FAC-PROV",
+     [
+      312,
+      867,
+      79,
+      32
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

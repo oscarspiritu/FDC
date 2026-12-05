@@ -1,0 +1,180 @@
+{
+ "id": "M05-L01",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 5",
+ "titulo": "Contabilidad contra DIOT",
+ "videoSeg": 49.6,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En la transacción FAGLB03, Saldos de cuenta, escribimos la cuenta 154000, sociedad DLM1, ejercicio dos mil veintiséis, y damos F8.",
+   "file": "M05-L01/audio/takes/01_v1.mp3",
+   "dur": 15.34,
+   "slot": 15.84,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.84,
+     "src": 0.0,
+     "rate": 0.947
+    }
+   ],
+   "hl": [
+    {
+     "at": 8.73,
+     "dur": 3.4,
+     "rect": [
+      274,
+      138,
+      72,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el periodo once hay un cargo de ciento sesenta y seis con cuarenta, y el saldo acumulado es el mismo.",
+   "file": "M05-L01/audio/takes/02_v1.mp3",
+   "dur": 5.98,
+   "slot": 6.48,
+   "start": 15.84,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.48,
+     "src": 15.0,
+     "rate": 1.543
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con doble clic en el debe del periodo once vemos las partidas: 5100000000 por ciento cuatro y 5100000001 por sesenta y dos con cuarenta, con indicador B3. Total: ciento sesenta y seis con cuarenta.",
+   "file": "M05-L01/audio/takes/03_v1.mp3",
+   "dur": 14.86,
+   "slot": 15.36,
+   "start": 22.32,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.36,
+     "src": 25.0,
+     "rate": 1.628
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.35,
+     "dur": 3.4,
+     "rect": [
+      228,
+      275,
+      97,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 6.69,
+     "dur": 3.4,
+     "rect": [
+      229,
+      294,
+      96,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Con doble clic en una partida vemos su detalle: sociedad, documento, periodo once e importe. Este es el IVA acreditable que debe coincidir con la DIOT. Esto fue SAR Solutions.",
+   "file": "M05-L01/audio/takes/04_v1.mp3",
+   "dur": 11.42,
+   "slot": 11.92,
+   "start": 37.68,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.92,
+     "src": 50.0,
+     "rate": 1.477
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En la transacción FAGLB03, Saldos",
+   "s": 0.0,
+   "e": 6.0
+  },
+  {
+   "text": "de cuenta, escribimos la cuenta 154000, sociedad DLM1, ejercicio",
+   "s": 6.0,
+   "e": 12.29
+  },
+  {
+   "text": "dos mil veintiséis, y damos F8.",
+   "s": 12.29,
+   "e": 15.34
+  },
+  {
+   "text": "En el periodo once hay un cargo de ciento",
+   "s": 15.84,
+   "e": 18.24
+  },
+  {
+   "text": "sesenta y seis con cuarenta, y el saldo acumulado",
+   "s": 18.24,
+   "e": 21.12
+  },
+  {
+   "text": "es el mismo.",
+   "s": 21.12,
+   "e": 21.82
+  },
+  {
+   "text": "Con doble clic en el debe del periodo once",
+   "s": 22.32,
+   "e": 25.54
+  },
+  {
+   "text": "vemos las partidas: 5100000000 por ciento cuatro y 5100000001",
+   "s": 25.54,
+   "e": 30.21
+  },
+  {
+   "text": "por sesenta y dos con cuarenta, con indicador B3.",
+   "s": 30.21,
+   "e": 33.96
+  },
+  {
+   "text": "Total: ciento sesenta y seis con cuarenta.",
+   "s": 33.96,
+   "e": 37.18
+  },
+  {
+   "text": "Con doble clic en una partida vemos su detalle:",
+   "s": 37.68,
+   "e": 40.8
+  },
+  {
+   "text": "sociedad, documento, periodo once e importe. Este es el",
+   "s": 40.8,
+   "e": 44.45
+  },
+  {
+   "text": "IVA acreditable que debe coincidir con la DIOT. Esto",
+   "s": 44.45,
+   "e": 47.9
+  },
+  {
+   "text": "fue SAR Solutions.",
+   "s": 47.9,
+   "e": 49.1
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+1
+00:00:03,600 --> 00:00:09,600
+Bienvenido a SAR Solutions. En la transacción FAGLB03, Saldos
+
+2
+00:00:09,600 --> 00:00:15,890
+de cuenta, escribimos la cuenta 154000, sociedad DLM1, ejercicio
+
+3
+00:00:15,890 --> 00:00:18,940
+dos mil veintiséis, y damos F8.
+
+4
+00:00:19,440 --> 00:00:21,840
+En el periodo once hay un cargo de ciento
+
+5
+00:00:21,840 --> 00:00:24,720
+sesenta y seis con cuarenta, y el saldo acumulado
+
+6
+00:00:24,720 --> 00:00:25,420
+es el mismo.
+
+7
+00:00:25,920 --> 00:00:29,140
+Con doble clic en el debe del periodo once
+
+8
+00:00:29,140 --> 00:00:33,810
+vemos las partidas: 5100000000 por ciento cuatro y 5100000001
+
+9
+00:00:33,810 --> 00:00:37,560
+por sesenta y dos con cuarenta, con indicador B3.
+
+10
+00:00:37,560 --> 00:00:40,780
+Total: ciento sesenta y seis con cuarenta.
+
+11
+00:00:41,280 --> 00:00:44,400
+Con doble clic en una partida vemos su detalle:
+
+12
+00:00:44,400 --> 00:00:48,050
+sociedad, documento, periodo once e importe. Este es el
+
+13
+00:00:48,050 --> 00:00:51,500
+IVA acreditable que debe coincidir con la DIOT. Esto
+
+14
+00:00:51,500 --> 00:00:52,700
+fue SAR Solutions.
+

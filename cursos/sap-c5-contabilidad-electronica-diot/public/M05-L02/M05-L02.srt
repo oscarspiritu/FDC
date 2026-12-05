@@ -1,0 +1,36 @@
+1
+00:00:03,600 --> 00:00:08,260
+Bienvenido a SAR Solutions. En FAGLB03, cuenta 175000, damos
+
+2
+00:00:08,260 --> 00:00:12,070
+F8. En el periodo once: debe sesenta con ochenta,
+
+3
+00:00:12,070 --> 00:00:16,190
+haber trescientos cuarenta y tres con sesenta y ocho,
+
+4
+00:00:16,190 --> 00:00:19,840
+y saldo de doscientos ochenta y dos con ochenta
+
+5
+00:00:19,840 --> 00:00:23,180
+y ocho al haber. Es el IVA trasladado neto.
+
+6
+00:00:23,680 --> 00:00:27,350
+Con F3 regresamos y consultamos la 154000. En el
+
+7
+00:00:27,350 --> 00:00:30,930
+periodo once, debe de ciento sesenta y seis con
+
+8
+00:00:30,930 --> 00:00:35,060
+cuarenta: el IVA acreditable. Con estas dos cuentas se
+
+9
+00:00:35,060 --> 00:00:39,180
+compara contra la declaración. Esto fue SAR Solutions.
+

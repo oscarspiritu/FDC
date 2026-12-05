@@ -1,0 +1,310 @@
+{
+ "id": "M02-L03b",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 2",
+ "titulo": "Corregir el código agrupador",
+ "videoSeg": 94.85,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En OB58, detalle de la estructura ZDLM, está activada la posición automática: SAP numera las posiciones uno, dos, tres, y esas claves viajan al XML como código del SAT.",
+   "file": "M02-L03b/audio/takes/01_v1.mp3",
+   "dur": 16.85,
+   "slot": 17.35,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.35,
+     "src": 0.0,
+     "rate": 0.576
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Desmarcamos Posición automática y grabamos en la orden ER1K902510.",
+   "file": "M02-L03b/audio/takes/02_v1.mp3",
+   "dur": 6.53,
+   "slot": 7.03,
+   "start": 17.35,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.03,
+     "src": 10.0,
+     "rate": 2.845
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.04,
+     "dur": 3.4,
+     "rect": [
+      237,
+      321,
+      99,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ahora vemos la clave de cada nodo. El ciento cinco punto cero uno, Clientes nacionales, tiene la clave ocho; por eso el XML mandaba ocho y no el código real.",
+   "file": "M02-L03b/audio/takes/03_v1.mp3",
+   "dur": 11.66,
+   "slot": 12.16,
+   "start": 24.38,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.16,
+     "src": 30.0,
+     "rate": 1.234
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Creamos bajo Activo las posiciones con claves ciento uno punto cero uno y ciento dos punto cero uno, con su texto.",
+   "file": "M02-L03b/audio/takes/04_v1.mp3",
+   "dur": 7.82,
+   "slot": 8.32,
+   "start": 36.54,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.32,
+     "src": 45.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Asignamos al ciento uno punto cero uno la cuenta 100000, en debe y haber, y al ciento dos punto cero uno la 113100, también en debe y haber.",
+   "file": "M02-L03b/audio/takes/05_v1.mp3",
+   "dur": 10.61,
+   "slot": 11.11,
+   "start": 44.86,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.11,
+     "src": 80.0,
+     "rate": 3.6
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.31,
+     "dur": 3.4,
+     "rect": [
+      463,
+      345,
+      72,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Grabamos: no se encontraron intersecciones de cuentas y la estructura ZDLM quedó grabada.",
+   "file": "M02-L03b/audio/takes/06_v1.mp3",
+   "dur": 7.34,
+   "slot": 7.84,
+   "start": 55.97,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.84,
+     "src": 120.0,
+     "rate": 1.913
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FIGLMX_EACCT, con Plan de cuentas, sociedad DLM1, año dos mil veintiséis, mes once y estructura ZDLM, generamos: Archivo creado correctamente.",
+   "file": "M02-L03b/audio/takes/07_v1.mp3",
+   "dur": 12.14,
+   "slot": 12.64,
+   "start": 63.81,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.64,
+     "src": 135.0,
+     "rate": 1.978
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "La 100000 sale con código ciento uno punto cero uno y la 113100 con ciento dos punto cero uno. La 154000 sigue con diez, un nodo viejo que falta corregir. La regla práctica: la clave de la posición debe ser el código agrupador del SAT. Esto fue SAR Solutions.",
+   "file": "M02-L03b/audio/takes/08_v1.mp3",
+   "dur": 17.9,
+   "slot": 18.4,
+   "start": 76.45,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.4,
+     "src": 160.0,
+     "rate": 1.69
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.37,
+     "dur": 3.4,
+     "rect": [
+      95,
+      417,
+      63,
+      26
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En OB58, detalle de la",
+   "s": 0.0,
+   "e": 4.37
+  },
+  {
+   "text": "estructura ZDLM, está activada la posición automática: SAP numera",
+   "s": 4.37,
+   "e": 10.04
+  },
+  {
+   "text": "las posiciones uno, dos, tres, y esas claves viajan",
+   "s": 10.04,
+   "e": 14.49
+  },
+  {
+   "text": "al XML como código del SAT.",
+   "s": 14.49,
+   "e": 16.85
+  },
+  {
+   "text": "Desmarcamos Posición automática y grabamos en la orden ER1K902510.",
+   "s": 17.35,
+   "e": 23.88
+  },
+  {
+   "text": "Ahora vemos la clave de cada nodo. El ciento",
+   "s": 24.38,
+   "e": 27.71
+  },
+  {
+   "text": "cinco punto cero uno, Clientes nacionales, tiene la clave",
+   "s": 27.71,
+   "e": 32.03
+  },
+  {
+   "text": "ocho; por eso el XML mandaba ocho y no",
+   "s": 32.03,
+   "e": 34.9
+  },
+  {
+   "text": "el código real.",
+   "s": 34.9,
+   "e": 36.04
+  },
+  {
+   "text": "Creamos bajo Activo las posiciones con claves ciento uno",
+   "s": 36.54,
+   "e": 40.45
+  },
+  {
+   "text": "punto cero uno y ciento dos punto cero uno,",
+   "s": 40.45,
+   "e": 43.45
+  },
+  {
+   "text": "con su texto.",
+   "s": 43.45,
+   "e": 44.36
+  },
+  {
+   "text": "Asignamos al ciento uno punto cero uno la cuenta",
+   "s": 44.86,
+   "e": 48.58
+  },
+  {
+   "text": "100000, en debe y haber, y al ciento dos",
+   "s": 48.58,
+   "e": 51.68
+  },
+  {
+   "text": "punto cero uno la 113100, también en debe y",
+   "s": 51.68,
+   "e": 55.01
+  },
+  {
+   "text": "haber.",
+   "s": 55.01,
+   "e": 55.47
+  },
+  {
+   "text": "Grabamos: no se encontraron intersecciones de cuentas y la",
+   "s": 55.97,
+   "e": 60.81
+  },
+  {
+   "text": "estructura ZDLM quedó grabada.",
+   "s": 60.81,
+   "e": 63.31
+  },
+  {
+   "text": "En FIGLMX_EACCT, con Plan de cuentas, sociedad DLM1, año",
+   "s": 63.81,
+   "e": 68.56
+  },
+  {
+   "text": "dos mil veintiséis, mes once y estructura ZDLM, generamos:",
+   "s": 68.56,
+   "e": 73.49
+  },
+  {
+   "text": "Archivo creado correctamente.",
+   "s": 73.49,
+   "e": 75.95
+  },
+  {
+   "text": "La 100000 sale con código ciento uno punto cero",
+   "s": 76.45,
+   "e": 79.76
+  },
+  {
+   "text": "uno y la 113100 con ciento dos punto cero",
+   "s": 79.76,
+   "e": 82.65
+  },
+  {
+   "text": "uno. La 154000 sigue con diez, un nodo viejo",
+   "s": 82.65,
+   "e": 85.75
+  },
+  {
+   "text": "que falta corregir. La regla práctica: la clave de",
+   "s": 85.75,
+   "e": 89.28
+  },
+  {
+   "text": "la posición debe ser el código agrupador del SAT.",
+   "s": 89.28,
+   "e": 92.73
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 92.73,
+   "e": 94.35
+  }
+ ]
+}

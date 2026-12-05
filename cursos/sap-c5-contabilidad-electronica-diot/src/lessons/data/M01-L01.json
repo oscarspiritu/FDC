@@ -1,0 +1,232 @@
+{
+ "id": "M01-L01",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 1",
+ "titulo": "Dónde viven catálogo, balanza y pólizas",
+ "videoSeg": 78.56,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En la transacción FS03, Visualizar cuenta, escribimos 113100 y la sociedad DLM1, y damos Visualizar. Esta es una cuenta del catálogo: tiene su grupo de cuentas, CASH, fondos líquidos, está marcada como cuenta de balance y tiene su nombre.",
+   "file": "M01-L01/audio/takes/01_v1.mp3",
+   "dur": 21.34,
+   "slot": 21.84,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 21.84,
+     "src": 0.0,
+     "rate": 1.145
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la pestaña Datos de control vemos la moneda, pesos mexicanos, y los datos de control de la cuenta en la sociedad.",
+   "file": "M01-L01/audio/takes/02_v1.mp3",
+   "dur": 6.7,
+   "slot": 7.2,
+   "start": 21.84,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.2,
+     "src": 25.0,
+     "rate": 1.389
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.41,
+     "dur": 3.4,
+     "rect": [
+      199,
+      225,
+      136,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "La balanza vive en S_ALR_87012277. Escribimos la sociedad DLM1, el ejercicio dos mil veintiséis y los periodos uno a dieciséis. Salen diecinueve cuentas con cargos, abonos y saldo, y los totales coinciden: doscientos quince mil trescientos once con setenta y cinco de cada lado.",
+   "file": "M01-L01/audio/takes/03_v1.mp3",
+   "dur": 20.78,
+   "slot": 21.28,
+   "start": 29.04,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 21.28,
+     "src": 35.0,
+     "rate": 1.645
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "La póliza vive en FB03, Visualizar documento. En el documento 1400000026, el cliente 139505 va al cargo por ciento cincuenta y seis con sesenta; los ingresos, cuenta 809000, al abono por ciento treinta y cinco; y el IVA repercutido, 175000, al abono por veintiuno con sesenta. La referencia es la factura 90041269. Esto fue SAR Solutions.",
+   "file": "M01-L01/audio/takes/04_v1.mp3",
+   "dur": 27.74,
+   "slot": 28.24,
+   "start": 50.32,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 28.24,
+     "src": 70.0,
+     "rate": 0.864
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.58,
+     "dur": 3.4,
+     "rect": [
+      159,
+      368,
+      70,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 13.22,
+     "dur": 3.4,
+     "rect": [
+      159,
+      395,
+      67,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 18.72,
+     "dur": 3.4,
+     "rect": [
+      159,
+      419,
+      69,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 24.63,
+     "dur": 3.4,
+     "rect": [
+      158,
+      222,
+      81,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En la transacción FS03, Visualizar",
+   "s": 0.0,
+   "e": 5.05
+  },
+  {
+   "text": "cuenta, escribimos 113100 y la sociedad DLM1, y damos",
+   "s": 5.05,
+   "e": 9.37
+  },
+  {
+   "text": "Visualizar. Esta es una cuenta del catálogo: tiene su",
+   "s": 9.37,
+   "e": 13.68
+  },
+  {
+   "text": "grupo de cuentas, CASH, fondos líquidos, está marcada como",
+   "s": 13.68,
+   "e": 18.41
+  },
+  {
+   "text": "cuenta de balance y tiene su nombre.",
+   "s": 18.41,
+   "e": 21.34
+  },
+  {
+   "text": "En la pestaña Datos de control vemos la moneda,",
+   "s": 21.84,
+   "e": 24.6
+  },
+  {
+   "text": "pesos mexicanos, y los datos de control de la",
+   "s": 24.6,
+   "e": 27.25
+  },
+  {
+   "text": "cuenta en la sociedad.",
+   "s": 27.25,
+   "e": 28.54
+  },
+  {
+   "text": "La balanza vive en S_ALR_87012277. Escribimos la sociedad DLM1,",
+   "s": 29.04,
+   "e": 33.82
+  },
+  {
+   "text": "el ejercicio dos mil veintiséis y los periodos uno",
+   "s": 33.82,
+   "e": 37.61
+  },
+  {
+   "text": "a dieciséis. Salen diecinueve cuentas con cargos, abonos y",
+   "s": 37.61,
+   "e": 42.01
+  },
+  {
+   "text": "saldo, y los totales coinciden: doscientos quince mil trescientos",
+   "s": 42.01,
+   "e": 46.94
+  },
+  {
+   "text": "once con setenta y cinco de cada lado.",
+   "s": 46.94,
+   "e": 49.82
+  },
+  {
+   "text": "La póliza vive en FB03, Visualizar documento. En el",
+   "s": 50.32,
+   "e": 54.58
+  },
+  {
+   "text": "documento 1400000026, el cliente 139505 va al cargo por",
+   "s": 54.58,
+   "e": 59.18
+  },
+  {
+   "text": "ciento cincuenta y seis con sesenta; los ingresos, cuenta",
+   "s": 59.18,
+   "e": 63.94
+  },
+  {
+   "text": "809000, al abono por ciento treinta y cinco; y",
+   "s": 63.94,
+   "e": 67.78
+  },
+  {
+   "text": "el IVA repercutido, 175000, al abono por veintiuno con",
+   "s": 67.78,
+   "e": 72.29
+  },
+  {
+   "text": "sesenta. La referencia es la factura 90041269. Esto fue",
+   "s": 72.29,
+   "e": 76.89
+  },
+  {
+   "text": "SAR Solutions.",
+   "s": 76.89,
+   "e": 78.06
+  }
+ ]
+}

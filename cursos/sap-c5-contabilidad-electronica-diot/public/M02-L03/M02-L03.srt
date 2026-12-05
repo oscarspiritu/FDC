@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:07,250
+Bienvenido a SAR Solutions. En la balanza de DLM1,
+
+2
+00:00:07,250 --> 00:00:11,850
+año dos mil veintiséis, hay diecinueve cuentas con movimientos.
+
+3
+00:00:11,850 --> 00:00:15,500
+Fíjate en dos: 100000, Caja de gastos menores, con
+
+4
+00:00:15,500 --> 00:00:19,880
+quinientos pesos, y 113100, Banco Interior Deutsche, con dos
+
+5
+00:00:19,880 --> 00:00:23,020
+mil quinientos cuarenta y ocho con ochenta.
+
+6
+00:00:23,520 --> 00:00:29,270
+En FSE3 abrimos otra vez la estructura ZDLM con
+
+7
+00:00:29,270 --> 00:00:32,210
+F8 para ver sus códigos.
+
+8
+00:00:32,710 --> 00:00:36,610
+En la estructura damos Verificar, con el plan INT
+
+9
+00:00:36,610 --> 00:00:40,340
+y la sociedad DLM1. SAP dice: todas las cuentas
+
+10
+00:00:40,340 --> 00:00:45,190
+están asignadas bilateralmente, y muestra la lista de cuentas
+
+11
+00:00:45,190 --> 00:00:48,380
+del plan INT que no están asignadas a la
+
+12
+00:00:48,380 --> 00:00:49,250
+estructura.
+
+13
+00:00:49,750 --> 00:00:53,330
+En la lista aparecen 100000 y 113100: tienen saldo,
+
+14
+00:00:53,330 --> 00:00:56,700
+pero no tienen código agrupador. Ese es el error
+
+15
+00:00:56,700 --> 00:01:00,500
+típico: una cuenta con movimientos sin código del SAT.
+
+16
+00:01:00,500 --> 00:01:04,220
+En esta práctica solo lo diagnosticamos. Esto fue SAR
+
+17
+00:01:04,220 --> 00:01:04,920
+Solutions.
+

@@ -1,0 +1,345 @@
+{
+ "id": "M03-L01b",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 3",
+ "titulo": "El XML de contabilidad electrónica",
+ "videoSeg": 106.92,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En la transacción FIGLMX_EACCT, Generar archivos XML para contabilidad electrónica, elegimos el tipo Plan de cuentas.",
+   "file": "M03-L01b/audio/takes/01_v1.mp3",
+   "dur": 11.57,
+   "slot": 12.07,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.07,
+     "src": 0.0,
+     "rate": 1.243
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Capturamos DLM1, año dos mil veintiséis, mes once, la estructura ZDLM y la ruta del archivo en el servidor. La firma digital se deja vacía: el sello se pone fuera de SAP.",
+   "file": "M03-L01b/audio/takes/02_v1.mp3",
+   "dur": 13.42,
+   "slot": 13.92,
+   "start": 12.07,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.92,
+     "src": 15.0,
+     "rate": 1.078
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El catálogo sale en versión uno punto tres, con el RFC del emisor y quinientas cincuenta y una cuentas. La 100000 va con el ciento uno punto cero uno y la 113100 con el ciento dos punto cero uno. Mensaje: archivo creado correctamente.",
+   "file": "M03-L01b/audio/takes/03_v1.mp3",
+   "dur": 16.78,
+   "slot": 17.28,
+   "start": 25.99,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.28,
+     "src": 30.0,
+     "rate": 1.447
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.27,
+     "dur": 3.4,
+     "rect": [
+      95,
+      438,
+      64,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 10.71,
+     "dur": 3.4,
+     "rect": [
+      93,
+      488,
+      61,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ahora el tipo Saldo de cuenta: mes once, año dos mil veintiséis, tipo de archivo N, normal.",
+   "file": "M03-L01b/audio/takes/04_v1.mp3",
+   "dur": 6.7,
+   "slot": 7.2,
+   "start": 43.27,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.2,
+     "src": 55.0,
+     "rate": 2.778
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Vemos saldo inicial, debe y haber por nodo; el total del debe es igual al del haber: doscientos sesenta y cinco mil quinientos cuarenta y nueve con ochenta y cuatro.",
+   "file": "M03-L01b/audio/takes/05_v1.mp3",
+   "dur": 9.65,
+   "slot": 10.15,
+   "start": 50.47,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.15,
+     "src": 75.0,
+     "rate": 1.97
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Para pólizas, ejercicio dos mil veintiséis, fechas de noviembre y tipo de solicitud AF; con F4 se ven AF, FC, DE y CO. Más el número de orden.",
+   "file": "M03-L01b/audio/takes/06_v1.mp3",
+   "dur": 12.86,
+   "slot": 13.36,
+   "start": 60.62,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.36,
+     "src": 95.0,
+     "rate": 2.246
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Cada documento sale con sus partidas, cuenta, concepto e importe.",
+   "file": "M03-L01b/audio/takes/07_v1.mp3",
+   "dur": 4.61,
+   "slot": 5.11,
+   "start": 73.98,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.11,
+     "src": 125.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con CG3Y descargamos el archivo DLM1_202611_BN.xml del servidor a la computadora. SAP GUI pide permiso: damos Permitir, sin marcar recordar.",
+   "file": "M03-L01b/audio/takes/08_v1.mp3",
+   "dur": 15.17,
+   "slot": 15.67,
+   "start": 79.09,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.67,
+     "src": 150.0,
+     "rate": 1.914
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.07,
+     "dur": 3.4,
+     "rect": [
+      279,
+      320,
+      141,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "SAP confirma que el fichero se transmitió. El SAT espera el haber en positivo y aquí sale con signo negativo: hay que corregirlo antes de enviar. Esto fue SAR Solutions.",
+   "file": "M03-L01b/audio/takes/09_v1.mp3",
+   "dur": 11.66,
+   "slot": 12.16,
+   "start": 94.76,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.16,
+     "src": 180.0,
+     "rate": 0.65
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En la transacción FIGLMX_EACCT, Generar",
+   "s": 0.0,
+   "e": 5.42
+  },
+  {
+   "text": "archivos XML para contabilidad electrónica, elegimos el tipo Plan",
+   "s": 5.42,
+   "e": 10.68
+  },
+  {
+   "text": "de cuentas.",
+   "s": 10.68,
+   "e": 11.57
+  },
+  {
+   "text": "Capturamos DLM1, año dos mil veintiséis, mes once, la",
+   "s": 12.07,
+   "e": 16.33
+  },
+  {
+   "text": "estructura ZDLM y la ruta del archivo en el",
+   "s": 16.33,
+   "e": 19.78
+  },
+  {
+   "text": "servidor. La firma digital se deja vacía: el sello",
+   "s": 19.78,
+   "e": 23.8
+  },
+  {
+   "text": "se pone fuera de SAP.",
+   "s": 23.8,
+   "e": 25.49
+  },
+  {
+   "text": "El catálogo sale en versión uno punto tres, con",
+   "s": 25.99,
+   "e": 29.42
+  },
+  {
+   "text": "el RFC del emisor y quinientas cincuenta y una",
+   "s": 29.42,
+   "e": 32.77
+  },
+  {
+   "text": "cuentas. La 100000 va con el ciento uno punto",
+   "s": 32.77,
+   "e": 36.06
+  },
+  {
+   "text": "cero uno y la 113100 con el ciento dos",
+   "s": 36.06,
+   "e": 38.83
+  },
+  {
+   "text": "punto cero uno. Mensaje: archivo creado correctamente.",
+   "s": 38.83,
+   "e": 42.77
+  },
+  {
+   "text": "Ahora el tipo Saldo de cuenta: mes once, año",
+   "s": 43.27,
+   "e": 46.55
+  },
+  {
+   "text": "dos mil veintiséis, tipo de archivo N, normal.",
+   "s": 46.55,
+   "e": 49.97
+  },
+  {
+   "text": "Vemos saldo inicial, debe y haber por nodo; el",
+   "s": 50.47,
+   "e": 53.21
+  },
+  {
+   "text": "total del debe es igual al del haber: doscientos",
+   "s": 53.21,
+   "e": 56.07
+  },
+  {
+   "text": "sesenta y cinco mil quinientos cuarenta y nueve con",
+   "s": 56.07,
+   "e": 59.11
+  },
+  {
+   "text": "ochenta y cuatro.",
+   "s": 59.11,
+   "e": 60.12
+  },
+  {
+   "text": "Para pólizas, ejercicio dos mil veintiséis, fechas de noviembre",
+   "s": 60.62,
+   "e": 66.45
+  },
+  {
+   "text": "y tipo de solicitud AF; con F4 se ven",
+   "s": 66.45,
+   "e": 69.87
+  },
+  {
+   "text": "AF, FC, DE y CO. Más el número de",
+   "s": 69.87,
+   "e": 72.92
+  },
+  {
+   "text": "orden.",
+   "s": 72.92,
+   "e": 73.48
+  },
+  {
+   "text": "Cada documento sale con sus partidas, cuenta, concepto e",
+   "s": 73.98,
+   "e": 78.01
+  },
+  {
+   "text": "importe.",
+   "s": 78.01,
+   "e": 78.59
+  },
+  {
+   "text": "Con CG3Y descargamos el archivo DLM1_202611_BN.xml del servidor a",
+   "s": 79.09,
+   "e": 86.24
+  },
+  {
+   "text": "la computadora. SAP GUI pide permiso: damos Permitir, sin",
+   "s": 86.24,
+   "e": 92.5
+  },
+  {
+   "text": "marcar recordar.",
+   "s": 92.5,
+   "e": 94.26
+  },
+  {
+   "text": "SAP confirma que el fichero se transmitió. El SAT",
+   "s": 94.76,
+   "e": 98.2
+  },
+  {
+   "text": "espera el haber en positivo y aquí sale con",
+   "s": 98.2,
+   "e": 101.22
+  },
+  {
+   "text": "signo negativo: hay que corregirlo antes de enviar. Esto",
+   "s": 101.22,
+   "e": 105.16
+  },
+  {
+   "text": "fue SAR Solutions.",
+   "s": 105.16,
+   "e": 106.42
+  }
+ ]
+}

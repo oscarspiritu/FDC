@@ -1,0 +1,124 @@
+1
+00:00:03,600 --> 00:00:09,020
+Bienvenido a SAR Solutions. En la transacción FIGLMX_EACCT, Generar
+
+2
+00:00:09,020 --> 00:00:14,280
+archivos XML para contabilidad electrónica, elegimos el tipo Plan
+
+3
+00:00:14,280 --> 00:00:15,170
+de cuentas.
+
+4
+00:00:15,670 --> 00:00:19,930
+Capturamos DLM1, año dos mil veintiséis, mes once, la
+
+5
+00:00:19,930 --> 00:00:23,380
+estructura ZDLM y la ruta del archivo en el
+
+6
+00:00:23,380 --> 00:00:27,400
+servidor. La firma digital se deja vacía: el sello
+
+7
+00:00:27,400 --> 00:00:29,090
+se pone fuera de SAP.
+
+8
+00:00:29,590 --> 00:00:33,020
+El catálogo sale en versión uno punto tres, con
+
+9
+00:00:33,020 --> 00:00:36,370
+el RFC del emisor y quinientas cincuenta y una
+
+10
+00:00:36,370 --> 00:00:39,660
+cuentas. La 100000 va con el ciento uno punto
+
+11
+00:00:39,660 --> 00:00:42,430
+cero uno y la 113100 con el ciento dos
+
+12
+00:00:42,430 --> 00:00:46,370
+punto cero uno. Mensaje: archivo creado correctamente.
+
+13
+00:00:46,870 --> 00:00:50,150
+Ahora el tipo Saldo de cuenta: mes once, año
+
+14
+00:00:50,150 --> 00:00:53,570
+dos mil veintiséis, tipo de archivo N, normal.
+
+15
+00:00:54,070 --> 00:00:56,810
+Vemos saldo inicial, debe y haber por nodo; el
+
+16
+00:00:56,810 --> 00:00:59,670
+total del debe es igual al del haber: doscientos
+
+17
+00:00:59,670 --> 00:01:02,710
+sesenta y cinco mil quinientos cuarenta y nueve con
+
+18
+00:01:02,710 --> 00:01:03,720
+ochenta y cuatro.
+
+19
+00:01:04,220 --> 00:01:10,050
+Para pólizas, ejercicio dos mil veintiséis, fechas de noviembre
+
+20
+00:01:10,050 --> 00:01:13,470
+y tipo de solicitud AF; con F4 se ven
+
+21
+00:01:13,470 --> 00:01:16,520
+AF, FC, DE y CO. Más el número de
+
+22
+00:01:16,520 --> 00:01:17,080
+orden.
+
+23
+00:01:17,580 --> 00:01:21,610
+Cada documento sale con sus partidas, cuenta, concepto e
+
+24
+00:01:21,610 --> 00:01:22,190
+importe.
+
+25
+00:01:22,690 --> 00:01:29,840
+Con CG3Y descargamos el archivo DLM1_202611_BN.xml del servidor a
+
+26
+00:01:29,840 --> 00:01:36,100
+la computadora. SAP GUI pide permiso: damos Permitir, sin
+
+27
+00:01:36,100 --> 00:01:37,860
+marcar recordar.
+
+28
+00:01:38,360 --> 00:01:41,800
+SAP confirma que el fichero se transmitió. El SAT
+
+29
+00:01:41,800 --> 00:01:44,820
+espera el haber en positivo y aquí sale con
+
+30
+00:01:44,820 --> 00:01:48,760
+signo negativo: hay que corregirlo antes de enviar. Esto
+
+31
+00:01:48,760 --> 00:01:50,020
+fue SAR Solutions.
+

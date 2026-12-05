@@ -1,0 +1,60 @@
+1
+00:00:03,600 --> 00:00:09,440
+Bienvenido a SAR Solutions. Con la transacción S_ALR_87012357, Declaración
+
+2
+00:00:09,440 --> 00:00:13,620
+de IVA, capturamos la sociedad DLM1, el ejercicio dos
+
+3
+00:00:13,620 --> 00:00:17,410
+mil veintiséis y las fechas de noviembre. Es una
+
+4
+00:00:17,410 --> 00:00:21,670
+ejecución de prueba sin batch input: no se contabiliza
+
+5
+00:00:21,670 --> 00:00:22,060
+nada.
+
+6
+00:00:22,560 --> 00:00:26,590
+Con F8 vemos el IVA repercutido por partidas: indicador
+
+7
+00:00:26,590 --> 00:00:30,410
+A0, base de mil ochocientos seis con veinticinco, de
+
+8
+00:00:30,410 --> 00:00:31,580
+seis documentos.
+
+9
+00:00:32,080 --> 00:00:36,250
+En la siguiente página, el total del IVA repercutido:
+
+10
+00:00:36,250 --> 00:00:37,820
+A0, cero por ciento.
+
+11
+00:00:38,320 --> 00:00:43,110
+Luego el IVA soportado por partidas: indicador B3, base
+
+12
+00:00:43,110 --> 00:00:48,070
+de mil cuarenta pesos, con referencias FAC-PROV cero cero
+
+13
+00:00:48,070 --> 00:00:51,820
+cero uno y cero cero cero dos. Este sistema
+
+14
+00:00:51,820 --> 00:00:55,390
+no genera el archivo de la DIOT. Esto fue
+
+15
+00:00:55,390 --> 00:00:56,610
+SAR Solutions.
+

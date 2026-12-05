@@ -1,0 +1,231 @@
+{
+ "id": "M05-L04b",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 5",
+ "titulo": "Balanza complementaria en XML",
+ "videoSeg": 74.38,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En F-02 capturamos la cabecera: fecha treinta de noviembre de dos mil veintiséis, sociedad DLM1, pesos, referencia y texto. Sale el aviso de fecha futura: Enter.",
+   "file": "M05-L04b/audio/takes/01_v1.mp3",
+   "dur": 15.34,
+   "slot": 15.84,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.84,
+     "src": 0.0,
+     "rate": 1.578
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Dos posiciones: clave cuarenta, cuenta 100000, ciento veinte pesos; y clave cincuenta, cuenta 113100, ciento veinte.",
+   "file": "M05-L04b/audio/takes/02_v1.mp3",
+   "dur": 10.7,
+   "slot": 11.2,
+   "start": 15.84,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.2,
+     "src": 25.0,
+     "rate": 2.232
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.2,
+     "dur": 3.4,
+     "rect": [
+      139,
+      138,
+      70,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Grabamos: el documento 100000004 se contabilizó en la sociedad DLM1.",
+   "file": "M05-L04b/audio/takes/03_v1.mp3",
+   "dur": 6.62,
+   "slot": 7.12,
+   "start": 27.04,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.12,
+     "src": 50.0,
+     "rate": 1.404
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FIGLMX_EACCT, Saldo de cuenta, ahora con tipo de archivo C, complementaria, y fecha de modificación dieciséis de noviembre de dos mil veintiséis.",
+   "file": "M05-L04b/audio/takes/04_v1.mp3",
+   "dur": 9.34,
+   "slot": 9.84,
+   "start": 34.16,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.84,
+     "src": 60.0,
+     "rate": 3.049
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "La cuenta ciento uno punto cero uno tiene debe de seiscientos veinte, antes quinientos; la ciento dos punto cero uno, haber de seiscientos veinte. Total: doscientos sesenta y cinco mil seiscientos sesenta y nueve con ochenta y cuatro.",
+   "file": "M05-L04b/audio/takes/05_v1.mp3",
+   "dur": 14.21,
+   "slot": 14.71,
+   "start": 44.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.71,
+     "src": 90.0,
+     "rate": 1.36
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con CG3Y descargamos el archivo DLM1_202611_BC.xml a la computadora, con Permitir una vez. La complementaria lleva toda la balanza del mes, no solo las cuentas que cambiaron. Esto fue SAR Solutions.",
+   "file": "M05-L04b/audio/takes/06_v1.mp3",
+   "dur": 15.17,
+   "slot": 15.67,
+   "start": 58.71,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.67,
+     "src": 110.0,
+     "rate": 2.042
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.05,
+     "dur": 3.4,
+     "rect": [
+      398,
+      299,
+      106,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En F-02 capturamos la cabecera:",
+   "s": 0.0,
+   "e": 4.87
+  },
+  {
+   "text": "fecha treinta de noviembre de dos mil veintiséis, sociedad",
+   "s": 4.87,
+   "e": 9.65
+  },
+  {
+   "text": "DLM1, pesos, referencia y texto. Sale el aviso de",
+   "s": 9.65,
+   "e": 13.69
+  },
+  {
+   "text": "fecha futura: Enter.",
+   "s": 13.69,
+   "e": 15.34
+  },
+  {
+   "text": "Dos posiciones: clave cuarenta, cuenta 100000, ciento veinte pesos;",
+   "s": 15.84,
+   "e": 22.07
+  },
+  {
+   "text": "y clave cincuenta, cuenta 113100, ciento veinte.",
+   "s": 22.07,
+   "e": 26.54
+  },
+  {
+   "text": "Grabamos: el documento 100000004 se contabilizó en la sociedad",
+   "s": 27.04,
+   "e": 33.17
+  },
+  {
+   "text": "DLM1.",
+   "s": 33.17,
+   "e": 33.66
+  },
+  {
+   "text": "En FIGLMX_EACCT, Saldo de cuenta, ahora con tipo de",
+   "s": 34.16,
+   "e": 37.42
+  },
+  {
+   "text": "archivo C, complementaria, y fecha de modificación dieciséis de",
+   "s": 37.42,
+   "e": 41.45
+  },
+  {
+   "text": "noviembre de dos mil veintiséis.",
+   "s": 41.45,
+   "e": 43.5
+  },
+  {
+   "text": "La cuenta ciento uno punto cero uno tiene debe",
+   "s": 44.0,
+   "e": 46.84
+  },
+  {
+   "text": "de seiscientos veinte, antes quinientos; la ciento dos punto",
+   "s": 46.84,
+   "e": 50.55
+  },
+  {
+   "text": "cero uno, haber de seiscientos veinte. Total: doscientos sesenta",
+   "s": 50.55,
+   "e": 54.5
+  },
+  {
+   "text": "y cinco mil seiscientos sesenta y nueve con ochenta",
+   "s": 54.5,
+   "e": 57.65
+  },
+  {
+   "text": "y cuatro.",
+   "s": 57.65,
+   "e": 58.21
+  },
+  {
+   "text": "Con CG3Y descargamos el archivo DLM1_202611_BC.xml a la computadora,",
+   "s": 58.71,
+   "e": 64.0
+  },
+  {
+   "text": "con Permitir una vez. La complementaria lleva toda la",
+   "s": 64.0,
+   "e": 68.12
+  },
+  {
+   "text": "balanza del mes, no solo las cuentas que cambiaron.",
+   "s": 68.12,
+   "e": 72.09
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 72.09,
+   "e": 73.88
+  }
+ ]
+}

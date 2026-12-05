@@ -1,0 +1,36 @@
+1
+00:00:03,600 --> 00:00:08,020
+Bienvenido a SAR Solutions. En la hoja cuatro, Validaciones,
+
+2
+00:00:08,020 --> 00:00:11,180
+hay seis renglones en rojo, cada uno con su
+
+3
+00:00:11,180 --> 00:00:15,890
+causa. Son nuestras validaciones, no mensajes oficiales del SAT.
+
+4
+00:00:16,390 --> 00:00:19,960
+Corregimos celda por celda y cada renglón pasa a
+
+5
+00:00:19,960 --> 00:00:20,850
+OK en verde.
+
+6
+00:00:21,350 --> 00:00:24,120
+Al final todo está en OK, con una nota
+
+7
+00:00:24,120 --> 00:00:26,880
+de lo que se revisa fuera de Excel: el
+
+8
+00:00:26,880 --> 00:00:30,670
+archivo en UTF-8, sin renglones vacíos, y sin editar
+
+9
+00:00:30,670 --> 00:00:33,730
+el texto en Excel. Esto fue SAR Solutions.
+

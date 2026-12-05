@@ -1,0 +1,191 @@
+{
+ "id": "M03-L03",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 3",
+ "titulo": "Validar con el validador del SAT",
+ "videoSeg": 66.22,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En la consola del validador vemos los esquemas usados y los archivos a validar.",
+   "file": "M03-L03/audio/takes/01_v1.mp3",
+   "dur": 6.05,
+   "slot": 6.55,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.55,
+     "src": 0.0,
+     "rate": 1.527
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Primero, la balanza normal: estructura correcta, cero errores, quinientas cincuenta y una cuentas. El debe es igual al haber, doscientos sesenta y cinco mil quinientos cuarenta y nueve con ochenta y cuatro. Un aviso: quince cuentas traen el haber con signo negativo.",
+   "file": "M03-L03/audio/takes/02_v1.mp3",
+   "dur": 16.94,
+   "slot": 17.44,
+   "start": 6.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.44,
+     "src": 10.0,
+     "rate": 0.573
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Segundo, la balanza complementaria: correcta, con debe de doscientos sesenta y cinco mil seiscientos sesenta y nueve con ochenta y cuatro y el mismo aviso del signo.",
+   "file": "M03-L03/audio/takes/03_v1.mp3",
+   "dur": 9.34,
+   "slot": 9.84,
+   "start": 23.99,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.84,
+     "src": 20.0,
+     "rate": 0.813
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Tercero, el catálogo: mil cien errores. En el atributo de naturaleza, quinientos cincuenta y uno, porque SAP manda uno, dos, tres o vacío y el SAT pide D o A; y en el código agrupador, quinientos cuarenta y nueve, códigos que no existen, por ejemplo diez.",
+   "file": "M03-L03/audio/takes/04_v1.mp3",
+   "dur": 17.9,
+   "slot": 18.4,
+   "start": 33.83,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.4,
+     "src": 28.0,
+     "rate": 0.435
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Las balanzas están listas salvo el signo del haber. El catálogo no se puede enviar hasta corregir en SAP el código agrupador y la naturaleza, y volver a generar el XML. Esto fue SAR Solutions.",
+   "file": "M03-L03/audio/takes/05_v1.mp3",
+   "dur": 13.49,
+   "slot": 13.99,
+   "start": 52.23,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.99,
+     "src": 36.0,
+     "rate": 2.073
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En la consola del validador",
+   "s": 0.0,
+   "e": 3.14
+  },
+  {
+   "text": "vemos los esquemas usados y los archivos a validar.",
+   "s": 3.14,
+   "e": 6.05
+  },
+  {
+   "text": "Primero, la balanza normal: estructura correcta, cero errores, quinientas",
+   "s": 6.55,
+   "e": 11.27
+  },
+  {
+   "text": "cincuenta y una cuentas. El debe es igual al",
+   "s": 11.27,
+   "e": 14.11
+  },
+  {
+   "text": "haber, doscientos sesenta y cinco mil quinientos cuarenta y",
+   "s": 14.11,
+   "e": 17.93
+  },
+  {
+   "text": "nueve con ochenta y cuatro. Un aviso: quince cuentas",
+   "s": 17.93,
+   "e": 21.29
+  },
+  {
+   "text": "traen el haber con signo negativo.",
+   "s": 21.29,
+   "e": 23.49
+  },
+  {
+   "text": "Segundo, la balanza complementaria: correcta, con debe de doscientos",
+   "s": 23.99,
+   "e": 27.89
+  },
+  {
+   "text": "sesenta y cinco mil seiscientos sesenta y nueve con",
+   "s": 27.89,
+   "e": 30.81
+  },
+  {
+   "text": "ochenta y cuatro y el mismo aviso del signo.",
+   "s": 30.81,
+   "e": 33.33
+  },
+  {
+   "text": "Tercero, el catálogo: mil cien errores. En el atributo",
+   "s": 33.83,
+   "e": 37.7
+  },
+  {
+   "text": "de naturaleza, quinientos cincuenta y uno, porque SAP manda",
+   "s": 37.7,
+   "e": 41.92
+  },
+  {
+   "text": "uno, dos, tres o vacío y el SAT pide",
+   "s": 41.92,
+   "e": 44.5
+  },
+  {
+   "text": "D o A; y en el código agrupador, quinientos",
+   "s": 44.5,
+   "e": 47.58
+  },
+  {
+   "text": "cuarenta y nueve, códigos que no existen, por ejemplo",
+   "s": 47.58,
+   "e": 51.37
+  },
+  {
+   "text": "diez.",
+   "s": 51.37,
+   "e": 51.73
+  },
+  {
+   "text": "Las balanzas están listas salvo el signo del haber.",
+   "s": 52.23,
+   "e": 55.87
+  },
+  {
+   "text": "El catálogo no se puede enviar hasta corregir en",
+   "s": 55.87,
+   "e": 59.3
+  },
+  {
+   "text": "SAP el código agrupador y la naturaleza, y volver",
+   "s": 59.3,
+   "e": 62.79
+  },
+  {
+   "text": "a generar el XML. Esto fue SAR Solutions.",
+   "s": 62.79,
+   "e": 65.72
+  }
+ ]
+}

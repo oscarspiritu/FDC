@@ -1,0 +1,308 @@
+{
+ "id": "M04-L03",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 4",
+ "titulo": "IVA no acreditable y devoluciones",
+ "videoSeg": 104.62,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En FB60 capturamos una factura de comidas sin requisitos fiscales, con indicador B3. Es un error: ese IVA no es acreditable.",
+   "file": "M04-L03/audio/takes/01_v1.mp3",
+   "dur": 11.57,
+   "slot": 12.07,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.07,
+     "src": 0.0,
+     "rate": 3.314
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Al simular: proveedor, mil ciento sesenta; gasto, mil; y la cuenta 154000, IVA soportado, ciento sesenta.",
+   "file": "M04-L03/audio/takes/02_v1.mp3",
+   "dur": 8.78,
+   "slot": 9.28,
+   "start": 12.07,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.28,
+     "src": 40.0,
+     "rate": 1.616
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Grabamos: documento 1900005000.",
+   "file": "M04-L03/audio/takes/03_v1.mp3",
+   "dur": 4.7,
+   "slot": 5.2,
+   "start": 21.35,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.2,
+     "src": 55.0,
+     "rate": 1.923
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con FB08 lo anulamos, con motivo cero uno: documento 1700000000.",
+   "file": "M04-L03/audio/takes/04_v1.mp3",
+   "dur": 7.58,
+   "slot": 8.08,
+   "start": 26.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.08,
+     "src": 65.0,
+     "rate": 1.856
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Capturamos la misma factura, pero en el detalle de la posición cambiamos el indicador a BN.",
+   "file": "M04-L03/audio/takes/05_v1.mp3",
+   "dur": 6.14,
+   "slot": 6.64,
+   "start": 34.63,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.64,
+     "src": 80.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ahora el proveedor queda en mil ciento sesenta y el gasto en mil ciento sesenta con BN, sin IVA acreditable. Documento 1900005001.",
+   "file": "M04-L03/audio/takes/06_v1.mp3",
+   "dur": 10.37,
+   "slot": 10.87,
+   "start": 41.27,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.87,
+     "src": 120.0,
+     "rate": 2.76
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FB65 capturamos la nota de crédito NC-DEV-0101 por doscientos treinta y dos pesos, con indicador B3.",
+   "file": "M04-L03/audio/takes/07_v1.mp3",
+   "dur": 10.22,
+   "slot": 10.72,
+   "start": 52.14,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.72,
+     "src": 150.0,
+     "rate": 2.332
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.37,
+     "dur": 3.4,
+     "rect": [
+      385,
+      248,
+      108,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Al simular: proveedor al debe por doscientos treinta y dos, gasto por doscientos y la 154000 al haber por treinta y dos. Documento 1700000001.",
+   "file": "M04-L03/audio/takes/08_v1.mp3",
+   "dur": 11.18,
+   "slot": 11.68,
+   "start": 62.86,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.68,
+     "src": 175.0,
+     "rate": 2.14
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FBL3N, cuenta 154000, SAP dice que no es posible visualizar partidas individuales: la cuenta de IVA no lleva partidas individuales.",
+   "file": "M04-L03/audio/takes/09_v1.mp3",
+   "dur": 11.9,
+   "slot": 12.4,
+   "start": 74.54,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.4,
+     "src": 200.0,
+     "rate": 1.613
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FBL1N, del proveedor DLMPROV03: cuatro partidas. La factura y su anulación, compensadas; la factura correcta y la nota de crédito, abiertas; saldo de novecientos veintiocho. Esto fue SAR Solutions.",
+   "file": "M04-L03/audio/takes/10_v1.mp3",
+   "dur": 17.18,
+   "slot": 17.68,
+   "start": 86.94,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.68,
+     "src": 220.0,
+     "rate": 1.77
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En FB60 capturamos una factura",
+   "s": 0.0,
+   "e": 4.47
+  },
+  {
+   "text": "de comidas sin requisitos fiscales, con indicador B3. Es",
+   "s": 4.47,
+   "e": 8.79
+  },
+  {
+   "text": "un error: ese IVA no es acreditable.",
+   "s": 8.79,
+   "e": 11.57
+  },
+  {
+   "text": "Al simular: proveedor, mil ciento sesenta; gasto, mil; y",
+   "s": 12.07,
+   "e": 16.8
+  },
+  {
+   "text": "la cuenta 154000, IVA soportado, ciento sesenta.",
+   "s": 16.8,
+   "e": 20.85
+  },
+  {
+   "text": "Grabamos: documento 1900005000.",
+   "s": 21.35,
+   "e": 26.05
+  },
+  {
+   "text": "Con FB08 lo anulamos, con motivo cero uno: documento",
+   "s": 26.55,
+   "e": 32.81
+  },
+  {
+   "text": "1700000000.",
+   "s": 32.81,
+   "e": 34.13
+  },
+  {
+   "text": "Capturamos la misma factura, pero en el detalle de",
+   "s": 34.63,
+   "e": 38.04
+  },
+  {
+   "text": "la posición cambiamos el indicador a BN.",
+   "s": 38.04,
+   "e": 40.77
+  },
+  {
+   "text": "Ahora el proveedor queda en mil ciento sesenta y",
+   "s": 41.27,
+   "e": 45.16
+  },
+  {
+   "text": "el gasto en mil ciento sesenta con BN, sin",
+   "s": 45.16,
+   "e": 48.56
+  },
+  {
+   "text": "IVA acreditable. Documento 1900005001.",
+   "s": 48.56,
+   "e": 51.64
+  },
+  {
+   "text": "En FB65 capturamos la nota de crédito NC-DEV-0101 por",
+   "s": 52.14,
+   "e": 57.45
+  },
+  {
+   "text": "doscientos treinta y dos pesos, con indicador B3.",
+   "s": 57.45,
+   "e": 62.36
+  },
+  {
+   "text": "Al simular: proveedor al debe por doscientos treinta y",
+   "s": 62.86,
+   "e": 67.17
+  },
+  {
+   "text": "dos, gasto por doscientos y la 154000 al haber",
+   "s": 67.17,
+   "e": 70.85
+  },
+  {
+   "text": "por treinta y dos. Documento 1700000001.",
+   "s": 70.85,
+   "e": 74.04
+  },
+  {
+   "text": "En FBL3N, cuenta 154000, SAP dice que no es",
+   "s": 74.54,
+   "e": 78.42
+  },
+  {
+   "text": "posible visualizar partidas individuales: la cuenta de IVA no",
+   "s": 78.42,
+   "e": 83.92
+  },
+  {
+   "text": "lleva partidas individuales.",
+   "s": 83.92,
+   "e": 86.44
+  },
+  {
+   "text": "En FBL1N, del proveedor DLMPROV03: cuatro partidas. La factura",
+   "s": 86.94,
+   "e": 92.35
+  },
+  {
+   "text": "y su anulación, compensadas; la factura correcta y la",
+   "s": 92.35,
+   "e": 96.97
+  },
+  {
+   "text": "nota de crédito, abiertas; saldo de novecientos veintiocho. Esto",
+   "s": 96.97,
+   "e": 102.55
+  },
+  {
+   "text": "fue SAR Solutions.",
+   "s": 102.55,
+   "e": 104.12
+  }
+ ]
+}

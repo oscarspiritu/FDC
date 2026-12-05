@@ -1,0 +1,40 @@
+1
+00:00:03,600 --> 00:00:10,320
+Bienvenido a SAR Solutions. En S_ALR_87012277 escribimos la sociedad
+
+2
+00:00:10,320 --> 00:00:15,370
+DLM1 y el ejercicio dos mil veintiséis. En Periodos
+
+3
+00:00:15,370 --> 00:00:18,530
+del informe ponemos once a once.
+
+4
+00:00:19,030 --> 00:00:22,560
+Damos F8. El encabezado dice periodos de arrastre uno
+
+5
+00:00:22,560 --> 00:00:25,550
+a diez y periodo del informe once. Por cuenta
+
+6
+00:00:25,550 --> 00:00:28,680
+vemos el saldo inicial, los cargos y abonos del
+
+7
+00:00:28,680 --> 00:00:31,880
+mes y el saldo final, de diecinueve cuentas, con
+
+8
+00:00:31,880 --> 00:00:35,940
+totales iguales de doscientos quince mil trescientos once con
+
+9
+00:00:35,940 --> 00:00:39,000
+setenta y cinco. Son las mismas columnas de la
+
+10
+00:00:39,000 --> 00:00:41,400
+balanza XML. Esto fue SAR Solutions.
+

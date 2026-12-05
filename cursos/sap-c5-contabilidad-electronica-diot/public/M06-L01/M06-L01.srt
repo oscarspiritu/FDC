@@ -1,0 +1,116 @@
+1
+00:00:03,600 --> 00:00:08,690
+Bienvenido a SAR Solutions. En este taller cerramos el
+
+2
+00:00:08,690 --> 00:00:12,930
+mes. En OB58, pantalla de partida de ZDLM, la
+
+3
+00:00:12,930 --> 00:00:16,700
+154000 está colgada de la posición diez.
+
+4
+00:00:17,200 --> 00:00:24,050
+En FBL3N, cuenta 113100, sociedad DLM1, todas las partidas,
+
+5
+00:00:24,050 --> 00:00:31,020
+marcamos el documento duplicado, 100000004 y 100000005, y la
+
+6
+00:00:31,020 --> 00:00:34,620
+póliza con asignación 20261201.
+
+7
+00:00:35,120 --> 00:00:40,930
+Con FB08 anulamos el duplicado: documento 100000007.
+
+8
+00:00:41,430 --> 00:00:45,400
+Con FB08 anulamos el 100000006 con fecha uno de
+
+9
+00:00:45,400 --> 00:00:49,880
+diciembre de dos mil veintiséis: documento 100000008.
+
+10
+00:00:50,380 --> 00:00:54,400
+En F-02 hacemos la reposición de caja correcta: documento
+
+11
+00:00:54,400 --> 00:00:59,490
+del veintiocho de noviembre, contabilización del treinta, clave cuarenta
+
+12
+00:00:59,490 --> 00:01:02,450
+a la 100000 y clave cincuenta a la 113100,
+
+13
+00:01:02,450 --> 00:01:06,120
+por doscientos cincuenta pesos: documento 100000009.
+
+14
+00:01:06,620 --> 00:01:10,510
+De vuelta en OB58 borramos la asignación de la
+
+15
+00:01:10,510 --> 00:01:15,000
+154000 en la posición diez, borramos la diez, creamos
+
+16
+00:01:15,000 --> 00:01:19,060
+la ciento dieciocho punto cero uno bajo Activo y
+
+17
+00:01:19,060 --> 00:01:23,800
+le asignamos la 154000. Grabamos en la orden ER1K902510.
+
+18
+00:01:24,300 --> 00:01:29,040
+En FBL3N, las diecisiete partidas ya tienen el duplicado
+
+19
+00:01:29,040 --> 00:01:31,070
+y el periodo corregidos.
+
+20
+00:01:31,570 --> 00:01:35,970
+En FIGLMX_EACCT, Plan de cuentas, mes once: la 154000
+
+21
+00:01:35,970 --> 00:01:39,860
+ya sale con el ciento dieciocho punto cero uno.
+
+22
+00:01:39,860 --> 00:01:42,270
+Archivo creado correctamente.
+
+23
+00:01:42,770 --> 00:01:48,300
+En OB52, variante DLM1, cambiamos Del periodo uno de
+
+24
+00:01:48,300 --> 00:01:52,660
+uno a doce y grabamos: los datos han sido
+
+25
+00:01:52,660 --> 00:01:53,620
+grabados.
+
+26
+00:01:54,120 --> 00:01:57,550
+Como prueba, en F-02 con fecha treinta de noviembre:
+
+27
+00:01:57,550 --> 00:02:00,730
+el error dice que el periodo contable cero once,
+
+28
+00:02:00,730 --> 00:02:04,290
+dos mil veintiséis, no está abierto. Así queda cerrado
+
+29
+00:02:04,290 --> 00:02:06,340
+el mes. Esto fue SAR Solutions.
+

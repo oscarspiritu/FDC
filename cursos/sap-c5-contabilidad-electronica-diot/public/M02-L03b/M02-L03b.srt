@@ -1,0 +1,108 @@
+1
+00:00:03,600 --> 00:00:07,970
+Bienvenido a SAR Solutions. En OB58, detalle de la
+
+2
+00:00:07,970 --> 00:00:13,640
+estructura ZDLM, está activada la posición automática: SAP numera
+
+3
+00:00:13,640 --> 00:00:18,090
+las posiciones uno, dos, tres, y esas claves viajan
+
+4
+00:00:18,090 --> 00:00:20,450
+al XML como código del SAT.
+
+5
+00:00:20,950 --> 00:00:27,480
+Desmarcamos Posición automática y grabamos en la orden ER1K902510.
+
+6
+00:00:27,980 --> 00:00:31,310
+Ahora vemos la clave de cada nodo. El ciento
+
+7
+00:00:31,310 --> 00:00:35,630
+cinco punto cero uno, Clientes nacionales, tiene la clave
+
+8
+00:00:35,630 --> 00:00:38,500
+ocho; por eso el XML mandaba ocho y no
+
+9
+00:00:38,500 --> 00:00:39,640
+el código real.
+
+10
+00:00:40,140 --> 00:00:44,050
+Creamos bajo Activo las posiciones con claves ciento uno
+
+11
+00:00:44,050 --> 00:00:47,050
+punto cero uno y ciento dos punto cero uno,
+
+12
+00:00:47,050 --> 00:00:47,960
+con su texto.
+
+13
+00:00:48,460 --> 00:00:52,180
+Asignamos al ciento uno punto cero uno la cuenta
+
+14
+00:00:52,180 --> 00:00:55,280
+100000, en debe y haber, y al ciento dos
+
+15
+00:00:55,280 --> 00:00:58,610
+punto cero uno la 113100, también en debe y
+
+16
+00:00:58,610 --> 00:00:59,070
+haber.
+
+17
+00:00:59,570 --> 00:01:04,410
+Grabamos: no se encontraron intersecciones de cuentas y la
+
+18
+00:01:04,410 --> 00:01:06,910
+estructura ZDLM quedó grabada.
+
+19
+00:01:07,410 --> 00:01:12,160
+En FIGLMX_EACCT, con Plan de cuentas, sociedad DLM1, año
+
+20
+00:01:12,160 --> 00:01:17,090
+dos mil veintiséis, mes once y estructura ZDLM, generamos:
+
+21
+00:01:17,090 --> 00:01:19,550
+Archivo creado correctamente.
+
+22
+00:01:20,050 --> 00:01:23,360
+La 100000 sale con código ciento uno punto cero
+
+23
+00:01:23,360 --> 00:01:26,250
+uno y la 113100 con ciento dos punto cero
+
+24
+00:01:26,250 --> 00:01:29,350
+uno. La 154000 sigue con diez, un nodo viejo
+
+25
+00:01:29,350 --> 00:01:32,880
+que falta corregir. La regla práctica: la clave de
+
+26
+00:01:32,880 --> 00:01:36,330
+la posición debe ser el código agrupador del SAT.
+
+27
+00:01:36,330 --> 00:01:37,950
+Esto fue SAR Solutions.
+

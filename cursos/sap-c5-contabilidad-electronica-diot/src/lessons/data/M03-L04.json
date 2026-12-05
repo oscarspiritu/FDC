@@ -1,0 +1,93 @@
+{
+ "id": "M03-L04",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 3",
+ "titulo": "Balanza de cierre, periodo trece",
+ "videoSeg": 28.31,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Regresamos a la selección de la balanza, cambiamos los periodos del informe a trece a dieciséis y marcamos Incluir contabilizaciones de cierre e iniciales.",
+   "file": "M03-L04/audio/takes/01_v1.mp3",
+   "dur": 11.42,
+   "slot": 11.92,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.92,
+     "src": 0.0,
+     "rate": 1.258
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Damos F8. Arrastre de uno a doce, informe de trece a dieciséis. Los saldos de las diecinueve cuentas aparecen como saldo de periodos anteriores y no hay cargos ni abonos en los periodos de cierre, porque aún no hay pólizas de cierre. Esto fue SAR Solutions.",
+   "file": "M03-L04/audio/takes/02_v1.mp3",
+   "dur": 15.89,
+   "slot": 16.39,
+   "start": 11.92,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.39,
+     "src": 15.0,
+     "rate": 1.794
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Regresamos a la selección de",
+   "s": 0.0,
+   "e": 3.55
+  },
+  {
+   "text": "la balanza, cambiamos los periodos del informe a trece",
+   "s": 3.55,
+   "e": 6.98
+  },
+  {
+   "text": "a dieciséis y marcamos Incluir contabilizaciones de cierre e",
+   "s": 6.98,
+   "e": 10.79
+  },
+  {
+   "text": "iniciales.",
+   "s": 10.79,
+   "e": 11.42
+  },
+  {
+   "text": "Damos F8. Arrastre de uno a doce, informe de",
+   "s": 11.92,
+   "e": 14.69
+  },
+  {
+   "text": "trece a dieciséis. Los saldos de las diecinueve cuentas",
+   "s": 14.69,
+   "e": 18.16
+  },
+  {
+   "text": "aparecen como saldo de periodos anteriores y no hay",
+   "s": 18.16,
+   "e": 21.38
+  },
+  {
+   "text": "cargos ni abonos en los periodos de cierre, porque",
+   "s": 21.38,
+   "e": 24.53
+  },
+  {
+   "text": "aún no hay pólizas de cierre. Esto fue SAR",
+   "s": 24.53,
+   "e": 27.18
+  },
+  {
+   "text": "Solutions.",
+   "s": 27.18,
+   "e": 27.81
+  }
+ ]
+}

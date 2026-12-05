@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:09,160
+Bienvenido a SAR Solutions. En FBL3N capturamos la cuenta
+
+2
+00:00:09,160 --> 00:00:14,630
+809000, sociedad DLM1, Todas las partidas, con fechas de
+
+3
+00:00:14,630 --> 00:00:16,780
+noviembre, y damos F8.
+
+4
+00:00:17,280 --> 00:00:21,190
+Salen veintitrés partidas del mes, facturas RV y cobros
+
+5
+00:00:21,190 --> 00:00:24,680
+AB, con total de dos mil cuatrocientos cuarenta y
+
+6
+00:00:24,680 --> 00:00:27,520
+uno pesos al haber. Si un doble clic cae
+
+7
+00:00:27,520 --> 00:00:30,800
+fuera de la lista, SAP avisa que posiciones el
+
+8
+00:00:30,800 --> 00:00:34,210
+cursor en una partida; se repite sobre la última
+
+9
+00:00:34,210 --> 00:00:34,780
+partida.
+
+10
+00:00:35,280 --> 00:00:40,030
+Con doble clic en el documento 1400000026 vemos la
+
+11
+00:00:40,030 --> 00:00:45,060
+posición cero cero dos: ciento treinta y cinco pesos,
+
+12
+00:00:45,060 --> 00:00:46,300
+indicador A6.
+
+13
+00:00:46,800 --> 00:00:51,270
+En Pasar a, Resumen de documentos, está la póliza
+
+14
+00:00:51,270 --> 00:00:56,380
+completa: cliente 139505 al cargo por ciento cincuenta y
+
+15
+00:00:56,380 --> 00:01:01,120
+seis con sesenta, 809000 al abono por ciento treinta
+
+16
+00:01:01,120 --> 00:01:05,230
+y cinco y 175000, IVA, al abono por veintiuno
+
+17
+00:01:05,230 --> 00:01:10,610
+con sesenta. Referencia 0090041269. Esto fue SAR Solutions.
+

@@ -1,0 +1,208 @@
+{
+ "id": "M03-L02",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 3",
+ "titulo": "Pólizas con UUID",
+ "videoSeg": 59.82,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Esta práctica usa el portal de pruebas. En Consultar, en el folio veintitrés, ubicamos el folio fiscal, el UUID del CFDI, y lo seleccionamos para copiarlo.",
+   "file": "M03-L02/audio/takes/01_v1.mp3",
+   "dur": 14.62,
+   "slot": 15.12,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.12,
+     "src": 0.0,
+     "rate": 2.05
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.27,
+     "dur": 3.4,
+     "rect": [
+      1477,
+      189,
+      110,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En SAP, en FB02, abrimos el documento 1400000005 de DLM1, año dos mil veintiséis, y entramos a las posiciones: cliente 139503, ingresos 809000 e IVA 175000.",
+   "file": "M03-L02/audio/takes/02_v1.mp3",
+   "dur": 16.37,
+   "slot": 16.87,
+   "start": 15.12,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.87,
+     "src": 31.0,
+     "rate": 0.83
+    }
+   ],
+   "hl": [
+    {
+     "at": 12.09,
+     "dur": 3.4,
+     "rect": [
+      159,
+      368,
+      69,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 15.24,
+     "dur": 3.4,
+     "rect": [
+      159,
+      419,
+      69,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la posición cero cero uno, en el campo Texto, escribimos UUID y pegamos el folio fiscal.",
+   "file": "M03-L02/audio/takes/03_v1.mp3",
+   "dur": 8.06,
+   "slot": 8.56,
+   "start": 31.99,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.56,
+     "src": 45.0,
+     "rate": 1.752
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.32,
+     "dur": 3.4,
+     "rect": [
+      12,
+      627,
+      54,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Grabamos con Control S. SAP avisa que las modificaciones han sido grabadas.",
+   "file": "M03-L02/audio/takes/04_v1.mp3",
+   "dur": 4.78,
+   "slot": 5.28,
+   "start": 40.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.28,
+     "src": 60.0,
+     "rate": 1.894
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FB03 abrimos el mismo documento: el texto con el UUID quedó en la póliza. Así se relaciona manualmente póliza y CFDI. Esto fue SAR Solutions.",
+   "file": "M03-L02/audio/takes/05_v1.mp3",
+   "dur": 13.49,
+   "slot": 13.99,
+   "start": 45.83,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.99,
+     "src": 70.0,
+     "rate": 2.23
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Esta práctica usa el portal",
+   "s": 0.0,
+   "e": 4.47
+  },
+  {
+   "text": "de pruebas. En Consultar, en el folio veintitrés, ubicamos",
+   "s": 4.47,
+   "e": 9.18
+  },
+  {
+   "text": "el folio fiscal, el UUID del CFDI, y lo",
+   "s": 9.18,
+   "e": 12.35
+  },
+  {
+   "text": "seleccionamos para copiarlo.",
+   "s": 12.35,
+   "e": 14.62
+  },
+  {
+   "text": "En SAP, en FB02, abrimos el documento 1400000005 de",
+   "s": 15.12,
+   "e": 20.54
+  },
+  {
+   "text": "DLM1, año dos mil veintiséis, y entramos a las",
+   "s": 20.54,
+   "e": 25.43
+  },
+  {
+   "text": "posiciones: cliente 139503, ingresos 809000 e IVA 175000.",
+   "s": 25.43,
+   "e": 31.49
+  },
+  {
+   "text": "En la posición cero cero uno, en el campo",
+   "s": 31.99,
+   "e": 35.66
+  },
+  {
+   "text": "Texto, escribimos UUID y pegamos el folio fiscal.",
+   "s": 35.66,
+   "e": 40.05
+  },
+  {
+   "text": "Grabamos con Control S. SAP avisa que las modificaciones",
+   "s": 40.55,
+   "e": 44.17
+  },
+  {
+   "text": "han sido grabadas.",
+   "s": 44.17,
+   "e": 45.33
+  },
+  {
+   "text": "En FB03 abrimos el mismo documento: el texto con",
+   "s": 45.83,
+   "e": 50.39
+  },
+  {
+   "text": "el UUID quedó en la póliza. Así se relaciona",
+   "s": 50.39,
+   "e": 54.57
+  },
+  {
+   "text": "manualmente póliza y CFDI. Esto fue SAR Solutions.",
+   "s": 54.57,
+   "e": 59.32
+  }
+ ]
+}

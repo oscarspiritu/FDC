@@ -1,0 +1,351 @@
+{
+ "id": "M06-L01",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 6",
+ "titulo": "Taller: cierre del mes",
+ "videoSeg": 123.24,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En este taller cerramos el mes. En OB58, pantalla de partida de ZDLM, la 154000 está colgada de la posición diez.",
+   "file": "M06-L01/audio/takes/01_v1.mp3",
+   "dur": 13.1,
+   "slot": 13.6,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.6,
+     "src": 0.0,
+     "rate": 0.735
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FBL3N, cuenta 113100, sociedad DLM1, todas las partidas, marcamos el documento duplicado, 100000004 y 100000005, y la póliza con asignación 20261201.",
+   "file": "M06-L01/audio/takes/02_v1.mp3",
+   "dur": 17.42,
+   "slot": 17.92,
+   "start": 13.6,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.92,
+     "src": 10.0,
+     "rate": 1.674
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.55,
+     "dur": 3.4,
+     "rect": [
+      274,
+      164,
+      72,
+      35
+     ],
+     "zoom": true
+    },
+    {
+     "at": 10.26,
+     "dur": 3.4,
+     "rect": [
+      226,
+      437,
+      91,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Con FB08 anulamos el duplicado: documento 100000007.",
+   "file": "M06-L01/audio/takes/03_v1.mp3",
+   "dur": 5.81,
+   "slot": 6.31,
+   "start": 31.52,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.31,
+     "src": 40.0,
+     "rate": 3.962
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con FB08 anulamos el 100000006 con fecha uno de diciembre de dos mil veintiséis: documento 100000008.",
+   "file": "M06-L01/audio/takes/04_v1.mp3",
+   "dur": 8.45,
+   "slot": 8.95,
+   "start": 37.83,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.95,
+     "src": 65.0,
+     "rate": 2.235
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En F-02 hacemos la reposición de caja correcta: documento del veintiocho de noviembre, contabilización del treinta, clave cuarenta a la 100000 y clave cincuenta a la 113100, por doscientos cincuenta pesos: documento 100000009.",
+   "file": "M06-L01/audio/takes/05_v1.mp3",
+   "dur": 15.74,
+   "slot": 16.24,
+   "start": 46.78,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.24,
+     "src": 85.0,
+     "rate": 2.463
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "De vuelta en OB58 borramos la asignación de la 154000 en la posición diez, borramos la diez, creamos la ciento dieciocho punto cero uno bajo Activo y le asignamos la 154000. Grabamos en la orden ER1K902510.",
+   "file": "M06-L01/audio/takes/06_v1.mp3",
+   "dur": 17.18,
+   "slot": 17.68,
+   "start": 63.02,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.68,
+     "src": 125.0,
+     "rate": 3.676
+    }
+   ],
+   "hl": [
+    {
+     "at": 15.86,
+     "dur": 3.4,
+     "rect": [
+      234,
+      294,
+      102,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En FBL3N, las diecisiete partidas ya tienen el duplicado y el periodo corregidos.",
+   "file": "M06-L01/audio/takes/07_v1.mp3",
+   "dur": 6.77,
+   "slot": 7.27,
+   "start": 80.7,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.27,
+     "src": 190.0,
+     "rate": 2.751
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FIGLMX_EACCT, Plan de cuentas, mes once: la 154000 ya sale con el ciento dieciocho punto cero uno. Archivo creado correctamente.",
+   "file": "M06-L01/audio/takes/08_v1.mp3",
+   "dur": 10.7,
+   "slot": 11.2,
+   "start": 87.97,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.2,
+     "src": 210.0,
+     "rate": 3.125
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En OB52, variante DLM1, cambiamos Del periodo uno de uno a doce y grabamos: los datos han sido grabados.",
+   "file": "M06-L01/audio/takes/09_v1.mp3",
+   "dur": 10.85,
+   "slot": 11.35,
+   "start": 99.17,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.35,
+     "src": 245.0,
+     "rate": 3.524
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Como prueba, en F-02 con fecha treinta de noviembre: el error dice que el periodo contable cero once, dos mil veintiséis, no está abierto. Así queda cerrado el mes. Esto fue SAR Solutions.",
+   "file": "M06-L01/audio/takes/10_v1.mp3",
+   "dur": 12.22,
+   "slot": 12.72,
+   "start": 110.52,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.72,
+     "src": 285.0,
+     "rate": 2.484
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En este taller cerramos el",
+   "s": 0.0,
+   "e": 5.09
+  },
+  {
+   "text": "mes. En OB58, pantalla de partida de ZDLM, la",
+   "s": 5.09,
+   "e": 9.33
+  },
+  {
+   "text": "154000 está colgada de la posición diez.",
+   "s": 9.33,
+   "e": 13.1
+  },
+  {
+   "text": "En FBL3N, cuenta 113100, sociedad DLM1, todas las partidas,",
+   "s": 13.6,
+   "e": 20.45
+  },
+  {
+   "text": "marcamos el documento duplicado, 100000004 y 100000005, y la",
+   "s": 20.45,
+   "e": 27.42
+  },
+  {
+   "text": "póliza con asignación 20261201.",
+   "s": 27.42,
+   "e": 31.02
+  },
+  {
+   "text": "Con FB08 anulamos el duplicado: documento 100000007.",
+   "s": 31.52,
+   "e": 37.33
+  },
+  {
+   "text": "Con FB08 anulamos el 100000006 con fecha uno de",
+   "s": 37.83,
+   "e": 41.8
+  },
+  {
+   "text": "diciembre de dos mil veintiséis: documento 100000008.",
+   "s": 41.8,
+   "e": 46.28
+  },
+  {
+   "text": "En F-02 hacemos la reposición de caja correcta: documento",
+   "s": 46.78,
+   "e": 50.8
+  },
+  {
+   "text": "del veintiocho de noviembre, contabilización del treinta, clave cuarenta",
+   "s": 50.8,
+   "e": 55.89
+  },
+  {
+   "text": "a la 100000 y clave cincuenta a la 113100,",
+   "s": 55.89,
+   "e": 58.85
+  },
+  {
+   "text": "por doscientos cincuenta pesos: documento 100000009.",
+   "s": 58.85,
+   "e": 62.52
+  },
+  {
+   "text": "De vuelta en OB58 borramos la asignación de la",
+   "s": 63.02,
+   "e": 66.91
+  },
+  {
+   "text": "154000 en la posición diez, borramos la diez, creamos",
+   "s": 66.91,
+   "e": 71.4
+  },
+  {
+   "text": "la ciento dieciocho punto cero uno bajo Activo y",
+   "s": 71.4,
+   "e": 75.46
+  },
+  {
+   "text": "le asignamos la 154000. Grabamos en la orden ER1K902510.",
+   "s": 75.46,
+   "e": 80.2
+  },
+  {
+   "text": "En FBL3N, las diecisiete partidas ya tienen el duplicado",
+   "s": 80.7,
+   "e": 85.44
+  },
+  {
+   "text": "y el periodo corregidos.",
+   "s": 85.44,
+   "e": 87.47
+  },
+  {
+   "text": "En FIGLMX_EACCT, Plan de cuentas, mes once: la 154000",
+   "s": 87.97,
+   "e": 92.37
+  },
+  {
+   "text": "ya sale con el ciento dieciocho punto cero uno.",
+   "s": 92.37,
+   "e": 96.26
+  },
+  {
+   "text": "Archivo creado correctamente.",
+   "s": 96.26,
+   "e": 98.67
+  },
+  {
+   "text": "En OB52, variante DLM1, cambiamos Del periodo uno de",
+   "s": 99.17,
+   "e": 104.7
+  },
+  {
+   "text": "uno a doce y grabamos: los datos han sido",
+   "s": 104.7,
+   "e": 109.06
+  },
+  {
+   "text": "grabados.",
+   "s": 109.06,
+   "e": 110.02
+  },
+  {
+   "text": "Como prueba, en F-02 con fecha treinta de noviembre:",
+   "s": 110.52,
+   "e": 113.95
+  },
+  {
+   "text": "el error dice que el periodo contable cero once,",
+   "s": 113.95,
+   "e": 117.13
+  },
+  {
+   "text": "dos mil veintiséis, no está abierto. Así queda cerrado",
+   "s": 117.13,
+   "e": 120.69
+  },
+  {
+   "text": "el mes. Esto fue SAR Solutions.",
+   "s": 120.69,
+   "e": 122.74
+  }
+ ]
+}

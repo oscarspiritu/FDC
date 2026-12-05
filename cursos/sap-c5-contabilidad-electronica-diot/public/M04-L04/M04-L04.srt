@@ -1,0 +1,92 @@
+1
+00:00:03,600 --> 00:00:06,850
+Bienvenido a SAR Solutions. En Excel, hoja tres, en
+
+2
+00:00:06,850 --> 00:00:10,360
+la columna BC, la fórmula UNIRCADENAS une los cincuenta
+
+3
+00:00:10,360 --> 00:00:13,360
+y cuatro campos con el carácter pipe y conserva
+
+4
+00:00:13,360 --> 00:00:14,060
+los vacíos.
+
+5
+00:00:14,560 --> 00:00:17,870
+En la columna BD, una fórmula cuenta los campos:
+
+6
+00:00:17,870 --> 00:00:20,700
+cincuenta y cuatro en los tres renglones.
+
+7
+00:00:21,200 --> 00:00:25,280
+Con Control F12 abrimos el archivo de texto. Excel
+
+8
+00:00:25,280 --> 00:00:28,620
+muestra el asistente para importar texto.
+
+9
+00:00:29,120 --> 00:00:32,520
+En el paso uno, Excel lo detecta como MS-DOS.
+
+10
+00:00:32,520 --> 00:00:36,230
+Cambiamos el origen del archivo a sesenta y cinco
+
+11
+00:00:36,230 --> 00:00:39,410
+mil uno, Unicode UTF-8, que es lo que pide
+
+12
+00:00:39,410 --> 00:00:40,540
+el instructivo.
+
+13
+00:00:41,040 --> 00:00:44,380
+En el paso dos, el separador es Otro: pipe,
+
+14
+00:00:44,380 --> 00:00:48,490
+sin tabulación. La vista previa muestra cada campo en
+
+15
+00:00:48,490 --> 00:00:49,340
+su columna.
+
+16
+00:00:49,840 --> 00:00:53,810
+Aquí está el error típico: Excel convierte cero cuatro
+
+17
+00:00:53,810 --> 00:00:56,890
+en cuatro, cero dos en dos y el manifiesto
+
+18
+00:00:56,890 --> 00:00:59,980
+cero uno en uno; al tocar la celda aparece
+
+19
+00:00:59,980 --> 00:01:03,070
+como fecha. Por eso el archivo de texto no
+
+20
+00:01:03,070 --> 00:01:05,490
+se abre ni se guarda desde Excel.
+
+21
+00:01:05,990 --> 00:01:09,210
+Cerramos sin guardar y regresamos a la hoja tres.
+
+22
+00:01:09,210 --> 00:01:11,840
+El archivo de texto no se toca. Esto fue
+
+23
+00:01:11,840 --> 00:01:12,760
+SAR Solutions.
+

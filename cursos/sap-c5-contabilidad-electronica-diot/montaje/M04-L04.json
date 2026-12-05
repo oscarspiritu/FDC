@@ -1,0 +1,69 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 15.0,
+   "way": [],
+   "hl": [
+    [
+     "UNIRCADENAS",
+     [
+      249,
+      168,
+      125,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 15.0,
+   "srcEnd": 24.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 24.0,
+   "srcEnd": 36.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 36.0,
+   "srcEnd": 100.0,
+   "way": [],
+   "hl": [
+    [
+     "MS-DOS",
+     [
+      381,
+      257,
+      63,
+      27
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 100.0,
+   "srcEnd": 125.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 125.0,
+   "srcEnd": 160.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 160.0,
+   "srcEnd": 173.2,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

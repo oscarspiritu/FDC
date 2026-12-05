@@ -1,0 +1,80 @@
+1
+00:00:03,600 --> 00:00:08,650
+Bienvenido a SAR Solutions. En la transacción FS03, Visualizar
+
+2
+00:00:08,650 --> 00:00:12,970
+cuenta, escribimos 113100 y la sociedad DLM1, y damos
+
+3
+00:00:12,970 --> 00:00:17,280
+Visualizar. Esta es una cuenta del catálogo: tiene su
+
+4
+00:00:17,280 --> 00:00:22,010
+grupo de cuentas, CASH, fondos líquidos, está marcada como
+
+5
+00:00:22,010 --> 00:00:24,940
+cuenta de balance y tiene su nombre.
+
+6
+00:00:25,440 --> 00:00:28,200
+En la pestaña Datos de control vemos la moneda,
+
+7
+00:00:28,200 --> 00:00:30,850
+pesos mexicanos, y los datos de control de la
+
+8
+00:00:30,850 --> 00:00:32,140
+cuenta en la sociedad.
+
+9
+00:00:32,640 --> 00:00:37,420
+La balanza vive en S_ALR_87012277. Escribimos la sociedad DLM1,
+
+10
+00:00:37,420 --> 00:00:41,210
+el ejercicio dos mil veintiséis y los periodos uno
+
+11
+00:00:41,210 --> 00:00:45,610
+a dieciséis. Salen diecinueve cuentas con cargos, abonos y
+
+12
+00:00:45,610 --> 00:00:50,540
+saldo, y los totales coinciden: doscientos quince mil trescientos
+
+13
+00:00:50,540 --> 00:00:53,420
+once con setenta y cinco de cada lado.
+
+14
+00:00:53,920 --> 00:00:58,180
+La póliza vive en FB03, Visualizar documento. En el
+
+15
+00:00:58,180 --> 00:01:02,780
+documento 1400000026, el cliente 139505 va al cargo por
+
+16
+00:01:02,780 --> 00:01:07,540
+ciento cincuenta y seis con sesenta; los ingresos, cuenta
+
+17
+00:01:07,540 --> 00:01:11,380
+809000, al abono por ciento treinta y cinco; y
+
+18
+00:01:11,380 --> 00:01:15,890
+el IVA repercutido, 175000, al abono por veintiuno con
+
+19
+00:01:15,890 --> 00:01:20,490
+sesenta. La referencia es la factura 90041269. Esto fue
+
+20
+00:01:20,490 --> 00:01:21,660
+SAR Solutions.
+

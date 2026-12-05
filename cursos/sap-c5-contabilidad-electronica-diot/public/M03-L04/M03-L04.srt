@@ -1,0 +1,40 @@
+1
+00:00:03,600 --> 00:00:07,150
+Bienvenido a SAR Solutions. Regresamos a la selección de
+
+2
+00:00:07,150 --> 00:00:10,580
+la balanza, cambiamos los periodos del informe a trece
+
+3
+00:00:10,580 --> 00:00:14,390
+a dieciséis y marcamos Incluir contabilizaciones de cierre e
+
+4
+00:00:14,390 --> 00:00:15,020
+iniciales.
+
+5
+00:00:15,520 --> 00:00:18,290
+Damos F8. Arrastre de uno a doce, informe de
+
+6
+00:00:18,290 --> 00:00:21,760
+trece a dieciséis. Los saldos de las diecinueve cuentas
+
+7
+00:00:21,760 --> 00:00:24,980
+aparecen como saldo de periodos anteriores y no hay
+
+8
+00:00:24,980 --> 00:00:28,130
+cargos ni abonos en los periodos de cierre, porque
+
+9
+00:00:28,130 --> 00:00:30,780
+aún no hay pólizas de cierre. Esto fue SAR
+
+10
+00:00:30,780 --> 00:00:31,410
+Solutions.
+

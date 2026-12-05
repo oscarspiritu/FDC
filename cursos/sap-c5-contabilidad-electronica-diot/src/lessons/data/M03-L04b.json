@@ -1,0 +1,284 @@
+{
+ "id": "M03-L04b",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 3",
+ "titulo": "Póliza de cierre en el periodo trece",
+ "videoSeg": 87.97,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En OB52, variante DLM1, solo consultamos: el intervalo uno tiene los periodos uno a doce de dos mil veintiséis y el intervalo dos, trece a dieciséis, abiertos. Salimos sin grabar.",
+   "file": "M03-L04b/audio/takes/01_v1.mp3",
+   "dur": 16.46,
+   "slot": 16.96,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.96,
+     "src": 0.0,
+     "rate": 1.769
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En F-02 capturamos la cabecera: fecha treinta y uno de diciembre de dos mil veintiséis, clase SA, periodo trece, sociedad DLM1, pesos, con referencia y texto.",
+   "file": "M03-L04b/audio/takes/02_v1.mp3",
+   "dur": 13.49,
+   "slot": 13.99,
+   "start": 16.96,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.99,
+     "src": 30.0,
+     "rate": 1.787
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Sale el aviso de que la fecha del documento es futura, normal al preparar el cierre. Damos Enter.",
+   "file": "M03-L04b/audio/takes/03_v1.mp3",
+   "dur": 6.62,
+   "slot": 7.12,
+   "start": 30.95,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.12,
+     "src": 55.0,
+     "rate": 1.404
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Dos posiciones: clave cuarenta, cuenta 100000, trescientos cincuenta pesos; y clave cincuenta, cuenta 113100, trescientos cincuenta, con texto.",
+   "file": "M03-L04b/audio/takes/04_v1.mp3",
+   "dur": 11.18,
+   "slot": 11.68,
+   "start": 38.07,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.68,
+     "src": 65.0,
+     "rate": 2.568
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.65,
+     "dur": 3.4,
+     "rect": [
+      139,
+      138,
+      70,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 7.57,
+     "dur": 3.4,
+     "rect": [
+      139,
+      138,
+      70,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Grabamos: el documento 100000003 se contabilizó en la sociedad DLM1.",
+   "file": "M03-L04b/audio/takes/05_v1.mp3",
+   "dur": 6.53,
+   "slot": 7.03,
+   "start": 49.75,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.03,
+     "src": 95.0,
+     "rate": 1.422
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FB03 vemos el documento con periodo trece, fecha treinta y uno de diciembre y dos posiciones.",
+   "file": "M03-L04b/audio/takes/06_v1.mp3",
+   "dur": 6.86,
+   "slot": 7.36,
+   "start": 56.78,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.36,
+     "src": 105.0,
+     "rate": 2.717
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la balanza ponemos DLM1, dos mil veintiséis, periodos de informe trece a dieciséis, e incluimos las contabilizaciones de cierre.",
+   "file": "M03-L04b/audio/takes/07_v1.mp3",
+   "dur": 9.82,
+   "slot": 10.32,
+   "start": 64.14,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.32,
+     "src": 125.0,
+     "rate": 1.938
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con arrastre de uno a doce, la cuenta 100000 muestra debe de trescientos cincuenta y la 113100, haber de trescientos cincuenta; los totales son trescientos cincuenta de cada lado. Esto fue SAR Solutions.",
+   "file": "M03-L04b/audio/takes/08_v1.mp3",
+   "dur": 13.01,
+   "slot": 13.51,
+   "start": 74.46,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.51,
+     "src": 145.0,
+     "rate": 2.717
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.24,
+     "dur": 3.4,
+     "rect": [
+      56,
+      275,
+      69,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En OB52, variante DLM1, solo",
+   "s": 0.0,
+   "e": 4.52
+  },
+  {
+   "text": "consultamos: el intervalo uno tiene los periodos uno a",
+   "s": 4.52,
+   "e": 8.88
+  },
+  {
+   "text": "doce de dos mil veintiséis y el intervalo dos,",
+   "s": 8.88,
+   "e": 12.59
+  },
+  {
+   "text": "trece a dieciséis, abiertos. Salimos sin grabar.",
+   "s": 12.59,
+   "e": 16.46
+  },
+  {
+   "text": "En F-02 capturamos la cabecera: fecha treinta y uno",
+   "s": 16.96,
+   "e": 21.37
+  },
+  {
+   "text": "de diciembre de dos mil veintiséis, clase SA, periodo",
+   "s": 21.37,
+   "e": 25.95
+  },
+  {
+   "text": "trece, sociedad DLM1, pesos, con referencia y texto.",
+   "s": 25.95,
+   "e": 30.45
+  },
+  {
+   "text": "Sale el aviso de que la fecha del documento",
+   "s": 30.95,
+   "e": 33.92
+  },
+  {
+   "text": "es futura, normal al preparar el cierre. Damos Enter.",
+   "s": 33.92,
+   "e": 37.57
+  },
+  {
+   "text": "Dos posiciones: clave cuarenta, cuenta 100000, trescientos cincuenta pesos;",
+   "s": 38.07,
+   "e": 43.97
+  },
+  {
+   "text": "y clave cincuenta, cuenta 113100, trescientos cincuenta, con texto.",
+   "s": 43.97,
+   "e": 49.25
+  },
+  {
+   "text": "Grabamos: el documento 100000003 se contabilizó en la sociedad",
+   "s": 49.75,
+   "e": 55.79
+  },
+  {
+   "text": "DLM1.",
+   "s": 55.79,
+   "e": 56.28
+  },
+  {
+   "text": "En FB03 vemos el documento con periodo trece, fecha",
+   "s": 56.78,
+   "e": 60.46
+  },
+  {
+   "text": "treinta y uno de diciembre y dos posiciones.",
+   "s": 60.46,
+   "e": 63.64
+  },
+  {
+   "text": "En la balanza ponemos DLM1, dos mil veintiséis, periodos",
+   "s": 64.14,
+   "e": 68.4
+  },
+  {
+   "text": "de informe trece a dieciséis, e incluimos las contabilizaciones",
+   "s": 68.4,
+   "e": 73.2
+  },
+  {
+   "text": "de cierre.",
+   "s": 73.2,
+   "e": 73.96
+  },
+  {
+   "text": "Con arrastre de uno a doce, la cuenta 100000",
+   "s": 74.46,
+   "e": 77.32
+  },
+  {
+   "text": "muestra debe de trescientos cincuenta y la 113100, haber",
+   "s": 77.32,
+   "e": 80.97
+  },
+  {
+   "text": "de trescientos cincuenta; los totales son trescientos cincuenta de",
+   "s": 80.97,
+   "e": 85.26
+  },
+  {
+   "text": "cada lado. Esto fue SAR Solutions.",
+   "s": 85.26,
+   "e": 87.47
+  }
+ ]
+}

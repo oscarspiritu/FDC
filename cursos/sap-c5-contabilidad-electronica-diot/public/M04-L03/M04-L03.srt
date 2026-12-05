@@ -1,0 +1,100 @@
+1
+00:00:03,600 --> 00:00:08,070
+Bienvenido a SAR Solutions. En FB60 capturamos una factura
+
+2
+00:00:08,070 --> 00:00:12,390
+de comidas sin requisitos fiscales, con indicador B3. Es
+
+3
+00:00:12,390 --> 00:00:15,170
+un error: ese IVA no es acreditable.
+
+4
+00:00:15,670 --> 00:00:20,400
+Al simular: proveedor, mil ciento sesenta; gasto, mil; y
+
+5
+00:00:20,400 --> 00:00:24,450
+la cuenta 154000, IVA soportado, ciento sesenta.
+
+6
+00:00:24,950 --> 00:00:29,650
+Grabamos: documento 1900005000.
+
+7
+00:00:30,150 --> 00:00:36,410
+Con FB08 lo anulamos, con motivo cero uno: documento
+
+8
+00:00:36,410 --> 00:00:37,730
+1700000000.
+
+9
+00:00:38,230 --> 00:00:41,640
+Capturamos la misma factura, pero en el detalle de
+
+10
+00:00:41,640 --> 00:00:44,370
+la posición cambiamos el indicador a BN.
+
+11
+00:00:44,870 --> 00:00:48,760
+Ahora el proveedor queda en mil ciento sesenta y
+
+12
+00:00:48,760 --> 00:00:52,160
+el gasto en mil ciento sesenta con BN, sin
+
+13
+00:00:52,160 --> 00:00:55,240
+IVA acreditable. Documento 1900005001.
+
+14
+00:00:55,740 --> 00:01:01,050
+En FB65 capturamos la nota de crédito NC-DEV-0101 por
+
+15
+00:01:01,050 --> 00:01:05,960
+doscientos treinta y dos pesos, con indicador B3.
+
+16
+00:01:06,460 --> 00:01:10,770
+Al simular: proveedor al debe por doscientos treinta y
+
+17
+00:01:10,770 --> 00:01:14,450
+dos, gasto por doscientos y la 154000 al haber
+
+18
+00:01:14,450 --> 00:01:17,640
+por treinta y dos. Documento 1700000001.
+
+19
+00:01:18,140 --> 00:01:22,020
+En FBL3N, cuenta 154000, SAP dice que no es
+
+20
+00:01:22,020 --> 00:01:27,520
+posible visualizar partidas individuales: la cuenta de IVA no
+
+21
+00:01:27,520 --> 00:01:30,040
+lleva partidas individuales.
+
+22
+00:01:30,540 --> 00:01:35,950
+En FBL1N, del proveedor DLMPROV03: cuatro partidas. La factura
+
+23
+00:01:35,950 --> 00:01:40,570
+y su anulación, compensadas; la factura correcta y la
+
+24
+00:01:40,570 --> 00:01:46,150
+nota de crédito, abiertas; saldo de novecientos veintiocho. Esto
+
+25
+00:01:46,150 --> 00:01:47,720
+fue SAR Solutions.
+

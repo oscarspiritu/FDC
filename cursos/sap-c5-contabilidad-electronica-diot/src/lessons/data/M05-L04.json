@@ -1,0 +1,240 @@
+{
+ "id": "M05-L04",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 5",
+ "titulo": "El SAT pide pólizas",
+ "videoSeg": 67.51,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En FBL3N capturamos la cuenta 809000, sociedad DLM1, Todas las partidas, con fechas de noviembre, y damos F8.",
+   "file": "M05-L04/audio/takes/01_v1.mp3",
+   "dur": 13.18,
+   "slot": 13.68,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.68,
+     "src": 0.0,
+     "rate": 1.827
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.58,
+     "dur": 3.4,
+     "rect": [
+      59,
+      84,
+      69,
+      38
+     ],
+     "zoom": true
+    },
+    {
+     "at": 5.18,
+     "dur": 3.4,
+     "rect": [
+      570,
+      195,
+      64,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Salen veintitrés partidas del mes, facturas RV y cobros AB, con total de dos mil cuatrocientos cuarenta y uno pesos al haber. Si un doble clic cae fuera de la lista, SAP avisa que posiciones el cursor en una partida; se repite sobre la última partida.",
+   "file": "M05-L04/audio/takes/02_v1.mp3",
+   "dur": 17.5,
+   "slot": 18.0,
+   "start": 13.68,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.0,
+     "src": 25.0,
+     "rate": 1.111
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con doble clic en el documento 1400000026 vemos la posición cero cero dos: ciento treinta y cinco pesos, indicador A6.",
+   "file": "M05-L04/audio/takes/03_v1.mp3",
+   "dur": 11.02,
+   "slot": 11.52,
+   "start": 31.68,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.52,
+     "src": 45.0,
+     "rate": 0.868
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.5,
+     "dur": 3.4,
+     "rect": [
+      551,
+      194,
+      112,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Pasar a, Resumen de documentos, está la póliza completa: cliente 139505 al cargo por ciento cincuenta y seis con sesenta, 809000 al abono por ciento treinta y cinco y 175000, IVA, al abono por veintiuno con sesenta. Referencia 0090041269. Esto fue SAR Solutions.",
+   "file": "M05-L04/audio/takes/04_v1.mp3",
+   "dur": 23.81,
+   "slot": 24.31,
+   "start": 43.2,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 24.31,
+     "src": 55.0,
+     "rate": 0.773
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.71,
+     "dur": 3.4,
+     "rect": [
+      159,
+      368,
+      70,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 10.83,
+     "dur": 3.4,
+     "rect": [
+      159,
+      395,
+      67,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 14.87,
+     "dur": 3.4,
+     "rect": [
+      159,
+      419,
+      69,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 20.27,
+     "dur": 3.4,
+     "rect": [
+      141,
+      222,
+      99,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En FBL3N capturamos la cuenta",
+   "s": 0.0,
+   "e": 5.56
+  },
+  {
+   "text": "809000, sociedad DLM1, Todas las partidas, con fechas de",
+   "s": 5.56,
+   "e": 11.03
+  },
+  {
+   "text": "noviembre, y damos F8.",
+   "s": 11.03,
+   "e": 13.18
+  },
+  {
+   "text": "Salen veintitrés partidas del mes, facturas RV y cobros",
+   "s": 13.68,
+   "e": 17.59
+  },
+  {
+   "text": "AB, con total de dos mil cuatrocientos cuarenta y",
+   "s": 17.59,
+   "e": 21.08
+  },
+  {
+   "text": "uno pesos al haber. Si un doble clic cae",
+   "s": 21.08,
+   "e": 23.92
+  },
+  {
+   "text": "fuera de la lista, SAP avisa que posiciones el",
+   "s": 23.92,
+   "e": 27.2
+  },
+  {
+   "text": "cursor en una partida; se repite sobre la última",
+   "s": 27.2,
+   "e": 30.61
+  },
+  {
+   "text": "partida.",
+   "s": 30.61,
+   "e": 31.18
+  },
+  {
+   "text": "Con doble clic en el documento 1400000026 vemos la",
+   "s": 31.68,
+   "e": 36.43
+  },
+  {
+   "text": "posición cero cero dos: ciento treinta y cinco pesos,",
+   "s": 36.43,
+   "e": 41.46
+  },
+  {
+   "text": "indicador A6.",
+   "s": 41.46,
+   "e": 42.7
+  },
+  {
+   "text": "En Pasar a, Resumen de documentos, está la póliza",
+   "s": 43.2,
+   "e": 47.67
+  },
+  {
+   "text": "completa: cliente 139505 al cargo por ciento cincuenta y",
+   "s": 47.67,
+   "e": 52.78
+  },
+  {
+   "text": "seis con sesenta, 809000 al abono por ciento treinta",
+   "s": 52.78,
+   "e": 57.52
+  },
+  {
+   "text": "y cinco y 175000, IVA, al abono por veintiuno",
+   "s": 57.52,
+   "e": 61.63
+  },
+  {
+   "text": "con sesenta. Referencia 0090041269. Esto fue SAR Solutions.",
+   "s": 61.63,
+   "e": 67.01
+  }
+ ]
+}

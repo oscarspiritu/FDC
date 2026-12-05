@@ -1,0 +1,88 @@
+1
+00:00:03,600 --> 00:00:08,120
+Bienvenido a SAR Solutions. En OB52, variante DLM1, solo
+
+2
+00:00:08,120 --> 00:00:12,480
+consultamos: el intervalo uno tiene los periodos uno a
+
+3
+00:00:12,480 --> 00:00:16,190
+doce de dos mil veintiséis y el intervalo dos,
+
+4
+00:00:16,190 --> 00:00:20,060
+trece a dieciséis, abiertos. Salimos sin grabar.
+
+5
+00:00:20,560 --> 00:00:24,970
+En F-02 capturamos la cabecera: fecha treinta y uno
+
+6
+00:00:24,970 --> 00:00:29,550
+de diciembre de dos mil veintiséis, clase SA, periodo
+
+7
+00:00:29,550 --> 00:00:34,050
+trece, sociedad DLM1, pesos, con referencia y texto.
+
+8
+00:00:34,550 --> 00:00:37,520
+Sale el aviso de que la fecha del documento
+
+9
+00:00:37,520 --> 00:00:41,170
+es futura, normal al preparar el cierre. Damos Enter.
+
+10
+00:00:41,670 --> 00:00:47,570
+Dos posiciones: clave cuarenta, cuenta 100000, trescientos cincuenta pesos;
+
+11
+00:00:47,570 --> 00:00:52,850
+y clave cincuenta, cuenta 113100, trescientos cincuenta, con texto.
+
+12
+00:00:53,350 --> 00:00:59,390
+Grabamos: el documento 100000003 se contabilizó en la sociedad
+
+13
+00:00:59,390 --> 00:00:59,880
+DLM1.
+
+14
+00:01:00,380 --> 00:01:04,060
+En FB03 vemos el documento con periodo trece, fecha
+
+15
+00:01:04,060 --> 00:01:07,240
+treinta y uno de diciembre y dos posiciones.
+
+16
+00:01:07,740 --> 00:01:12,000
+En la balanza ponemos DLM1, dos mil veintiséis, periodos
+
+17
+00:01:12,000 --> 00:01:16,800
+de informe trece a dieciséis, e incluimos las contabilizaciones
+
+18
+00:01:16,800 --> 00:01:17,560
+de cierre.
+
+19
+00:01:18,060 --> 00:01:20,920
+Con arrastre de uno a doce, la cuenta 100000
+
+20
+00:01:20,920 --> 00:01:24,570
+muestra debe de trescientos cincuenta y la 113100, haber
+
+21
+00:01:24,570 --> 00:01:28,860
+de trescientos cincuenta; los totales son trescientos cincuenta de
+
+22
+00:01:28,860 --> 00:01:31,070
+cada lado. Esto fue SAR Solutions.
+

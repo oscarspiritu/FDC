@@ -1,0 +1,80 @@
+1
+00:00:03,600 --> 00:00:06,740
+Bienvenido a SAR Solutions. En la consola del validador
+
+2
+00:00:06,740 --> 00:00:09,650
+vemos los esquemas usados y los archivos a validar.
+
+3
+00:00:10,150 --> 00:00:14,870
+Primero, la balanza normal: estructura correcta, cero errores, quinientas
+
+4
+00:00:14,870 --> 00:00:17,710
+cincuenta y una cuentas. El debe es igual al
+
+5
+00:00:17,710 --> 00:00:21,530
+haber, doscientos sesenta y cinco mil quinientos cuarenta y
+
+6
+00:00:21,530 --> 00:00:24,890
+nueve con ochenta y cuatro. Un aviso: quince cuentas
+
+7
+00:00:24,890 --> 00:00:27,090
+traen el haber con signo negativo.
+
+8
+00:00:27,590 --> 00:00:31,490
+Segundo, la balanza complementaria: correcta, con debe de doscientos
+
+9
+00:00:31,490 --> 00:00:34,410
+sesenta y cinco mil seiscientos sesenta y nueve con
+
+10
+00:00:34,410 --> 00:00:36,930
+ochenta y cuatro y el mismo aviso del signo.
+
+11
+00:00:37,430 --> 00:00:41,300
+Tercero, el catálogo: mil cien errores. En el atributo
+
+12
+00:00:41,300 --> 00:00:45,520
+de naturaleza, quinientos cincuenta y uno, porque SAP manda
+
+13
+00:00:45,520 --> 00:00:48,100
+uno, dos, tres o vacío y el SAT pide
+
+14
+00:00:48,100 --> 00:00:51,180
+D o A; y en el código agrupador, quinientos
+
+15
+00:00:51,180 --> 00:00:54,970
+cuarenta y nueve, códigos que no existen, por ejemplo
+
+16
+00:00:54,970 --> 00:00:55,330
+diez.
+
+17
+00:00:55,830 --> 00:00:59,470
+Las balanzas están listas salvo el signo del haber.
+
+18
+00:00:59,470 --> 00:01:02,900
+El catálogo no se puede enviar hasta corregir en
+
+19
+00:01:02,900 --> 00:01:06,390
+SAP el código agrupador y la naturaleza, y volver
+
+20
+00:01:06,390 --> 00:01:09,320
+a generar el XML. Esto fue SAR Solutions.
+

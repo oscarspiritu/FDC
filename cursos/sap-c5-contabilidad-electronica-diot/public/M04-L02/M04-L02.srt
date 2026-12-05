@@ -1,0 +1,100 @@
+1
+00:00:03,600 --> 00:00:08,940
+Bienvenido a SAR Solutions. En FBL1N, sociedad DLM1, todas
+
+2
+00:00:08,940 --> 00:00:13,910
+las partidas y fechas de noviembre, vemos las partidas
+
+3
+00:00:13,910 --> 00:00:19,340
+del proveedor DLMPROV03: cuatro abiertas y dos compensadas.
+
+4
+00:00:19,840 --> 00:00:23,960
+En el detalle del documento 1900005001: una factura de
+
+5
+00:00:23,960 --> 00:00:28,620
+mil ciento sesenta pesos por comidas sin requisitos fiscales,
+
+6
+00:00:28,620 --> 00:00:30,380
+con IVA no acreditable.
+
+7
+00:00:30,880 --> 00:00:34,500
+En Excel, hoja uno, Fuente SAP, cada documento trae
+
+8
+00:00:34,500 --> 00:00:37,550
+su base, IVA y tratamiento para la DIOT, el
+
+9
+00:00:37,550 --> 00:00:40,530
+total del proveedor y terceros de ejemplo.
+
+10
+00:00:41,030 --> 00:00:43,650
+En la hoja dos está el formato de cincuenta
+
+11
+00:00:43,650 --> 00:00:47,870
+y cuatro campos del instructivo oficial, por bloques: identificación,
+
+12
+00:00:47,870 --> 00:00:50,550
+del uno al siete; valor de los actos pagados
+
+13
+00:00:50,550 --> 00:00:54,210
+y sus devoluciones, del ocho al diecisiete; IVA acreditable,
+
+14
+00:00:54,210 --> 00:00:58,120
+del dieciocho al veintisiete; IVA no acreditable, del veintiocho
+
+15
+00:00:58,120 --> 00:01:01,410
+al cuarenta y siete; datos adicionales, del cuarenta y
+
+16
+00:01:01,410 --> 00:01:04,160
+ocho al cincuenta y tres; y el manifiesto, el
+
+17
+00:01:04,160 --> 00:01:05,320
+cincuenta y cuatro.
+
+18
+00:01:05,820 --> 00:01:09,780
+En la hoja tres, tres renglones. Nacional: campo doce,
+
+19
+00:01:09,780 --> 00:01:15,280
+dos mil cuarenta; devoluciones, doscientos; IVA acreditable, ciento sesenta
+
+20
+00:01:15,280 --> 00:01:19,750
+y seis; IVA no acreditable, ciento sesenta. Extranjero: campo
+
+21
+00:01:19,750 --> 00:01:23,490
+catorce, cinco mil, e IVA de ochocientos. Y global:
+
+22
+00:01:23,490 --> 00:01:27,160
+campo doce, trescientos, e IVA de cuarenta y ocho.
+
+23
+00:01:27,160 --> 00:01:30,450
+Con manifiesto cero uno, la columna del TXT y
+
+24
+00:01:30,450 --> 00:01:33,970
+el conteo de cincuenta y cuatro campos. Esto fue
+
+25
+00:01:33,970 --> 00:01:35,000
+SAR Solutions.
+

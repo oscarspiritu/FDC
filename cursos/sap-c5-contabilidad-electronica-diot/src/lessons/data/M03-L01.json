@@ -1,0 +1,93 @@
+{
+ "id": "M03-L01",
+ "curso": "Contabilidad electrónica y DIOT",
+ "modulo": "Módulo 3",
+ "titulo": "Generar la balanza",
+ "videoSeg": 38.3,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En S_ALR_87012277 escribimos la sociedad DLM1 y el ejercicio dos mil veintiséis. En Periodos del informe ponemos once a once.",
+   "file": "M03-L01/audio/takes/01_v1.mp3",
+   "dur": 14.93,
+   "slot": 15.43,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.43,
+     "src": 0.0,
+     "rate": 1.62
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Damos F8. El encabezado dice periodos de arrastre uno a diez y periodo del informe once. Por cuenta vemos el saldo inicial, los cargos y abonos del mes y el saldo final, de diecinueve cuentas, con totales iguales de doscientos quince mil trescientos once con setenta y cinco. Son las mismas columnas de la balanza XML. Esto fue SAR Solutions.",
+   "file": "M03-L01/audio/takes/02_v1.mp3",
+   "dur": 22.37,
+   "slot": 22.87,
+   "start": 15.43,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 22.87,
+     "src": 25.0,
+     "rate": 1.732
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En S_ALR_87012277 escribimos la sociedad",
+   "s": 0.0,
+   "e": 6.72
+  },
+  {
+   "text": "DLM1 y el ejercicio dos mil veintiséis. En Periodos",
+   "s": 6.72,
+   "e": 11.77
+  },
+  {
+   "text": "del informe ponemos once a once.",
+   "s": 11.77,
+   "e": 14.93
+  },
+  {
+   "text": "Damos F8. El encabezado dice periodos de arrastre uno",
+   "s": 15.43,
+   "e": 18.96
+  },
+  {
+   "text": "a diez y periodo del informe once. Por cuenta",
+   "s": 18.96,
+   "e": 21.95
+  },
+  {
+   "text": "vemos el saldo inicial, los cargos y abonos del",
+   "s": 21.95,
+   "e": 25.08
+  },
+  {
+   "text": "mes y el saldo final, de diecinueve cuentas, con",
+   "s": 25.08,
+   "e": 28.28
+  },
+  {
+   "text": "totales iguales de doscientos quince mil trescientos once con",
+   "s": 28.28,
+   "e": 32.34
+  },
+  {
+   "text": "setenta y cinco. Son las mismas columnas de la",
+   "s": 32.34,
+   "e": 35.4
+  },
+  {
+   "text": "balanza XML. Esto fue SAR Solutions.",
+   "s": 35.4,
+   "e": 37.8
+  }
+ ]
+}
