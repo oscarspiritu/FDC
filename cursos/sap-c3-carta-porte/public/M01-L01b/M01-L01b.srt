@@ -1,0 +1,208 @@
+1
+00:00:03,600 --> 00:00:07,990
+Esta práctica es en ambiente de pruebas, sin validez
+
+2
+00:00:07,990 --> 00:00:12,300
+fiscal. Primero tomamos los datos de SAP: en VL03N,
+
+3
+00:00:12,300 --> 00:00:16,940
+la entrega 80019899 va a Comercializadora Del Norte, en
+
+4
+00:00:16,940 --> 00:00:21,170
+Monterrey, con diez piezas de DLM-COM-01 y un peso
+
+5
+00:00:21,170 --> 00:00:24,290
+total de diez punto quinientos kilos.
+
+6
+00:00:24,790 --> 00:00:29,000
+En la pestaña Transporte confirmamos la ruta ZDLM01, de
+
+7
+00:00:29,000 --> 00:00:32,210
+la Ciudad de México a Monterrey, y el peso
+
+8
+00:00:32,210 --> 00:00:35,730
+bruto. Con estos datos armamos la Carta Porte.
+
+9
+00:00:36,230 --> 00:00:40,140
+Pasamos a Facturama, en el botón Crear Factura. Elegimos
+
+10
+00:00:40,140 --> 00:00:43,430
+como cliente a Escuela Kemper Urgate, que es el
+
+11
+00:00:43,430 --> 00:00:47,200
+mismo emisor porque el traslado es con medios propios,
+
+12
+00:00:47,200 --> 00:00:50,830
+y como tipo, Complemento Carta Porte tres punto uno,
+
+13
+00:00:50,830 --> 00:00:52,930
+con transporte Autotransporte.
+
+14
+00:00:53,430 --> 00:00:57,620
+En Ubicaciones capturamos el origen: el RFC del emisor,
+
+15
+00:00:57,620 --> 00:01:00,510
+la fecha y hora de salida, y el código
+
+16
+00:01:00,510 --> 00:01:04,090
+postal cero dos tres cero cero, que elegimos de
+
+17
+00:01:04,090 --> 00:01:07,820
+la lista. Al elegirlo, se llenan solos el estado,
+
+18
+00:01:07,820 --> 00:01:11,480
+el municipio y la localidad. Después la colonia.
+
+19
+00:01:11,980 --> 00:01:15,260
+Agregamos el destino con el botón de más: fecha
+
+20
+00:01:15,260 --> 00:01:19,170
+de llegada, novecientos kilómetros de distancia y el RFC
+
+21
+00:01:19,170 --> 00:01:24,130
+del destinatario, Comercializadora Del Norte. Elegimos el código postal
+
+22
+00:01:24,130 --> 00:01:26,430
+sesenta y cuatro mil de la lista.
+
+23
+00:01:26,930 --> 00:01:30,510
+En Mercancías ponemos la unidad de peso en kilogramos,
+
+24
+00:01:30,510 --> 00:01:34,680
+la clave cincuenta millones doscientos dos mil trescientos uno,
+
+25
+00:01:34,680 --> 00:01:38,320
+Agua purificada, la unidad H87, material peligroso No y
+
+26
+00:01:38,320 --> 00:01:41,300
+el valor de noventa y cinco pesos. Dejamos el
+
+27
+00:01:41,300 --> 00:01:44,020
+peso vacío a propósito para ver el aviso.
+
+28
+00:01:44,520 --> 00:01:50,270
+En Autotransporte capturamos el permiso TPAF02, la configuración C2,
+
+29
+00:01:50,270 --> 00:01:54,340
+la placa, el modelo, la aseguradora y su póliza.
+
+30
+00:01:54,340 --> 00:01:58,060
+Luego el operador, con su RFC y su licencia,
+
+31
+00:01:58,060 --> 00:02:00,260
+y usamos Quitar Domicilio.
+
+32
+00:02:00,760 --> 00:02:06,020
+En Conceptos agregamos DLM-COM-01 por diez piezas.
+
+33
+00:02:06,520 --> 00:02:10,400
+Damos Crear Factura y el sistema avisa: Este campo
+
+34
+00:02:10,400 --> 00:02:14,430
+es obligatorio, en Peso en Kg. Escribimos diez punto
+
+35
+00:02:14,430 --> 00:02:14,900
+cinco.
+
+36
+00:02:15,400 --> 00:02:19,550
+Ahora el proveedor de timbrado rechaza el comprobante: el
+
+37
+00:02:19,550 --> 00:02:24,070
+código postal del destino no corresponde con estado, municipio
+
+38
+00:02:24,070 --> 00:02:26,250
+y localidad. Damos clic en OK.
+
+39
+00:02:26,750 --> 00:02:29,790
+La corrección es volver a elegir el código postal
+
+40
+00:02:29,790 --> 00:02:32,460
+sesenta y cuatro mil de la lista, con Nuevo
+
+41
+00:02:32,460 --> 00:02:35,680
+León, el municipio y la localidad correctos, y poner
+
+42
+00:02:35,680 --> 00:02:39,280
+la colonia Monterrey Centro. Damos Crear Factura de nuevo.
+
+43
+00:02:39,780 --> 00:02:42,880
+Aparece el mensaje de que la factura se generó
+
+44
+00:02:42,880 --> 00:02:45,920
+exitosamente. Damos clic en Ver en consultar.
+
+45
+00:02:46,420 --> 00:02:49,470
+En el folio diecisiete vemos que es de tipo
+
+46
+00:02:49,470 --> 00:02:52,600
+T, Traslado, con uso S01, moneda XXX y total
+
+47
+00:02:52,600 --> 00:02:56,510
+cero. Revisamos el identificador de la Carta Porte, las
+
+48
+00:02:56,510 --> 00:03:01,340
+ubicaciones con sus domicilios, la mercancía, el autotransporte, los
+
+49
+00:03:01,340 --> 00:03:03,680
+seguros y la figura del operador.
+
+50
+00:03:04,180 --> 00:03:08,630
+En la representación impresa aparecen los sellos y dos
+
+51
+00:03:08,630 --> 00:03:11,430
+códigos QR: el del CFDI y el de la
+
+52
+00:03:11,430 --> 00:03:14,400
+Carta Porte. Esto fue SAR Solutions.
+

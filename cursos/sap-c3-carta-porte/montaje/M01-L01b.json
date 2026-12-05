@@ -1,0 +1,186 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 30.0,
+   "way": [],
+   "hl": [
+    [
+     "80019899",
+     [
+      851,
+      39,
+      104,
+      33
+     ],
+     true
+    ],
+    [
+     "DLM-COM-01",
+     [
+      84,
+      408,
+      102,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 30.0,
+   "srcEnd": 43.0,
+   "way": [],
+   "hl": [
+    [
+     "Transporte",
+     [
+      367,
+      225,
+      96,
+      32
+     ],
+     true
+    ],
+    [
+     "ZDLM01",
+     [
+      511,
+      270,
+      78,
+      38
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 43.0,
+   "srcEnd": 60.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      45,
+      287,
+      100,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 60.0,
+   "srcEnd": 110.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 110.0,
+   "srcEnd": 150.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 150.0,
+   "srcEnd": 190.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 190.0,
+   "srcEnd": 230.0,
+   "way": [],
+   "hl": [
+    [
+     "TPAF02",
+     [
+      726,
+      273,
+      61,
+      35
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 230.0,
+   "srcEnd": 240.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 240.0,
+   "srcEnd": 255.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      45,
+      347,
+      100,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 255.0,
+   "srcEnd": 270.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 270.0,
+   "srcEnd": 300.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      45,
+      347,
+      100,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 300.0,
+   "srcEnd": 310.0,
+   "way": [],
+   "hl": [
+    [
+     "Ver en consultar",
+     [
+      997,
+      344,
+      124,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 310.0,
+   "srcEnd": 390.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 390.0,
+   "srcEnd": 421.7,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

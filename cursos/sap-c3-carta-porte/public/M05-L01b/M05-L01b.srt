@@ -1,0 +1,104 @@
+1
+00:00:03,600 --> 00:00:07,640
+Esta práctica es en ambiente de pruebas. En MB03
+
+2
+00:00:07,640 --> 00:00:12,770
+abrimos el documento de material 4900000611: el traspaso tres
+
+3
+00:00:12,770 --> 00:00:16,560
+uno uno saca agua y refresco del almacén cero
+
+4
+00:00:16,560 --> 00:00:19,840
+cero cero uno y los mete al CEDIS, cero
+
+5
+00:00:19,840 --> 00:00:21,020
+cero cero dos.
+
+6
+00:00:21,520 --> 00:00:25,640
+En Facturama, Crear Factura, elegimos al propio emisor como
+
+7
+00:00:25,640 --> 00:00:29,330
+cliente, tipo Carta Porte tres punto uno, con propios
+
+8
+00:00:29,330 --> 00:00:29,820
+medios.
+
+9
+00:00:30,320 --> 00:00:33,940
+El origen es el almacén principal, código postal cero
+
+10
+00:00:33,940 --> 00:00:36,810
+dos tres cero cero. El destino es el CEDIS
+
+11
+00:00:36,810 --> 00:00:41,050
+de Tultitlán, código postal cincuenta y cuatro novecientos que
+
+12
+00:00:41,050 --> 00:00:45,150
+elegimos de la lista, con colonia Santiaguito, a veinticinco
+
+13
+00:00:45,150 --> 00:00:45,900
+kilómetros.
+
+14
+00:00:46,400 --> 00:00:50,390
+Agregamos el agua, veinticuatro piezas y veinticinco punto dos
+
+15
+00:00:50,390 --> 00:00:53,040
+kilos, y con el botón de más el refresco,
+
+16
+00:00:53,040 --> 00:00:55,420
+doce piezas y siete punto ocho kilos.
+
+17
+00:00:55,920 --> 00:01:00,970
+Capturamos el permiso privado TPAF02, la configuración C2, la
+
+18
+00:01:00,970 --> 00:01:04,780
+placa, el seguro y el operador, sin domicilio.
+
+19
+00:01:05,280 --> 00:01:11,670
+Conceptos: DLM-COM-01 por veinticuatro y DLM-COM-02 por doce. Damos
+
+20
+00:01:11,670 --> 00:01:13,010
+Crear Factura.
+
+21
+00:01:13,510 --> 00:01:17,530
+En Consultar, el folio diecinueve es un traslado, T,
+
+22
+00:01:17,530 --> 00:01:18,690
+con total cero.
+
+23
+00:01:19,190 --> 00:01:22,320
+En el detalle vemos el identificador de Carta Porte,
+
+24
+00:01:22,320 --> 00:01:26,040
+las ubicaciones con domicilios, las dos mercancías con treinta
+
+25
+00:01:26,040 --> 00:01:28,810
+y tres kilos y el autotransporte. Esto fue SAR
+
+26
+00:01:28,810 --> 00:01:29,410
+Solutions.
+

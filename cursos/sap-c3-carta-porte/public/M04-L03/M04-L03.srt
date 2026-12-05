@@ -1,0 +1,120 @@
+1
+00:00:03,600 --> 00:00:06,980
+Esta práctica es en ambiente de pruebas. Abrimos en
+
+2
+00:00:06,980 --> 00:00:11,220
+Facturama, en Consultar, el folio diecisiete. En Ubicaciones, la
+
+3
+00:00:11,220 --> 00:00:14,730
+llegada al destino dice catorce de noviembre, ocho de
+
+4
+00:00:14,730 --> 00:00:17,180
+la mañana: ese es el dato a corregir.
+
+5
+00:00:17,680 --> 00:00:20,430
+En Crear Factura elegimos al mismo cliente y el
+
+6
+00:00:20,430 --> 00:00:23,480
+tipo Complemento Carta Porte tres punto uno, y damos
+
+7
+00:00:23,480 --> 00:00:25,410
+clic en Ver opciones adicionales.
+
+8
+00:00:25,910 --> 00:00:31,340
+En CFDI Relacionados elegimos cero cuatro, Sustitución de los
+
+9
+00:00:31,340 --> 00:00:35,710
+CFDI previos, y pegamos el folio fiscal del folio
+
+10
+00:00:35,710 --> 00:00:36,690
+diecisiete.
+
+11
+00:00:37,190 --> 00:00:41,170
+Hay que recapturar toda la Carta Porte, porque Duplicar
+
+12
+00:00:41,170 --> 00:00:44,860
+no la copia. El destino lleva la llegada corregida:
+
+13
+00:00:44,860 --> 00:00:49,120
+dieciocho horas. Elegimos los códigos postales de la lista,
+
+14
+00:00:49,120 --> 00:00:53,030
+la mercancía con su peso, el autotransporte, el seguro
+
+15
+00:00:53,030 --> 00:00:54,040
+y el operador.
+
+16
+00:00:54,540 --> 00:00:59,570
+Agregamos el concepto DLM-COM-01 por diez piezas y damos
+
+17
+00:00:59,570 --> 00:01:00,830
+Crear Factura.
+
+18
+00:01:01,330 --> 00:01:05,610
+En Consultar, el folio dieciocho muestra el folio relacionado
+
+19
+00:01:05,610 --> 00:01:09,320
+del diecisiete y el concepto de relación cero cuatro.
+
+20
+00:01:09,320 --> 00:01:12,900
+En Ubicaciones, el destino ya dice dieciocho horas.
+
+21
+00:01:13,400 --> 00:01:18,230
+Ahora cancelamos el original: en Consultar, folio diecisiete, damos
+
+22
+00:01:18,230 --> 00:01:22,270
+Cancelar. El motivo es cero uno, comprobante emitido con
+
+23
+00:01:22,270 --> 00:01:25,730
+errores con relación, y en el CFDI que sustituye
+
+24
+00:01:25,730 --> 00:01:29,690
+buscamos el folio dieciocho y elegimos su folio fiscal.
+
+25
+00:01:29,690 --> 00:01:31,060
+Confirmamos con Sí.
+
+26
+00:01:31,560 --> 00:01:35,900
+Aparece Factura cancelada sin autorización, y el folio diecisiete
+
+27
+00:01:35,900 --> 00:01:39,500
+queda marcado como cancelado. El orden correcto con el
+
+28
+00:01:39,500 --> 00:01:42,840
+motivo cero uno es: primero se timbra el sustituto
+
+29
+00:01:42,840 --> 00:01:45,910
+y después se cancela el original. Esto fue SAR
+
+30
+00:01:45,910 --> 00:01:46,580
+Solutions.
+

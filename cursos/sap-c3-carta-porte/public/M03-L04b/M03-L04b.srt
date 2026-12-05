@@ -1,0 +1,160 @@
+1
+00:00:03,600 --> 00:00:07,540
+Esta práctica es en ambiente de pruebas, sin validez
+
+2
+00:00:07,540 --> 00:00:11,100
+fiscal. Vamos a timbrar el CFDI de traslado del
+
+3
+00:00:11,100 --> 00:00:15,810
+transporte 1735. En Crear Factura elegimos el tipo Complemento
+
+4
+00:00:15,810 --> 00:00:19,820
+Carta Porte tres punto uno, que genera un comprobante
+
+5
+00:00:19,820 --> 00:00:23,230
+de traslado. El receptor es el mismo emisor y
+
+6
+00:00:23,230 --> 00:00:25,660
+el transporte es Autotransporte.
+
+7
+00:00:26,160 --> 00:00:29,880
+En Ubicaciones, capturamos el origen con el RFC, la
+
+8
+00:00:29,880 --> 00:00:32,860
+fecha y hora de salida y el código postal
+
+9
+00:00:32,860 --> 00:00:35,920
+cero seis mil. Al elegirlo de la lista, se
+
+10
+00:00:35,920 --> 00:00:38,620
+llenan estado, municipio y localidad.
+
+11
+00:00:39,120 --> 00:00:42,040
+Con el botón de más agregamos el primer destino,
+
+12
+00:00:42,040 --> 00:00:45,690
+Monterrey, código postal sesenta y cuatro mil, a novecientos
+
+13
+00:00:45,690 --> 00:00:49,700
+diez kilómetros, y el segundo, Guadalajara, código postal cuarenta
+
+14
+00:00:49,700 --> 00:00:53,170
+y cuatro mil cien, a setecientos noventa kilómetros. Cada
+
+15
+00:00:53,170 --> 00:00:55,180
+parada lleva su fecha de llegada.
+
+16
+00:00:55,680 --> 00:00:58,980
+En Mercancías agregamos el arroz y el frijol, con
+
+17
+00:00:58,980 --> 00:01:01,950
+su clave, peso, valor y moneda. En cada una,
+
+18
+00:01:01,950 --> 00:01:05,320
+el campo Cantidad Transporta indica su origen y su
+
+19
+00:01:05,320 --> 00:01:08,490
+destino: el arroz baja en Monterrey y el frijol
+
+20
+00:01:08,490 --> 00:01:09,500
+en Guadalajara.
+
+21
+00:01:10,000 --> 00:01:15,290
+En Autotransporte capturamos el permiso TPAF02, la configuración C3,
+
+22
+00:01:15,290 --> 00:01:18,940
+la placa, el año y la póliza de responsabilidad
+
+23
+00:01:18,940 --> 00:01:19,410
+civil.
+
+24
+00:01:19,910 --> 00:01:24,210
+En Figura de transporte agregamos al operador con su
+
+25
+00:01:24,210 --> 00:01:26,530
+RFC y su número de licencia.
+
+26
+00:01:27,030 --> 00:01:30,830
+En Conceptos agregamos los dos productos del traslado, con
+
+27
+00:01:30,830 --> 00:01:32,530
+cantidades cinco y cuatro.
+
+28
+00:01:33,030 --> 00:01:35,890
+Al crear la factura, la pantalla pide un precio
+
+29
+00:01:35,890 --> 00:01:38,270
+mayor o igual a cero punto cero uno. En
+
+30
+00:01:38,270 --> 00:01:40,710
+un traslado el valor es cero, así que se
+
+31
+00:01:40,710 --> 00:01:43,690
+ajusta la validación del formulario y se vuelve a
+
+32
+00:01:43,690 --> 00:01:44,120
+enviar.
+
+33
+00:01:44,620 --> 00:01:48,500
+Aparece que la factura se generó exitosamente. Damos Ver
+
+34
+00:01:48,500 --> 00:01:49,400
+en consultar.
+
+35
+00:01:49,900 --> 00:01:52,980
+El folio cincuenta es de tipo T, Traslado, con
+
+36
+00:01:52,980 --> 00:01:56,320
+su folio fiscal y su identificador de Carta Porte.
+
+37
+00:01:56,320 --> 00:01:59,400
+Vemos las ubicaciones, con una de origen y una
+
+38
+00:01:59,400 --> 00:02:03,220
+de destino por parada, las distancias, las mercancías con
+
+39
+00:02:03,220 --> 00:02:06,960
+su Cantidad Transporta, y el autotransporte, el seguro y
+
+40
+00:02:06,960 --> 00:02:09,240
+la figura. Esto fue SAR Solutions.
+

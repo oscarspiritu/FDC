@@ -1,0 +1,383 @@
+{
+ "id": "M03-L04b",
+ "curso": "Carta Porte",
+ "modulo": "Módulo 3",
+ "titulo": "Carta Porte con varias paradas",
+ "videoSeg": 126.14,
+ "segs": [
+  {
+   "texto": "Esta práctica es en ambiente de pruebas, sin validez fiscal. Vamos a timbrar el CFDI de traslado del transporte 1735. En Crear Factura elegimos el tipo Complemento Carta Porte tres punto uno, que genera un comprobante de traslado. El receptor es el mismo emisor y el transporte es Autotransporte.",
+   "file": "M03-L04b/audio/takes/01_v1.mp3",
+   "dur": 22.06,
+   "slot": 22.56,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 22.56,
+     "src": 0.0,
+     "rate": 2.66
+    }
+   ],
+   "hl": [
+    {
+     "at": 8.62,
+     "dur": 3.4,
+     "rect": [
+      64,
+      356,
+      99,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Ubicaciones, capturamos el origen con el RFC, la fecha y hora de salida y el código postal cero seis mil. Al elegirlo de la lista, se llenan estado, municipio y localidad.",
+   "file": "M03-L04b/audio/takes/02_v1.mp3",
+   "dur": 12.46,
+   "slot": 12.96,
+   "start": 22.56,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.96,
+     "src": 60.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con el botón de más agregamos el primer destino, Monterrey, código postal sesenta y cuatro mil, a novecientos diez kilómetros, y el segundo, Guadalajara, código postal cuarenta y cuatro mil cien, a setecientos noventa kilómetros. Cada parada lleva su fecha de llegada.",
+   "file": "M03-L04b/audio/takes/03_v1.mp3",
+   "dur": 16.06,
+   "slot": 16.56,
+   "start": 35.52,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.56,
+     "src": 150.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Mercancías agregamos el arroz y el frijol, con su clave, peso, valor y moneda. En cada una, el campo Cantidad Transporta indica su origen y su destino: el arroz baja en Monterrey y el frijol en Guadalajara.",
+   "file": "M03-L04b/audio/takes/04_v1.mp3",
+   "dur": 13.82,
+   "slot": 14.32,
+   "start": 52.08,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.32,
+     "src": 300.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Autotransporte capturamos el permiso TPAF02, la configuración C3, la placa, el año y la póliza de responsabilidad civil.",
+   "file": "M03-L04b/audio/takes/05_v1.mp3",
+   "dur": 9.41,
+   "slot": 9.91,
+   "start": 66.4,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.91,
+     "src": 480.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Figura de transporte agregamos al operador con su RFC y su número de licencia.",
+   "file": "M03-L04b/audio/takes/06_v1.mp3",
+   "dur": 6.62,
+   "slot": 7.12,
+   "start": 76.31,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.12,
+     "src": 570.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Conceptos agregamos los dos productos del traslado, con cantidades cinco y cuatro.",
+   "file": "M03-L04b/audio/takes/07_v1.mp3",
+   "dur": 5.5,
+   "slot": 6.0,
+   "start": 83.43,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.0,
+     "src": 630.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Al crear la factura, la pantalla pide un precio mayor o igual a cero punto cero uno. En un traslado el valor es cero, así que se ajusta la validación del formulario y se vuelve a enviar.",
+   "file": "M03-L04b/audio/takes/08_v1.mp3",
+   "dur": 11.09,
+   "slot": 11.59,
+   "start": 89.43,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.59,
+     "src": 660.0,
+     "rate": 3.451
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Aparece que la factura se generó exitosamente. Damos Ver en consultar.",
+   "file": "M03-L04b/audio/takes/09_v1.mp3",
+   "dur": 4.78,
+   "slot": 5.28,
+   "start": 101.02,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.28,
+     "src": 700.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El folio cincuenta es de tipo T, Traslado, con su folio fiscal y su identificador de Carta Porte. Vemos las ubicaciones, con una de origen y una de destino por parada, las distancias, las mercancías con su Cantidad Transporta, y el autotransporte, el seguro y la figura. Esto fue SAR Solutions.",
+   "file": "M03-L04b/audio/takes/10_v1.mp3",
+   "dur": 19.34,
+   "slot": 19.84,
+   "start": 106.3,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.84,
+     "src": 740.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Esta práctica es en ambiente de pruebas, sin validez",
+   "s": 0.0,
+   "e": 3.94
+  },
+  {
+   "text": "fiscal. Vamos a timbrar el CFDI de traslado del",
+   "s": 3.94,
+   "e": 7.5
+  },
+  {
+   "text": "transporte 1735. En Crear Factura elegimos el tipo Complemento",
+   "s": 7.5,
+   "e": 12.21
+  },
+  {
+   "text": "Carta Porte tres punto uno, que genera un comprobante",
+   "s": 12.21,
+   "e": 16.22
+  },
+  {
+   "text": "de traslado. El receptor es el mismo emisor y",
+   "s": 16.22,
+   "e": 19.63
+  },
+  {
+   "text": "el transporte es Autotransporte.",
+   "s": 19.63,
+   "e": 22.06
+  },
+  {
+   "text": "En Ubicaciones, capturamos el origen con el RFC, la",
+   "s": 22.56,
+   "e": 26.28
+  },
+  {
+   "text": "fecha y hora de salida y el código postal",
+   "s": 26.28,
+   "e": 29.26
+  },
+  {
+   "text": "cero seis mil. Al elegirlo de la lista, se",
+   "s": 29.26,
+   "e": 32.32
+  },
+  {
+   "text": "llenan estado, municipio y localidad.",
+   "s": 32.32,
+   "e": 35.02
+  },
+  {
+   "text": "Con el botón de más agregamos el primer destino,",
+   "s": 35.52,
+   "e": 38.44
+  },
+  {
+   "text": "Monterrey, código postal sesenta y cuatro mil, a novecientos",
+   "s": 38.44,
+   "e": 42.09
+  },
+  {
+   "text": "diez kilómetros, y el segundo, Guadalajara, código postal cuarenta",
+   "s": 42.09,
+   "e": 46.1
+  },
+  {
+   "text": "y cuatro mil cien, a setecientos noventa kilómetros. Cada",
+   "s": 46.1,
+   "e": 49.57
+  },
+  {
+   "text": "parada lleva su fecha de llegada.",
+   "s": 49.57,
+   "e": 51.58
+  },
+  {
+   "text": "En Mercancías agregamos el arroz y el frijol, con",
+   "s": 52.08,
+   "e": 55.38
+  },
+  {
+   "text": "su clave, peso, valor y moneda. En cada una,",
+   "s": 55.38,
+   "e": 58.35
+  },
+  {
+   "text": "el campo Cantidad Transporta indica su origen y su",
+   "s": 58.35,
+   "e": 61.72
+  },
+  {
+   "text": "destino: el arroz baja en Monterrey y el frijol",
+   "s": 61.72,
+   "e": 64.89
+  },
+  {
+   "text": "en Guadalajara.",
+   "s": 64.89,
+   "e": 65.9
+  },
+  {
+   "text": "En Autotransporte capturamos el permiso TPAF02, la configuración C3,",
+   "s": 66.4,
+   "e": 71.69
+  },
+  {
+   "text": "la placa, el año y la póliza de responsabilidad",
+   "s": 71.69,
+   "e": 75.34
+  },
+  {
+   "text": "civil.",
+   "s": 75.34,
+   "e": 75.81
+  },
+  {
+   "text": "En Figura de transporte agregamos al operador con su",
+   "s": 76.31,
+   "e": 80.61
+  },
+  {
+   "text": "RFC y su número de licencia.",
+   "s": 80.61,
+   "e": 82.93
+  },
+  {
+   "text": "En Conceptos agregamos los dos productos del traslado, con",
+   "s": 83.43,
+   "e": 87.23
+  },
+  {
+   "text": "cantidades cinco y cuatro.",
+   "s": 87.23,
+   "e": 88.93
+  },
+  {
+   "text": "Al crear la factura, la pantalla pide un precio",
+   "s": 89.43,
+   "e": 92.29
+  },
+  {
+   "text": "mayor o igual a cero punto cero uno. En",
+   "s": 92.29,
+   "e": 94.67
+  },
+  {
+   "text": "un traslado el valor es cero, así que se",
+   "s": 94.67,
+   "e": 97.11
+  },
+  {
+   "text": "ajusta la validación del formulario y se vuelve a",
+   "s": 97.11,
+   "e": 100.09
+  },
+  {
+   "text": "enviar.",
+   "s": 100.09,
+   "e": 100.52
+  },
+  {
+   "text": "Aparece que la factura se generó exitosamente. Damos Ver",
+   "s": 101.02,
+   "e": 104.9
+  },
+  {
+   "text": "en consultar.",
+   "s": 104.9,
+   "e": 105.8
+  },
+  {
+   "text": "El folio cincuenta es de tipo T, Traslado, con",
+   "s": 106.3,
+   "e": 109.38
+  },
+  {
+   "text": "su folio fiscal y su identificador de Carta Porte.",
+   "s": 109.38,
+   "e": 112.72
+  },
+  {
+   "text": "Vemos las ubicaciones, con una de origen y una",
+   "s": 112.72,
+   "e": 115.8
+  },
+  {
+   "text": "de destino por parada, las distancias, las mercancías con",
+   "s": 115.8,
+   "e": 119.62
+  },
+  {
+   "text": "su Cantidad Transporta, y el autotransporte, el seguro y",
+   "s": 119.62,
+   "e": 123.36
+  },
+  {
+   "text": "la figura. Esto fue SAR Solutions.",
+   "s": 123.36,
+   "e": 125.64
+  }
+ ]
+}

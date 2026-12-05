@@ -1,0 +1,317 @@
+{
+ "id": "M05-L01b",
+ "curso": "Carta Porte",
+ "modulo": "Módulo 5",
+ "titulo": "CFDI de traslado al CEDIS con Carta Porte",
+ "videoSeg": 86.31,
+ "segs": [
+  {
+   "texto": "Esta práctica es en ambiente de pruebas. En MB03 abrimos el documento de material 4900000611: el traspaso tres uno uno saca agua y refresco del almacén cero cero cero uno y los mete al CEDIS, cero cero cero dos.",
+   "file": "M05-L01b/audio/takes/01_v1.mp3",
+   "dur": 17.42,
+   "slot": 17.92,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.92,
+     "src": 0.0,
+     "rate": 1.674
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.37,
+     "dur": 3.4,
+     "rect": [
+      947,
+      38,
+      132,
+      36
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Facturama, Crear Factura, elegimos al propio emisor como cliente, tipo Carta Porte tres punto uno, con propios medios.",
+   "file": "M05-L01b/audio/takes/02_v1.mp3",
+   "dur": 8.3,
+   "slot": 8.8,
+   "start": 17.92,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.8,
+     "src": 30.0,
+     "rate": 2.273
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.56,
+     "dur": 3.4,
+     "rect": [
+      45,
+      347,
+      100,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "El origen es el almacén principal, código postal cero dos tres cero cero. El destino es el CEDIS de Tultitlán, código postal cincuenta y cuatro novecientos que elegimos de la lista, con colonia Santiaguito, a veinticinco kilómetros.",
+   "file": "M05-L01b/audio/takes/03_v1.mp3",
+   "dur": 15.58,
+   "slot": 16.08,
+   "start": 26.72,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.08,
+     "src": 50.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Agregamos el agua, veinticuatro piezas y veinticinco punto dos kilos, y con el botón de más el refresco, doce piezas y siete punto ocho kilos.",
+   "file": "M05-L01b/audio/takes/04_v1.mp3",
+   "dur": 9.02,
+   "slot": 9.52,
+   "start": 42.8,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.52,
+     "src": 160.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Capturamos el permiso privado TPAF02, la configuración C2, la placa, el seguro y el operador, sin domicilio.",
+   "file": "M05-L01b/audio/takes/05_v1.mp3",
+   "dur": 8.86,
+   "slot": 9.36,
+   "start": 52.32,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.36,
+     "src": 230.0,
+     "rate": 3.739
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Conceptos: DLM-COM-01 por veinticuatro y DLM-COM-02 por doce. Damos Crear Factura.",
+   "file": "M05-L01b/audio/takes/06_v1.mp3",
+   "dur": 7.73,
+   "slot": 8.23,
+   "start": 61.68,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.23,
+     "src": 265.0,
+     "rate": 1.215
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.01,
+     "dur": 3.4,
+     "rect": [
+      46,
+      347,
+      100,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Consultar, el folio diecinueve es un traslado, T, con total cero.",
+   "file": "M05-L01b/audio/takes/07_v1.mp3",
+   "dur": 5.18,
+   "slot": 5.68,
+   "start": 69.91,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.68,
+     "src": 275.0,
+     "rate": 3.521
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      1478,
+      192,
+      107,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el detalle vemos el identificador de Carta Porte, las ubicaciones con domicilios, las dos mercancías con treinta y tres kilos y el autotransporte. Esto fue SAR Solutions.",
+   "file": "M05-L01b/audio/takes/08_v1.mp3",
+   "dur": 10.22,
+   "slot": 10.72,
+   "start": 75.59,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.72,
+     "src": 295.0,
+     "rate": 3.377
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Esta práctica es en ambiente de pruebas. En MB03",
+   "s": 0.0,
+   "e": 4.04
+  },
+  {
+   "text": "abrimos el documento de material 4900000611: el traspaso tres",
+   "s": 4.04,
+   "e": 9.17
+  },
+  {
+   "text": "uno uno saca agua y refresco del almacén cero",
+   "s": 9.17,
+   "e": 12.96
+  },
+  {
+   "text": "cero cero uno y los mete al CEDIS, cero",
+   "s": 12.96,
+   "e": 16.24
+  },
+  {
+   "text": "cero cero dos.",
+   "s": 16.24,
+   "e": 17.42
+  },
+  {
+   "text": "En Facturama, Crear Factura, elegimos al propio emisor como",
+   "s": 17.92,
+   "e": 22.04
+  },
+  {
+   "text": "cliente, tipo Carta Porte tres punto uno, con propios",
+   "s": 22.04,
+   "e": 25.73
+  },
+  {
+   "text": "medios.",
+   "s": 25.73,
+   "e": 26.22
+  },
+  {
+   "text": "El origen es el almacén principal, código postal cero",
+   "s": 26.72,
+   "e": 30.34
+  },
+  {
+   "text": "dos tres cero cero. El destino es el CEDIS",
+   "s": 30.34,
+   "e": 33.21
+  },
+  {
+   "text": "de Tultitlán, código postal cincuenta y cuatro novecientos que",
+   "s": 33.21,
+   "e": 37.45
+  },
+  {
+   "text": "elegimos de la lista, con colonia Santiaguito, a veinticinco",
+   "s": 37.45,
+   "e": 41.55
+  },
+  {
+   "text": "kilómetros.",
+   "s": 41.55,
+   "e": 42.3
+  },
+  {
+   "text": "Agregamos el agua, veinticuatro piezas y veinticinco punto dos",
+   "s": 42.8,
+   "e": 46.79
+  },
+  {
+   "text": "kilos, y con el botón de más el refresco,",
+   "s": 46.79,
+   "e": 49.44
+  },
+  {
+   "text": "doce piezas y siete punto ocho kilos.",
+   "s": 49.44,
+   "e": 51.82
+  },
+  {
+   "text": "Capturamos el permiso privado TPAF02, la configuración C2, la",
+   "s": 52.32,
+   "e": 57.37
+  },
+  {
+   "text": "placa, el seguro y el operador, sin domicilio.",
+   "s": 57.37,
+   "e": 61.18
+  },
+  {
+   "text": "Conceptos: DLM-COM-01 por veinticuatro y DLM-COM-02 por doce. Damos",
+   "s": 61.68,
+   "e": 68.07
+  },
+  {
+   "text": "Crear Factura.",
+   "s": 68.07,
+   "e": 69.41
+  },
+  {
+   "text": "En Consultar, el folio diecinueve es un traslado, T,",
+   "s": 69.91,
+   "e": 73.93
+  },
+  {
+   "text": "con total cero.",
+   "s": 73.93,
+   "e": 75.09
+  },
+  {
+   "text": "En el detalle vemos el identificador de Carta Porte,",
+   "s": 75.59,
+   "e": 78.72
+  },
+  {
+   "text": "las ubicaciones con domicilios, las dos mercancías con treinta",
+   "s": 78.72,
+   "e": 82.44
+  },
+  {
+   "text": "y tres kilos y el autotransporte. Esto fue SAR",
+   "s": 82.44,
+   "e": 85.21
+  },
+  {
+   "text": "Solutions.",
+   "s": 85.21,
+   "e": 85.81
+  }
+ ]
+}

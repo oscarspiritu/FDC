@@ -1,0 +1,128 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 40.0,
+   "way": [],
+   "hl": [
+    [
+     "Consultar",
+     [
+      1477,
+      189,
+      110,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 40.0,
+   "srcEnd": 60.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      45,
+      345,
+      103,
+      32
+     ],
+     true
+    ],
+    [
+     "Ver",
+     [
+      1663,
+      500,
+      52,
+      30
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 60.0,
+   "srcEnd": 90.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 90.0,
+   "srcEnd": 295.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 295.0,
+   "srcEnd": 310.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      45,
+      347,
+      100,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 310.0,
+   "srcEnd": 375.0,
+   "way": [],
+   "hl": [
+    [
+     "Consultar",
+     [
+      1478,
+      192,
+      107,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 375.0,
+   "srcEnd": 405.0,
+   "way": [],
+   "hl": [
+    [
+     "Consultar",
+     [
+      1477,
+      188,
+      110,
+      33
+     ],
+     true
+    ],
+    [
+     "Cancelar",
+     [
+      1050,
+      134,
+      75,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 405.0,
+   "srcEnd": 441.8,
+   "way": [],
+   "hl": []
+  }
+ ]
+}
