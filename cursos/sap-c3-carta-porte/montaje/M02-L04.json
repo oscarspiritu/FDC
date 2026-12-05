@@ -1,0 +1,88 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 20.0,
+   "way": [],
+   "hl": [
+    [
+     "1734",
+     [
+      912,
+      43,
+      59,
+      28
+     ],
+     true
+    ],
+    [
+     "DLMPROV06",
+     [
+      140,
+      249,
+      92,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 20.0,
+   "srcEnd": 30.0,
+   "way": [],
+   "hl": [
+    [
+     "Identificador",
+     [
+      94,
+      148,
+      104,
+      25
+     ],
+     true
+    ],
+    [
+     "PLACA-FICT-01",
+     [
+      469,
+      195,
+      120,
+      27
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 30.0,
+   "srcEnd": 40.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 40.0,
+   "srcEnd": 65.0,
+   "way": [],
+   "hl": [
+    [
+     "DLMPROV06",
+     [
+      116,
+      141,
+      91,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 65.0,
+   "srcEnd": 83.6,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

@@ -1,0 +1,321 @@
+{
+ "id": "M01-L01",
+ "curso": "Carta Porte",
+ "modulo": "Módulo 1",
+ "titulo": "Dónde nacen el CFDI de traslado y el de ingreso",
+ "videoSeg": 100.04,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Empezamos en la transacción VL03N, Visualizar entrega. Escribimos el número 80019899 en el campo de entrega y damos Enter: es una entrega al cliente 139502, Comercializadora Del Norte, en Monterrey.",
+   "file": "M01-L01/audio/takes/01_v1.mp3",
+   "dur": 20.45,
+   "slot": 20.95,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.95,
+     "src": 0.0,
+     "rate": 0.477
+    }
+   ],
+   "hl": [
+    {
+     "at": 15.62,
+     "dur": 3.4,
+     "rect": [
+      173,
+      165,
+      66,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la pestaña Picking vemos diez piezas de agua. Pasamos a la pestaña Transporte: aquí están el peso bruto, diez punto cinco kilos, y la ruta ZDLM01, de la Ciudad de México a Monterrey, con la planificación de transporte completa.",
+   "file": "M01-L01/audio/takes/02_v1.mp3",
+   "dur": 16.85,
+   "slot": 17.35,
+   "start": 20.95,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.35,
+     "src": 10.0,
+     "rate": 0.865
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.63,
+     "dur": 3.4,
+     "rect": [
+      207,
+      224,
+      70,
+      34
+     ],
+     "zoom": true
+    },
+    {
+     "at": 4.73,
+     "dur": 3.4,
+     "rect": [
+      368,
+      226,
+      95,
+      31
+     ],
+     "zoom": true
+    },
+    {
+     "at": 10.0,
+     "dur": 3.4,
+     "rect": [
+      515,
+      272,
+      70,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el menú Entorno damos clic en Flujo de documentos. Del pedido 20918 sale la entrega, luego el transporte 1734 y después la salida de mercancías 4900000588. De la entrega con su transporte nace el CFDI de traslado con Carta Porte.",
+   "file": "M01-L01/audio/takes/03_v1.mp3",
+   "dur": 21.89,
+   "slot": 22.39,
+   "start": 38.3,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 22.39,
+     "src": 25.0,
+     "rate": 0.893
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.64,
+     "dur": 3.4,
+     "rect": [
+      363,
+      4,
+      68,
+      25
+     ],
+     "zoom": true
+    },
+    {
+     "at": 9.79,
+     "dur": 3.4,
+     "rect": [
+      196,
+      310,
+      52,
+      28
+     ],
+     "zoom": true
+    },
+    {
+     "at": 13.47,
+     "dur": 3.4,
+     "rect": [
+      206,
+      335,
+      99,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ahora la transacción VF03, Visualizar factura, con el documento 90041254: seis piezas de detergente por doscientos setenta pesos más cuarenta y tres con veinte de impuesto.",
+   "file": "M01-L01/audio/takes/04_v1.mp3",
+   "dur": 14.3,
+   "slot": 14.8,
+   "start": 60.69,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.8,
+     "src": 45.0,
+     "rate": 1.014
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.92,
+     "dur": 3.4,
+     "rect": [
+      735,
+      43,
+      109,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Entorno, Visualizar flujo de documentos, vemos pedido, entrega, la factura 90041254 y su documento contable 1400000004. De la factura sale el CFDI de ingreso. En este sistema de prácticas no se ve el CFDI en pantalla, pero en una empresa real así se ligan. Esto fue SAR Solutions.",
+   "file": "M01-L01/audio/takes/05_v1.mp3",
+   "dur": 24.05,
+   "slot": 24.55,
+   "start": 75.49,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 24.55,
+     "src": 60.0,
+     "rate": 0.815
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.23,
+     "dur": 3.4,
+     "rect": [
+      171,
+      286,
+      99,
+      28
+     ],
+     "zoom": true
+    },
+    {
+     "at": 9.03,
+     "dur": 3.4,
+     "rect": [
+      222,
+      311,
+      99,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Empezamos en la transacción VL03N,",
+   "s": 0.0,
+   "e": 5.69
+  },
+  {
+   "text": "Visualizar entrega. Escribimos el número 80019899 en el campo",
+   "s": 5.69,
+   "e": 11.28
+  },
+  {
+   "text": "de entrega y damos Enter: es una entrega al",
+   "s": 11.28,
+   "e": 15.22
+  },
+  {
+   "text": "cliente 139502, Comercializadora Del Norte, en Monterrey.",
+   "s": 15.22,
+   "e": 20.45
+  },
+  {
+   "text": "En la pestaña Picking vemos diez piezas de agua.",
+   "s": 20.95,
+   "e": 24.53
+  },
+  {
+   "text": "Pasamos a la pestaña Transporte: aquí están el peso",
+   "s": 24.53,
+   "e": 28.33
+  },
+  {
+   "text": "bruto, diez punto cinco kilos, y la ruta ZDLM01,",
+   "s": 28.33,
+   "e": 31.91
+  },
+  {
+   "text": "de la Ciudad de México a Monterrey, con la",
+   "s": 31.91,
+   "e": 35.04
+  },
+  {
+   "text": "planificación de transporte completa.",
+   "s": 35.04,
+   "e": 37.8
+  },
+  {
+   "text": "En el menú Entorno damos clic en Flujo de",
+   "s": 38.3,
+   "e": 42.24
+  },
+  {
+   "text": "documentos. Del pedido 20918 sale la entrega, luego el",
+   "s": 42.24,
+   "e": 47.42
+  },
+  {
+   "text": "transporte 1734 y después la salida de mercancías 4900000588.",
+   "s": 47.42,
+   "e": 53.28
+  },
+  {
+   "text": "De la entrega con su transporte nace el CFDI",
+   "s": 53.28,
+   "e": 57.5
+  },
+  {
+   "text": "de traslado con Carta Porte.",
+   "s": 57.5,
+   "e": 60.19
+  },
+  {
+   "text": "Ahora la transacción VF03, Visualizar factura, con el documento",
+   "s": 60.69,
+   "e": 65.99
+  },
+  {
+   "text": "90041254: seis piezas de detergente por doscientos setenta pesos",
+   "s": 65.99,
+   "e": 71.37
+  },
+  {
+   "text": "más cuarenta y tres con veinte de impuesto.",
+   "s": 71.37,
+   "e": 74.99
+  },
+  {
+   "text": "En Entorno, Visualizar flujo de documentos, vemos pedido, entrega,",
+   "s": 75.49,
+   "e": 81.2
+  },
+  {
+   "text": "la factura 90041254 y su documento contable 1400000004. De",
+   "s": 81.2,
+   "e": 86.22
+  },
+  {
+   "text": "la factura sale el CFDI de ingreso. En este",
+   "s": 86.22,
+   "e": 89.94
+  },
+  {
+   "text": "sistema de prácticas no se ve el CFDI en",
+   "s": 89.94,
+   "e": 93.4
+  },
+  {
+   "text": "pantalla, pero en una empresa real así se ligan.",
+   "s": 93.4,
+   "e": 97.55
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 97.55,
+   "e": 99.54
+  }
+ ]
+}

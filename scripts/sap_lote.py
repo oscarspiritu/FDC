@@ -8,6 +8,7 @@ lids = []
 for line in Path(md).read_text().splitlines():
     m = re.match(r"## C\d_(M\d+)_(L\d+\w?) · (.+?) \(\d", line)
     if m: lids.append((f"{m.group(1)}-{m.group(2)}", m.group(3), int(m.group(1)[1:])))
+lids = [x for x in lids if Path(f"{ocr}/{x[0]}.json").exists()]  # solo lecciones con grabación
 for lid, titulo, mod in lids:
     titulo = re.sub(r"\s*[—-]\s*ambiente de pruebas.*", "", titulo)
     subprocess.run(["python3","-I","scripts/sap_auto.py",curso,lid,f"{ocr}/{lid}.json",nombre,f"Módulo {mod}",titulo],check=True)

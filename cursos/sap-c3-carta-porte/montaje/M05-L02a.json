@@ -1,0 +1,84 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 20.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 20.0,
+   "srcEnd": 35.0,
+   "way": [],
+   "hl": [
+    [
+     "DLM-COM-08",
+     [
+      88,
+      627,
+      96,
+      30
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 35.0,
+   "srcEnd": 55.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 55.0,
+   "srcEnd": 70.0,
+   "way": [],
+   "hl": [
+    [
+     "20936",
+     [
+      150,
+      996,
+      52,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 70.0,
+   "srcEnd": 90.0,
+   "way": [],
+   "hl": [
+    [
+     "20936",
+     [
+      196,
+      302,
+      61,
+      30
+     ],
+     true
+    ],
+    [
+     "ZDLM01",
+     [
+      513,
+      270,
+      76,
+      38
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 90.0,
+   "srcEnd": 122.3,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

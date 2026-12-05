@@ -1,0 +1,104 @@
+1
+00:00:03,600 --> 00:00:07,620
+Esta práctica es en ambiente de pruebas. Primero necesitamos
+
+2
+00:00:07,620 --> 00:00:11,160
+una factura de origen. En Crear Factura elegimos tipo
+
+3
+00:00:11,160 --> 00:00:14,450
+Factura, el cliente de prueba, forma de pago cero
+
+4
+00:00:14,450 --> 00:00:15,650
+tres y método PUE.
+
+5
+00:00:16,150 --> 00:00:18,760
+Con el botón de más damos de alta Arroz
+
+6
+00:00:18,760 --> 00:00:22,970
+blanco de un kilo: clave cincuenta millones doscientos veintiún
+
+7
+00:00:22,970 --> 00:00:26,780
+mil ciento uno, unidad H87, precio veinticinco pesos, IVA
+
+8
+00:00:26,780 --> 00:00:29,860
+cero por ciento y objeto de impuesto cero dos.
+
+9
+00:00:29,860 --> 00:00:30,530
+Guardamos.
+
+10
+00:00:31,030 --> 00:00:36,500
+Cantidad diez: subtotal doscientos cincuenta, IVA cero, total doscientos
+
+11
+00:00:36,500 --> 00:00:38,850
+cincuenta. Damos Crear Factura.
+
+12
+00:00:39,350 --> 00:00:42,340
+En Consultar, el folio cincuenta y uno es la
+
+13
+00:00:42,340 --> 00:00:45,880
+factura de origen timbrada. De aquí tomamos su folio
+
+14
+00:00:45,880 --> 00:00:46,360
+fiscal.
+
+15
+00:00:46,860 --> 00:00:51,770
+Creamos otra con tipo Nota de Crédito. En opciones
+
+16
+00:00:51,770 --> 00:00:58,450
+adicionales ponemos el pedido DEV-90041256, el CFDI relacionado cero
+
+17
+00:00:58,450 --> 00:01:03,560
+tres, devolución de mercancía, y el folio fiscal del
+
+18
+00:01:03,560 --> 00:01:05,720
+folio cincuenta y uno.
+
+19
+00:01:06,220 --> 00:01:08,760
+El arroz a tasa cero, con cantidad tres y
+
+20
+00:01:08,760 --> 00:01:12,120
+la descripción de la devolución: total setenta y cinco
+
+21
+00:01:12,120 --> 00:01:14,910
+pesos, igual que en SAP. Damos Crear Factura.
+
+22
+00:01:15,410 --> 00:01:17,850
+El folio cincuenta y dos es una nota de
+
+23
+00:01:17,850 --> 00:01:21,410
+crédito, de efecto Egreso, relacionada con tipo cero tres
+
+24
+00:01:21,410 --> 00:01:24,470
+a la factura de origen, por tres por veinticinco,
+
+25
+00:01:24,470 --> 00:01:27,350
+setenta y cinco pesos. Se usa cero tres porque
+
+26
+00:01:27,350 --> 00:01:30,910
+la mercancía regresó físicamente. Esto fue SAR Solutions.
+

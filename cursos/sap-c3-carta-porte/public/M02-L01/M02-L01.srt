@@ -1,0 +1,76 @@
+1
+00:00:03,600 --> 00:00:09,030
+Bienvenido a SAR Solutions. En la transacción MM03, Visualizar
+
+2
+00:00:09,030 --> 00:00:14,560
+material, escribimos DLM-COM-01, Agua purificada de un litro, y
+
+3
+00:00:14,560 --> 00:00:19,460
+elegimos las vistas. Marcamos el centro DLM1, el almacén
+
+4
+00:00:19,460 --> 00:00:23,850
+cero cero cero uno, la organización de ventas DLM1
+
+5
+00:00:23,850 --> 00:00:25,250
+y el canal diez.
+
+6
+00:00:25,750 --> 00:00:28,720
+En Datos básicos 1 vemos la unidad de medida
+
+7
+00:00:28,720 --> 00:00:31,490
+base, PI, el peso bruto de uno punto cero
+
+8
+00:00:31,490 --> 00:00:34,320
+cincuenta kilos y el peso neto de un kilo.
+
+9
+00:00:34,320 --> 00:00:37,560
+Los campos de material de embalaje están vacíos.
+
+10
+00:00:38,060 --> 00:00:41,150
+En la vista de Ventas, general y centro, aparecen
+
+11
+00:00:41,150 --> 00:00:44,120
+otra vez los pesos, el grupo de transporte cero
+
+12
+00:00:44,120 --> 00:00:46,520
+cero cero uno y el grupo de carga cero
+
+13
+00:00:46,520 --> 00:00:49,040
+cero cero uno. El peso de la Carta Porte
+
+14
+00:00:49,040 --> 00:00:52,200
+sale de este peso bruto por la cantidad entregada.
+
+15
+00:00:52,700 --> 00:00:58,480
+Con la transacción SM30, tabla CFDI_MATNR_ASGNV, en modo Visualizar,
+
+16
+00:00:58,480 --> 00:01:02,050
+vemos la clave de producto del SAT de cada
+
+17
+00:01:02,050 --> 00:01:07,740
+material: DLM-COM-01 tiene la cincuenta millones doscientos dos mil
+
+18
+00:01:07,740 --> 00:01:13,350
+trescientos uno, Agua embotellada. Son quince materiales en total.
+
+19
+00:01:13,350 --> 00:01:15,310
+Esto fue SAR Solutions.
+

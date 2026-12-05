@@ -1,0 +1,200 @@
+{
+ "id": "M05-L01",
+ "curso": "Carta Porte",
+ "modulo": "Módulo 5",
+ "titulo": "Embarque a CEDIS con flete propio",
+ "videoSeg": 61.27,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Primero revisamos el stock con MMBE del material DLM-COM-01: en total hay trescientas cincuenta y tres piezas, doscientas veintinueve en el almacén cero cero cero uno y ciento veinticuatro en el CEDIS, cero cero cero dos.",
+   "file": "M05-L01/audio/takes/01_v1.mp3",
+   "dur": 18.14,
+   "slot": 18.64,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.64,
+     "src": 0.0,
+     "rate": 0.805
+    }
+   ],
+   "hl": [
+    {
+     "at": 15.85,
+     "dur": 3.4,
+     "rect": [
+      129,
+      509,
+      70,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Con la transacción MB1B escribimos el texto de cabecera, la clase de movimiento tres uno uno, el centro DLM1 y el almacén cero cero cero uno, y damos Enter.",
+   "file": "M05-L01/audio/takes/02_v1.mp3",
+   "dur": 13.9,
+   "slot": 14.4,
+   "start": 18.64,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.4,
+     "src": 15.0,
+     "rate": 1.389
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En las posiciones ponemos el almacén receptor cero cero cero dos, con veinticuatro piezas de agua y doce de refresco.",
+   "file": "M05-L01/audio/takes/03_v1.mp3",
+   "dur": 7.01,
+   "slot": 7.51,
+   "start": 33.04,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.51,
+     "src": 35.0,
+     "rate": 3.995
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Damos Grabar: el documento 4900000611 se contabilizó.",
+   "file": "M05-L01/audio/takes/04_v1.mp3",
+   "dur": 5.9,
+   "slot": 6.4,
+   "start": 40.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.4,
+     "src": 65.0,
+     "rate": 1.562
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.61,
+     "dur": 3.4,
+     "rect": [
+      104,
+      998,
+      84,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Volvemos a MMBE: el total sigue en trescientas cincuenta y tres, el almacén cero cero cero uno baja a doscientos cinco y el CEDIS sube a ciento cuarenta y ocho. Esto fue SAR Solutions.",
+   "file": "M05-L01/audio/takes/05_v1.mp3",
+   "dur": 13.82,
+   "slot": 14.32,
+   "start": 46.95,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.32,
+     "src": 75.0,
+     "rate": 1.725
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Primero revisamos el stock con",
+   "s": 0.0,
+   "e": 4.29
+  },
+  {
+   "text": "MMBE del material DLM-COM-01: en total hay trescientas cincuenta",
+   "s": 4.29,
+   "e": 9.03
+  },
+  {
+   "text": "y tres piezas, doscientas veintinueve en el almacén cero",
+   "s": 9.03,
+   "e": 13.18
+  },
+  {
+   "text": "cero cero uno y ciento veinticuatro en el CEDIS,",
+   "s": 13.18,
+   "e": 16.73
+  },
+  {
+   "text": "cero cero cero dos.",
+   "s": 16.73,
+   "e": 18.14
+  },
+  {
+   "text": "Con la transacción MB1B escribimos el texto de cabecera,",
+   "s": 18.64,
+   "e": 23.73
+  },
+  {
+   "text": "la clase de movimiento tres uno uno, el centro",
+   "s": 23.73,
+   "e": 27.91
+  },
+  {
+   "text": "DLM1 y el almacén cero cero cero uno, y",
+   "s": 27.91,
+   "e": 31.45
+  },
+  {
+   "text": "damos Enter.",
+   "s": 31.45,
+   "e": 32.54
+  },
+  {
+   "text": "En las posiciones ponemos el almacén receptor cero cero",
+   "s": 33.04,
+   "e": 36.39
+  },
+  {
+   "text": "cero dos, con veinticuatro piezas de agua y doce",
+   "s": 36.39,
+   "e": 39.32
+  },
+  {
+   "text": "de refresco.",
+   "s": 39.32,
+   "e": 40.05
+  },
+  {
+   "text": "Damos Grabar: el documento 4900000611 se contabilizó.",
+   "s": 40.55,
+   "e": 46.45
+  },
+  {
+   "text": "Volvemos a MMBE: el total sigue en trescientas cincuenta",
+   "s": 46.95,
+   "e": 51.23
+  },
+  {
+   "text": "y tres, el almacén cero cero cero uno baja",
+   "s": 51.23,
+   "e": 54.43
+  },
+  {
+   "text": "a doscientos cinco y el CEDIS sube a ciento",
+   "s": 54.43,
+   "e": 57.72
+  },
+  {
+   "text": "cuarenta y ocho. Esto fue SAR Solutions.",
+   "s": 57.72,
+   "e": 60.77
+  }
+ ]
+}

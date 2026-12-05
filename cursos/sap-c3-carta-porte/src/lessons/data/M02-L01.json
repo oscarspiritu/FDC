@@ -1,0 +1,194 @@
+{
+ "id": "M02-L01",
+ "curso": "Carta Porte",
+ "modulo": "Módulo 2",
+ "titulo": "Materiales: clave SAT, peso y embalaje",
+ "videoSeg": 72.21,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En la transacción MM03, Visualizar material, escribimos DLM-COM-01, Agua purificada de un litro, y elegimos las vistas. Marcamos el centro DLM1, el almacén cero cero cero uno, la organización de ventas DLM1 y el canal diez.",
+   "file": "M02-L01/audio/takes/01_v1.mp3",
+   "dur": 21.65,
+   "slot": 22.15,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 22.15,
+     "src": 0.0,
+     "rate": 0.903
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.85,
+     "dur": 3.4,
+     "rect": [
+      140,
+      166,
+      100,
+      31
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Datos básicos 1 vemos la unidad de medida base, PI, el peso bruto de uno punto cero cincuenta kilos y el peso neto de un kilo. Los campos de material de embalaje están vacíos.",
+   "file": "M02-L01/audio/takes/02_v1.mp3",
+   "dur": 11.81,
+   "slot": 12.31,
+   "start": 22.15,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.31,
+     "src": 20.0,
+     "rate": 1.219
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la vista de Ventas, general y centro, aparecen otra vez los pesos, el grupo de transporte cero cero cero uno y el grupo de carga cero cero cero uno. El peso de la Carta Porte sale de este peso bruto por la cantidad entregada.",
+   "file": "M02-L01/audio/takes/03_v1.mp3",
+   "dur": 14.14,
+   "slot": 14.64,
+   "start": 34.46,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.64,
+     "src": 35.0,
+     "rate": 2.391
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con la transacción SM30, tabla CFDI_MATNR_ASGNV, en modo Visualizar, vemos la clave de producto del SAT de cada material: DLM-COM-01 tiene la cincuenta millones doscientos dos mil trescientos uno, Agua embotellada. Son quince materiales en total. Esto fue SAR Solutions.",
+   "file": "M02-L01/audio/takes/04_v1.mp3",
+   "dur": 22.61,
+   "slot": 23.11,
+   "start": 49.1,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 23.11,
+     "src": 70.0,
+     "rate": 1.108
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.82,
+     "dur": 3.4,
+     "rect": [
+      6,
+      195,
+      114,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En la transacción MM03, Visualizar",
+   "s": 0.0,
+   "e": 5.43
+  },
+  {
+   "text": "material, escribimos DLM-COM-01, Agua purificada de un litro, y",
+   "s": 5.43,
+   "e": 10.96
+  },
+  {
+   "text": "elegimos las vistas. Marcamos el centro DLM1, el almacén",
+   "s": 10.96,
+   "e": 15.86
+  },
+  {
+   "text": "cero cero cero uno, la organización de ventas DLM1",
+   "s": 15.86,
+   "e": 20.25
+  },
+  {
+   "text": "y el canal diez.",
+   "s": 20.25,
+   "e": 21.65
+  },
+  {
+   "text": "En Datos básicos 1 vemos la unidad de medida",
+   "s": 22.15,
+   "e": 25.12
+  },
+  {
+   "text": "base, PI, el peso bruto de uno punto cero",
+   "s": 25.12,
+   "e": 27.89
+  },
+  {
+   "text": "cincuenta kilos y el peso neto de un kilo.",
+   "s": 27.89,
+   "e": 30.72
+  },
+  {
+   "text": "Los campos de material de embalaje están vacíos.",
+   "s": 30.72,
+   "e": 33.96
+  },
+  {
+   "text": "En la vista de Ventas, general y centro, aparecen",
+   "s": 34.46,
+   "e": 37.55
+  },
+  {
+   "text": "otra vez los pesos, el grupo de transporte cero",
+   "s": 37.55,
+   "e": 40.52
+  },
+  {
+   "text": "cero cero uno y el grupo de carga cero",
+   "s": 40.52,
+   "e": 42.92
+  },
+  {
+   "text": "cero cero uno. El peso de la Carta Porte",
+   "s": 42.92,
+   "e": 45.44
+  },
+  {
+   "text": "sale de este peso bruto por la cantidad entregada.",
+   "s": 45.44,
+   "e": 48.6
+  },
+  {
+   "text": "Con la transacción SM30, tabla CFDI_MATNR_ASGNV, en modo Visualizar,",
+   "s": 49.1,
+   "e": 54.88
+  },
+  {
+   "text": "vemos la clave de producto del SAT de cada",
+   "s": 54.88,
+   "e": 58.45
+  },
+  {
+   "text": "material: DLM-COM-01 tiene la cincuenta millones doscientos dos mil",
+   "s": 58.45,
+   "e": 64.14
+  },
+  {
+   "text": "trescientos uno, Agua embotellada. Son quince materiales en total.",
+   "s": 64.14,
+   "e": 69.75
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 69.75,
+   "e": 71.71
+  }
+ ]
+}

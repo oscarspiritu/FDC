@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:07,890
+Bienvenido a SAR Solutions. Primero revisamos el stock con
+
+2
+00:00:07,890 --> 00:00:12,630
+MMBE del material DLM-COM-01: en total hay trescientas cincuenta
+
+3
+00:00:12,630 --> 00:00:16,780
+y tres piezas, doscientas veintinueve en el almacén cero
+
+4
+00:00:16,780 --> 00:00:20,330
+cero cero uno y ciento veinticuatro en el CEDIS,
+
+5
+00:00:20,330 --> 00:00:21,740
+cero cero cero dos.
+
+6
+00:00:22,240 --> 00:00:27,330
+Con la transacción MB1B escribimos el texto de cabecera,
+
+7
+00:00:27,330 --> 00:00:31,510
+la clase de movimiento tres uno uno, el centro
+
+8
+00:00:31,510 --> 00:00:35,050
+DLM1 y el almacén cero cero cero uno, y
+
+9
+00:00:35,050 --> 00:00:36,140
+damos Enter.
+
+10
+00:00:36,640 --> 00:00:39,990
+En las posiciones ponemos el almacén receptor cero cero
+
+11
+00:00:39,990 --> 00:00:42,920
+cero dos, con veinticuatro piezas de agua y doce
+
+12
+00:00:42,920 --> 00:00:43,650
+de refresco.
+
+13
+00:00:44,150 --> 00:00:50,050
+Damos Grabar: el documento 4900000611 se contabilizó.
+
+14
+00:00:50,550 --> 00:00:54,830
+Volvemos a MMBE: el total sigue en trescientas cincuenta
+
+15
+00:00:54,830 --> 00:00:58,030
+y tres, el almacén cero cero cero uno baja
+
+16
+00:00:58,030 --> 00:01:01,320
+a doscientos cinco y el CEDIS sube a ciento
+
+17
+00:01:01,320 --> 00:01:04,370
+cuarenta y ocho. Esto fue SAR Solutions.
+

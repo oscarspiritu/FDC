@@ -1,0 +1,228 @@
+{
+ "id": "M03-L04",
+ "curso": "Carta Porte",
+ "modulo": "Módulo 3",
+ "titulo": "Embarque con varias paradas",
+ "videoSeg": 74.05,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En VT01N, Crear transporte, ponemos el puesto de planificación DLM1 y la clase de transporte cero cero cero uno, transporte industrial por carretera, y damos Enter.",
+   "file": "M03-L04/audio/takes/01_v1.mp3",
+   "dur": 15.65,
+   "slot": 16.15,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.15,
+     "src": 0.0,
+     "rate": 1.238
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Capturamos el transportista DLMPROV06, el identificador externo PLACA-FICT-02 y la denominación Reparto MTY y GDL.",
+   "file": "M03-L04/audio/takes/02_v1.mp3",
+   "dur": 13.58,
+   "slot": 14.08,
+   "start": 16.15,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.08,
+     "src": 20.0,
+     "rate": 1.42
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.94,
+     "dur": 3.4,
+     "rect": [
+      142,
+      251,
+      89,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Planificación de transporte filtramos por la ruta ZDLM01 y ejecutamos con F8, con estado de salida de mercancías A: aún no salen.",
+   "file": "M03-L04/audio/takes/03_v1.mp3",
+   "dur": 10.85,
+   "slot": 11.35,
+   "start": 30.23,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.35,
+     "src": 40.0,
+     "rate": 3.524
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "SAP encuentra dos entregas: 80019914 a Guadalajara, cuatro punto cero ochenta kilos, y 80019915 a Monterrey, cinco punto cien kilos. El peso total es nueve punto ciento ochenta kilos.",
+   "file": "M03-L04/audio/takes/04_v1.mp3",
+   "dur": 16.85,
+   "slot": 17.35,
+   "start": 41.58,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.35,
+     "src": 80.0,
+     "rate": 0.865
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.18,
+     "dur": 3.4,
+     "rect": [
+      97,
+      227,
+      96,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Damos Grabar: se grabó el transporte 1735.",
+   "file": "M03-L04/audio/takes/05_v1.mp3",
+   "dur": 4.78,
+   "slot": 5.28,
+   "start": 58.93,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.28,
+     "src": 95.0,
+     "rate": 1.894
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.81,
+     "dur": 3.4,
+     "rect": [
+      912,
+      43,
+      59,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VT03N, en Pasar a, Transportes y entregas, vemos el transporte con sus dos paradas. Esto fue SAR Solutions.",
+   "file": "M03-L04/audio/takes/06_v1.mp3",
+   "dur": 9.34,
+   "slot": 9.84,
+   "start": 64.21,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.84,
+     "src": 105.0,
+     "rate": 2.805
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En VT01N, Crear transporte, ponemos",
+   "s": 0.0,
+   "e": 5.22
+  },
+  {
+   "text": "el puesto de planificación DLM1 y la clase de",
+   "s": 5.22,
+   "e": 8.94
+  },
+  {
+   "text": "transporte cero cero cero uno, transporte industrial por carretera,",
+   "s": 8.94,
+   "e": 14.49
+  },
+  {
+   "text": "y damos Enter.",
+   "s": 14.49,
+   "e": 15.65
+  },
+  {
+   "text": "Capturamos el transportista DLMPROV06, el identificador externo PLACA-FICT-02 y",
+   "s": 16.15,
+   "e": 25.64
+  },
+  {
+   "text": "la denominación Reparto MTY y GDL.",
+   "s": 25.64,
+   "e": 29.73
+  },
+  {
+   "text": "En Planificación de transporte filtramos por la ruta ZDLM01",
+   "s": 30.23,
+   "e": 35.15
+  },
+  {
+   "text": "y ejecutamos con F8, con estado de salida de",
+   "s": 35.15,
+   "e": 38.83
+  },
+  {
+   "text": "mercancías A: aún no salen.",
+   "s": 38.83,
+   "e": 41.08
+  },
+  {
+   "text": "SAP encuentra dos entregas: 80019914 a Guadalajara, cuatro punto",
+   "s": 41.58,
+   "e": 47.57
+  },
+  {
+   "text": "cero ochenta kilos, y 80019915 a Monterrey, cinco punto",
+   "s": 47.57,
+   "e": 52.72
+  },
+  {
+   "text": "cien kilos. El peso total es nueve punto ciento",
+   "s": 52.72,
+   "e": 57.12
+  },
+  {
+   "text": "ochenta kilos.",
+   "s": 57.12,
+   "e": 58.43
+  },
+  {
+   "text": "Damos Grabar: se grabó el transporte 1735.",
+   "s": 58.93,
+   "e": 63.71
+  },
+  {
+   "text": "En VT03N, en Pasar a, Transportes y entregas, vemos",
+   "s": 64.21,
+   "e": 68.62
+  },
+  {
+   "text": "el transporte con sus dos paradas. Esto fue SAR",
+   "s": 68.62,
+   "e": 72.69
+  },
+  {
+   "text": "Solutions.",
+   "s": 72.69,
+   "e": 73.55
+  }
+ ]
+}

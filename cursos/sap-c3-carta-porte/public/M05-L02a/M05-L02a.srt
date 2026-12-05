@@ -1,0 +1,60 @@
+1
+00:00:03,600 --> 00:00:08,620
+Bienvenido a SAR Solutions. En VA01 creamos un pedido
+
+2
+00:00:08,620 --> 00:00:14,010
+clase TA. Escribimos como solicitante el cliente 139505 y
+
+3
+00:00:14,010 --> 00:00:18,460
+como número de pedido del cliente CP-TRANSP-01.
+
+4
+00:00:18,960 --> 00:00:23,750
+La posición es DLM-COM-08, tres piezas, con el importe
+
+5
+00:00:23,750 --> 00:00:27,910
+PR00 de cuarenta y cinco pesos capturado a mano
+
+6
+00:00:27,910 --> 00:00:29,330
+en este sistema.
+
+7
+00:00:29,830 --> 00:00:34,860
+En Datos de posición, Expedición, confirmamos el centro y
+
+8
+00:00:34,860 --> 00:00:38,910
+el puesto de expedición DLM1, la ruta ZDLM01 y
+
+9
+00:00:38,910 --> 00:00:43,410
+el peso bruto de tres punto ciento cincuenta kilos.
+
+10
+00:00:43,910 --> 00:00:49,650
+Grabamos: el pedido estándar 20936 se ha grabado.
+
+11
+00:00:50,150 --> 00:00:56,880
+En VL01N, con el pedido 20936, la pestaña Transporte
+
+12
+00:00:56,880 --> 00:00:59,730
+hereda la ruta ZDLM01.
+
+13
+00:01:00,230 --> 00:01:04,180
+Ponemos tres piezas en el picking y grabamos: la
+
+14
+00:01:04,180 --> 00:01:09,120
+entrega 80019917 se grabó, todavía sin salida de mercancías.
+
+15
+00:01:09,120 --> 00:01:11,010
+Esto fue SAR Solutions.
+

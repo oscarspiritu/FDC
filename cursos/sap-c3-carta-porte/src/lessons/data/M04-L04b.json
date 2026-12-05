@@ -1,0 +1,301 @@
+{
+ "id": "M04-L04b",
+ "curso": "Carta Porte",
+ "modulo": "Módulo 4",
+ "titulo": "CFDI de egreso por devolución",
+ "videoSeg": 87.81,
+ "segs": [
+  {
+   "texto": "Esta práctica es en ambiente de pruebas. Primero necesitamos una factura de origen. En Crear Factura elegimos tipo Factura, el cliente de prueba, forma de pago cero tres y método PUE.",
+   "file": "M04-L04b/audio/takes/01_v1.mp3",
+   "dur": 12.05,
+   "slot": 12.55,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.55,
+     "src": 0.0,
+     "rate": 1.195
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.33,
+     "dur": 3.4,
+     "rect": [
+      64,
+      356,
+      99,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Con el botón de más damos de alta Arroz blanco de un kilo: clave cincuenta millones doscientos veintiún mil ciento uno, unidad H87, precio veinticinco pesos, IVA cero por ciento y objeto de impuesto cero dos. Guardamos.",
+   "file": "M04-L04b/audio/takes/02_v1.mp3",
+   "dur": 14.38,
+   "slot": 14.88,
+   "start": 12.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.88,
+     "src": 15.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Cantidad diez: subtotal doscientos cincuenta, IVA cero, total doscientos cincuenta. Damos Crear Factura.",
+   "file": "M04-L04b/audio/takes/03_v1.mp3",
+   "dur": 7.82,
+   "slot": 8.32,
+   "start": 27.43,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.32,
+     "src": 75.0,
+     "rate": 1.803
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.37,
+     "dur": 3.4,
+     "rect": [
+      64,
+      356,
+      100,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Consultar, el folio cincuenta y uno es la factura de origen timbrada. De aquí tomamos su folio fiscal.",
+   "file": "M04-L04b/audio/takes/04_v1.mp3",
+   "dur": 7.01,
+   "slot": 7.51,
+   "start": 35.75,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.51,
+     "src": 90.0,
+     "rate": 3.995
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      1478,
+      198,
+      110,
+      36
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Creamos otra con tipo Nota de Crédito. En opciones adicionales ponemos el pedido DEV-90041256, el CFDI relacionado cero tres, devolución de mercancía, y el folio fiscal del folio cincuenta y uno.",
+   "file": "M04-L04b/audio/takes/05_v1.mp3",
+   "dur": 18.86,
+   "slot": 19.36,
+   "start": 43.26,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.36,
+     "src": 120.0,
+     "rate": 2.066
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El arroz a tasa cero, con cantidad tres y la descripción de la devolución: total setenta y cinco pesos, igual que en SAP. Damos Crear Factura.",
+   "file": "M04-L04b/audio/takes/06_v1.mp3",
+   "dur": 8.69,
+   "slot": 9.19,
+   "start": 62.62,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.19,
+     "src": 160.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.43,
+     "dur": 3.4,
+     "rect": [
+      64,
+      356,
+      99,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "El folio cincuenta y dos es una nota de crédito, de efecto Egreso, relacionada con tipo cero tres a la factura de origen, por tres por veinticinco, setenta y cinco pesos. Se usa cero tres porque la mercancía regresó físicamente. Esto fue SAR Solutions.",
+   "file": "M04-L04b/audio/takes/07_v1.mp3",
+   "dur": 15.5,
+   "slot": 16.0,
+   "start": 71.81,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.0,
+     "src": 200.0,
+     "rate": 2.394
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Esta práctica es en ambiente de pruebas. Primero necesitamos",
+   "s": 0.0,
+   "e": 4.02
+  },
+  {
+   "text": "una factura de origen. En Crear Factura elegimos tipo",
+   "s": 4.02,
+   "e": 7.56
+  },
+  {
+   "text": "Factura, el cliente de prueba, forma de pago cero",
+   "s": 7.56,
+   "e": 10.85
+  },
+  {
+   "text": "tres y método PUE.",
+   "s": 10.85,
+   "e": 12.05
+  },
+  {
+   "text": "Con el botón de más damos de alta Arroz",
+   "s": 12.55,
+   "e": 15.16
+  },
+  {
+   "text": "blanco de un kilo: clave cincuenta millones doscientos veintiún",
+   "s": 15.16,
+   "e": 19.37
+  },
+  {
+   "text": "mil ciento uno, unidad H87, precio veinticinco pesos, IVA",
+   "s": 19.37,
+   "e": 23.18
+  },
+  {
+   "text": "cero por ciento y objeto de impuesto cero dos.",
+   "s": 23.18,
+   "e": 26.26
+  },
+  {
+   "text": "Guardamos.",
+   "s": 26.26,
+   "e": 26.93
+  },
+  {
+   "text": "Cantidad diez: subtotal doscientos cincuenta, IVA cero, total doscientos",
+   "s": 27.43,
+   "e": 32.9
+  },
+  {
+   "text": "cincuenta. Damos Crear Factura.",
+   "s": 32.9,
+   "e": 35.25
+  },
+  {
+   "text": "En Consultar, el folio cincuenta y uno es la",
+   "s": 35.75,
+   "e": 38.74
+  },
+  {
+   "text": "factura de origen timbrada. De aquí tomamos su folio",
+   "s": 38.74,
+   "e": 42.28
+  },
+  {
+   "text": "fiscal.",
+   "s": 42.28,
+   "e": 42.76
+  },
+  {
+   "text": "Creamos otra con tipo Nota de Crédito. En opciones",
+   "s": 43.26,
+   "e": 48.17
+  },
+  {
+   "text": "adicionales ponemos el pedido DEV-90041256, el CFDI relacionado cero",
+   "s": 48.17,
+   "e": 54.85
+  },
+  {
+   "text": "tres, devolución de mercancía, y el folio fiscal del",
+   "s": 54.85,
+   "e": 59.96
+  },
+  {
+   "text": "folio cincuenta y uno.",
+   "s": 59.96,
+   "e": 62.12
+  },
+  {
+   "text": "El arroz a tasa cero, con cantidad tres y",
+   "s": 62.62,
+   "e": 65.16
+  },
+  {
+   "text": "la descripción de la devolución: total setenta y cinco",
+   "s": 65.16,
+   "e": 68.52
+  },
+  {
+   "text": "pesos, igual que en SAP. Damos Crear Factura.",
+   "s": 68.52,
+   "e": 71.31
+  },
+  {
+   "text": "El folio cincuenta y dos es una nota de",
+   "s": 71.81,
+   "e": 74.25
+  },
+  {
+   "text": "crédito, de efecto Egreso, relacionada con tipo cero tres",
+   "s": 74.25,
+   "e": 77.81
+  },
+  {
+   "text": "a la factura de origen, por tres por veinticinco,",
+   "s": 77.81,
+   "e": 80.87
+  },
+  {
+   "text": "setenta y cinco pesos. Se usa cero tres porque",
+   "s": 80.87,
+   "e": 83.75
+  },
+  {
+   "text": "la mercancía regresó físicamente. Esto fue SAR Solutions.",
+   "s": 83.75,
+   "e": 87.31
+  }
+ ]
+}

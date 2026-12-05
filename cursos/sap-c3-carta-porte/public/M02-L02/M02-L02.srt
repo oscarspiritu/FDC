@@ -1,0 +1,52 @@
+1
+00:00:03,600 --> 00:00:08,960
+Bienvenido a SAR Solutions. Abrimos con MM03 el material
+
+2
+00:00:08,960 --> 00:00:14,510
+DLM-COM-10, Thinner estándar de un litro, con centro DLM1,
+
+3
+00:00:14,510 --> 00:00:19,780
+almacén cero cero cero uno, organización de ventas DLM1
+
+4
+00:00:19,780 --> 00:00:21,020
+y canal diez.
+
+5
+00:00:21,520 --> 00:00:24,580
+En Datos básicos 1 vemos la unidad PI, el
+
+6
+00:00:24,580 --> 00:00:28,610
+peso bruto de cero punto novecientos cincuenta kilos y
+
+7
+00:00:28,610 --> 00:00:31,740
+el neto de cero punto ochocientos setenta.
+
+8
+00:00:32,240 --> 00:00:35,580
+En la vista de Datos generales del centro, Almacenamiento
+
+9
+00:00:35,580 --> 00:00:38,690
+1, está el campo Número de sustancia peligrosa, junto
+
+10
+00:00:38,690 --> 00:00:42,040
+con condiciones de temperatura y almacenaje. Aquí se liga
+
+11
+00:00:42,040 --> 00:00:45,030
+el material con su ficha de sustancia peligrosa. En
+
+12
+00:00:45,030 --> 00:00:48,020
+esta empresa de práctica están vacíos. Esto fue SAR
+
+13
+00:00:48,020 --> 00:00:48,610
+Solutions.
+

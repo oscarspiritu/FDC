@@ -1,0 +1,76 @@
+1
+00:00:03,600 --> 00:00:08,320
+Bienvenido a SAR Solutions. En VT01N elegimos el puesto
+
+2
+00:00:08,320 --> 00:00:11,570
+DLM1 y la clase cero cero cero uno. El
+
+3
+00:00:11,570 --> 00:00:17,570
+transportista es DLMPROV06, y en Identificador ponemos PLACA-FICT-03 y
+
+4
+00:00:17,570 --> 00:00:20,060
+la denominación Reparto León.
+
+5
+00:00:20,560 --> 00:00:26,190
+En Entregas, seleccionamos por la ruta ZDLM01 y damos
+
+6
+00:00:26,190 --> 00:00:31,490
+F8: se encuentra una entrega, la 80019917, a León,
+
+7
+00:00:31,490 --> 00:00:35,420
+de tres punto ciento cincuenta kilos.
+
+8
+00:00:35,920 --> 00:00:40,220
+Grabamos: se grabó el transporte 1736.
+
+9
+00:00:40,720 --> 00:00:46,750
+En VL02N, con la entrega 80019917, damos Contabilizar salida
+
+10
+00:00:46,750 --> 00:00:52,080
+de mercancías. Picking completo y la entrega se grabó
+
+11
+00:00:52,080 --> 00:00:53,490
+con su salida.
+
+12
+00:00:53,990 --> 00:00:58,730
+En VF01 facturamos la entrega: ciento treinta y cinco
+
+13
+00:00:58,730 --> 00:01:03,380
+pesos con veintiuno sesenta de impuesto. Se grabó el
+
+14
+00:01:03,380 --> 00:01:05,080
+documento 90041269.
+
+15
+00:01:05,580 --> 00:01:11,810
+En VL03N, Flujo de documentos: pedido 20936, entrega, picking,
+
+16
+00:01:11,810 --> 00:01:19,250
+transporte 1736, salida 4900000612, factura 90041269 y documento contable.
+
+17
+00:01:19,250 --> 00:01:25,490
+Con transportista externo, la Carta Porte la emite normalmente
+
+18
+00:01:25,490 --> 00:01:30,310
+el transportista en su CFDI de ingreso. Esto fue
+
+19
+00:01:30,310 --> 00:01:31,720
+SAR Solutions.
+

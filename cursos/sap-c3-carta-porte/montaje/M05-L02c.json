@@ -1,0 +1,118 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 20.0,
+   "way": [],
+   "hl": [
+    [
+     "1736",
+     [
+      912,
+      39,
+      60,
+      33
+     ],
+     true
+    ],
+    [
+     "DLMPROV06",
+     [
+      141,
+      248,
+      99,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 20.0,
+   "srcEnd": 43.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 43.0,
+   "srcEnd": 55.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 55.0,
+   "srcEnd": 65.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 65.0,
+   "srcEnd": 135.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 135.0,
+   "srcEnd": 170.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 170.0,
+   "srcEnd": 200.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 200.0,
+   "srcEnd": 210.0,
+   "way": [],
+   "hl": [
+    [
+     "FLETE-01",
+     [
+      271,
+      738,
+      85,
+      33
+     ],
+     true
+    ],
+    [
+     "Crear Factura",
+     [
+      46,
+      347,
+      100,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 210.0,
+   "srcEnd": 235.0,
+   "way": [],
+   "hl": [
+    [
+     "Consultar",
+     [
+      1477,
+      189,
+      110,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 235.0,
+   "srcEnd": 268.2,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

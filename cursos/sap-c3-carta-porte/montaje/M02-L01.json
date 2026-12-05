@@ -1,0 +1,51 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 20.0,
+   "way": [],
+   "hl": [
+    [
+     "DLM-COM-01",
+     [
+      140,
+      166,
+      100,
+      31
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 20.0,
+   "srcEnd": 35.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 35.0,
+   "srcEnd": 70.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 70.0,
+   "srcEnd": 95.6,
+   "way": [],
+   "hl": [
+    [
+     "DLM-COM-01",
+     [
+      6,
+      195,
+      114,
+      27
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

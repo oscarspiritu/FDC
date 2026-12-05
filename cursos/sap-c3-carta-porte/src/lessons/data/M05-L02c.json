@@ -1,0 +1,379 @@
+{
+ "id": "M05-L02c",
+ "curso": "Carta Porte",
+ "modulo": "Módulo 5",
+ "titulo": "CFDI de ingreso del transportista con Carta Porte",
+ "videoSeg": 103.9,
+ "segs": [
+  {
+   "texto": "Esta práctica es en ambiente de pruebas. Tomamos de SAP los datos del embarque: en VT03N, el transporte 1736 con el transportista externo DLMPROV06; en Identificador está la placa.",
+   "file": "M05-L02c/audio/takes/01_v1.mp3",
+   "dur": 14.38,
+   "slot": 14.88,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.88,
+     "src": 0.0,
+     "rate": 1.344
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.91,
+     "dur": 3.4,
+     "rect": [
+      912,
+      39,
+      60,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 10.62,
+     "dur": 3.4,
+     "rect": [
+      141,
+      248,
+      99,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VL03N, la entrega 80019917: el destinatario está en León, con tres piezas de detergente y tres punto ciento cincuenta kilos.",
+   "file": "M05-L02c/audio/takes/02_v1.mp3",
+   "dur": 11.5,
+   "slot": 12.0,
+   "start": 14.88,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.0,
+     "src": 20.0,
+     "rate": 1.917
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Facturama elegimos el cliente de prueba que hace el papel de DLM, y el tipo Carta Porte tres punto uno.",
+   "file": "M05-L02c/audio/takes/03_v1.mp3",
+   "dur": 7.97,
+   "slot": 8.47,
+   "start": 26.88,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.47,
+     "src": 43.0,
+     "rate": 1.417
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Traslado por elegimos Prestador de servicios de transportación, Ingreso. Se habilitan forma y método de pago: noventa y nueve y PPD.",
+   "file": "M05-L02c/audio/takes/04_v1.mp3",
+   "dur": 10.7,
+   "slot": 11.2,
+   "start": 35.35,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.2,
+     "src": 55.0,
+     "rate": 0.893
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El origen es la Ciudad de México y el destino León, código postal treinta y siete mil de la lista, colonia Centro, a trescientos noventa kilómetros.",
+   "file": "M05-L02c/audio/takes/05_v1.mp3",
+   "dur": 9.74,
+   "slot": 10.24,
+   "start": 46.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.24,
+     "src": 65.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Detergente, tres piezas, tres punto quince kilos, valor ciento treinta y cinco pesos.",
+   "file": "M05-L02c/audio/takes/06_v1.mp3",
+   "dur": 5.98,
+   "slot": 6.48,
+   "start": 56.79,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.48,
+     "src": 135.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El permiso es el federal TPAF01, con la placa del transportista, su seguro y el operador.",
+   "file": "M05-L02c/audio/takes/07_v1.mp3",
+   "dur": 6.38,
+   "slot": 6.88,
+   "start": 63.27,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.88,
+     "src": 170.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El concepto es FLETE-01: dos mil quinientos pesos más IVA de cuatrocientos, menos retención de cien: dos mil ochocientos. Damos Crear Factura.",
+   "file": "M05-L02c/audio/takes/08_v1.mp3",
+   "dur": 9.89,
+   "slot": 10.39,
+   "start": 70.15,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.39,
+     "src": 200.0,
+     "rate": 0.962
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.64,
+     "dur": 3.4,
+     "rect": [
+      271,
+      738,
+      85,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 8.51,
+     "dur": 3.4,
+     "rect": [
+      46,
+      347,
+      100,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Consultar, el folio veinte es de ingreso, PPD, con IVA trasladado y retención.",
+   "file": "M05-L02c/audio/takes/09_v1.mp3",
+   "dur": 6.62,
+   "slot": 7.12,
+   "start": 80.54,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.12,
+     "src": 210.0,
+     "rate": 3.511
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      1477,
+      189,
+      110,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el detalle, la Carta Porte, las ubicaciones, la mercancía, el autotransporte TPAF01 y el operador. El dueño de la mercancía no emite la Carta Porte con transportista: le pasa los datos al transportista. Esto fue SAR Solutions.",
+   "file": "M05-L02c/audio/takes/10_v1.mp3",
+   "dur": 15.74,
+   "slot": 16.24,
+   "start": 87.66,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.24,
+     "src": 235.0,
+     "rate": 2.044
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Esta práctica es en ambiente de pruebas. Tomamos de",
+   "s": 0.0,
+   "e": 4.14
+  },
+  {
+   "text": "SAP los datos del embarque: en VT03N, el transporte",
+   "s": 4.14,
+   "e": 8.29
+  },
+  {
+   "text": "1736 con el transportista externo DLMPROV06; en Identificador está",
+   "s": 8.29,
+   "e": 13.65
+  },
+  {
+   "text": "la placa.",
+   "s": 13.65,
+   "e": 14.38
+  },
+  {
+   "text": "En VL03N, la entrega 80019917: el destinatario está en",
+   "s": 14.88,
+   "e": 19.85
+  },
+  {
+   "text": "León, con tres piezas de detergente y tres punto",
+   "s": 19.85,
+   "e": 24.26
+  },
+  {
+   "text": "ciento cincuenta kilos.",
+   "s": 24.26,
+   "e": 26.38
+  },
+  {
+   "text": "En Facturama elegimos el cliente de prueba que hace",
+   "s": 26.88,
+   "e": 30.79
+  },
+  {
+   "text": "el papel de DLM, y el tipo Carta Porte",
+   "s": 30.79,
+   "e": 33.7
+  },
+  {
+   "text": "tres punto uno.",
+   "s": 33.7,
+   "e": 34.85
+  },
+  {
+   "text": "En Traslado por elegimos Prestador de servicios de transportación,",
+   "s": 35.35,
+   "e": 40.66
+  },
+  {
+   "text": "Ingreso. Se habilitan forma y método de pago: noventa",
+   "s": 40.66,
+   "e": 44.92
+  },
+  {
+   "text": "y nueve y PPD.",
+   "s": 44.92,
+   "e": 46.05
+  },
+  {
+   "text": "El origen es la Ciudad de México y el",
+   "s": 46.55,
+   "e": 49.02
+  },
+  {
+   "text": "destino León, código postal treinta y siete mil de",
+   "s": 49.02,
+   "e": 52.35
+  },
+  {
+   "text": "la lista, colonia Centro, a trescientos noventa kilómetros.",
+   "s": 52.35,
+   "e": 56.29
+  },
+  {
+   "text": "Detergente, tres piezas, tres punto quince kilos, valor ciento",
+   "s": 56.79,
+   "e": 61.2
+  },
+  {
+   "text": "treinta y cinco pesos.",
+   "s": 61.2,
+   "e": 62.77
+  },
+  {
+   "text": "El permiso es el federal TPAF01, con la placa",
+   "s": 63.27,
+   "e": 66.53
+  },
+  {
+   "text": "del transportista, su seguro y el operador.",
+   "s": 66.53,
+   "e": 69.65
+  },
+  {
+   "text": "El concepto es FLETE-01: dos mil quinientos pesos más",
+   "s": 70.15,
+   "e": 73.89
+  },
+  {
+   "text": "IVA de cuatrocientos, menos retención de cien: dos mil",
+   "s": 73.89,
+   "e": 77.71
+  },
+  {
+   "text": "ochocientos. Damos Crear Factura.",
+   "s": 77.71,
+   "e": 80.04
+  },
+  {
+   "text": "En Consultar, el folio veinte es de ingreso, PPD,",
+   "s": 80.54,
+   "e": 84.59
+  },
+  {
+   "text": "con IVA trasladado y retención.",
+   "s": 84.59,
+   "e": 87.16
+  },
+  {
+   "text": "En el detalle, la Carta Porte, las ubicaciones, la",
+   "s": 87.66,
+   "e": 91.16
+  },
+  {
+   "text": "mercancía, el autotransporte TPAF01 y el operador. El dueño",
+   "s": 91.16,
+   "e": 95.29
+  },
+  {
+   "text": "de la mercancía no emite la Carta Porte con",
+   "s": 95.29,
+   "e": 98.29
+  },
+  {
+   "text": "transportista: le pasa los datos al transportista. Esto fue",
+   "s": 98.29,
+   "e": 102.42
+  },
+  {
+   "text": "SAR Solutions.",
+   "s": 102.42,
+   "e": 103.4
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "id": "M03-L01",
+ "curso": "Carta Porte",
+ "modulo": "Módulo 3",
+ "titulo": "La salida de mercancía",
+ "videoSeg": 59.1,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En VL01N, Crear entrega, escribimos el puesto de expedición DLM1 y el pedido 20933, y damos Enter.",
+   "file": "M03-L01/audio/takes/01_v1.mp3",
+   "dur": 12.29,
+   "slot": 12.79,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.79,
+     "src": 0.0,
+     "rate": 1.173
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.84,
+     "dur": 3.4,
+     "rect": [
+      197,
+      303,
+      61,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la pestaña Transporte vemos que la entrega heredó del pedido la ruta ZDLM01, de la Ciudad de México a Monterrey.",
+   "file": "M03-L01/audio/takes/02_v1.mp3",
+   "dur": 8.38,
+   "slot": 8.88,
+   "start": 12.79,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.88,
+     "src": 15.0,
+     "rate": 0.563
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.62,
+     "dur": 3.4,
+     "rect": [
+      369,
+      227,
+      94,
+      28
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Picking escribimos seis piezas en la cantidad de picking y el estado cambia a Picking completo.",
+   "file": "M03-L01/audio/takes/03_v1.mp3",
+   "dur": 5.42,
+   "slot": 5.92,
+   "start": 21.67,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.92,
+     "src": 20.0,
+     "rate": 1.689
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      207,
+      224,
+      69,
+      34
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Damos clic en Contabilizar salida de mercancías. SAP avisa que la entrega 80019916 se grabó, ya con salida de mercancías. Ese es el momento en que la mercancía sale y nace la obligación de amparar el traslado.",
+   "file": "M03-L01/audio/takes/04_v1.mp3",
+   "dur": 14.14,
+   "slot": 14.64,
+   "start": 27.59,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.64,
+     "src": 30.0,
+     "rate": 1.025
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.55,
+     "dur": 3.4,
+     "rect": [
+      490,
+      92,
+      99,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VL03N, en Entorno, Flujo de documentos: pedido 20933, entrega 80019916, orden de picking y salida de mercancías 4900000610. Esto fue SAR Solutions.",
+   "file": "M03-L01/audio/takes/05_v1.mp3",
+   "dur": 16.37,
+   "slot": 16.87,
+   "start": 42.23,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.87,
+     "src": 45.0,
+     "rate": 2.164
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.06,
+     "dur": 3.4,
+     "rect": [
+      198,
+      303,
+      58,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 12.15,
+     "dur": 3.4,
+     "rect": [
+      206,
+      312,
+      99,
+      25
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En VL01N, Crear entrega, escribimos",
+   "s": 0.0,
+   "e": 6.24
+  },
+  {
+   "text": "el puesto de expedición DLM1 y el pedido 20933,",
+   "s": 6.24,
+   "e": 10.9
+  },
+  {
+   "text": "y damos Enter.",
+   "s": 10.9,
+   "e": 12.29
+  },
+  {
+   "text": "En la pestaña Transporte vemos que la entrega heredó",
+   "s": 12.79,
+   "e": 16.65
+  },
+  {
+   "text": "del pedido la ruta ZDLM01, de la Ciudad de",
+   "s": 16.65,
+   "e": 19.76
+  },
+  {
+   "text": "México a Monterrey.",
+   "s": 19.76,
+   "e": 21.17
+  },
+  {
+   "text": "En Picking escribimos seis piezas en la cantidad de",
+   "s": 21.67,
+   "e": 24.52
+  },
+  {
+   "text": "picking y el estado cambia a Picking completo.",
+   "s": 24.52,
+   "e": 27.09
+  },
+  {
+   "text": "Damos clic en Contabilizar salida de mercancías. SAP avisa",
+   "s": 27.59,
+   "e": 31.59
+  },
+  {
+   "text": "que la entrega 80019916 se grabó, ya con salida",
+   "s": 31.59,
+   "e": 34.83
+  },
+  {
+   "text": "de mercancías. Ese es el momento en que la",
+   "s": 34.83,
+   "e": 37.73
+  },
+  {
+   "text": "mercancía sale y nace la obligación de amparar el",
+   "s": 37.73,
+   "e": 41.11
+  },
+  {
+   "text": "traslado.",
+   "s": 41.11,
+   "e": 41.73
+  },
+  {
+   "text": "En VL03N, en Entorno, Flujo de documentos: pedido 20933,",
+   "s": 42.23,
+   "e": 48.42
+  },
+  {
+   "text": "entrega 80019916, orden de picking y salida de mercancías",
+   "s": 48.42,
+   "e": 54.73
+  },
+  {
+   "text": "4900000610. Esto fue SAR Solutions.",
+   "s": 54.73,
+   "e": 58.6
+  }
+ ]
+}

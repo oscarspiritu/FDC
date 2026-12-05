@@ -1,0 +1,120 @@
+1
+00:00:03,600 --> 00:00:07,740
+Esta práctica es en ambiente de pruebas. Tomamos de
+
+2
+00:00:07,740 --> 00:00:11,890
+SAP los datos del embarque: en VT03N, el transporte
+
+3
+00:00:11,890 --> 00:00:17,250
+1736 con el transportista externo DLMPROV06; en Identificador está
+
+4
+00:00:17,250 --> 00:00:17,980
+la placa.
+
+5
+00:00:18,480 --> 00:00:23,450
+En VL03N, la entrega 80019917: el destinatario está en
+
+6
+00:00:23,450 --> 00:00:27,860
+León, con tres piezas de detergente y tres punto
+
+7
+00:00:27,860 --> 00:00:29,980
+ciento cincuenta kilos.
+
+8
+00:00:30,480 --> 00:00:34,390
+En Facturama elegimos el cliente de prueba que hace
+
+9
+00:00:34,390 --> 00:00:37,300
+el papel de DLM, y el tipo Carta Porte
+
+10
+00:00:37,300 --> 00:00:38,450
+tres punto uno.
+
+11
+00:00:38,950 --> 00:00:44,260
+En Traslado por elegimos Prestador de servicios de transportación,
+
+12
+00:00:44,260 --> 00:00:48,520
+Ingreso. Se habilitan forma y método de pago: noventa
+
+13
+00:00:48,520 --> 00:00:49,650
+y nueve y PPD.
+
+14
+00:00:50,150 --> 00:00:52,620
+El origen es la Ciudad de México y el
+
+15
+00:00:52,620 --> 00:00:55,950
+destino León, código postal treinta y siete mil de
+
+16
+00:00:55,950 --> 00:00:59,890
+la lista, colonia Centro, a trescientos noventa kilómetros.
+
+17
+00:01:00,390 --> 00:01:04,800
+Detergente, tres piezas, tres punto quince kilos, valor ciento
+
+18
+00:01:04,800 --> 00:01:06,370
+treinta y cinco pesos.
+
+19
+00:01:06,870 --> 00:01:10,130
+El permiso es el federal TPAF01, con la placa
+
+20
+00:01:10,130 --> 00:01:13,250
+del transportista, su seguro y el operador.
+
+21
+00:01:13,750 --> 00:01:17,490
+El concepto es FLETE-01: dos mil quinientos pesos más
+
+22
+00:01:17,490 --> 00:01:21,310
+IVA de cuatrocientos, menos retención de cien: dos mil
+
+23
+00:01:21,310 --> 00:01:23,640
+ochocientos. Damos Crear Factura.
+
+24
+00:01:24,140 --> 00:01:28,190
+En Consultar, el folio veinte es de ingreso, PPD,
+
+25
+00:01:28,190 --> 00:01:30,760
+con IVA trasladado y retención.
+
+26
+00:01:31,260 --> 00:01:34,760
+En el detalle, la Carta Porte, las ubicaciones, la
+
+27
+00:01:34,760 --> 00:01:38,890
+mercancía, el autotransporte TPAF01 y el operador. El dueño
+
+28
+00:01:38,890 --> 00:01:41,890
+de la mercancía no emite la Carta Porte con
+
+29
+00:01:41,890 --> 00:01:46,020
+transportista: le pasa los datos al transportista. Esto fue
+
+30
+00:01:46,020 --> 00:01:47,000
+SAR Solutions.
+

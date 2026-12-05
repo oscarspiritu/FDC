@@ -1,0 +1,100 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 15.0,
+   "way": [],
+   "hl": [
+    [
+     "20933",
+     [
+      197,
+      303,
+      61,
+      30
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 15.0,
+   "srcEnd": 20.0,
+   "way": [],
+   "hl": [
+    [
+     "Transporte",
+     [
+      369,
+      227,
+      94,
+      28
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 20.0,
+   "srcEnd": 30.0,
+   "way": [],
+   "hl": [
+    [
+     "Picking",
+     [
+      207,
+      224,
+      69,
+      34
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 30.0,
+   "srcEnd": 45.0,
+   "way": [],
+   "hl": [
+    [
+     "Contabilizar",
+     [
+      490,
+      92,
+      99,
+      25
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 45.0,
+   "srcEnd": 81.5,
+   "way": [],
+   "hl": [
+    [
+     "20933",
+     [
+      198,
+      303,
+      58,
+      29
+     ],
+     true
+    ],
+    [
+     "4900000610",
+     [
+      206,
+      312,
+      99,
+      25
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+1
+00:00:03,600 --> 00:00:08,530
+Bienvenido a SAR Solutions. En VT03N abrimos el transporte
+
+2
+00:00:08,530 --> 00:00:13,450
+1734 y vamos a Gestión. Aparece el transportista DLMPROV06
+
+3
+00:00:13,450 --> 00:00:17,870
+y los campos Conductor uno, Conductor dos, Tractor y
+
+4
+00:00:17,870 --> 00:00:20,930
+Remolque, vacíos en este transporte.
+
+5
+00:00:21,430 --> 00:00:25,630
+En la pestaña Identificador, el identificador externo uno es
+
+6
+00:00:25,630 --> 00:00:30,180
+PLACA-FICT-01: ahí guardamos la placa del camión. La denominación
+
+7
+00:00:30,180 --> 00:00:31,650
+es Reparto Monterrey.
+
+8
+00:00:32,150 --> 00:00:35,180
+En la pestaña de mercancía peligrosa dice que el
+
+9
+00:00:35,180 --> 00:00:37,890
+transporte no contiene mercancía peligrosa.
+
+10
+00:00:38,390 --> 00:00:45,200
+Con XK03 consultamos al transportista DLMPROV06: su nombre y
+
+11
+00:00:45,200 --> 00:00:49,170
+su domicilio en Celaya, Guanajuato.
+
+12
+00:00:49,670 --> 00:00:53,320
+En la pantalla de Control, el número de identificación
+
+13
+00:00:53,320 --> 00:00:56,570
+fiscal uno es el RFC del transportista, que aquí
+
+14
+00:00:56,570 --> 00:00:59,010
+es ficticio. Esto fue SAR Solutions.
+

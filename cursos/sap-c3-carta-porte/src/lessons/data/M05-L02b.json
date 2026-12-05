@@ -1,0 +1,261 @@
+{
+ "id": "M05-L02b",
+ "curso": "Carta Porte",
+ "modulo": "Módulo 5",
+ "titulo": "Embarque con transportista: transporte, salida y factura",
+ "videoSeg": 88.62,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En VT01N elegimos el puesto DLM1 y la clase cero cero cero uno. El transportista es DLMPROV06, y en Identificador ponemos PLACA-FICT-03 y la denominación Reparto León.",
+   "file": "M05-L02b/audio/takes/01_v1.mp3",
+   "dur": 16.46,
+   "slot": 16.96,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.96,
+     "src": 0.0,
+     "rate": 2.358
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.05,
+     "dur": 3.4,
+     "rect": [
+      131,
+      998,
+      81,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 12.26,
+     "dur": 3.4,
+     "rect": [
+      465,
+      191,
+      127,
+      36
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Entregas, seleccionamos por la ruta ZDLM01 y damos F8: se encuentra una entrega, la 80019917, a León, de tres punto ciento cincuenta kilos.",
+   "file": "M05-L02b/audio/takes/02_v1.mp3",
+   "dur": 14.86,
+   "slot": 15.36,
+   "start": 16.96,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.36,
+     "src": 40.0,
+     "rate": 1.302
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Grabamos: se grabó el transporte 1736.",
+   "file": "M05-L02b/audio/takes/03_v1.mp3",
+   "dur": 4.3,
+   "slot": 4.8,
+   "start": 32.32,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.8,
+     "src": 60.0,
+     "rate": 2.083
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.33,
+     "dur": 3.4,
+     "rect": [
+      190,
+      996,
+      52,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VL02N, con la entrega 80019917, damos Contabilizar salida de mercancías. Picking completo y la entrega se grabó con su salida.",
+   "file": "M05-L02b/audio/takes/04_v1.mp3",
+   "dur": 12.77,
+   "slot": 13.27,
+   "start": 37.12,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.27,
+     "src": 70.0,
+     "rate": 1.507
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.12,
+     "dur": 3.4,
+     "rect": [
+      204,
+      221,
+      75,
+      39
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VF01 facturamos la entrega: ciento treinta y cinco pesos con veintiuno sesenta de impuesto. Se grabó el documento 90041269.",
+   "file": "M05-L02b/audio/takes/05_v1.mp3",
+   "dur": 11.09,
+   "slot": 11.59,
+   "start": 50.39,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.59,
+     "src": 90.0,
+     "rate": 2.588
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En VL03N, Flujo de documentos: pedido 20936, entrega, picking, transporte 1736, salida 4900000612, factura 90041269 y documento contable. Con transportista externo, la Carta Porte la emite normalmente el transportista en su CFDI de ingreso. Esto fue SAR Solutions.",
+   "file": "M05-L02b/audio/takes/06_v1.mp3",
+   "dur": 26.14,
+   "slot": 26.64,
+   "start": 61.98,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 26.64,
+     "src": 120.0,
+     "rate": 1.73
+    }
+   ],
+   "hl": [
+    {
+     "at": 10.19,
+     "dur": 3.4,
+     "rect": [
+      115,
+      999,
+      79,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En VT01N elegimos el puesto",
+   "s": 0.0,
+   "e": 4.72
+  },
+  {
+   "text": "DLM1 y la clase cero cero cero uno. El",
+   "s": 4.72,
+   "e": 7.97
+  },
+  {
+   "text": "transportista es DLMPROV06, y en Identificador ponemos PLACA-FICT-03 y",
+   "s": 7.97,
+   "e": 13.97
+  },
+  {
+   "text": "la denominación Reparto León.",
+   "s": 13.97,
+   "e": 16.46
+  },
+  {
+   "text": "En Entregas, seleccionamos por la ruta ZDLM01 y damos",
+   "s": 16.96,
+   "e": 22.59
+  },
+  {
+   "text": "F8: se encuentra una entrega, la 80019917, a León,",
+   "s": 22.59,
+   "e": 27.89
+  },
+  {
+   "text": "de tres punto ciento cincuenta kilos.",
+   "s": 27.89,
+   "e": 31.82
+  },
+  {
+   "text": "Grabamos: se grabó el transporte 1736.",
+   "s": 32.32,
+   "e": 36.62
+  },
+  {
+   "text": "En VL02N, con la entrega 80019917, damos Contabilizar salida",
+   "s": 37.12,
+   "e": 43.15
+  },
+  {
+   "text": "de mercancías. Picking completo y la entrega se grabó",
+   "s": 43.15,
+   "e": 48.48
+  },
+  {
+   "text": "con su salida.",
+   "s": 48.48,
+   "e": 49.89
+  },
+  {
+   "text": "En VF01 facturamos la entrega: ciento treinta y cinco",
+   "s": 50.39,
+   "e": 55.13
+  },
+  {
+   "text": "pesos con veintiuno sesenta de impuesto. Se grabó el",
+   "s": 55.13,
+   "e": 59.78
+  },
+  {
+   "text": "documento 90041269.",
+   "s": 59.78,
+   "e": 61.48
+  },
+  {
+   "text": "En VL03N, Flujo de documentos: pedido 20936, entrega, picking,",
+   "s": 61.98,
+   "e": 68.21
+  },
+  {
+   "text": "transporte 1736, salida 4900000612, factura 90041269 y documento contable.",
+   "s": 68.21,
+   "e": 75.65
+  },
+  {
+   "text": "Con transportista externo, la Carta Porte la emite normalmente",
+   "s": 75.65,
+   "e": 81.89
+  },
+  {
+   "text": "el transportista en su CFDI de ingreso. Esto fue",
+   "s": 81.89,
+   "e": 86.71
+  },
+  {
+   "text": "SAR Solutions.",
+   "s": 86.71,
+   "e": 88.12
+  }
+ ]
+}

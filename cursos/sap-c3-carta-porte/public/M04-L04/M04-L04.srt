@@ -1,0 +1,108 @@
+1
+00:00:03,600 --> 00:00:08,890
+Bienvenido a SAR Solutions. En VA01 elegimos la clase
+
+2
+00:00:08,890 --> 00:00:13,790
+Devolución, con área de ventas DLM1, canal diez y
+
+3
+00:00:13,790 --> 00:00:19,680
+sector cero cero. Damos Crear con referencia, escribimos la
+
+4
+00:00:19,680 --> 00:00:22,780
+factura 90041256 y damos Tomar.
+
+5
+00:00:23,280 --> 00:00:27,350
+La cabecera se copia con el bloqueo cero ocho,
+
+6
+00:00:27,350 --> 00:00:32,570
+Verificar abono. Escribimos el número de pedido del cliente
+
+7
+00:00:32,570 --> 00:00:38,150
+DEV-90041256. El motivo de pedido es obligatorio: elegimos cero
+
+8
+00:00:38,150 --> 00:00:40,540
+uno cero uno, Mala calidad.
+
+9
+00:00:41,040 --> 00:00:46,830
+Capturamos DLM-COM-06, tres piezas, tipo de posición REN, centro
+
+10
+00:00:46,830 --> 00:00:51,260
+DLM1. El precio de veinticinco pesos da setenta y
+
+11
+00:00:51,260 --> 00:00:56,690
+cinco pesos. Grabamos: la devolución 60000267 se ha grabado.
+
+12
+00:00:57,190 --> 00:01:01,540
+En VL01N ponemos el puesto de expedición DLM1 y
+
+13
+00:01:01,540 --> 00:01:07,000
+el pedido 60000267, y damos Entrega devoluciones, Crear. En
+
+14
+00:01:07,000 --> 00:01:12,270
+Picking, almacén cero cero cero uno, y damos Contabilizar
+
+15
+00:01:12,270 --> 00:01:17,730
+entrada de mercancías: la entrega de devolución 84000255 se
+
+16
+00:01:17,730 --> 00:01:18,290
+grabó.
+
+17
+00:01:18,790 --> 00:01:23,820
+En la transacción V.23 escribimos la organización de ventas
+
+18
+00:01:23,820 --> 00:01:28,340
+DLM1 y el documento 60000267, damos Borrar bloqueo de
+
+19
+00:01:28,340 --> 00:01:32,610
+factura, marcamos la línea y damos Borrar bloqueo.
+
+20
+00:01:33,110 --> 00:01:38,580
+En VF01 facturamos la entrega 84000255. Es un Crédito
+
+21
+00:01:38,580 --> 00:01:43,230
+por devolución de setenta y cinco pesos, y el
+
+22
+00:01:43,230 --> 00:01:46,120
+documento 90041273 se grabó.
+
+23
+00:01:46,620 --> 00:01:51,980
+En VA03, Entorno, Visualizar flujo de documentos: devolución, entrega
+
+24
+00:01:51,980 --> 00:01:57,030
+de devolución, entrada de mercancías a libre utilización, crédito
+
+25
+00:01:57,030 --> 00:02:01,150
+por devolución y documento contable. En la vida real,
+
+26
+00:02:01,150 --> 00:02:04,490
+el crédito se ampara con un CFDI de egreso.
+
+27
+00:02:04,490 --> 00:02:06,280
+Esto fue SAR Solutions.
+

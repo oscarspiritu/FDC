@@ -1,0 +1,327 @@
+{
+ "id": "M04-L04",
+ "curso": "Carta Porte",
+ "modulo": "Módulo 4",
+ "titulo": "Devoluciones",
+ "videoSeg": 123.18,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En VA01 elegimos la clase Devolución, con área de ventas DLM1, canal diez y sector cero cero. Damos Crear con referencia, escribimos la factura 90041256 y damos Tomar.",
+   "file": "M04-L04/audio/takes/01_v1.mp3",
+   "dur": 19.18,
+   "slot": 19.68,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.68,
+     "src": 0.0,
+     "rate": 1.778
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "La cabecera se copia con el bloqueo cero ocho, Verificar abono. Escribimos el número de pedido del cliente DEV-90041256. El motivo de pedido es obligatorio: elegimos cero uno cero uno, Mala calidad.",
+   "file": "M04-L04/audio/takes/02_v1.mp3",
+   "dur": 17.26,
+   "slot": 17.76,
+   "start": 19.68,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.76,
+     "src": 35.0,
+     "rate": 0.563
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.7,
+     "dur": 3.4,
+     "rect": [
+      164,
+      411,
+      78,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Capturamos DLM-COM-06, tres piezas, tipo de posición REN, centro DLM1. El precio de veinticinco pesos da setenta y cinco pesos. Grabamos: la devolución 60000267 se ha grabado.",
+   "file": "M04-L04/audio/takes/03_v1.mp3",
+   "dur": 15.65,
+   "slot": 16.15,
+   "start": 37.44,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.15,
+     "src": 45.0,
+     "rate": 1.238
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En VL01N ponemos el puesto de expedición DLM1 y el pedido 60000267, y damos Entrega devoluciones, Crear. En Picking, almacén cero cero cero uno, y damos Contabilizar entrada de mercancías: la entrega de devolución 84000255 se grabó.",
+   "file": "M04-L04/audio/takes/04_v1.mp3",
+   "dur": 21.1,
+   "slot": 21.6,
+   "start": 53.59,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 21.6,
+     "src": 65.0,
+     "rate": 2.546
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.88,
+     "dur": 3.4,
+     "rect": [
+      120,
+      998,
+      76,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 9.42,
+     "dur": 3.4,
+     "rect": [
+      204,
+      221,
+      75,
+      39
+     ],
+     "zoom": true
+    },
+    {
+     "at": 13.52,
+     "dur": 3.4,
+     "rect": [
+      447,
+      90,
+      107,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 19.06,
+     "dur": 3.4,
+     "rect": [
+      183,
+      995,
+      73,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la transacción V.23 escribimos la organización de ventas DLM1 y el documento 60000267, damos Borrar bloqueo de factura, marcamos la línea y damos Borrar bloqueo.",
+   "file": "M04-L04/audio/takes/05_v1.mp3",
+   "dur": 13.82,
+   "slot": 14.32,
+   "start": 75.19,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.32,
+     "src": 120.0,
+     "rate": 2.444
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.34,
+     "dur": 3.4,
+     "rect": [
+      42,
+      182,
+      85,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VF01 facturamos la entrega 84000255. Es un Crédito por devolución de setenta y cinco pesos, y el documento 90041273 se grabó.",
+   "file": "M04-L04/audio/takes/06_v1.mp3",
+   "dur": 13.01,
+   "slot": 13.51,
+   "start": 89.51,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.51,
+     "src": 155.0,
+     "rate": 2.221
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En VA03, Entorno, Visualizar flujo de documentos: devolución, entrega de devolución, entrada de mercancías a libre utilización, crédito por devolución y documento contable. En la vida real, el crédito se ampara con un CFDI de egreso. Esto fue SAR Solutions.",
+   "file": "M04-L04/audio/takes/07_v1.mp3",
+   "dur": 19.66,
+   "slot": 20.16,
+   "start": 103.02,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.16,
+     "src": 185.0,
+     "rate": 1.815
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En VA01 elegimos la clase",
+   "s": 0.0,
+   "e": 5.29
+  },
+  {
+   "text": "Devolución, con área de ventas DLM1, canal diez y",
+   "s": 5.29,
+   "e": 10.19
+  },
+  {
+   "text": "sector cero cero. Damos Crear con referencia, escribimos la",
+   "s": 10.19,
+   "e": 16.08
+  },
+  {
+   "text": "factura 90041256 y damos Tomar.",
+   "s": 16.08,
+   "e": 19.18
+  },
+  {
+   "text": "La cabecera se copia con el bloqueo cero ocho,",
+   "s": 19.68,
+   "e": 23.75
+  },
+  {
+   "text": "Verificar abono. Escribimos el número de pedido del cliente",
+   "s": 23.75,
+   "e": 28.97
+  },
+  {
+   "text": "DEV-90041256. El motivo de pedido es obligatorio: elegimos cero",
+   "s": 28.97,
+   "e": 34.55
+  },
+  {
+   "text": "uno cero uno, Mala calidad.",
+   "s": 34.55,
+   "e": 36.94
+  },
+  {
+   "text": "Capturamos DLM-COM-06, tres piezas, tipo de posición REN, centro",
+   "s": 37.44,
+   "e": 43.23
+  },
+  {
+   "text": "DLM1. El precio de veinticinco pesos da setenta y",
+   "s": 43.23,
+   "e": 47.66
+  },
+  {
+   "text": "cinco pesos. Grabamos: la devolución 60000267 se ha grabado.",
+   "s": 47.66,
+   "e": 53.09
+  },
+  {
+   "text": "En VL01N ponemos el puesto de expedición DLM1 y",
+   "s": 53.59,
+   "e": 57.94
+  },
+  {
+   "text": "el pedido 60000267, y damos Entrega devoluciones, Crear. En",
+   "s": 57.94,
+   "e": 63.4
+  },
+  {
+   "text": "Picking, almacén cero cero cero uno, y damos Contabilizar",
+   "s": 63.4,
+   "e": 68.67
+  },
+  {
+   "text": "entrada de mercancías: la entrega de devolución 84000255 se",
+   "s": 68.67,
+   "e": 74.13
+  },
+  {
+   "text": "grabó.",
+   "s": 74.13,
+   "e": 74.69
+  },
+  {
+   "text": "En la transacción V.23 escribimos la organización de ventas",
+   "s": 75.19,
+   "e": 80.22
+  },
+  {
+   "text": "DLM1 y el documento 60000267, damos Borrar bloqueo de",
+   "s": 80.22,
+   "e": 84.74
+  },
+  {
+   "text": "factura, marcamos la línea y damos Borrar bloqueo.",
+   "s": 84.74,
+   "e": 89.01
+  },
+  {
+   "text": "En VF01 facturamos la entrega 84000255. Es un Crédito",
+   "s": 89.51,
+   "e": 94.98
+  },
+  {
+   "text": "por devolución de setenta y cinco pesos, y el",
+   "s": 94.98,
+   "e": 99.63
+  },
+  {
+   "text": "documento 90041273 se grabó.",
+   "s": 99.63,
+   "e": 102.52
+  },
+  {
+   "text": "En VA03, Entorno, Visualizar flujo de documentos: devolución, entrega",
+   "s": 103.02,
+   "e": 108.38
+  },
+  {
+   "text": "de devolución, entrada de mercancías a libre utilización, crédito",
+   "s": 108.38,
+   "e": 113.43
+  },
+  {
+   "text": "por devolución y documento contable. En la vida real,",
+   "s": 113.43,
+   "e": 117.55
+  },
+  {
+   "text": "el crédito se ampara con un CFDI de egreso.",
+   "s": 117.55,
+   "e": 120.89
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 120.89,
+   "e": 122.68
+  }
+ ]
+}

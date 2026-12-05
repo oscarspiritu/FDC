@@ -1,0 +1,229 @@
+{
+ "id": "M05-L02a",
+ "curso": "Carta Porte",
+ "modulo": "Módulo 5",
+ "titulo": "Embarque con transportista: pedido y entrega",
+ "videoSeg": 67.91,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En VA01 creamos un pedido clase TA. Escribimos como solicitante el cliente 139505 y como número de pedido del cliente CP-TRANSP-01.",
+   "file": "M05-L02a/audio/takes/01_v1.mp3",
+   "dur": 14.86,
+   "slot": 15.36,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.36,
+     "src": 0.0,
+     "rate": 1.302
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "La posición es DLM-COM-08, tres piezas, con el importe PR00 de cuarenta y cinco pesos capturado a mano en este sistema.",
+   "file": "M05-L02a/audio/takes/02_v1.mp3",
+   "dur": 10.37,
+   "slot": 10.87,
+   "start": 15.36,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.87,
+     "src": 20.0,
+     "rate": 1.38
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.91,
+     "dur": 3.4,
+     "rect": [
+      88,
+      627,
+      96,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Datos de posición, Expedición, confirmamos el centro y el puesto de expedición DLM1, la ruta ZDLM01 y el peso bruto de tres punto ciento cincuenta kilos.",
+   "file": "M05-L02a/audio/takes/03_v1.mp3",
+   "dur": 13.58,
+   "slot": 14.08,
+   "start": 26.23,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.08,
+     "src": 35.0,
+     "rate": 1.42
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Grabamos: el pedido estándar 20936 se ha grabado.",
+   "file": "M05-L02a/audio/takes/04_v1.mp3",
+   "dur": 5.74,
+   "slot": 6.24,
+   "start": 40.31,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.24,
+     "src": 55.0,
+     "rate": 2.404
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.0,
+     "dur": 3.4,
+     "rect": [
+      150,
+      996,
+      52,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VL01N, con el pedido 20936, la pestaña Transporte hereda la ruta ZDLM01.",
+   "file": "M05-L02a/audio/takes/05_v1.mp3",
+   "dur": 9.58,
+   "slot": 10.08,
+   "start": 46.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.08,
+     "src": 70.0,
+     "rate": 1.984
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.67,
+     "dur": 3.4,
+     "rect": [
+      196,
+      302,
+      61,
+      30
+     ],
+     "zoom": true
+    },
+    {
+     "at": 8.29,
+     "dur": 3.4,
+     "rect": [
+      513,
+      270,
+      76,
+      38
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ponemos tres piezas en el picking y grabamos: la entrega 80019917 se grabó, todavía sin salida de mercancías. Esto fue SAR Solutions.",
+   "file": "M05-L02a/audio/takes/06_v1.mp3",
+   "dur": 10.78,
+   "slot": 11.28,
+   "start": 56.63,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.28,
+     "src": 90.0,
+     "rate": 2.863
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En VA01 creamos un pedido",
+   "s": 0.0,
+   "e": 5.02
+  },
+  {
+   "text": "clase TA. Escribimos como solicitante el cliente 139505 y",
+   "s": 5.02,
+   "e": 10.41
+  },
+  {
+   "text": "como número de pedido del cliente CP-TRANSP-01.",
+   "s": 10.41,
+   "e": 14.86
+  },
+  {
+   "text": "La posición es DLM-COM-08, tres piezas, con el importe",
+   "s": 15.36,
+   "e": 20.15
+  },
+  {
+   "text": "PR00 de cuarenta y cinco pesos capturado a mano",
+   "s": 20.15,
+   "e": 24.31
+  },
+  {
+   "text": "en este sistema.",
+   "s": 24.31,
+   "e": 25.73
+  },
+  {
+   "text": "En Datos de posición, Expedición, confirmamos el centro y",
+   "s": 26.23,
+   "e": 31.26
+  },
+  {
+   "text": "el puesto de expedición DLM1, la ruta ZDLM01 y",
+   "s": 31.26,
+   "e": 35.31
+  },
+  {
+   "text": "el peso bruto de tres punto ciento cincuenta kilos.",
+   "s": 35.31,
+   "e": 39.81
+  },
+  {
+   "text": "Grabamos: el pedido estándar 20936 se ha grabado.",
+   "s": 40.31,
+   "e": 46.05
+  },
+  {
+   "text": "En VL01N, con el pedido 20936, la pestaña Transporte",
+   "s": 46.55,
+   "e": 53.28
+  },
+  {
+   "text": "hereda la ruta ZDLM01.",
+   "s": 53.28,
+   "e": 56.13
+  },
+  {
+   "text": "Ponemos tres piezas en el picking y grabamos: la",
+   "s": 56.63,
+   "e": 60.58
+  },
+  {
+   "text": "entrega 80019917 se grabó, todavía sin salida de mercancías.",
+   "s": 60.58,
+   "e": 65.52
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 65.52,
+   "e": 67.41
+  }
+ ]
+}

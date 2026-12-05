@@ -1,0 +1,95 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 40.0,
+   "way": [],
+   "hl": [
+    [
+     "DLMPROV06",
+     [
+      131,
+      998,
+      81,
+      32
+     ],
+     true
+    ],
+    [
+     "PLACA-FICT-03",
+     [
+      465,
+      191,
+      127,
+      36
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 40.0,
+   "srcEnd": 60.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 60.0,
+   "srcEnd": 70.0,
+   "way": [],
+   "hl": [
+    [
+     "1736",
+     [
+      190,
+      996,
+      52,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 70.0,
+   "srcEnd": 90.0,
+   "way": [],
+   "hl": [
+    [
+     "Picking",
+     [
+      204,
+      221,
+      75,
+      39
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 90.0,
+   "srcEnd": 120.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 120.0,
+   "srcEnd": 166.1,
+   "way": [],
+   "hl": [
+    [
+     "90041269",
+     [
+      115,
+      999,
+      79,
+      27
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

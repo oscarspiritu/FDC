@@ -1,0 +1,136 @@
+{
+ "id": "M02-L02",
+ "curso": "Carta Porte",
+ "modulo": "Módulo 2",
+ "titulo": "Material peligroso",
+ "videoSeg": 45.51,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Abrimos con MM03 el material DLM-COM-10, Thinner estándar de un litro, con centro DLM1, almacén cero cero cero uno, organización de ventas DLM1 y canal diez.",
+   "file": "M02-L02/audio/takes/01_v1.mp3",
+   "dur": 17.42,
+   "slot": 17.92,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.92,
+     "src": 0.0,
+     "rate": 1.395
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.97,
+     "dur": 3.4,
+     "rect": [
+      953,
+      40,
+      106,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Datos básicos 1 vemos la unidad PI, el peso bruto de cero punto novecientos cincuenta kilos y el neto de cero punto ochocientos setenta.",
+   "file": "M02-L02/audio/takes/02_v1.mp3",
+   "dur": 10.22,
+   "slot": 10.72,
+   "start": 17.92,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.72,
+     "src": 25.0,
+     "rate": 0.933
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la vista de Datos generales del centro, Almacenamiento 1, está el campo Número de sustancia peligrosa, junto con condiciones de temperatura y almacenaje. Aquí se liga el material con su ficha de sustancia peligrosa. En esta empresa de práctica están vacíos. Esto fue SAR Solutions.",
+   "file": "M02-L02/audio/takes/03_v1.mp3",
+   "dur": 16.37,
+   "slot": 16.87,
+   "start": 28.64,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.87,
+     "src": 35.0,
+     "rate": 1.322
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Abrimos con MM03 el material",
+   "s": 0.0,
+   "e": 5.36
+  },
+  {
+   "text": "DLM-COM-10, Thinner estándar de un litro, con centro DLM1,",
+   "s": 5.36,
+   "e": 10.91
+  },
+  {
+   "text": "almacén cero cero cero uno, organización de ventas DLM1",
+   "s": 10.91,
+   "e": 16.18
+  },
+  {
+   "text": "y canal diez.",
+   "s": 16.18,
+   "e": 17.42
+  },
+  {
+   "text": "En Datos básicos 1 vemos la unidad PI, el",
+   "s": 17.92,
+   "e": 20.98
+  },
+  {
+   "text": "peso bruto de cero punto novecientos cincuenta kilos y",
+   "s": 20.98,
+   "e": 25.01
+  },
+  {
+   "text": "el neto de cero punto ochocientos setenta.",
+   "s": 25.01,
+   "e": 28.14
+  },
+  {
+   "text": "En la vista de Datos generales del centro, Almacenamiento",
+   "s": 28.64,
+   "e": 31.98
+  },
+  {
+   "text": "1, está el campo Número de sustancia peligrosa, junto",
+   "s": 31.98,
+   "e": 35.09
+  },
+  {
+   "text": "con condiciones de temperatura y almacenaje. Aquí se liga",
+   "s": 35.09,
+   "e": 38.44
+  },
+  {
+   "text": "el material con su ficha de sustancia peligrosa. En",
+   "s": 38.44,
+   "e": 41.43
+  },
+  {
+   "text": "esta empresa de práctica están vacíos. Esto fue SAR",
+   "s": 41.43,
+   "e": 44.42
+  },
+  {
+   "text": "Solutions.",
+   "s": 44.42,
+   "e": 45.01
+  }
+ ]
+}

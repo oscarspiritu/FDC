@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:08,830
+Bienvenido a SAR Solutions. En VL03N abrimos la entrega
+
+2
+00:00:08,830 --> 00:00:12,830
+80019899 y vamos a la vista de Picking. El
+
+3
+00:00:12,830 --> 00:00:17,870
+destinatario es el cliente 139502, en Monterrey, y la
+
+4
+00:00:17,870 --> 00:00:22,920
+posición sale del centro DLM1, almacén cero cero cero
+
+5
+00:00:22,920 --> 00:00:25,010
+uno: ese es el origen.
+
+6
+00:00:25,510 --> 00:00:31,330
+En la pestaña Transporte vemos la ruta ZDLM01, DLM
+
+7
+00:00:31,330 --> 00:00:33,890
+CDMX-Monterrey camión.
+
+8
+00:00:34,390 --> 00:00:39,440
+Con XD03 consultamos al cliente 139502, en Expedición, Datos
+
+9
+00:00:39,440 --> 00:00:46,010
+generales, Dirección: Avenida Constitución doscientos, código postal sesenta y
+
+10
+00:00:46,010 --> 00:00:50,130
+cuatro mil, Monterrey, Nuevo León. Es el destino.
+
+11
+00:00:50,630 --> 00:00:55,500
+Con SM30, en la vista V_TVRO_COM, damos Visualizar y
+
+12
+00:00:55,500 --> 00:01:01,120
+posicionamos la ruta ZDLM01. Muestra el agente de transporte
+
+13
+00:01:01,120 --> 00:01:05,890
+DLMPROV06 y la distancia de novecientos kilómetros.
+
+14
+00:01:06,390 --> 00:01:10,460
+En VT03N, en el transporte 1734, la pestaña Duración
+
+15
+00:01:10,460 --> 00:01:14,140
+y distancia muestra la distancia en cero: no se
+
+16
+00:01:14,140 --> 00:01:18,840
+calculó automáticamente. La distancia que usa la Carta Porte
+
+17
+00:01:18,840 --> 00:01:21,970
+está en la ruta. Esto fue SAR Solutions.
+

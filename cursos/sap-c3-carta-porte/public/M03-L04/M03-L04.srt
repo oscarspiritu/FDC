@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:08,820
+Bienvenido a SAR Solutions. En VT01N, Crear transporte, ponemos
+
+2
+00:00:08,820 --> 00:00:12,540
+el puesto de planificación DLM1 y la clase de
+
+3
+00:00:12,540 --> 00:00:18,090
+transporte cero cero cero uno, transporte industrial por carretera,
+
+4
+00:00:18,090 --> 00:00:19,250
+y damos Enter.
+
+5
+00:00:19,750 --> 00:00:29,240
+Capturamos el transportista DLMPROV06, el identificador externo PLACA-FICT-02 y
+
+6
+00:00:29,240 --> 00:00:33,330
+la denominación Reparto MTY y GDL.
+
+7
+00:00:33,830 --> 00:00:38,750
+En Planificación de transporte filtramos por la ruta ZDLM01
+
+8
+00:00:38,750 --> 00:00:42,430
+y ejecutamos con F8, con estado de salida de
+
+9
+00:00:42,430 --> 00:00:44,680
+mercancías A: aún no salen.
+
+10
+00:00:45,180 --> 00:00:51,170
+SAP encuentra dos entregas: 80019914 a Guadalajara, cuatro punto
+
+11
+00:00:51,170 --> 00:00:56,320
+cero ochenta kilos, y 80019915 a Monterrey, cinco punto
+
+12
+00:00:56,320 --> 00:01:00,720
+cien kilos. El peso total es nueve punto ciento
+
+13
+00:01:00,720 --> 00:01:02,030
+ochenta kilos.
+
+14
+00:01:02,530 --> 00:01:07,310
+Damos Grabar: se grabó el transporte 1735.
+
+15
+00:01:07,810 --> 00:01:12,220
+En VT03N, en Pasar a, Transportes y entregas, vemos
+
+16
+00:01:12,220 --> 00:01:16,290
+el transporte con sus dos paradas. Esto fue SAR
+
+17
+00:01:16,290 --> 00:01:17,150
+Solutions.
+

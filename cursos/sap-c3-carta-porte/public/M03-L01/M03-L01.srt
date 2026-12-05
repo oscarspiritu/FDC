@@ -1,0 +1,64 @@
+1
+00:00:03,600 --> 00:00:09,840
+Bienvenido a SAR Solutions. En VL01N, Crear entrega, escribimos
+
+2
+00:00:09,840 --> 00:00:14,500
+el puesto de expedición DLM1 y el pedido 20933,
+
+3
+00:00:14,500 --> 00:00:15,890
+y damos Enter.
+
+4
+00:00:16,390 --> 00:00:20,250
+En la pestaña Transporte vemos que la entrega heredó
+
+5
+00:00:20,250 --> 00:00:23,360
+del pedido la ruta ZDLM01, de la Ciudad de
+
+6
+00:00:23,360 --> 00:00:24,770
+México a Monterrey.
+
+7
+00:00:25,270 --> 00:00:28,120
+En Picking escribimos seis piezas en la cantidad de
+
+8
+00:00:28,120 --> 00:00:30,690
+picking y el estado cambia a Picking completo.
+
+9
+00:00:31,190 --> 00:00:35,190
+Damos clic en Contabilizar salida de mercancías. SAP avisa
+
+10
+00:00:35,190 --> 00:00:38,430
+que la entrega 80019916 se grabó, ya con salida
+
+11
+00:00:38,430 --> 00:00:41,330
+de mercancías. Ese es el momento en que la
+
+12
+00:00:41,330 --> 00:00:44,710
+mercancía sale y nace la obligación de amparar el
+
+13
+00:00:44,710 --> 00:00:45,330
+traslado.
+
+14
+00:00:45,830 --> 00:00:52,020
+En VL03N, en Entorno, Flujo de documentos: pedido 20933,
+
+15
+00:00:52,020 --> 00:00:58,330
+entrega 80019916, orden de picking y salida de mercancías
+
+16
+00:00:58,330 --> 00:01:02,200
+4900000610. Esto fue SAR Solutions.
+
