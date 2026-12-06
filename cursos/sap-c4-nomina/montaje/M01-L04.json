@@ -1,0 +1,50 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 15.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 15.0,
+   "srcEnd": 55.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 55.0,
+   "srcEnd": 75.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 75.0,
+   "srcEnd": 95.9,
+   "way": [],
+   "hl": [
+    [
+     "MXTAX",
+     [
+      255,
+      870,
+      64,
+      29
+     ],
+     true
+    ],
+    [
+     "T54C1",
+     [
+      479,
+      890,
+      64,
+      26
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

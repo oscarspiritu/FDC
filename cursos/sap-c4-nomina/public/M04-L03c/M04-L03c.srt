@@ -1,0 +1,128 @@
+1
+00:00:03,600 --> 00:00:08,180
+Bienvenido a SAR Solutions. En Excel, hoja Horas extra,
+
+2
+00:00:08,180 --> 00:00:11,590
+están los datos: la UMA, el tope de cinco
+
+3
+00:00:11,590 --> 00:00:15,590
+UMA, el salario mínimo, el límite de nueve horas
+
+4
+00:00:15,590 --> 00:00:17,500
+dobles y los dos casos.
+
+5
+00:00:18,000 --> 00:00:21,310
+La hora normal es el salario entre ocho: sesenta
+
+6
+00:00:21,310 --> 00:00:24,210
+y dos con cincuenta. El total de la semana
+
+7
+00:00:24,210 --> 00:00:25,180
+es once horas.
+
+8
+00:00:25,680 --> 00:00:29,480
+Con las fórmulas MIN del total y nueve, y
+
+9
+00:00:29,480 --> 00:00:33,640
+MAX del total menos nueve y cero, salen nueve
+
+10
+00:00:33,640 --> 00:00:36,140
+horas dobles y dos triples.
+
+11
+00:00:36,640 --> 00:00:39,640
+Nueve por sesenta y dos con cincuenta por dos:
+
+12
+00:00:39,640 --> 00:00:42,840
+mil ciento veinticinco. Dos por sesenta y dos con
+
+13
+00:00:42,840 --> 00:00:45,980
+cincuenta por tres: trescientos setenta y cinco.
+
+14
+00:00:46,480 --> 00:00:48,950
+En el caso A, el cincuenta por ciento es
+
+15
+00:00:48,950 --> 00:00:51,980
+quinientos sesenta y dos con cincuenta y no llega
+
+16
+00:00:51,980 --> 00:00:54,390
+al tope. En el caso B, el cincuenta por
+
+17
+00:00:54,390 --> 00:00:57,410
+ciento es mil ciento veinticinco, pero el tope es
+
+18
+00:00:57,410 --> 00:01:00,380
+quinientos ochenta y seis con cincuenta y cinco.
+
+19
+00:01:00,880 --> 00:01:04,440
+El gravado es novecientos treinta y siete con cincuenta
+
+20
+00:01:04,440 --> 00:01:07,750
+y dos mil cuatrocientos trece con cuarenta y cinco:
+
+21
+00:01:07,750 --> 00:01:09,500
+las triples siempre gravan.
+
+22
+00:01:10,000 --> 00:01:13,280
+SAP exenta mil ciento veinticinco en el nueve mil
+
+23
+00:01:13,280 --> 00:01:16,970
+ciento veinte; debería ser quinientos sesenta y dos con
+
+24
+00:01:16,970 --> 00:01:21,320
+cincuenta. La diferencia, quinientos sesenta y dos con cincuenta,
+
+25
+00:01:21,320 --> 00:01:22,860
+se va a la base de ISR.
+
+26
+00:01:23,360 --> 00:01:26,460
+Cambiamos el sábado a cero horas: el total es
+
+27
+00:01:26,460 --> 00:01:29,980
+nueve, todo dobles y triples en cero. Deshacemos el
+
+28
+00:01:29,980 --> 00:01:30,460
+cambio.
+
+29
+00:01:30,960 --> 00:01:34,290
+La exención solo aplica dentro de los límites de
+
+30
+00:01:34,290 --> 00:01:37,140
+la ley: tres horas al día, tres veces por
+
+31
+00:01:37,140 --> 00:01:40,550
+semana, y con tope semanal. Revisa siempre la ley
+
+32
+00:01:40,550 --> 00:01:42,770
+vigente. Esto fue SAR Solutions.
+

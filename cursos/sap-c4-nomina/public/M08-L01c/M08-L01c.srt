@@ -1,0 +1,112 @@
+1
+00:00:03,600 --> 00:00:08,730
+Bienvenido a SAR Solutions. En PA30, empleado 99137, periodo
+
+2
+00:00:08,730 --> 00:00:13,090
+del dieciocho al diecinueve de noviembre de dos mil
+
+3
+00:00:13,090 --> 00:00:18,140
+veintiséis, infotipo dos mil uno, subtipo mil, damos Crear.
+
+4
+00:00:18,640 --> 00:00:23,410
+En Crear absentismos, Incapacidad laboral: dos días y dieciséis
+
+5
+00:00:23,410 --> 00:00:27,640
+horas. El número de referencia es obligatorio: FICT cero
+
+6
+00:00:27,640 --> 00:00:28,700
+cero cero dos.
+
+7
+00:00:29,200 --> 00:00:33,140
+Aviso de registro para un pasado de nómina, cálculo
+
+8
+00:00:33,140 --> 00:00:37,700
+retroactivo: la quincena ya estaba cerrada. Enter y Grabar:
+
+9
+00:00:37,700 --> 00:00:38,940
+registro creado.
+
+10
+00:00:39,440 --> 00:00:42,790
+Un primer intento de abrir la simulación falla, porque
+
+11
+00:00:42,790 --> 00:00:45,080
+se coló un salto de línea en el campo
+
+12
+00:00:45,080 --> 00:00:46,690
+de transacción. Se repite.
+
+13
+00:00:47,190 --> 00:00:55,560
+En PC00_M32_CALC_SIMU, área DL, periodo actual, empleado 99137, log,
+
+14
+00:00:55,560 --> 00:01:00,610
+cálculo de SDI y prueba de SDI, damos F8.
+
+15
+00:01:01,110 --> 00:01:04,740
+El 99137 está en Números de personal con éxito;
+
+16
+00:01:04,740 --> 00:01:08,450
+recalcula el veintiuno y el veintidós de dos mil
+
+17
+00:01:08,450 --> 00:01:10,850
+veintiséis, por el retroactivo.
+
+18
+00:01:11,350 --> 00:01:14,930
+En el periodo veintidós, Tratamiento final, vemos el detalle
+
+19
+00:01:14,930 --> 00:01:15,410
+del log.
+
+20
+00:01:15,910 --> 00:01:19,110
+En la tabla de resultados, el bruto, barra uno
+
+21
+00:01:19,110 --> 00:01:22,100
+cero uno, y el salario, barra uno cero dos,
+
+22
+00:01:22,100 --> 00:01:25,500
+son seis mil quinientos: la quincena es siete mil
+
+23
+00:01:25,500 --> 00:01:29,180
+quinientos y se descuentan dos días de quinientos. El
+
+24
+00:01:29,180 --> 00:01:32,450
+SDI es quinientos veinte con cincuenta y cinco.
+
+25
+00:01:32,950 --> 00:01:36,780
+Los días cotizados, de la barra trescientos diez a
+
+26
+00:01:36,780 --> 00:01:41,070
+la trescientos dieciséis, son trece: quince menos dos de
+
+27
+00:01:41,070 --> 00:01:45,430
+incapacidad. Los días trabajados son quince. Esto fue SAR
+
+28
+00:01:45,430 --> 00:01:46,200
+Solutions.
+

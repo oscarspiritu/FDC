@@ -1,0 +1,319 @@
+{
+ "id": "M08-L01c",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 8",
+ "titulo": "Incapacidad en el taller",
+ "videoSeg": 103.1,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En PA30, empleado 99137, periodo del dieciocho al diecinueve de noviembre de dos mil veintiséis, infotipo dos mil uno, subtipo mil, damos Crear.",
+   "file": "M08-L01c/audio/takes/01_v1.mp3",
+   "dur": 14.54,
+   "slot": 15.04,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.04,
+     "src": 0.0,
+     "rate": 1.662
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.49,
+     "dur": 3.4,
+     "rect": [
+      429,
+      137,
+      66,
+      38
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Crear absentismos, Incapacidad laboral: dos días y dieciséis horas. El número de referencia es obligatorio: FICT cero cero cero dos.",
+   "file": "M08-L01c/audio/takes/02_v1.mp3",
+   "dur": 10.06,
+   "slot": 10.56,
+   "start": 15.04,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.56,
+     "src": 25.0,
+     "rate": 1.42
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Aviso de registro para un pasado de nómina, cálculo retroactivo: la quincena ya estaba cerrada. Enter y Grabar: registro creado.",
+   "file": "M08-L01c/audio/takes/03_v1.mp3",
+   "dur": 9.74,
+   "slot": 10.24,
+   "start": 25.6,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.24,
+     "src": 40.0,
+     "rate": 1.465
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Un primer intento de abrir la simulación falla, porque se coló un salto de línea en el campo de transacción. Se repite.",
+   "file": "M08-L01c/audio/takes/04_v1.mp3",
+   "dur": 7.25,
+   "slot": 7.75,
+   "start": 35.84,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.75,
+     "src": 55.0,
+     "rate": 1.29
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PC00_M32_CALC_SIMU, área DL, periodo actual, empleado 99137, log, cálculo de SDI y prueba de SDI, damos F8.",
+   "file": "M08-L01c/audio/takes/05_v1.mp3",
+   "dur": 13.42,
+   "slot": 13.92,
+   "start": 43.59,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.92,
+     "src": 65.0,
+     "rate": 1.078
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El 99137 está en Números de personal con éxito; recalcula el veintiuno y el veintidós de dos mil veintiséis, por el retroactivo.",
+   "file": "M08-L01c/audio/takes/06_v1.mp3",
+   "dur": 9.74,
+   "slot": 10.24,
+   "start": 57.51,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.24,
+     "src": 80.0,
+     "rate": 1.465
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      837,
+      512,
+      55,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el periodo veintidós, Tratamiento final, vemos el detalle del log.",
+   "file": "M08-L01c/audio/takes/07_v1.mp3",
+   "dur": 4.06,
+   "slot": 4.56,
+   "start": 67.75,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.56,
+     "src": 95.0,
+     "rate": 3.289
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la tabla de resultados, el bruto, barra uno cero uno, y el salario, barra uno cero dos, son seis mil quinientos: la quincena es siete mil quinientos y se descuentan dos días de quinientos. El SDI es quinientos veinte con cincuenta y cinco.",
+   "file": "M08-L01c/audio/takes/08_v1.mp3",
+   "dur": 16.54,
+   "slot": 17.04,
+   "start": 72.31,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.04,
+     "src": 110.0,
+     "rate": 1.467
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Los días cotizados, de la barra trescientos diez a la trescientos dieciséis, son trece: quince menos dos de incapacidad. Los días trabajados son quince. Esto fue SAR Solutions.",
+   "file": "M08-L01c/audio/takes/09_v1.mp3",
+   "dur": 13.25,
+   "slot": 13.75,
+   "start": 89.35,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.75,
+     "src": 135.0,
+     "rate": 1.215
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En PA30, empleado 99137, periodo",
+   "s": 0.0,
+   "e": 5.13
+  },
+  {
+   "text": "del dieciocho al diecinueve de noviembre de dos mil",
+   "s": 5.13,
+   "e": 9.49
+  },
+  {
+   "text": "veintiséis, infotipo dos mil uno, subtipo mil, damos Crear.",
+   "s": 9.49,
+   "e": 14.54
+  },
+  {
+   "text": "En Crear absentismos, Incapacidad laboral: dos días y dieciséis",
+   "s": 15.04,
+   "e": 19.81
+  },
+  {
+   "text": "horas. El número de referencia es obligatorio: FICT cero",
+   "s": 19.81,
+   "e": 24.04
+  },
+  {
+   "text": "cero cero dos.",
+   "s": 24.04,
+   "e": 25.1
+  },
+  {
+   "text": "Aviso de registro para un pasado de nómina, cálculo",
+   "s": 25.6,
+   "e": 29.54
+  },
+  {
+   "text": "retroactivo: la quincena ya estaba cerrada. Enter y Grabar:",
+   "s": 29.54,
+   "e": 34.1
+  },
+  {
+   "text": "registro creado.",
+   "s": 34.1,
+   "e": 35.34
+  },
+  {
+   "text": "Un primer intento de abrir la simulación falla, porque",
+   "s": 35.84,
+   "e": 39.19
+  },
+  {
+   "text": "se coló un salto de línea en el campo",
+   "s": 39.19,
+   "e": 41.48
+  },
+  {
+   "text": "de transacción. Se repite.",
+   "s": 41.48,
+   "e": 43.09
+  },
+  {
+   "text": "En PC00_M32_CALC_SIMU, área DL, periodo actual, empleado 99137, log,",
+   "s": 43.59,
+   "e": 51.96
+  },
+  {
+   "text": "cálculo de SDI y prueba de SDI, damos F8.",
+   "s": 51.96,
+   "e": 57.01
+  },
+  {
+   "text": "El 99137 está en Números de personal con éxito;",
+   "s": 57.51,
+   "e": 61.14
+  },
+  {
+   "text": "recalcula el veintiuno y el veintidós de dos mil",
+   "s": 61.14,
+   "e": 64.85
+  },
+  {
+   "text": "veintiséis, por el retroactivo.",
+   "s": 64.85,
+   "e": 67.25
+  },
+  {
+   "text": "En el periodo veintidós, Tratamiento final, vemos el detalle",
+   "s": 67.75,
+   "e": 71.33
+  },
+  {
+   "text": "del log.",
+   "s": 71.33,
+   "e": 71.81
+  },
+  {
+   "text": "En la tabla de resultados, el bruto, barra uno",
+   "s": 72.31,
+   "e": 75.51
+  },
+  {
+   "text": "cero uno, y el salario, barra uno cero dos,",
+   "s": 75.51,
+   "e": 78.5
+  },
+  {
+   "text": "son seis mil quinientos: la quincena es siete mil",
+   "s": 78.5,
+   "e": 81.9
+  },
+  {
+   "text": "quinientos y se descuentan dos días de quinientos. El",
+   "s": 81.9,
+   "e": 85.58
+  },
+  {
+   "text": "SDI es quinientos veinte con cincuenta y cinco.",
+   "s": 85.58,
+   "e": 88.85
+  },
+  {
+   "text": "Los días cotizados, de la barra trescientos diez a",
+   "s": 89.35,
+   "e": 93.18
+  },
+  {
+   "text": "la trescientos dieciséis, son trece: quince menos dos de",
+   "s": 93.18,
+   "e": 97.47
+  },
+  {
+   "text": "incapacidad. Los días trabajados son quince. Esto fue SAR",
+   "s": 97.47,
+   "e": 101.83
+  },
+  {
+   "text": "Solutions.",
+   "s": 101.83,
+   "e": 102.6
+  }
+ ]
+}

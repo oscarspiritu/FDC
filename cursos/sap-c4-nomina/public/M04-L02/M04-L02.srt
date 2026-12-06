@@ -1,0 +1,56 @@
+1
+00:00:03,600 --> 00:00:08,650
+Bienvenido a SAR Solutions. En PA30, empleado 99137, periodo
+
+2
+00:00:08,650 --> 00:00:12,110
+del nueve al diez de noviembre de dos mil
+
+3
+00:00:12,110 --> 00:00:15,980
+veintiséis, infotipo dos mil uno, subtipo mil.
+
+4
+00:00:16,480 --> 00:00:20,770
+En Crear absentismos, Incapacidad laboral, ponemos dos días de
+
+5
+00:00:20,770 --> 00:00:25,000
+absentismo. El número de referencia es obligatorio: usamos un
+
+6
+00:00:25,000 --> 00:00:28,390
+folio ficticio, FICT cero cero cero uno. Aviso de
+
+7
+00:00:28,390 --> 00:00:31,020
+cálculo retroactivo y registro creado.
+
+8
+00:00:31,520 --> 00:00:37,500
+En PC00_M32_CALC_SIMU, con DL, el empleado, log y prueba
+
+9
+00:00:37,500 --> 00:00:40,380
+de SDI, simulamos de nuevo.
+
+10
+00:00:40,880 --> 00:00:44,550
+En el log, Seguridad Social, MXSI, Salida. El salario,
+
+11
+00:00:44,550 --> 00:00:47,330
+barra uno cero dos, es seis mil. Los días
+
+12
+00:00:47,330 --> 00:00:51,330
+de incapacidad, barra trescientos dieciocho, son dos, y los
+
+13
+00:00:51,330 --> 00:00:55,410
+días cotizados bajan; por ejemplo, la barra trescientos once
+
+14
+00:00:55,410 --> 00:00:57,580
+da doce. Esto fue SAR Solutions.
+

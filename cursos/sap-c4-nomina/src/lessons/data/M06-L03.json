@@ -1,0 +1,238 @@
+{
+ "id": "M06-L03",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 6",
+ "titulo": "Subsidio rechazado por el PAC",
+ "videoSeg": 75.43,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Esta práctica es en el portal de pruebas. En el borrador del grupo, el recibo de la trabajadora de prueba tiene percepciones, deducciones y Otro pago cero cero dos en cero.",
+   "file": "M06-L03/audio/takes/01_v1.mp3",
+   "dur": 13.25,
+   "slot": 13.75,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.75,
+     "src": 0.0,
+     "rate": 0.727
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Editamos Otro pago: ponemos importe de quinientos pesos y subsidio causado en cero, y damos Guardar cambios. El total sube a siete mil cuatrocientos siete con cincuenta y tres.",
+   "file": "M06-L03/audio/takes/02_v1.mp3",
+   "dur": 11.66,
+   "slot": 12.16,
+   "start": 13.75,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.16,
+     "src": 10.0,
+     "rate": 1.234
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Guardar y revisar, Generar grupo de nóminas, Generar. La revisión muestra otros pagos de quinientos y total de siete mil cuatrocientos siete con cincuenta y tres.",
+   "file": "M06-L03/audio/takes/03_v1.mp3",
+   "dur": 10.06,
+   "slot": 10.56,
+   "start": 25.91,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.56,
+     "src": 25.0,
+     "rate": 1.894
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Historial, Actualizar y expandir: estatus Con errores. En el folio dos: la solicitud no es válida; el monto no puede ser mayor que el subsidio. Error al timbrar.",
+   "file": "M06-L03/audio/takes/04_v1.mp3",
+   "dur": 11.9,
+   "slot": 12.4,
+   "start": 36.47,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.4,
+     "src": 45.0,
+     "rate": 2.016
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con el lápiz editamos Otro pago cero cero dos: importe cero. Guardar cambios. El total vuelve a seis mil novecientos siete con cincuenta y tres.",
+   "file": "M06-L03/audio/takes/05_v1.mp3",
+   "dur": 9.5,
+   "slot": 10.0,
+   "start": 48.87,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.0,
+     "src": 70.0,
+     "rate": 2.5
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Guardar y revisar, Generar: confirmamos el timbrado de un recibo por seis mil novecientos siete con cincuenta y tres.",
+   "file": "M06-L03/audio/takes/06_v1.mp3",
+   "dur": 7.18,
+   "slot": 7.68,
+   "start": 58.87,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.68,
+     "src": 95.0,
+     "rate": 3.255
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Historial, Actualizar: Timbrado completo, folio dos, emitido correctamente. Esto fue SAR Solutions.",
+   "file": "M06-L03/audio/takes/07_v1.mp3",
+   "dur": 8.38,
+   "slot": 8.88,
+   "start": 66.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.88,
+     "src": 120.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Esta práctica es en el",
+   "s": 0.0,
+   "e": 3.36
+  },
+  {
+   "text": "portal de pruebas. En el borrador del grupo, el",
+   "s": 3.36,
+   "e": 6.52
+  },
+  {
+   "text": "recibo de la trabajadora de prueba tiene percepciones, deducciones",
+   "s": 6.52,
+   "e": 10.96
+  },
+  {
+   "text": "y Otro pago cero cero dos en cero.",
+   "s": 10.96,
+   "e": 13.25
+  },
+  {
+   "text": "Editamos Otro pago: ponemos importe de quinientos pesos y",
+   "s": 13.75,
+   "e": 17.59
+  },
+  {
+   "text": "subsidio causado en cero, y damos Guardar cambios. El",
+   "s": 17.59,
+   "e": 21.16
+  },
+  {
+   "text": "total sube a siete mil cuatrocientos siete con cincuenta",
+   "s": 21.16,
+   "e": 24.94
+  },
+  {
+   "text": "y tres.",
+   "s": 24.94,
+   "e": 25.41
+  },
+  {
+   "text": "Guardar y revisar, Generar grupo de nóminas, Generar. La",
+   "s": 25.91,
+   "e": 29.43
+  },
+  {
+   "text": "revisión muestra otros pagos de quinientos y total de",
+   "s": 29.43,
+   "e": 32.76
+  },
+  {
+   "text": "siete mil cuatrocientos siete con cincuenta y tres.",
+   "s": 32.76,
+   "e": 35.97
+  },
+  {
+   "text": "En Historial, Actualizar y expandir: estatus Con errores. En",
+   "s": 36.47,
+   "e": 40.9
+  },
+  {
+   "text": "el folio dos: la solicitud no es válida; el",
+   "s": 40.9,
+   "e": 44.08
+  },
+  {
+   "text": "monto no puede ser mayor que el subsidio. Error",
+   "s": 44.08,
+   "e": 47.56
+  },
+  {
+   "text": "al timbrar.",
+   "s": 47.56,
+   "e": 48.37
+  },
+  {
+   "text": "Con el lápiz editamos Otro pago cero cero dos:",
+   "s": 48.87,
+   "e": 51.95
+  },
+  {
+   "text": "importe cero. Guardar cambios. El total vuelve a seis",
+   "s": 51.95,
+   "e": 55.49
+  },
+  {
+   "text": "mil novecientos siete con cincuenta y tres.",
+   "s": 55.49,
+   "e": 58.37
+  },
+  {
+   "text": "Guardar y revisar, Generar: confirmamos el timbrado de un",
+   "s": 58.87,
+   "e": 62.43
+  },
+  {
+   "text": "recibo por seis mil novecientos siete con cincuenta y",
+   "s": 62.43,
+   "e": 65.74
+  },
+  {
+   "text": "tres.",
+   "s": 65.74,
+   "e": 66.05
+  },
+  {
+   "text": "En Historial, Actualizar: Timbrado completo, folio dos, emitido correctamente.",
+   "s": 66.55,
+   "e": 73.02
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 73.02,
+   "e": 74.93
+  }
+ ]
+}

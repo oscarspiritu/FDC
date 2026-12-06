@@ -1,0 +1,51 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 20.0,
+   "way": [],
+   "hl": [
+    [
+     "99137",
+     [
+      301,
+      357,
+      63,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 20.0,
+   "srcEnd": 45.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 45.0,
+   "srcEnd": 75.0,
+   "way": [],
+   "hl": [
+    [
+     "MXTAX",
+     [
+      231,
+      705,
+      90,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 75.0,
+   "srcEnd": 136.3,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

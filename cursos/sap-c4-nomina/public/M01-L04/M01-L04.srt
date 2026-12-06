@@ -1,0 +1,72 @@
+1
+00:00:03,600 --> 00:00:09,060
+Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU capturamos el área
+
+2
+00:00:09,060 --> 00:00:12,670
+DL, el periodo actual y el número de personal
+
+3
+00:00:12,670 --> 00:00:18,060
+99137. Marcamos Visualizar log, Cálculo de salario diario integrado
+
+4
+00:00:18,060 --> 00:00:19,340
+y Prueba de SDI.
+
+5
+00:00:19,840 --> 00:00:23,200
+Con F8 vemos el árbol del log. El empleado
+
+6
+00:00:23,200 --> 00:00:27,750
+aparece en Números de personal rechazados. Los pasos son:
+
+7
+00:00:27,750 --> 00:00:32,230
+datos básicos, lectura de pagos y deducciones, tiempos y
+
+8
+00:00:32,230 --> 00:00:35,900
+Seguridad Social, con el cálculo del SDI y las
+
+9
+00:00:35,900 --> 00:00:37,100
+bases del IMSS.
+
+10
+00:00:37,600 --> 00:00:41,120
+En Cálculo de provisiones, damos Salida. La tabla IT
+
+11
+00:00:41,120 --> 00:00:44,230
+muestra el bruto total, barra uno cero uno, de
+
+12
+00:00:44,230 --> 00:00:48,080
+siete mil quinientos, el salario de siete mil quinientos,
+
+13
+00:00:48,080 --> 00:00:51,330
+quince días activos y la provisión de aguinaldo.
+
+14
+00:00:51,830 --> 00:00:56,050
+En Cálculo de impuestos, MXTAX, aparece un error en
+
+15
+00:00:56,050 --> 00:00:59,620
+rojo: sin entrada en la tabla T54C1 para el
+
+16
+00:00:59,620 --> 00:01:04,670
+argumento cero cero, cero dos, dos mil veintiséis, veintiuno,
+
+17
+00:01:04,670 --> 00:01:08,150
+M. Ese error es la causa del rechazo. Esto
+
+18
+00:01:08,150 --> 00:01:09,640
+fue SAR Solutions.
+

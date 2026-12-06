@@ -1,0 +1,91 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 23.0,
+   "way": [],
+   "hl": [
+    [
+     "99138",
+     [
+      430,
+      138,
+      64,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 23.0,
+   "srcEnd": 55.0,
+   "way": [],
+   "hl": [
+    [
+     "99138",
+     [
+      104,
+      237,
+      61,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 55.0,
+   "srcEnd": 75.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 75.0,
+   "srcEnd": 115.0,
+   "way": [],
+   "hl": [
+    [
+     "99138",
+     [
+      826,
+      510,
+      55,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 115.0,
+   "srcEnd": 145.0,
+   "way": [],
+   "hl": [
+    [
+     "99137",
+     [
+      102,
+      237,
+      61,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 145.0,
+   "srcEnd": 170.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 170.0,
+   "srcEnd": 196.1,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

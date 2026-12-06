@@ -1,0 +1,384 @@
+{
+ "id": "M06-L01",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 6",
+ "titulo": "Deducciones que no cuadran",
+ "videoSeg": 108.68,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo cero cero catorce, resumen: los descuentos actuales son la despensa, mil trescientos, y el seis mil doscientos uno, por ciento cincuenta.",
+   "file": "M06-L01/audio/takes/01_v1.mp3",
+   "dur": 15.74,
+   "slot": 16.24,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.24,
+     "src": 0.0,
+     "rate": 0.924
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.24,
+     "dur": 3.4,
+     "rect": [
+      429,
+      138,
+      66,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Creamos otro cero cero catorce: seis mil doscientos dos, Deducción con demora, del dieciséis al treinta de noviembre, por veinte mil pesos. Grabamos; el aviso dice que el periodo está en corrección.",
+   "file": "M06-L01/audio/takes/02_v1.mp3",
+   "dur": 12.77,
+   "slot": 13.27,
+   "start": 16.24,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.27,
+     "src": 15.0,
+     "rate": 2.261
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PC00_M32_CALC_SIMU capturamos el empleado 99137, periodo actual y Visualizar log, y ejecutamos.",
+   "file": "M06-L01/audio/takes/03_v1.mp3",
+   "dur": 9.74,
+   "slot": 10.24,
+   "start": 29.51,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.24,
+     "src": 45.0,
+     "rate": 1.465
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.07,
+     "dur": 3.4,
+     "rect": [
+      103,
+      237,
+      62,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el log aparece una advertencia de que las deducciones no se tomaron en el ciclo. En la tabla DDNTK: el seis mil doscientos dos, ocho mil seiscientos cuarenta y uno con cincuenta y ocho, no tomado.",
+   "file": "M06-L01/audio/takes/04_v1.mp3",
+   "dur": 12.46,
+   "slot": 12.96,
+   "start": 39.75,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.96,
+     "src": 60.0,
+     "rate": 1.543
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.61,
+     "dur": 3.4,
+     "rect": [
+      406,
+      255,
+      58,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Tratamiento final, RT: la transferencia, barra quinientos sesenta, es doscientos cincuenta y ocho con cincuenta, y el seis mil doscientos dos descuenta once mil trescientos cincuenta y ocho con cuarenta y dos, no veinte mil. No cuadra.",
+   "file": "M06-L01/audio/takes/05_v1.mp3",
+   "dur": 14.54,
+   "slot": 15.04,
+   "start": 52.71,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.04,
+     "src": 80.0,
+     "rate": 2.66
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En las tablas ARRRS y DDNTK, el seis mil doscientos dos, de ocho mil seiscientos cuarenta y uno con cincuenta y ocho, pasa como adeudo a la siguiente quincena.",
+   "file": "M06-L01/audio/takes/06_v1.mp3",
+   "dur": 9.26,
+   "slot": 9.76,
+   "start": 67.75,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.76,
+     "src": 120.0,
+     "rate": 2.049
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.42,
+     "dur": 3.4,
+     "rect": [
+      99,
+      219,
+      60,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En PA30, modificamos el seis mil doscientos dos como un préstamo en cuatro quincenas: cinco mil pesos hasta el quince de enero de dos mil veintisiete. Grabamos.",
+   "file": "M06-L01/audio/takes/07_v1.mp3",
+   "dur": 10.37,
+   "slot": 10.87,
+   "start": 77.51,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.87,
+     "src": 140.0,
+     "rate": 3.22
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Corremos otra vez la simulación con log.",
+   "file": "M06-L01/audio/takes/08_v1.mp3",
+   "dur": 2.62,
+   "slot": 3.12,
+   "start": 88.38,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 3.12,
+     "src": 175.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ahora, en la RT, la transferencia es seis mil seiscientos diecisiete y el seis mil doscientos dos descuenta cinco mil pesos. Cuadra.",
+   "file": "M06-L01/audio/takes/09_v1.mp3",
+   "dur": 9.41,
+   "slot": 9.91,
+   "start": 91.5,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.91,
+     "src": 200.0,
+     "rate": 3.532
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En ARRRS y DDNTK: no existen entradas en esta tabla. Esto fue SAR Solutions.",
+   "file": "M06-L01/audio/takes/10_v1.mp3",
+   "dur": 6.77,
+   "slot": 7.27,
+   "start": 101.41,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.27,
+     "src": 235.0,
+     "rate": 3.961
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo",
+   "s": 0.0,
+   "e": 4.9
+  },
+  {
+   "text": "cero cero catorce, resumen: los descuentos actuales son la",
+   "s": 4.9,
+   "e": 9.56
+  },
+  {
+   "text": "despensa, mil trescientos, y el seis mil doscientos uno,",
+   "s": 9.56,
+   "e": 14.05
+  },
+  {
+   "text": "por ciento cincuenta.",
+   "s": 14.05,
+   "e": 15.74
+  },
+  {
+   "text": "Creamos otro cero cero catorce: seis mil doscientos dos,",
+   "s": 16.24,
+   "e": 19.91
+  },
+  {
+   "text": "Deducción con demora, del dieciséis al treinta de noviembre,",
+   "s": 19.91,
+   "e": 23.84
+  },
+  {
+   "text": "por veinte mil pesos. Grabamos; el aviso dice que",
+   "s": 23.84,
+   "e": 27.05
+  },
+  {
+   "text": "el periodo está en corrección.",
+   "s": 27.05,
+   "e": 29.01
+  },
+  {
+   "text": "En PC00_M32_CALC_SIMU capturamos el empleado 99137, periodo actual y",
+   "s": 29.51,
+   "e": 36.34
+  },
+  {
+   "text": "Visualizar log, y ejecutamos.",
+   "s": 36.34,
+   "e": 39.25
+  },
+  {
+   "text": "En el log aparece una advertencia de que las",
+   "s": 39.75,
+   "e": 42.56
+  },
+  {
+   "text": "deducciones no se tomaron en el ciclo. En la",
+   "s": 42.56,
+   "e": 45.37
+  },
+  {
+   "text": "tabla DDNTK: el seis mil doscientos dos, ocho mil",
+   "s": 45.37,
+   "e": 48.5
+  },
+  {
+   "text": "seiscientos cuarenta y uno con cincuenta y ocho, no",
+   "s": 48.5,
+   "e": 51.76
+  },
+  {
+   "text": "tomado.",
+   "s": 51.76,
+   "e": 52.21
+  },
+  {
+   "text": "En Tratamiento final, RT: la transferencia, barra quinientos sesenta,",
+   "s": 52.71,
+   "e": 57.0
+  },
+  {
+   "text": "es doscientos cincuenta y ocho con cincuenta, y el",
+   "s": 57.0,
+   "e": 60.1
+  },
+  {
+   "text": "seis mil doscientos dos descuenta once mil trescientos cincuenta",
+   "s": 60.1,
+   "e": 64.08
+  },
+  {
+   "text": "y ocho con cuarenta y dos, no veinte mil.",
+   "s": 64.08,
+   "e": 66.63
+  },
+  {
+   "text": "No cuadra.",
+   "s": 66.63,
+   "e": 67.25
+  },
+  {
+   "text": "En las tablas ARRRS y DDNTK, el seis mil",
+   "s": 67.75,
+   "e": 70.12
+  },
+  {
+   "text": "doscientos dos, de ocho mil seiscientos cuarenta y uno",
+   "s": 70.12,
+   "e": 73.33
+  },
+  {
+   "text": "con cincuenta y ocho, pasa como adeudo a la",
+   "s": 73.33,
+   "e": 75.88
+  },
+  {
+   "text": "siguiente quincena.",
+   "s": 75.88,
+   "e": 77.01
+  },
+  {
+   "text": "En PA30, modificamos el seis mil doscientos dos como",
+   "s": 77.51,
+   "e": 80.92
+  },
+  {
+   "text": "un préstamo en cuatro quincenas: cinco mil pesos hasta",
+   "s": 80.92,
+   "e": 84.47
+  },
+  {
+   "text": "el quince de enero de dos mil veintisiete. Grabamos.",
+   "s": 84.47,
+   "e": 87.88
+  },
+  {
+   "text": "Corremos otra vez la simulación con log.",
+   "s": 88.38,
+   "e": 91.0
+  },
+  {
+   "text": "Ahora, en la RT, la transferencia es seis mil",
+   "s": 91.5,
+   "e": 94.76
+  },
+  {
+   "text": "seiscientos diecisiete y el seis mil doscientos dos descuenta",
+   "s": 94.76,
+   "e": 99.17
+  },
+  {
+   "text": "cinco mil pesos. Cuadra.",
+   "s": 99.17,
+   "e": 100.91
+  },
+  {
+   "text": "En ARRRS y DDNTK: no existen entradas en esta",
+   "s": 101.41,
+   "e": 105.47
+  },
+  {
+   "text": "tabla. Esto fue SAR Solutions.",
+   "s": 105.47,
+   "e": 108.18
+  }
+ ]
+}

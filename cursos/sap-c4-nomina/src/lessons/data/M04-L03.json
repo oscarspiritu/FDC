@@ -1,0 +1,261 @@
+{
+ "id": "M04-L03",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 4",
+ "titulo": "Horas extra",
+ "videoSeg": 82.12,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo dos mil diez, subtipo nueve mil ciento veinte, periodo diez de noviembre de dos mil veintiséis. Damos Crear.",
+   "file": "M04-L03/audio/takes/01_v1.mp3",
+   "dur": 13.34,
+   "slot": 13.84,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.84,
+     "src": 0.0,
+     "rate": 0.723
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.21,
+     "dur": 3.4,
+     "rect": [
+      429,
+      137,
+      66,
+      35
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Crear recibos de salarios ponemos nueve horas. El aviso de pasado de nómina, con cálculo retroactivo, es normal. Grabamos.",
+   "file": "M04-L03/audio/takes/02_v1.mp3",
+   "dur": 9.5,
+   "slot": 10.0,
+   "start": 13.84,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.0,
+     "src": 10.0,
+     "rate": 1.5
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Otra vez PA30, ahora subtipo nueve mil ciento treinta, periodo once de noviembre, y Crear.",
+   "file": "M04-L03/audio/takes/03_v1.mp3",
+   "dur": 7.97,
+   "slot": 8.47,
+   "start": 23.84,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.47,
+     "src": 25.0,
+     "rate": 1.181
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ponemos dos horas y grabamos: registro creado.",
+   "file": "M04-L03/audio/takes/04_v1.mp3",
+   "dur": 4.13,
+   "slot": 4.63,
+   "start": 32.31,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.63,
+     "src": 35.0,
+     "rate": 3.24
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PC00_M32_CALC_SIMU, con DL, el empleado, proceso de test, log, y Cálculo de SDI con Prueba de SDI, damos Ejecutar.",
+   "file": "M04-L03/audio/takes/05_v1.mp3",
+   "dur": 12.53,
+   "slot": 13.03,
+   "start": 36.94,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.03,
+     "src": 50.0,
+     "rate": 1.151
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El log dice un empleado procesado correctamente, periodo veintiuno de dos mil veintiséis. En Tratamiento final, PRINT NP RT, Salida.",
+   "file": "M04-L03/audio/takes/06_v1.mp3",
+   "dur": 9.74,
+   "slot": 10.24,
+   "start": 49.97,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.24,
+     "src": 65.0,
+     "rate": 1.465
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Arriba, el bruto total, barra uno cero uno, es nueve mil.",
+   "file": "M04-L03/audio/takes/07_v1.mp3",
+   "dur": 4.13,
+   "slot": 4.63,
+   "start": 60.21,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.63,
+     "src": 80.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Abajo: concepto nueve mil ciento veinte, Horas extra, ciento veinticinco por nueve horas, mil ciento veinticinco; y nueve mil ciento treinta, Horas extra, ciento ochenta y siete con cincuenta por dos horas, trescientos setenta y cinco. Esto fue SAR Solutions.",
+   "file": "M04-L03/audio/takes/08_v1.mp3",
+   "dur": 16.78,
+   "slot": 17.28,
+   "start": 64.84,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.28,
+     "src": 100.0,
+     "rate": 0.885
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo",
+   "s": 0.0,
+   "e": 4.84
+  },
+  {
+   "text": "dos mil diez, subtipo nueve mil ciento veinte, periodo",
+   "s": 4.84,
+   "e": 9.13
+  },
+  {
+   "text": "diez de noviembre de dos mil veintiséis. Damos Crear.",
+   "s": 9.13,
+   "e": 13.34
+  },
+  {
+   "text": "En Crear recibos de salarios ponemos nueve horas. El",
+   "s": 13.84,
+   "e": 17.86
+  },
+  {
+   "text": "aviso de pasado de nómina, con cálculo retroactivo, es",
+   "s": 17.86,
+   "e": 22.03
+  },
+  {
+   "text": "normal. Grabamos.",
+   "s": 22.03,
+   "e": 23.34
+  },
+  {
+   "text": "Otra vez PA30, ahora subtipo nueve mil ciento treinta,",
+   "s": 23.84,
+   "e": 28.68
+  },
+  {
+   "text": "periodo once de noviembre, y Crear.",
+   "s": 28.68,
+   "e": 31.81
+  },
+  {
+   "text": "Ponemos dos horas y grabamos: registro creado.",
+   "s": 32.31,
+   "e": 36.44
+  },
+  {
+   "text": "En PC00_M32_CALC_SIMU, con DL, el empleado, proceso de test,",
+   "s": 36.94,
+   "e": 43.48
+  },
+  {
+   "text": "log, y Cálculo de SDI con Prueba de SDI,",
+   "s": 43.48,
+   "e": 47.84
+  },
+  {
+   "text": "damos Ejecutar.",
+   "s": 47.84,
+   "e": 49.47
+  },
+  {
+   "text": "El log dice un empleado procesado correctamente, periodo veintiuno",
+   "s": 49.97,
+   "e": 54.91
+  },
+  {
+   "text": "de dos mil veintiséis. En Tratamiento final, PRINT NP",
+   "s": 54.91,
+   "e": 58.89
+  },
+  {
+   "text": "RT, Salida.",
+   "s": 58.89,
+   "e": 59.71
+  },
+  {
+   "text": "Arriba, el bruto total, barra uno cero uno, es",
+   "s": 60.21,
+   "e": 63.6
+  },
+  {
+   "text": "nueve mil.",
+   "s": 63.6,
+   "e": 64.34
+  },
+  {
+   "text": "Abajo: concepto nueve mil ciento veinte, Horas extra, ciento",
+   "s": 64.84,
+   "e": 68.79
+  },
+  {
+   "text": "veinticinco por nueve horas, mil ciento veinticinco; y nueve",
+   "s": 68.79,
+   "e": 72.74
+  },
+  {
+   "text": "mil ciento treinta, Horas extra, ciento ochenta y siete",
+   "s": 72.74,
+   "e": 76.36
+  },
+  {
+   "text": "con cincuenta por dos horas, trescientos setenta y cinco.",
+   "s": 76.36,
+   "e": 80.11
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 80.11,
+   "e": 81.62
+  }
+ ]
+}

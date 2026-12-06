@@ -1,0 +1,140 @@
+1
+00:00:03,600 --> 00:00:08,040
+Bienvenido a SAR Solutions. En SM30, vista V_T511P, Visualizar,
+
+2
+00:00:08,040 --> 00:00:11,500
+con agrupación de países treinta y dos, están las
+
+3
+00:00:11,500 --> 00:00:15,100
+constantes de nómina. La fila UMA, Unidad de Medida
+
+4
+00:00:15,100 --> 00:00:18,620
+y Actualización, del primero de febrero de dos mil
+
+5
+00:00:18,620 --> 00:00:22,080
+veintiséis al treinta y uno de diciembre de nueve
+
+6
+00:00:22,080 --> 00:00:26,240
+mil novecientos noventa y nueve, vale ciento diecisiete con
+
+7
+00:00:26,240 --> 00:00:27,650
+treinta y uno pesos.
+
+8
+00:00:28,150 --> 00:00:33,020
+En PC00_M32_CALC_SIMU capturamos el empleado 99137, el motivo AG
+
+9
+00:00:33,020 --> 00:00:37,520
+cero uno, liquidación especial A, uno, catorce de noviembre
+
+10
+00:00:37,520 --> 00:00:40,940
+de dos mil veintiséis, proceso de test y log.
+
+11
+00:00:40,940 --> 00:00:44,680
+Al teclear el identificador se abre un momento la
+
+12
+00:00:44,680 --> 00:00:47,570
+ayuda del tipo de nómina y se elige A.
+
+13
+00:00:48,070 --> 00:00:51,110
+El log dice un empleado correcto y un aviso
+
+14
+00:00:51,110 --> 00:00:53,720
+de que la fecha de pago es inferior a
+
+15
+00:00:53,720 --> 00:00:57,320
+la del último cálculo, normal en una simulación. En
+
+16
+00:00:57,320 --> 00:01:01,070
+Pago de nómina extra, Tratamiento final, PRINT NP RT,
+
+17
+00:01:01,070 --> 00:01:01,560
+Salida.
+
+18
+00:01:02,060 --> 00:01:05,180
+La RT trae el aguinaldo de siete mil quinientos,
+
+19
+00:01:05,180 --> 00:01:09,220
+exento por tres mil quinientos diecinueve con treinta, gravado
+
+20
+00:01:09,220 --> 00:01:12,670
+por tres mil novecientos ochenta con setenta, ISR del
+
+21
+00:01:12,670 --> 00:01:15,920
+aguinaldo de setecientos trece con treinta y dos y
+
+22
+00:01:15,920 --> 00:01:18,980
+neto de seis mil setecientos ochenta y seis con
+
+23
+00:01:18,980 --> 00:01:19,960
+sesenta y ocho.
+
+24
+00:01:20,460 --> 00:01:24,340
+Regresamos a la selección: motivo RU cero uno, borramos
+
+25
+00:01:24,340 --> 00:01:28,290
+el identificador y ponemos fecha treinta de noviembre de
+
+26
+00:01:28,290 --> 00:01:29,630
+dos mil veintiséis.
+
+27
+00:01:30,130 --> 00:01:33,320
+El log dice pago de nómina extra el treinta
+
+28
+00:01:33,320 --> 00:01:37,470
+de noviembre. En Tratamiento final, PRINT NP RT, Salida.
+
+29
+00:01:37,970 --> 00:01:41,540
+La RT de PTU trae M cuatrocientos diez, Reparto
+
+30
+00:01:41,540 --> 00:01:46,410
+de utilidades, ocho mil pesos; exento, mil setecientos cincuenta
+
+31
+00:01:46,410 --> 00:01:49,900
+y nueve con sesenta y cinco; gravado, seis mil
+
+32
+00:01:49,900 --> 00:01:53,700
+doscientos cuarenta con treinta y cinco; ISR de la
+
+33
+00:01:53,700 --> 00:01:57,350
+PTU, mil ciento dieciocho con treinta; y neto de
+
+34
+00:01:57,350 --> 00:02:01,300
+seis mil ochocientos ochenta y uno con setenta. Esto
+
+35
+00:02:01,300 --> 00:02:02,670
+fue SAR Solutions.
+

@@ -1,0 +1,218 @@
+{
+ "id": "M05-L02",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 5",
+ "titulo": "Claves del SAT",
+ "videoSeg": 78.63,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En la tabla RT de SAP, al final, están los conceptos cero cero ochenta, mil trescientos, mil cuatrocientos uno, seis mil doscientos uno, nueve mil ciento veinte, nueve mil ciento treinta y M415, con sus importes.",
+   "file": "M05-L02/audio/takes/01_v1.mp3",
+   "dur": 17.57,
+   "slot": 18.07,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.07,
+     "src": 0.0,
+     "rate": 1.384
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la página anterior: barra trescientos ochenta y uno, Infonavit; trescientos ochenta y siete, seguro de vivienda; trescientos noventa y uno, cuota obrera; y de la cuatrocientos a la cuatrocientos dos, la base y el impuesto; el ISR es la cuatrocientos cuarenta.",
+   "file": "M05-L02/audio/takes/02_v1.mp3",
+   "dur": 16.7,
+   "slot": 17.2,
+   "start": 18.07,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.2,
+     "src": 25.0,
+     "rate": 0.698
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Facturama, Consultar, Nóminas, folio uno, abrimos el recibo de nómina.",
+   "file": "M05-L02/audio/takes/03_v1.mp3",
+   "dur": 5.74,
+   "slot": 6.24,
+   "start": 35.27,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.24,
+     "src": 37.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.7,
+     "dur": 3.4,
+     "rect": [
+      1477,
+      134,
+      110,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la tabla de percepciones, cada clave interna, cero cero ochenta, mil cuatrocientos uno, mil trescientos, M415 y nueve mil ciento veinte a nueve mil ciento treinta, queda junto a su tipo del SAT y su parte gravada y exenta.",
+   "file": "M05-L02/audio/takes/04_v1.mp3",
+   "dur": 15.58,
+   "slot": 16.08,
+   "start": 41.51,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.08,
+     "src": 65.0,
+     "rate": 2.177
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En deducciones y otros pagos: barra cuatrocientos cuarenta es el ISR; trescientos noventa y uno, Seguridad social; trescientos ochenta y uno, Crédito de vivienda; trescientos ochenta y siete y seis mil doscientos uno, Otros; y cero cero dos, Subsidio para el empleo. Esto fue SAR Solutions.",
+   "file": "M05-L02/audio/takes/05_v1.mp3",
+   "dur": 20.54,
+   "slot": 21.04,
+   "start": 57.59,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 21.04,
+     "src": 100.0,
+     "rate": 1.896
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En la tabla RT de",
+   "s": 0.0,
+   "e": 3.35
+  },
+  {
+   "text": "SAP, al final, están los conceptos cero cero ochenta,",
+   "s": 3.35,
+   "e": 7.3
+  },
+  {
+   "text": "mil trescientos, mil cuatrocientos uno, seis mil doscientos uno,",
+   "s": 7.3,
+   "e": 12.06
+  },
+  {
+   "text": "nueve mil ciento veinte, nueve mil ciento treinta y",
+   "s": 12.06,
+   "e": 15.86
+  },
+  {
+   "text": "M415, con sus importes.",
+   "s": 15.86,
+   "e": 17.57
+  },
+  {
+   "text": "En la página anterior: barra trescientos ochenta y uno,",
+   "s": 18.07,
+   "e": 21.63
+  },
+  {
+   "text": "Infonavit; trescientos ochenta y siete, seguro de vivienda; trescientos",
+   "s": 21.63,
+   "e": 26.23
+  },
+  {
+   "text": "noventa y uno, cuota obrera; y de la cuatrocientos",
+   "s": 26.23,
+   "e": 29.46
+  },
+  {
+   "text": "a la cuatrocientos dos, la base y el impuesto;",
+   "s": 29.46,
+   "e": 32.44
+  },
+  {
+   "text": "el ISR es la cuatrocientos cuarenta.",
+   "s": 32.44,
+   "e": 34.77
+  },
+  {
+   "text": "En Facturama, Consultar, Nóminas, folio uno, abrimos el recibo",
+   "s": 35.27,
+   "e": 40.21
+  },
+  {
+   "text": "de nómina.",
+   "s": 40.21,
+   "e": 41.01
+  },
+  {
+   "text": "En la tabla de percepciones, cada clave interna, cero",
+   "s": 41.51,
+   "e": 45.25
+  },
+  {
+   "text": "cero ochenta, mil cuatrocientos uno, mil trescientos, M415 y",
+   "s": 45.25,
+   "e": 49.48
+  },
+  {
+   "text": "nueve mil ciento veinte a nueve mil ciento treinta,",
+   "s": 49.48,
+   "e": 53.07
+  },
+  {
+   "text": "queda junto a su tipo del SAT y su",
+   "s": 53.07,
+   "e": 55.47
+  },
+  {
+   "text": "parte gravada y exenta.",
+   "s": 55.47,
+   "e": 57.09
+  },
+  {
+   "text": "En deducciones y otros pagos: barra cuatrocientos cuarenta es",
+   "s": 57.59,
+   "e": 61.99
+  },
+  {
+   "text": "el ISR; trescientos noventa y uno, Seguridad social; trescientos",
+   "s": 61.99,
+   "e": 66.6
+  },
+  {
+   "text": "ochenta y uno, Crédito de vivienda; trescientos ochenta y",
+   "s": 66.6,
+   "e": 70.71
+  },
+  {
+   "text": "siete y seis mil doscientos uno, Otros; y cero",
+   "s": 70.71,
+   "e": 74.02
+  },
+  {
+   "text": "cero dos, Subsidio para el empleo. Esto fue SAR",
+   "s": 74.02,
+   "e": 77.41
+  },
+  {
+   "text": "Solutions.",
+   "s": 77.41,
+   "e": 78.13
+  }
+ ]
+}

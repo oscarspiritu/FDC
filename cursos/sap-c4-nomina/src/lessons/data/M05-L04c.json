@@ -1,0 +1,214 @@
+{
+ "id": "M05-L04c",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 5",
+ "titulo": "Archivo de dispersión del banco",
+ "videoSeg": 62.54,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En Excel, hoja Datos SAP: la cuenta de cargo, la fecha de pago, la corrida del diecisiete de noviembre de dos mil veintiséis, y el renglón del empleado 99137 con banco, cuenta e importe de once mil seiscientos diecisiete.",
+   "file": "M05-L04c/audio/takes/01_v1.mp3",
+   "dur": 17.66,
+   "slot": 18.16,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.16,
+     "src": 0.0,
+     "rate": 0.771
+    }
+   ],
+   "hl": [
+    {
+     "at": 12.37,
+     "dur": 3.4,
+     "rect": [
+      265,
+      170,
+      52,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la hoja Layout están los campos del encabezado, H, el detalle, D, y el pie, T: posición inicial, final, largo y relleno.",
+   "file": "M05-L04c/audio/takes/02_v1.mp3",
+   "dur": 11.09,
+   "slot": 11.59,
+   "start": 18.16,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.59,
+     "src": 14.0,
+     "rate": 1.035
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la hoja Archivo, la fórmula del encabezado arma la línea H con la fecha, la cuenta de cargo a dieciocho posiciones, el número de registros y el importe sin punto.",
+   "file": "M05-L04c/audio/takes/03_v1.mp3",
+   "dur": 11.26,
+   "slot": 11.76,
+   "start": 29.75,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.76,
+     "src": 26.0,
+     "rate": 0.765
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "La fórmula del detalle arma la línea D: consecutivo, banco, cuenta de abono, importe, beneficiario en mayúsculas y referencia.",
+   "file": "M05-L04c/audio/takes/04_v1.mp3",
+   "dur": 9.5,
+   "slot": 10.0,
+   "start": 41.51,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.0,
+     "src": 35.0,
+     "rate": 0.7
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El pie lleva el número de registros y el importe total.",
+   "file": "M05-L04c/audio/takes/05_v1.mp3",
+   "dur": 3.89,
+   "slot": 4.39,
+   "start": 51.51,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.39,
+     "src": 42.0,
+     "rate": 1.139
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Las tres líneas miden ochenta y el control dice OK. Esto fue SAR Solutions.",
+   "file": "M05-L04c/audio/takes/06_v1.mp3",
+   "dur": 6.14,
+   "slot": 6.64,
+   "start": 55.9,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.64,
+     "src": 47.0,
+     "rate": 3.253
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En Excel, hoja Datos SAP:",
+   "s": 0.0,
+   "e": 3.82
+  },
+  {
+   "text": "la cuenta de cargo, la fecha de pago, la",
+   "s": 3.82,
+   "e": 6.7
+  },
+  {
+   "text": "corrida del diecisiete de noviembre de dos mil veintiséis,",
+   "s": 6.7,
+   "e": 10.88
+  },
+  {
+   "text": "y el renglón del empleado 99137 con banco, cuenta",
+   "s": 10.88,
+   "e": 14.42
+  },
+  {
+   "text": "e importe de once mil seiscientos diecisiete.",
+   "s": 14.42,
+   "e": 17.66
+  },
+  {
+   "text": "En la hoja Layout están los campos del encabezado,",
+   "s": 18.16,
+   "e": 22.74
+  },
+  {
+   "text": "H, el detalle, D, y el pie, T: posición",
+   "s": 22.74,
+   "e": 26.32
+  },
+  {
+   "text": "inicial, final, largo y relleno.",
+   "s": 26.32,
+   "e": 29.25
+  },
+  {
+   "text": "En la hoja Archivo, la fórmula del encabezado arma",
+   "s": 29.75,
+   "e": 33.23
+  },
+  {
+   "text": "la línea H con la fecha, la cuenta de",
+   "s": 33.23,
+   "e": 35.8
+  },
+  {
+   "text": "cargo a dieciocho posiciones, el número de registros y",
+   "s": 35.8,
+   "e": 39.55
+  },
+  {
+   "text": "el importe sin punto.",
+   "s": 39.55,
+   "e": 41.01
+  },
+  {
+   "text": "La fórmula del detalle arma la línea D: consecutivo,",
+   "s": 41.51,
+   "e": 45.49
+  },
+  {
+   "text": "banco, cuenta de abono, importe, beneficiario en mayúsculas y",
+   "s": 45.49,
+   "e": 50.17
+  },
+  {
+   "text": "referencia.",
+   "s": 50.17,
+   "e": 51.01
+  },
+  {
+   "text": "El pie lleva el número de registros y el",
+   "s": 51.51,
+   "e": 54.39
+  },
+  {
+   "text": "importe total.",
+   "s": 54.39,
+   "e": 55.4
+  },
+  {
+   "text": "Las tres líneas miden ochenta y el control dice",
+   "s": 55.9,
+   "e": 59.8
+  },
+  {
+   "text": "OK. Esto fue SAR Solutions.",
+   "s": 59.8,
+   "e": 62.04
+  }
+ ]
+}

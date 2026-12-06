@@ -1,0 +1,176 @@
+{
+ "id": "M06-L02",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 6",
+ "titulo": "Falta el SDI",
+ "videoSeg": 62.94,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU hacemos la selección con log, sin marcar el cálculo del SDI.",
+   "file": "M06-L02/audio/takes/01_v1.mp3",
+   "dur": 11.02,
+   "slot": 11.52,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.52,
+     "src": 0.0,
+     "rate": 0.434
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Al ejecutar, el log marca un error en Procesar datos básicos, P cero trescientos setenta y dos, Lectura de datos del salario diario integrado: no existen datos relevantes en el infotipo cero trescientos setenta y dos para el primero de noviembre de dos mil veintiséis. El empleado queda rechazado.",
+   "file": "M06-L02/audio/takes/02_v1.mp3",
+   "dur": 17.74,
+   "slot": 18.24,
+   "start": 11.52,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.24,
+     "src": 5.0,
+     "rate": 0.548
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "La causa: el empleado no tiene infotipo cero trescientos setenta y dos, el del SDI.",
+   "file": "M06-L02/audio/takes/03_v1.mp3",
+   "dur": 7.01,
+   "slot": 7.51,
+   "start": 29.76,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.51,
+     "src": 15.0,
+     "rate": 0.666
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Regresamos y marcamos Cálculo de salario diario integrado y Prueba de SDI, sin update. Así la nómina calcula el SDI.",
+   "file": "M06-L02/audio/takes/04_v1.mp3",
+   "dur": 9.5,
+   "slot": 10.0,
+   "start": 37.27,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.0,
+     "src": 20.0,
+     "rate": 2.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ejecutamos y en Cálculo de Seguridad Social, MXSI, Salida: el SDI ya se calcula. SDI fijo, quinientos veinte con cincuenta y cinco; salario diario, quinientos; quince días cotizados. Esto fue SAR Solutions.",
+   "file": "M06-L02/audio/takes/05_v1.mp3",
+   "dur": 15.17,
+   "slot": 15.67,
+   "start": 47.27,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.67,
+     "src": 40.0,
+     "rate": 1.366
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU hacemos la selección",
+   "s": 0.0,
+   "e": 7.08
+  },
+  {
+   "text": "con log, sin marcar el cálculo del SDI.",
+   "s": 7.08,
+   "e": 11.02
+  },
+  {
+   "text": "Al ejecutar, el log marca un error en Procesar",
+   "s": 11.52,
+   "e": 14.31
+  },
+  {
+   "text": "datos básicos, P cero trescientos setenta y dos, Lectura",
+   "s": 14.31,
+   "e": 17.72
+  },
+  {
+   "text": "de datos del salario diario integrado: no existen datos",
+   "s": 17.72,
+   "e": 21.06
+  },
+  {
+   "text": "relevantes en el infotipo cero trescientos setenta y dos",
+   "s": 21.06,
+   "e": 24.46
+  },
+  {
+   "text": "para el primero de noviembre de dos mil veintiséis.",
+   "s": 24.46,
+   "e": 27.56
+  },
+  {
+   "text": "El empleado queda rechazado.",
+   "s": 27.56,
+   "e": 29.26
+  },
+  {
+   "text": "La causa: el empleado no tiene infotipo cero trescientos",
+   "s": 29.76,
+   "e": 34.55
+  },
+  {
+   "text": "setenta y dos, el del SDI.",
+   "s": 34.55,
+   "e": 36.77
+  },
+  {
+   "text": "Regresamos y marcamos Cálculo de salario diario integrado y",
+   "s": 37.27,
+   "e": 42.19
+  },
+  {
+   "text": "Prueba de SDI, sin update. Así la nómina calcula",
+   "s": 42.19,
+   "e": 46.19
+  },
+  {
+   "text": "el SDI.",
+   "s": 46.19,
+   "e": 46.77
+  },
+  {
+   "text": "Ejecutamos y en Cálculo de Seguridad Social, MXSI, Salida:",
+   "s": 47.27,
+   "e": 51.6
+  },
+  {
+   "text": "el SDI ya se calcula. SDI fijo, quinientos veinte",
+   "s": 51.6,
+   "e": 55.27
+  },
+  {
+   "text": "con cincuenta y cinco; salario diario, quinientos; quince días",
+   "s": 55.27,
+   "e": 59.9
+  },
+  {
+   "text": "cotizados. Esto fue SAR Solutions.",
+   "s": 59.9,
+   "e": 62.44
+  }
+ ]
+}

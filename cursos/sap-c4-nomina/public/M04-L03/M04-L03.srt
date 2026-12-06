@@ -1,0 +1,88 @@
+1
+00:00:03,600 --> 00:00:08,440
+Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo
+
+2
+00:00:08,440 --> 00:00:12,730
+dos mil diez, subtipo nueve mil ciento veinte, periodo
+
+3
+00:00:12,730 --> 00:00:16,940
+diez de noviembre de dos mil veintiséis. Damos Crear.
+
+4
+00:00:17,440 --> 00:00:21,460
+En Crear recibos de salarios ponemos nueve horas. El
+
+5
+00:00:21,460 --> 00:00:25,630
+aviso de pasado de nómina, con cálculo retroactivo, es
+
+6
+00:00:25,630 --> 00:00:26,940
+normal. Grabamos.
+
+7
+00:00:27,440 --> 00:00:32,280
+Otra vez PA30, ahora subtipo nueve mil ciento treinta,
+
+8
+00:00:32,280 --> 00:00:35,410
+periodo once de noviembre, y Crear.
+
+9
+00:00:35,910 --> 00:00:40,040
+Ponemos dos horas y grabamos: registro creado.
+
+10
+00:00:40,540 --> 00:00:47,080
+En PC00_M32_CALC_SIMU, con DL, el empleado, proceso de test,
+
+11
+00:00:47,080 --> 00:00:51,440
+log, y Cálculo de SDI con Prueba de SDI,
+
+12
+00:00:51,440 --> 00:00:53,070
+damos Ejecutar.
+
+13
+00:00:53,570 --> 00:00:58,510
+El log dice un empleado procesado correctamente, periodo veintiuno
+
+14
+00:00:58,510 --> 00:01:02,490
+de dos mil veintiséis. En Tratamiento final, PRINT NP
+
+15
+00:01:02,490 --> 00:01:03,310
+RT, Salida.
+
+16
+00:01:03,810 --> 00:01:07,200
+Arriba, el bruto total, barra uno cero uno, es
+
+17
+00:01:07,200 --> 00:01:07,940
+nueve mil.
+
+18
+00:01:08,440 --> 00:01:12,390
+Abajo: concepto nueve mil ciento veinte, Horas extra, ciento
+
+19
+00:01:12,390 --> 00:01:16,340
+veinticinco por nueve horas, mil ciento veinticinco; y nueve
+
+20
+00:01:16,340 --> 00:01:19,960
+mil ciento treinta, Horas extra, ciento ochenta y siete
+
+21
+00:01:19,960 --> 00:01:23,710
+con cincuenta por dos horas, trescientos setenta y cinco.
+
+22
+00:01:23,710 --> 00:01:25,220
+Esto fue SAR Solutions.
+

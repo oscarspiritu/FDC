@@ -1,0 +1,351 @@
+{
+ "id": "M05-L04b",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 5",
+ "titulo": "Dispersión de la nómina",
+ "videoSeg": 110.63,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En PA20 abrimos los datos maestros de la trabajadora 99137.",
+   "file": "M05-L04b/audio/takes/01_v1.mp3",
+   "dur": 8.78,
+   "slot": 9.28,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.28,
+     "src": 0.0,
+     "rate": 0.862
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.77,
+     "dur": 3.4,
+     "rect": [
+      429,
+      137,
+      66,
+      35
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el infotipo cero cero cero nueve, Relación bancaria principal: país MX, clave de banco mil quinientos treinta y dos, cuenta cero cero noventa y nueve mil ciento treinta y siete, cero cero uno, y vía de pago T, Transferencia bancaria.",
+   "file": "M05-L04b/audio/takes/02_v1.mp3",
+   "dur": 14.93,
+   "slot": 15.43,
+   "start": 9.28,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.43,
+     "src": 8.0,
+     "rate": 1.426
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PC_PAYRESULT, con el empleado 99137, vemos los resultados de la nómina y abrimos el del periodo veintidós de dos mil veintiséis, del dieciséis al treinta de noviembre.",
+   "file": "M05-L04b/audio/takes/03_v1.mp3",
+   "dur": 11.66,
+   "slot": 12.16,
+   "start": 24.71,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.16,
+     "src": 30.0,
+     "rate": 2.056
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.86,
+     "dur": 3.4,
+     "rect": [
+      306,
+      167,
+      66,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la tabla BT, Informaciones de pago, la barra quinientos cincuenta y nueve, Transferencia bancaria, es de once mil seiscientos diecisiete pesos, con vía T, banco mil quinientos treinta y dos y la misma cuenta. De aquí lee la dispersión.",
+   "file": "M05-L04b/audio/takes/04_v1.mp3",
+   "dur": 14.62,
+   "slot": 15.12,
+   "start": 36.87,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.12,
+     "src": 55.0,
+     "rate": 1.323
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PC00_M32_CDTA capturamos área DL, periodo actual y empleado 99137, con la casilla Test marcada.",
+   "file": "M05-L04b/audio/takes/05_v1.mp3",
+   "dur": 11.74,
+   "slot": 12.24,
+   "start": 51.99,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.24,
+     "src": 75.0,
+     "rate": 0.817
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.15,
+     "dur": 3.4,
+     "rect": [
+      298,
+      321,
+      75,
+      45
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "La lista de prueba, en tres páginas: datos del empleado; la transferencia de DLM1 al banco mil quinientos treinta y dos, cuenta cero cero noventa y nueve mil ciento treinta y siete, por once mil seiscientos diecisiete, con el concepto Salario; y una transferencia sin error.",
+   "file": "M05-L04b/audio/takes/06_v1.mp3",
+   "dur": 16.94,
+   "slot": 17.44,
+   "start": 64.23,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.44,
+     "src": 85.0,
+     "rate": 1.433
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Quitamos la marca de Test y ejecutamos.",
+   "file": "M05-L04b/audio/takes/07_v1.mp3",
+   "dur": 3.1,
+   "slot": 3.6,
+   "start": 81.67,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 3.6,
+     "src": 110.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la lista real: fecha de lanzamiento diecisiete de noviembre de dos mil veintiséis, una transferencia sin error, importe total de once mil seiscientos diecisiete pesos.",
+   "file": "M05-L04b/audio/takes/08_v1.mp3",
+   "dur": 10.54,
+   "slot": 11.04,
+   "start": 85.27,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.04,
+     "src": 145.0,
+     "rate": 2.264
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Si volvemos a ejecutar en prueba, dice: transferencias ya realizadas, una, con la fecha del diecisiete de noviembre. SAP no deja pagar dos veces la misma nómina. Esto fue SAR Solutions.",
+   "file": "M05-L04b/audio/takes/09_v1.mp3",
+   "dur": 13.82,
+   "slot": 14.32,
+   "start": 96.31,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.32,
+     "src": 170.0,
+     "rate": 2.151
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En PA20 abrimos los datos",
+   "s": 0.0,
+   "e": 5.41
+  },
+  {
+   "text": "maestros de la trabajadora 99137.",
+   "s": 5.41,
+   "e": 8.78
+  },
+  {
+   "text": "En el infotipo cero cero cero nueve, Relación bancaria",
+   "s": 9.28,
+   "e": 12.76
+  },
+  {
+   "text": "principal: país MX, clave de banco mil quinientos treinta",
+   "s": 12.76,
+   "e": 16.42
+  },
+  {
+   "text": "y dos, cuenta cero cero noventa y nueve mil",
+   "s": 16.42,
+   "e": 19.19
+  },
+  {
+   "text": "ciento treinta y siete, cero cero uno, y vía",
+   "s": 19.19,
+   "e": 22.02
+  },
+  {
+   "text": "de pago T, Transferencia bancaria.",
+   "s": 22.02,
+   "e": 24.21
+  },
+  {
+   "text": "En PC_PAYRESULT, con el empleado 99137, vemos los resultados",
+   "s": 24.71,
+   "e": 28.9
+  },
+  {
+   "text": "de la nómina y abrimos el del periodo veintidós",
+   "s": 28.9,
+   "e": 32.18
+  },
+  {
+   "text": "de dos mil veintiséis, del dieciséis al treinta de",
+   "s": 32.18,
+   "e": 35.67
+  },
+  {
+   "text": "noviembre.",
+   "s": 35.67,
+   "e": 36.37
+  },
+  {
+   "text": "En la tabla BT, Informaciones de pago, la barra",
+   "s": 36.87,
+   "e": 39.81
+  },
+  {
+   "text": "quinientos cincuenta y nueve, Transferencia bancaria, es de once",
+   "s": 39.81,
+   "e": 43.81
+  },
+  {
+   "text": "mil seiscientos diecisiete pesos, con vía T, banco mil",
+   "s": 43.81,
+   "e": 47.18
+  },
+  {
+   "text": "quinientos treinta y dos y la misma cuenta. De",
+   "s": 47.18,
+   "e": 50.05
+  },
+  {
+   "text": "aquí lee la dispersión.",
+   "s": 50.05,
+   "e": 51.49
+  },
+  {
+   "text": "En PC00_M32_CDTA capturamos área DL, periodo actual y empleado",
+   "s": 51.99,
+   "e": 59.49
+  },
+  {
+   "text": "99137, con la casilla Test marcada.",
+   "s": 59.49,
+   "e": 63.73
+  },
+  {
+   "text": "La lista de prueba, en tres páginas: datos del",
+   "s": 64.23,
+   "e": 67.13
+  },
+  {
+   "text": "empleado; la transferencia de DLM1 al banco mil quinientos",
+   "s": 67.13,
+   "e": 70.78
+  },
+  {
+   "text": "treinta y dos, cuenta cero cero noventa y nueve",
+   "s": 70.78,
+   "e": 73.74
+  },
+  {
+   "text": "mil ciento treinta y siete, por once mil seiscientos",
+   "s": 73.74,
+   "e": 77.01
+  },
+  {
+   "text": "diecisiete, con el concepto Salario; y una transferencia sin",
+   "s": 77.01,
+   "e": 80.79
+  },
+  {
+   "text": "error.",
+   "s": 80.79,
+   "e": 81.17
+  },
+  {
+   "text": "Quitamos la marca de Test y ejecutamos.",
+   "s": 81.67,
+   "e": 84.77
+  },
+  {
+   "text": "En la lista real: fecha de lanzamiento diecisiete de",
+   "s": 85.27,
+   "e": 88.53
+  },
+  {
+   "text": "noviembre de dos mil veintiséis, una transferencia sin error,",
+   "s": 88.53,
+   "e": 92.36
+  },
+  {
+   "text": "importe total de once mil seiscientos diecisiete pesos.",
+   "s": 92.36,
+   "e": 95.81
+  },
+  {
+   "text": "Si volvemos a ejecutar en prueba, dice: transferencias ya",
+   "s": 96.31,
+   "e": 100.64
+  },
+  {
+   "text": "realizadas, una, con la fecha del diecisiete de noviembre.",
+   "s": 100.64,
+   "e": 105.04
+  },
+  {
+   "text": "SAP no deja pagar dos veces la misma nómina.",
+   "s": 105.04,
+   "e": 108.38
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 108.38,
+   "e": 110.13
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "id": "M02-L03",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 2",
+ "titulo": "Revisar ISR y subsidio",
+ "videoSeg": 81.11,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU capturamos el área DL, el periodo actual y el empleado 99137. Marcamos Proceso de test, Visualizar log, y Cálculo de SDI con Prueba de SDI, sin update.",
+   "file": "M02-L03/audio/takes/01_v1.mp3",
+   "dur": 17.5,
+   "slot": 18.0,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.0,
+     "src": 0.0,
+     "rate": 1.111
+    }
+   ],
+   "hl": [
+    {
+     "at": 8.74,
+     "dur": 3.4,
+     "rect": [
+      301,
+      357,
+      63,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "El empleado ahora aparece en Números de personal con éxito, periodo veintiuno de dos mil veintiséis, regular. Cerramos los nodos de deducciones, Seguridad Social y provisiones para ver el resumen.",
+   "file": "M02-L03/audio/takes/02_v1.mp3",
+   "dur": 12.86,
+   "slot": 13.36,
+   "start": 18.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.36,
+     "src": 20.0,
+     "rate": 1.871
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Abrimos Cálculo de impuestos, MXTAX, Calcula retenciones a cuenta de ISR, y damos Salida. Base gravada, barra cuatrocientos, seis mil quinientos; base exenta, barra cuatrocientos treinta, trescientos; impuesto, barra cuatrocientos cuarenta, quinientos cuatro con ocho centavos; e impuesto marginal, cuatro con ochenta y nueve.",
+   "file": "M02-L03/audio/takes/03_v1.mp3",
+   "dur": 23.57,
+   "slot": 24.07,
+   "start": 31.36,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 24.07,
+     "src": 45.0,
+     "rate": 1.246
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.77,
+     "dur": 3.4,
+     "rect": [
+      231,
+      705,
+      90,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Tratamiento final, PRINT NP RT, Tabla de resultados: barra cuatrocientos, seis mil quinientos; ISR bruto, quinientos cuatro con ocho; neto legal, barra quinientos cincuenta, cinco mil novecientos noventa y cinco con noventa y dos; transferencia, cinco mil ochocientos cuarenta y seis. No aparece un concepto de subsidio. Esto fue SAR Solutions.",
+   "file": "M02-L03/audio/takes/04_v1.mp3",
+   "dur": 25.18,
+   "slot": 25.68,
+   "start": 55.43,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 25.68,
+     "src": 75.0,
+     "rate": 2.387
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU capturamos el área",
+   "s": 0.0,
+   "e": 6.01
+  },
+  {
+   "text": "DL, el periodo actual y el empleado 99137. Marcamos",
+   "s": 6.01,
+   "e": 10.52
+  },
+  {
+   "text": "Proceso de test, Visualizar log, y Cálculo de SDI",
+   "s": 10.52,
+   "e": 14.85
+  },
+  {
+   "text": "con Prueba de SDI, sin update.",
+   "s": 14.85,
+   "e": 17.5
+  },
+  {
+   "text": "El empleado ahora aparece en Números de personal con",
+   "s": 18.0,
+   "e": 21.46
+  },
+  {
+   "text": "éxito, periodo veintiuno de dos mil veintiséis, regular. Cerramos",
+   "s": 21.46,
+   "e": 25.8
+  },
+  {
+   "text": "los nodos de deducciones, Seguridad Social y provisiones para",
+   "s": 25.8,
+   "e": 29.86
+  },
+  {
+   "text": "ver el resumen.",
+   "s": 29.86,
+   "e": 30.86
+  },
+  {
+   "text": "Abrimos Cálculo de impuestos, MXTAX, Calcula retenciones a cuenta",
+   "s": 31.36,
+   "e": 36.12
+  },
+  {
+   "text": "de ISR, y damos Salida. Base gravada, barra cuatrocientos,",
+   "s": 36.12,
+   "e": 40.36
+  },
+  {
+   "text": "seis mil quinientos; base exenta, barra cuatrocientos treinta, trescientos;",
+   "s": 40.36,
+   "e": 45.85
+  },
+  {
+   "text": "impuesto, barra cuatrocientos cuarenta, quinientos cuatro con ocho centavos;",
+   "s": 45.85,
+   "e": 51.42
+  },
+  {
+   "text": "e impuesto marginal, cuatro con ochenta y nueve.",
+   "s": 51.42,
+   "e": 54.93
+  },
+  {
+   "text": "En Tratamiento final, PRINT NP RT, Tabla de resultados:",
+   "s": 55.43,
+   "e": 59.48
+  },
+  {
+   "text": "barra cuatrocientos, seis mil quinientos; ISR bruto, quinientos cuatro",
+   "s": 59.48,
+   "e": 64.63
+  },
+  {
+   "text": "con ocho; neto legal, barra quinientos cincuenta, cinco mil",
+   "s": 64.63,
+   "e": 68.98
+  },
+  {
+   "text": "novecientos noventa y cinco con noventa y dos; transferencia,",
+   "s": 68.98,
+   "e": 73.47
+  },
+  {
+   "text": "cinco mil ochocientos cuarenta y seis. No aparece un",
+   "s": 73.47,
+   "e": 77.3
+  },
+  {
+   "text": "concepto de subsidio. Esto fue SAR Solutions.",
+   "s": 77.3,
+   "e": 80.61
+  }
+ ]
+}

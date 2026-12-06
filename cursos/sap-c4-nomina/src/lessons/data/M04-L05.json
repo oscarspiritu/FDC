@@ -1,0 +1,320 @@
+{
+ "id": "M04-L05",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 4",
+ "titulo": "Vacaciones y prima vacacional",
+ "videoSeg": 96.49,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo dos mil seis, subtipo cero uno, periodo Todo, damos Visualizar.",
+   "file": "M04-L05/audio/takes/01_v1.mp3",
+   "dur": 11.66,
+   "slot": 12.16,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.16,
+     "src": 0.0,
+     "rate": 0.905
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.89,
+     "dur": 3.4,
+     "rect": [
+      429,
+      137,
+      66,
+      35
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Visualizar contingente: cantidad del contingente doce, liquidación cero.",
+   "file": "M04-L05/audio/takes/02_v1.mp3",
+   "dur": 6.05,
+   "slot": 6.55,
+   "start": 12.16,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.55,
+     "src": 11.0,
+     "rate": 0.763
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PA30, del doce al trece de noviembre de dos mil veintiséis, infotipo dos mil uno, subtipo cero doscientos, damos Crear.",
+   "file": "M04-L05/audio/takes/03_v1.mp3",
+   "dur": 9.98,
+   "slot": 10.48,
+   "start": 18.71,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.48,
+     "src": 16.0,
+     "rate": 0.859
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El sistema calcula dieciséis horas, dos días, con consumo del contingente de dos. Grabamos: registro creado.",
+   "file": "M04-L05/audio/takes/04_v1.mp3",
+   "dur": 7.01,
+   "slot": 7.51,
+   "start": 29.19,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.51,
+     "src": 25.0,
+     "rate": 2.663
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Al visualizar el contingente, la liquidación es dos de doce días.",
+   "file": "M04-L05/audio/takes/05_v1.mp3",
+   "dur": 4.37,
+   "slot": 4.87,
+   "start": 36.7,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.87,
+     "src": 45.0,
+     "rate": 2.464
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PA30, infotipo cero cero quince, concepto M415, Crear: cantidad dos días y fecha de origen trece de noviembre. Grabamos. En el video primero se tecleó la fecha en el campo equivocado y se corrigió; el aviso de pasado de nómina es normal.",
+   "file": "M04-L05/audio/takes/06_v1.mp3",
+   "dur": 18.86,
+   "slot": 19.36,
+   "start": 41.57,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.36,
+     "src": 57.0,
+     "rate": 2.376
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PC00_M32_CALC_SIMU, con DL, el empleado, proceso de test, log, y Cálculo de SDI con Prueba de SDI, damos Ejecutar.",
+   "file": "M04-L05/audio/takes/07_v1.mp3",
+   "dur": 9.89,
+   "slot": 10.39,
+   "start": 60.93,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.39,
+     "src": 103.0,
+     "rate": 2.117
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Un empleado procesado correctamente, periodo veintiuno. En Tratamiento final, PRINT NP RT, Salida.",
+   "file": "M04-L05/audio/takes/08_v1.mp3",
+   "dur": 7.97,
+   "slot": 8.47,
+   "start": 71.32,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.47,
+     "src": 125.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.94,
+     "dur": 3.4,
+     "rect": [
+      186,
+      615,
+      72,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Arriba, el bruto total es siete mil quinientos.",
+   "file": "M04-L05/audio/takes/09_v1.mp3",
+   "dur": 3.65,
+   "slot": 4.15,
+   "start": 79.79,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.15,
+     "src": 160.0,
+     "rate": 3.614
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Abajo: M415, Prima vacacional, quinientos por dos, mil pesos, y el neto legal, seis mil ochocientos treinta y cuatro con dieciocho. Esto fue SAR Solutions.",
+   "file": "M04-L05/audio/takes/10_v1.mp3",
+   "dur": 12.05,
+   "slot": 12.55,
+   "start": 83.94,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.55,
+     "src": 175.0,
+     "rate": 1.116
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo",
+   "s": 0.0,
+   "e": 5.78
+  },
+  {
+   "text": "dos mil seis, subtipo cero uno, periodo Todo, damos",
+   "s": 5.78,
+   "e": 10.62
+  },
+  {
+   "text": "Visualizar.",
+   "s": 10.62,
+   "e": 11.66
+  },
+  {
+   "text": "En Visualizar contingente: cantidad del contingente doce, liquidación cero.",
+   "s": 12.16,
+   "e": 18.21
+  },
+  {
+   "text": "En PA30, del doce al trece de noviembre de",
+   "s": 18.71,
+   "e": 22.2
+  },
+  {
+   "text": "dos mil veintiséis, infotipo dos mil uno, subtipo cero",
+   "s": 22.2,
+   "e": 26.69
+  },
+  {
+   "text": "doscientos, damos Crear.",
+   "s": 26.69,
+   "e": 28.69
+  },
+  {
+   "text": "El sistema calcula dieciséis horas, dos días, con consumo",
+   "s": 29.19,
+   "e": 32.92
+  },
+  {
+   "text": "del contingente de dos. Grabamos: registro creado.",
+   "s": 32.92,
+   "e": 36.2
+  },
+  {
+   "text": "Al visualizar el contingente, la liquidación es dos de",
+   "s": 36.7,
+   "e": 40.39
+  },
+  {
+   "text": "doce días.",
+   "s": 40.39,
+   "e": 41.07
+  },
+  {
+   "text": "En PA30, infotipo cero cero quince, concepto M415, Crear:",
+   "s": 41.57,
+   "e": 46.13
+  },
+  {
+   "text": "cantidad dos días y fecha de origen trece de",
+   "s": 46.13,
+   "e": 49.64
+  },
+  {
+   "text": "noviembre. Grabamos. En el video primero se tecleó la",
+   "s": 49.64,
+   "e": 53.88
+  },
+  {
+   "text": "fecha en el campo equivocado y se corrigió; el",
+   "s": 53.88,
+   "e": 57.55
+  },
+  {
+   "text": "aviso de pasado de nómina es normal.",
+   "s": 57.55,
+   "e": 60.43
+  },
+  {
+   "text": "En PC00_M32_CALC_SIMU, con DL, el empleado, proceso de test,",
+   "s": 60.93,
+   "e": 66.09
+  },
+  {
+   "text": "log, y Cálculo de SDI con Prueba de SDI,",
+   "s": 66.09,
+   "e": 69.53
+  },
+  {
+   "text": "damos Ejecutar.",
+   "s": 69.53,
+   "e": 70.82
+  },
+  {
+   "text": "Un empleado procesado correctamente, periodo veintiuno. En Tratamiento final,",
+   "s": 71.32,
+   "e": 77.65
+  },
+  {
+   "text": "PRINT NP RT, Salida.",
+   "s": 77.65,
+   "e": 79.29
+  },
+  {
+   "text": "Arriba, el bruto total es siete mil quinientos.",
+   "s": 79.79,
+   "e": 83.44
+  },
+  {
+   "text": "Abajo: M415, Prima vacacional, quinientos por dos, mil pesos,",
+   "s": 83.94,
+   "e": 88.74
+  },
+  {
+   "text": "y el neto legal, seis mil ochocientos treinta y",
+   "s": 88.74,
+   "e": 92.45
+  },
+  {
+   "text": "cuatro con dieciocho. Esto fue SAR Solutions.",
+   "s": 92.45,
+   "e": 95.99
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+1
+00:00:03,600 --> 00:00:06,960
+Bienvenido a SAR Solutions. Esta práctica es en el
+
+2
+00:00:06,960 --> 00:00:10,120
+portal de pruebas. En el borrador del grupo, el
+
+3
+00:00:10,120 --> 00:00:14,560
+recibo de la trabajadora de prueba tiene percepciones, deducciones
+
+4
+00:00:14,560 --> 00:00:16,850
+y Otro pago cero cero dos en cero.
+
+5
+00:00:17,350 --> 00:00:21,190
+Editamos Otro pago: ponemos importe de quinientos pesos y
+
+6
+00:00:21,190 --> 00:00:24,760
+subsidio causado en cero, y damos Guardar cambios. El
+
+7
+00:00:24,760 --> 00:00:28,540
+total sube a siete mil cuatrocientos siete con cincuenta
+
+8
+00:00:28,540 --> 00:00:29,010
+y tres.
+
+9
+00:00:29,510 --> 00:00:33,030
+Guardar y revisar, Generar grupo de nóminas, Generar. La
+
+10
+00:00:33,030 --> 00:00:36,360
+revisión muestra otros pagos de quinientos y total de
+
+11
+00:00:36,360 --> 00:00:39,570
+siete mil cuatrocientos siete con cincuenta y tres.
+
+12
+00:00:40,070 --> 00:00:44,500
+En Historial, Actualizar y expandir: estatus Con errores. En
+
+13
+00:00:44,500 --> 00:00:47,680
+el folio dos: la solicitud no es válida; el
+
+14
+00:00:47,680 --> 00:00:51,160
+monto no puede ser mayor que el subsidio. Error
+
+15
+00:00:51,160 --> 00:00:51,970
+al timbrar.
+
+16
+00:00:52,470 --> 00:00:55,550
+Con el lápiz editamos Otro pago cero cero dos:
+
+17
+00:00:55,550 --> 00:00:59,090
+importe cero. Guardar cambios. El total vuelve a seis
+
+18
+00:00:59,090 --> 00:01:01,970
+mil novecientos siete con cincuenta y tres.
+
+19
+00:01:02,470 --> 00:01:06,030
+Guardar y revisar, Generar: confirmamos el timbrado de un
+
+20
+00:01:06,030 --> 00:01:09,340
+recibo por seis mil novecientos siete con cincuenta y
+
+21
+00:01:09,340 --> 00:01:09,650
+tres.
+
+22
+00:01:10,150 --> 00:01:16,620
+En Historial, Actualizar: Timbrado completo, folio dos, emitido correctamente.
+
+23
+00:01:16,620 --> 00:01:18,530
+Esto fue SAR Solutions.
+

@@ -1,0 +1,84 @@
+1
+00:00:03,600 --> 00:00:10,270
+Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU capturamos DL, el
+
+2
+00:00:10,270 --> 00:00:15,250
+periodo actual y el empleado 99137, con proceso de
+
+3
+00:00:15,250 --> 00:00:19,330
+test, log, y Cálculo de SDI con Prueba de
+
+4
+00:00:19,330 --> 00:00:19,730
+SDI.
+
+5
+00:00:20,230 --> 00:00:23,150
+En el log, en Cálculo de Seguridad Social, MXSI,
+
+6
+00:00:23,150 --> 00:00:26,620
+Calcula bases y contribuciones del IMSS, damos Salida. El
+
+7
+00:00:26,620 --> 00:00:30,340
+salario diario integrado es quinientos veinte con cincuenta y
+
+8
+00:00:30,340 --> 00:00:33,260
+cinco. Hay quince días base y días cotizados por
+
+9
+00:00:33,260 --> 00:00:35,510
+ramo: trece o doce, por la falta y la
+
+10
+00:00:35,510 --> 00:00:38,130
+incapacidad capturadas en el módulo cuatro.
+
+11
+00:00:38,630 --> 00:00:41,840
+Seguimos en la salida. Las bases por ramo: enfermedad,
+
+12
+00:00:41,840 --> 00:00:45,350
+seis mil setecientos sesenta y siete con quince; invalidez,
+
+13
+00:00:45,350 --> 00:00:48,630
+seis mil doscientos cuarenta y seis con sesenta; riesgo
+
+14
+00:00:48,630 --> 00:00:51,840
+de trabajo, igual; SAR, siete mil doscientos ochenta y
+
+15
+00:00:51,840 --> 00:00:55,410
+siete con setenta; cesantía e Infonavit, seis mil doscientos
+
+16
+00:00:55,410 --> 00:00:58,390
+cuarenta y seis con sesenta. Las cuotas del patrón
+
+17
+00:00:58,390 --> 00:01:01,540
+y del trabajador van de la barra trescientos cuarenta
+
+18
+00:01:01,540 --> 00:01:04,990
+a la trescientos cincuenta y siete. La aportación patronal
+
+19
+00:01:04,990 --> 00:01:07,550
+es mil veintiséis con setenta y cinco, y la
+
+20
+00:01:07,550 --> 00:01:10,530
+del trabajador, ciento sesenta y uno con setenta y
+
+21
+00:01:10,530 --> 00:01:12,370
+cuatro. Esto fue SAR Solutions.
+

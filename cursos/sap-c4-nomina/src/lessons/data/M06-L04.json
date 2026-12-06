@@ -1,0 +1,340 @@
+{
+ "id": "M06-L04",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 6",
+ "titulo": "Periodos inconsistentes",
+ "videoSeg": 102.53,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En PA03, área DL, Visualizar: el periodo de nómina veintidós de dos mil veintiséis, del dieciséis al treinta de noviembre, con estatus Libre para nómina.",
+   "file": "M06-L04/audio/takes/01_v1.mp3",
+   "dur": 12.94,
+   "slot": 13.44,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.44,
+     "src": 0.0,
+     "rate": 1.488
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PA20, empleado 99137, infotipo cero cero cero tres, Liquidado a: quince de diciembre de dos mil veintiséis. La empleada va adelante del área: es una inconsistencia.",
+   "file": "M06-L04/audio/takes/02_v1.mp3",
+   "dur": 13.82,
+   "slot": 14.32,
+   "start": 13.44,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.32,
+     "src": 20.0,
+     "rate": 1.746
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.09,
+     "dur": 3.4,
+     "rect": [
+      429,
+      138,
+      67,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En PC_PAYRESULT hay un resultado del periodo veintitrés, del uno al quince de diciembre, aunque el área sigue en el veintidós.",
+   "file": "M06-L04/audio/takes/03_v1.mp3",
+   "dur": 8.86,
+   "slot": 9.36,
+   "start": 27.76,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.36,
+     "src": 45.0,
+     "rate": 2.671
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PU01, con el empleado 99137, ejecutamos: el último resultado es el periodo en curso doscientos dos mil seiscientos veintitrés, con dos registros: el veintidós recalculado y el veintitrés.",
+   "file": "M06-L04/audio/takes/04_v1.mp3",
+   "dur": 13.66,
+   "slot": 14.16,
+   "start": 37.12,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.16,
+     "src": 70.0,
+     "rate": 1.412
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.4,
+     "dur": 3.4,
+     "rect": [
+      75,
+      339,
+      53,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Damos Borrar y Sí. Aviso: el área de nómina está bloqueada para actualización de datos maestros, aunque aparece libre para nómina.",
+   "file": "M06-L04/audio/takes/05_v1.mp3",
+   "dur": 9.17,
+   "slot": 9.67,
+   "start": 51.28,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.67,
+     "src": 90.0,
+     "rate": 2.068
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PA03, Modificar, pasamos el área DL a Libre para corrección y grabamos.",
+   "file": "M06-L04/audio/takes/06_v1.mp3",
+   "dur": 7.18,
+   "slot": 7.68,
+   "start": 60.95,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.68,
+     "src": 110.0,
+     "rate": 3.255
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Otra vez PU01, Borrar, Sí. Tarda unos cuarenta y cinco segundos y dice: el último resultado de nómina ha sido borrado.",
+   "file": "M06-L04/audio/takes/07_v1.mp3",
+   "dur": 8.86,
+   "slot": 9.36,
+   "start": 68.63,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.36,
+     "src": 135.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PA20, infotipo cero cero cero tres, Liquidado a: treinta de noviembre de dos mil veintiséis. Ya coincide con el área.",
+   "file": "M06-L04/audio/takes/08_v1.mp3",
+   "dur": 9.17,
+   "slot": 9.67,
+   "start": 77.99,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.67,
+     "src": 210.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PC_PAYRESULT solo quedan los periodos veintiuno y veintidós de dos mil veintiséis.",
+   "file": "M06-L04/audio/takes/09_v1.mp3",
+   "dur": 6.05,
+   "slot": 6.55,
+   "start": 87.66,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.55,
+     "src": 270.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PA03, Modificar, el área DL vuelve a Libre para nómina. Esto fue SAR Solutions.",
+   "file": "M06-L04/audio/takes/10_v1.mp3",
+   "dur": 7.82,
+   "slot": 8.32,
+   "start": 94.21,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.32,
+     "src": 315.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En PA03, área DL, Visualizar:",
+   "s": 0.0,
+   "e": 4.14
+  },
+  {
+   "text": "el periodo de nómina veintidós de dos mil veintiséis,",
+   "s": 4.14,
+   "e": 8.0
+  },
+  {
+   "text": "del dieciséis al treinta de noviembre, con estatus Libre",
+   "s": 8.0,
+   "e": 12.07
+  },
+  {
+   "text": "para nómina.",
+   "s": 12.07,
+   "e": 12.94
+  },
+  {
+   "text": "En PA20, empleado 99137, infotipo cero cero cero tres,",
+   "s": 13.44,
+   "e": 17.96
+  },
+  {
+   "text": "Liquidado a: quince de diciembre de dos mil veintiséis.",
+   "s": 17.96,
+   "e": 22.57
+  },
+  {
+   "text": "La empleada va adelante del área: es una inconsistencia.",
+   "s": 22.57,
+   "e": 27.26
+  },
+  {
+   "text": "En PC_PAYRESULT hay un resultado del periodo veintitrés, del",
+   "s": 27.76,
+   "e": 32.05
+  },
+  {
+   "text": "uno al quince de diciembre, aunque el área sigue",
+   "s": 32.05,
+   "e": 35.48
+  },
+  {
+   "text": "en el veintidós.",
+   "s": 35.48,
+   "e": 36.62
+  },
+  {
+   "text": "En PU01, con el empleado 99137, ejecutamos: el último",
+   "s": 37.12,
+   "e": 40.99
+  },
+  {
+   "text": "resultado es el periodo en curso doscientos dos mil",
+   "s": 40.99,
+   "e": 44.72
+  },
+  {
+   "text": "seiscientos veintitrés, con dos registros: el veintidós recalculado y",
+   "s": 44.72,
+   "e": 49.76
+  },
+  {
+   "text": "el veintitrés.",
+   "s": 49.76,
+   "e": 50.78
+  },
+  {
+   "text": "Damos Borrar y Sí. Aviso: el área de nómina",
+   "s": 51.28,
+   "e": 54.36
+  },
+  {
+   "text": "está bloqueada para actualización de datos maestros, aunque aparece",
+   "s": 54.36,
+   "e": 59.16
+  },
+  {
+   "text": "libre para nómina.",
+   "s": 59.16,
+   "e": 60.45
+  },
+  {
+   "text": "En PA03, Modificar, pasamos el área DL a Libre",
+   "s": 60.95,
+   "e": 65.47
+  },
+  {
+   "text": "para corrección y grabamos.",
+   "s": 65.47,
+   "e": 68.13
+  },
+  {
+   "text": "Otra vez PU01, Borrar, Sí. Tarda unos cuarenta y",
+   "s": 68.63,
+   "e": 72.3
+  },
+  {
+   "text": "cinco segundos y dice: el último resultado de nómina",
+   "s": 72.3,
+   "e": 76.27
+  },
+  {
+   "text": "ha sido borrado.",
+   "s": 76.27,
+   "e": 77.49
+  },
+  {
+   "text": "En PA20, infotipo cero cero cero tres, Liquidado a:",
+   "s": 77.99,
+   "e": 81.95
+  },
+  {
+   "text": "treinta de noviembre de dos mil veintiséis. Ya coincide",
+   "s": 81.95,
+   "e": 86.23
+  },
+  {
+   "text": "con el área.",
+   "s": 86.23,
+   "e": 87.16
+  },
+  {
+   "text": "En PC_PAYRESULT solo quedan los periodos veintiuno y veintidós",
+   "s": 87.66,
+   "e": 92.13
+  },
+  {
+   "text": "de dos mil veintiséis.",
+   "s": 92.13,
+   "e": 93.71
+  },
+  {
+   "text": "En PA03, Modificar, el área DL vuelve a Libre",
+   "s": 94.21,
+   "e": 98.55
+  },
+  {
+   "text": "para nómina. Esto fue SAR Solutions.",
+   "s": 98.55,
+   "e": 102.03
+  }
+ ]
+}

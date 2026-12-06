@@ -1,0 +1,132 @@
+1
+00:00:03,600 --> 00:00:08,500
+Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo
+
+2
+00:00:08,500 --> 00:00:13,160
+cero cero catorce, resumen: los descuentos actuales son la
+
+3
+00:00:13,160 --> 00:00:17,650
+despensa, mil trescientos, y el seis mil doscientos uno,
+
+4
+00:00:17,650 --> 00:00:19,340
+por ciento cincuenta.
+
+5
+00:00:19,840 --> 00:00:23,510
+Creamos otro cero cero catorce: seis mil doscientos dos,
+
+6
+00:00:23,510 --> 00:00:27,440
+Deducción con demora, del dieciséis al treinta de noviembre,
+
+7
+00:00:27,440 --> 00:00:30,650
+por veinte mil pesos. Grabamos; el aviso dice que
+
+8
+00:00:30,650 --> 00:00:32,610
+el periodo está en corrección.
+
+9
+00:00:33,110 --> 00:00:39,940
+En PC00_M32_CALC_SIMU capturamos el empleado 99137, periodo actual y
+
+10
+00:00:39,940 --> 00:00:42,850
+Visualizar log, y ejecutamos.
+
+11
+00:00:43,350 --> 00:00:46,160
+En el log aparece una advertencia de que las
+
+12
+00:00:46,160 --> 00:00:48,970
+deducciones no se tomaron en el ciclo. En la
+
+13
+00:00:48,970 --> 00:00:52,100
+tabla DDNTK: el seis mil doscientos dos, ocho mil
+
+14
+00:00:52,100 --> 00:00:55,360
+seiscientos cuarenta y uno con cincuenta y ocho, no
+
+15
+00:00:55,360 --> 00:00:55,810
+tomado.
+
+16
+00:00:56,310 --> 00:01:00,600
+En Tratamiento final, RT: la transferencia, barra quinientos sesenta,
+
+17
+00:01:00,600 --> 00:01:03,700
+es doscientos cincuenta y ocho con cincuenta, y el
+
+18
+00:01:03,700 --> 00:01:07,680
+seis mil doscientos dos descuenta once mil trescientos cincuenta
+
+19
+00:01:07,680 --> 00:01:10,230
+y ocho con cuarenta y dos, no veinte mil.
+
+20
+00:01:10,230 --> 00:01:10,850
+No cuadra.
+
+21
+00:01:11,350 --> 00:01:13,720
+En las tablas ARRRS y DDNTK, el seis mil
+
+22
+00:01:13,720 --> 00:01:16,930
+doscientos dos, de ocho mil seiscientos cuarenta y uno
+
+23
+00:01:16,930 --> 00:01:19,480
+con cincuenta y ocho, pasa como adeudo a la
+
+24
+00:01:19,480 --> 00:01:20,610
+siguiente quincena.
+
+25
+00:01:21,110 --> 00:01:24,520
+En PA30, modificamos el seis mil doscientos dos como
+
+26
+00:01:24,520 --> 00:01:28,070
+un préstamo en cuatro quincenas: cinco mil pesos hasta
+
+27
+00:01:28,070 --> 00:01:31,480
+el quince de enero de dos mil veintisiete. Grabamos.
+
+28
+00:01:31,980 --> 00:01:34,600
+Corremos otra vez la simulación con log.
+
+29
+00:01:35,100 --> 00:01:38,360
+Ahora, en la RT, la transferencia es seis mil
+
+30
+00:01:38,360 --> 00:01:42,770
+seiscientos diecisiete y el seis mil doscientos dos descuenta
+
+31
+00:01:42,770 --> 00:01:44,510
+cinco mil pesos. Cuadra.
+
+32
+00:01:45,010 --> 00:01:49,070
+En ARRRS y DDNTK: no existen entradas en esta
+
+33
+00:01:49,070 --> 00:01:51,780
+tabla. Esto fue SAR Solutions.
+

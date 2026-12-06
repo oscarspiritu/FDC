@@ -1,0 +1,223 @@
+{
+ "id": "M05-L03",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 5",
+ "titulo": "Nómina ordinaria contra extraordinaria",
+ "videoSeg": 87.83,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Primero la ordinaria. En PC00_M32_CALC_SIMU capturamos DL, periodo actual, empleado 99137, proceso de test, log, y Cálculo de SDI con Prueba de SDI.",
+   "file": "M05-L03/audio/takes/01_v1.mp3",
+   "dur": 16.78,
+   "slot": 17.28,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.28,
+     "src": 0.0,
+     "rate": 1.157
+    }
+   ],
+   "hl": [
+    {
+     "at": 10.28,
+     "dur": 3.4,
+     "rect": [
+      104,
+      237,
+      61,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "El log dice: cálculo de la nómina regular en el veintiuno de dos mil veintiséis. Vamos a Tratamiento final, RT.",
+   "file": "M05-L03/audio/takes/02_v1.mp3",
+   "dur": 9.02,
+   "slot": 9.52,
+   "start": 17.28,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.52,
+     "src": 20.0,
+     "rate": 1.576
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la RT ordinaria: las cuotas del IMSS, la aportación del trabajador, barra trescientos noventa y uno, ciento sesenta y uno con setenta y cuatro; base gravada de seis mil quinientos; ISR de quinientos cuatro con ocho; neto legal, cinco mil ochocientos treinta y cuatro con dieciocho, y transferencia de cinco mil seiscientos ochenta y cuatro con cincuenta. No aparece el aguinaldo.",
+   "file": "M05-L03/audio/takes/03_v1.mp3",
+   "dur": 23.81,
+   "slot": 24.31,
+   "start": 26.8,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 24.31,
+     "src": 35.0,
+     "rate": 1.645
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ahora la extraordinaria: mismos datos, más el motivo AG cero uno, liquidación especial A, uno, catorce de noviembre de dos mil veintiséis, y desmarcamos las casillas de SDI.",
+   "file": "M05-L03/audio/takes/04_v1.mp3",
+   "dur": 12.94,
+   "slot": 13.44,
+   "start": 51.11,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.44,
+     "src": 75.0,
+     "rate": 1.488
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El log dice pago de nómina extra uno el catorce de noviembre. Solo aparece el concepto mil doscientos, Aguinaldo, siete mil quinientos, exento tres mil doscientos cincuenta y siete con diez, gravado cuatro mil doscientos cuarenta y dos con noventa, ISR de ochenta y uno con cuarenta, y neto legal de siete mil cuatrocientos dieciocho con sesenta. Esto fue SAR Solutions.",
+   "file": "M05-L03/audio/takes/05_v1.mp3",
+   "dur": 22.78,
+   "slot": 23.28,
+   "start": 64.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 23.28,
+     "src": 95.0,
+     "rate": 1.306
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Primero la ordinaria. En PC00_M32_CALC_SIMU",
+   "s": 0.0,
+   "e": 6.85
+  },
+  {
+   "text": "capturamos DL, periodo actual, empleado 99137, proceso de test,",
+   "s": 6.85,
+   "e": 12.92
+  },
+  {
+   "text": "log, y Cálculo de SDI con Prueba de SDI.",
+   "s": 12.92,
+   "e": 16.78
+  },
+  {
+   "text": "El log dice: cálculo de la nómina regular en",
+   "s": 17.28,
+   "e": 20.92
+  },
+  {
+   "text": "el veintiuno de dos mil veintiséis. Vamos a Tratamiento",
+   "s": 20.92,
+   "e": 25.47
+  },
+  {
+   "text": "final, RT.",
+   "s": 25.47,
+   "e": 26.3
+  },
+  {
+   "text": "En la RT ordinaria: las cuotas del IMSS, la",
+   "s": 26.8,
+   "e": 29.52
+  },
+  {
+   "text": "aportación del trabajador, barra trescientos noventa y uno, ciento",
+   "s": 29.52,
+   "e": 33.7
+  },
+  {
+   "text": "sesenta y uno con setenta y cuatro; base gravada",
+   "s": 33.7,
+   "e": 36.74
+  },
+  {
+   "text": "de seis mil quinientos; ISR de quinientos cuatro con",
+   "s": 36.74,
+   "e": 40.03
+  },
+  {
+   "text": "ocho; neto legal, cinco mil ochocientos treinta y cuatro",
+   "s": 40.03,
+   "e": 43.58
+  },
+  {
+   "text": "con dieciocho, y transferencia de cinco mil seiscientos ochenta",
+   "s": 43.58,
+   "e": 47.57
+  },
+  {
+   "text": "y cuatro con cincuenta. No aparece el aguinaldo.",
+   "s": 47.57,
+   "e": 50.61
+  },
+  {
+   "text": "Ahora la extraordinaria: mismos datos, más el motivo AG",
+   "s": 51.11,
+   "e": 55.3
+  },
+  {
+   "text": "cero uno, liquidación especial A, uno, catorce de noviembre",
+   "s": 55.3,
+   "e": 59.79
+  },
+  {
+   "text": "de dos mil veintiséis, y desmarcamos las casillas de",
+   "s": 59.79,
+   "e": 63.75
+  },
+  {
+   "text": "SDI.",
+   "s": 63.75,
+   "e": 64.05
+  },
+  {
+   "text": "El log dice pago de nómina extra uno el",
+   "s": 64.55,
+   "e": 66.99
+  },
+  {
+   "text": "catorce de noviembre. Solo aparece el concepto mil doscientos,",
+   "s": 66.99,
+   "e": 70.87
+  },
+  {
+   "text": "Aguinaldo, siete mil quinientos, exento tres mil doscientos cincuenta",
+   "s": 70.87,
+   "e": 75.19
+  },
+  {
+   "text": "y siete con diez, gravado cuatro mil doscientos cuarenta",
+   "s": 75.19,
+   "e": 78.69
+  },
+  {
+   "text": "y dos con noventa, ISR de ochenta y uno",
+   "s": 78.69,
+   "e": 81.13
+  },
+  {
+   "text": "con cuarenta, y neto legal de siete mil cuatrocientos",
+   "s": 81.13,
+   "e": 84.45
+  },
+  {
+   "text": "dieciocho con sesenta. Esto fue SAR Solutions.",
+   "s": 84.45,
+   "e": 87.33
+  }
+ ]
+}

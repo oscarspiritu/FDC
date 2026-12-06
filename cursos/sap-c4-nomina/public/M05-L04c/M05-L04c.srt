@@ -1,0 +1,76 @@
+1
+00:00:03,600 --> 00:00:07,420
+Bienvenido a SAR Solutions. En Excel, hoja Datos SAP:
+
+2
+00:00:07,420 --> 00:00:10,300
+la cuenta de cargo, la fecha de pago, la
+
+3
+00:00:10,300 --> 00:00:14,480
+corrida del diecisiete de noviembre de dos mil veintiséis,
+
+4
+00:00:14,480 --> 00:00:18,020
+y el renglón del empleado 99137 con banco, cuenta
+
+5
+00:00:18,020 --> 00:00:21,260
+e importe de once mil seiscientos diecisiete.
+
+6
+00:00:21,760 --> 00:00:26,340
+En la hoja Layout están los campos del encabezado,
+
+7
+00:00:26,340 --> 00:00:29,920
+H, el detalle, D, y el pie, T: posición
+
+8
+00:00:29,920 --> 00:00:32,850
+inicial, final, largo y relleno.
+
+9
+00:00:33,350 --> 00:00:36,830
+En la hoja Archivo, la fórmula del encabezado arma
+
+10
+00:00:36,830 --> 00:00:39,400
+la línea H con la fecha, la cuenta de
+
+11
+00:00:39,400 --> 00:00:43,150
+cargo a dieciocho posiciones, el número de registros y
+
+12
+00:00:43,150 --> 00:00:44,610
+el importe sin punto.
+
+13
+00:00:45,110 --> 00:00:49,090
+La fórmula del detalle arma la línea D: consecutivo,
+
+14
+00:00:49,090 --> 00:00:53,770
+banco, cuenta de abono, importe, beneficiario en mayúsculas y
+
+15
+00:00:53,770 --> 00:00:54,610
+referencia.
+
+16
+00:00:55,110 --> 00:00:57,990
+El pie lleva el número de registros y el
+
+17
+00:00:57,990 --> 00:00:59,000
+importe total.
+
+18
+00:00:59,500 --> 00:01:03,400
+Las tres líneas miden ochenta y el control dice
+
+19
+00:01:03,400 --> 00:01:05,640
+OK. Esto fue SAR Solutions.
+

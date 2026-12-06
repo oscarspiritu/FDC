@@ -1,0 +1,64 @@
+1
+00:00:03,600 --> 00:00:07,330
+Bienvenido a SAR Solutions. En PA30, con el empleado
+
+2
+00:00:07,330 --> 00:00:11,190
+99137, capturamos el periodo del cinco de noviembre al
+
+3
+00:00:11,190 --> 00:00:15,060
+cinco de noviembre de dos mil veintiséis, infotipo dos
+
+4
+00:00:15,060 --> 00:00:17,500
+mil uno, subtipo cero trescientos.
+
+5
+00:00:18,000 --> 00:00:22,840
+Elegimos la clase cero trescientos, Ausencia injustificada, todo el
+
+6
+00:00:22,840 --> 00:00:26,020
+día, con un día de absentismo. SAP avisa del
+
+7
+00:00:26,020 --> 00:00:29,420
+cálculo retroactivo. Grabamos: registro creado.
+
+8
+00:00:29,920 --> 00:00:35,430
+En PC00_M32_CALC_SIMU, con DL, el empleado, log y prueba
+
+9
+00:00:35,430 --> 00:00:40,260
+de SDI, simulamos el periodo veintiuno de dos mil
+
+10
+00:00:40,260 --> 00:00:41,340
+veintiséis.
+
+11
+00:00:41,840 --> 00:00:45,250
+En el log, Cálculo de Seguridad Social, MXSI, damos
+
+12
+00:00:45,250 --> 00:00:48,460
+Salida. El salario, barra uno cero dos, es siete
+
+13
+00:00:48,460 --> 00:00:52,200
+mil, antes siete mil quinientos. Los días de absentismo,
+
+14
+00:00:52,200 --> 00:00:56,140
+barra trescientos diecinueve, son uno, y los días cotizados
+
+15
+00:00:56,140 --> 00:00:59,280
+al IMSS bajan a catorce, antes quince. Esto fue
+
+16
+00:00:59,280 --> 00:01:00,220
+SAR Solutions.
+

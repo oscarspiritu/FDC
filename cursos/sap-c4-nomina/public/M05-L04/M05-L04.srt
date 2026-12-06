@@ -1,0 +1,124 @@
+1
+00:00:03,600 --> 00:00:09,310
+Bienvenido a SAR Solutions. En PC00_M99_CIPE, Crear ejecución contable,
+
+2
+00:00:09,310 --> 00:00:13,660
+capturamos el área DL, periodo actual veintidós de dos
+
+3
+00:00:13,660 --> 00:00:18,730
+mil veintiséis, del dieciséis al treinta de noviembre, empleado
+
+4
+00:00:18,730 --> 00:00:23,150
+99137, clase de comprobante S, de simulación, salida de
+
+5
+00:00:23,150 --> 00:00:27,980
+log y fecha de contabilización manual, treinta de noviembre.
+
+6
+00:00:28,480 --> 00:00:32,560
+En la evaluación de la posición contable: ejecución de
+
+7
+00:00:32,560 --> 00:00:35,730
+tipo PP, uno seleccionado y uno rechazado.
+
+8
+00:00:36,230 --> 00:00:39,570
+En el árbol DL, veintiuno, dos mil veintiséis, la
+
+9
+00:00:39,570 --> 00:00:43,460
+cuenta de gastos suma ocho mil ochocientos veintiséis con
+
+10
+00:00:43,460 --> 00:00:46,940
+setenta y cinco: sueldos, mil cien, seis mil; otros
+
+11
+00:00:46,940 --> 00:00:51,030
+gastos, mil ciento noventa, trescientos; plus por turno, mil
+
+12
+00:00:51,030 --> 00:00:55,470
+doscientos veinte, mil; plus de puesto, mil doscientos veintiuno,
+
+13
+00:00:55,470 --> 00:00:59,700
+quinientos; y gastos del empresario, mil trescientos diez, mil
+
+14
+00:00:59,700 --> 00:01:01,810
+veintiséis con setenta y cinco.
+
+15
+00:01:02,310 --> 00:01:05,360
+La cuenta de balance suma menos diez mil ciento
+
+16
+00:01:05,360 --> 00:01:08,350
+setenta y tres con cuarenta y nueve: sueldos a
+
+17
+00:01:08,350 --> 00:01:11,800
+pagar, dos mil ciento diez; seguridad social, dos mil
+
+18
+00:01:11,800 --> 00:01:16,220
+doscientos diez; pagos a asociaciones, dos mil doscientos cincuenta;
+
+19
+00:01:16,220 --> 00:01:19,010
+y diferencias de recálculo, nueve mil cien.
+
+20
+00:01:19,510 --> 00:01:22,720
+En Mensajes de error: el saldo contable no está
+
+21
+00:01:22,720 --> 00:01:26,890
+compensado, periodo veintiuno de dos mil veintiséis. Gastos y
+
+22
+00:01:26,890 --> 00:01:30,640
+balance no suman cero: la diferencia es mil trescientos
+
+23
+00:01:30,640 --> 00:01:33,170
+cuarenta y seis con setenta y cuatro.
+
+24
+00:01:33,670 --> 00:01:37,890
+En PC00_M99_DKON, agrupación treinta y dos, sociedad DLM1, está
+
+25
+00:01:37,890 --> 00:01:41,110
+la lista de cada concepto, su cuenta simbólica y
+
+26
+00:01:41,110 --> 00:01:44,060
+su cuenta de mayor. Por ejemplo, de la barra
+
+27
+00:01:44,060 --> 00:01:48,010
+trescientos cuarenta a la trescientos cincuenta y nueve van
+
+28
+00:01:48,010 --> 00:01:50,830
+a dos mil ciento diez y dos mil doscientos
+
+29
+00:01:50,830 --> 00:01:54,310
+diez, y el ISR, barra cuatrocientos uno, a Impuestos
+
+30
+00:01:54,310 --> 00:01:57,530
+a pagar, dos mil doscientos veinte. Esto fue SAR
+
+31
+00:01:57,530 --> 00:01:58,200
+Solutions.
+

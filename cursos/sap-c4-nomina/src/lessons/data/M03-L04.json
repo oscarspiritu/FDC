@@ -1,0 +1,353 @@
+{
+ "id": "M03-L04",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 3",
+ "titulo": "Movimientos para el IMSS",
+ "videoSeg": 108.53,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En el menú SAP vamos a Recursos Humanos, Cálculo de la nómina, América, México. Ahí están las carpetas de Seguridad Social: el cálculo del SDI, PC00_M32_CCSD0, y la generación de notificaciones al IMSS, PC00_M32_CAFL0.",
+   "file": "M03-L04/audio/takes/01_v1.mp3",
+   "dur": 21.82,
+   "slot": 22.32,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 22.32,
+     "src": 0.0,
+     "rate": 0.672
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.06,
+     "dur": 3.4,
+     "rect": [
+      46,
+      35,
+      70,
+      36
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ejecutamos PC00_M32_CCSD0 con área DL, empleado 99137, log, y Cálculo de salario diario integrado, pero sin proceso de test. SAP responde: se debe ejecutar la nómina en modo prueba para calcular el SDI.",
+   "file": "M03-L04/audio/takes/02_v1.mp3",
+   "dur": 17.98,
+   "slot": 18.48,
+   "start": 22.32,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.48,
+     "src": 15.0,
+     "rate": 1.353
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Lo repetimos con Proceso de test y Cálculo de salario diario integrado, y ejecutamos.",
+   "file": "M03-L04/audio/takes/03_v1.mp3",
+   "dur": 6.46,
+   "slot": 6.96,
+   "start": 40.8,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.96,
+     "src": 40.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El log dice: un empleado correcto, periodos veintiuno y veintidós de dos mil veintiséis. En Tratamiento final, MXSJC, Finalizar cálculo de SDI.",
+   "file": "M03-L04/audio/takes/04_v1.mp3",
+   "dur": 10.85,
+   "slot": 11.35,
+   "start": 47.76,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.35,
+     "src": 70.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En el detalle del cálculo del salario diario integrado base de cotización, al primero y al dieciséis de noviembre: SDI fijo, quinientos treinta y seis con noventa y nueve; variable, cero; tope mínimo, ciento veintidós con sesenta y uno; tope máximo, dos mil setecientos catorce con veinticinco; y SBC, quinientos treinta y seis con noventa y nueve.",
+   "file": "M03-L04/audio/takes/05_v1.mp3",
+   "dur": 0.14,
+   "slot": 0.64,
+   "start": 59.11,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 0.64,
+     "src": 120.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ahora PC00_M32_CAFL0, con otro periodo, del primero al treinta de noviembre, formato Preliminar, que no genera archivos, con altas, modificaciones y bajas.",
+   "file": "M03-L04/audio/takes/06_v1.mp3",
+   "dur": 13.34,
+   "slot": 13.84,
+   "start": 59.75,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.84,
+     "src": 145.0,
+     "rate": 1.806
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Altas aparece el empleado 99137, válida desde el primero de noviembre, con SBC de quinientos veinte con cincuenta y cinco.",
+   "file": "M03-L04/audio/takes/07_v1.mp3",
+   "dur": 9.58,
+   "slot": 10.08,
+   "start": 73.59,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.08,
+     "src": 170.0,
+     "rate": 1.984
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Modificaciones y bajas están vacías.",
+   "file": "M03-L04/audio/takes/08_v1.mp3",
+   "dur": 2.93,
+   "slot": 3.43,
+   "start": 83.67,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 3.43,
+     "src": 190.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Avisos: el aviso con fecha de movimiento primero de noviembre es extemporáneo respecto a la fecha actual, dieciséis de noviembre.",
+   "file": "M03-L04/audio/takes/09_v1.mp3",
+   "dur": 7.66,
+   "slot": 8.16,
+   "start": 87.1,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.16,
+     "src": 205.0,
+     "rate": 1.838
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Errores y advertencias: no existe documento de identificación, infotipo cero uno ochenta y cinco, subtipo cero dos, el RFC. Falta ese dato. Esto fue SAR Solutions.",
+   "file": "M03-L04/audio/takes/10_v1.mp3",
+   "dur": 12.77,
+   "slot": 13.27,
+   "start": 95.26,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.27,
+     "src": 220.0,
+     "rate": 2.246
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En el menú SAP vamos",
+   "s": 0.0,
+   "e": 4.33
+  },
+  {
+   "text": "a Recursos Humanos, Cálculo de la nómina, América, México.",
+   "s": 4.33,
+   "e": 9.56
+  },
+  {
+   "text": "Ahí están las carpetas de Seguridad Social: el cálculo",
+   "s": 9.56,
+   "e": 14.43
+  },
+  {
+   "text": "del SDI, PC00_M32_CCSD0, y la generación de notificaciones al",
+   "s": 14.43,
+   "e": 19.93
+  },
+  {
+   "text": "IMSS, PC00_M32_CAFL0.",
+   "s": 19.93,
+   "e": 21.82
+  },
+  {
+   "text": "Ejecutamos PC00_M32_CCSD0 con área DL, empleado 99137, log, y",
+   "s": 22.32,
+   "e": 27.83
+  },
+  {
+   "text": "Cálculo de salario diario integrado, pero sin proceso de",
+   "s": 27.83,
+   "e": 32.89
+  },
+  {
+   "text": "test. SAP responde: se debe ejecutar la nómina en",
+   "s": 32.89,
+   "e": 37.32
+  },
+  {
+   "text": "modo prueba para calcular el SDI.",
+   "s": 37.32,
+   "e": 40.3
+  },
+  {
+   "text": "Lo repetimos con Proceso de test y Cálculo de",
+   "s": 40.8,
+   "e": 44.26
+  },
+  {
+   "text": "salario diario integrado, y ejecutamos.",
+   "s": 44.26,
+   "e": 47.26
+  },
+  {
+   "text": "El log dice: un empleado correcto, periodos veintiuno y",
+   "s": 47.76,
+   "e": 51.99
+  },
+  {
+   "text": "veintidós de dos mil veintiséis. En Tratamiento final, MXSJC,",
+   "s": 51.99,
+   "e": 56.69
+  },
+  {
+   "text": "Finalizar cálculo de SDI.",
+   "s": 56.69,
+   "e": 58.61
+  },
+  {
+   "text": "En el detalle del cálculo del salario diario integrado",
+   "s": 59.11,
+   "e": 59.13
+  },
+  {
+   "text": "base de cotización, al primero y al dieciséis de",
+   "s": 59.13,
+   "e": 59.15
+  },
+  {
+   "text": "noviembre: SDI fijo, quinientos treinta y seis con noventa",
+   "s": 59.15,
+   "e": 59.18
+  },
+  {
+   "text": "y nueve; variable, cero; tope mínimo, ciento veintidós con",
+   "s": 59.18,
+   "e": 59.2
+  },
+  {
+   "text": "sesenta y uno; tope máximo, dos mil setecientos catorce",
+   "s": 59.2,
+   "e": 59.22
+  },
+  {
+   "text": "con veinticinco; y SBC, quinientos treinta y seis con",
+   "s": 59.22,
+   "e": 59.24
+  },
+  {
+   "text": "noventa y nueve.",
+   "s": 59.24,
+   "e": 59.25
+  },
+  {
+   "text": "Ahora PC00_M32_CAFL0, con otro periodo, del primero al treinta",
+   "s": 59.75,
+   "e": 65.16
+  },
+  {
+   "text": "de noviembre, formato Preliminar, que no genera archivos, con",
+   "s": 65.16,
+   "e": 70.47
+  },
+  {
+   "text": "altas, modificaciones y bajas.",
+   "s": 70.47,
+   "e": 73.09
+  },
+  {
+   "text": "En Altas aparece el empleado 99137, válida desde el",
+   "s": 73.59,
+   "e": 77.56
+  },
+  {
+   "text": "primero de noviembre, con SBC de quinientos veinte con",
+   "s": 77.56,
+   "e": 81.77
+  },
+  {
+   "text": "cincuenta y cinco.",
+   "s": 81.77,
+   "e": 83.17
+  },
+  {
+   "text": "Modificaciones y bajas están vacías.",
+   "s": 83.67,
+   "e": 86.6
+  },
+  {
+   "text": "En Avisos: el aviso con fecha de movimiento primero",
+   "s": 87.1,
+   "e": 90.11
+  },
+  {
+   "text": "de noviembre es extemporáneo respecto a la fecha actual,",
+   "s": 90.11,
+   "e": 93.4
+  },
+  {
+   "text": "dieciséis de noviembre.",
+   "s": 93.4,
+   "e": 94.76
+  },
+  {
+   "text": "En Errores y advertencias: no existe documento de identificación,",
+   "s": 95.26,
+   "e": 100.32
+  },
+  {
+   "text": "infotipo cero uno ochenta y cinco, subtipo cero dos,",
+   "s": 100.32,
+   "e": 104.37
+  },
+  {
+   "text": "el RFC. Falta ese dato. Esto fue SAR Solutions.",
+   "s": 104.37,
+   "e": 108.03
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "id": "M07-L01",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 7",
+ "titulo": "Finiquito y liquidación",
+ "videoSeg": 107.28,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En Excel están los datos del caso, los días de servicio, el factor de integración y el SDI, el tope de prima de antigüedad, cada concepto con su fórmula, los totales del finiquito y la liquidación, una columna con el concepto de nómina de SAP y las notas de criterio.",
+   "file": "M07-L01/audio/takes/01_v1.mp3",
+   "dur": 17.02,
+   "slot": 17.52,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.52,
+     "src": 0.0,
+     "rate": 3.71
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En SAP, PA40, Medidas de personal, para el empleado 99138: medida Rescisión del contrato, desde el primero de diciembre de dos mil veintiséis, motivo cero tres, Despido. La asignación organizativa trae el área de nómina DL. Se delimitan el sueldo base, cero cero cero ocho, y los elementos del contrato, cero cero dieciséis, y se omiten contingentes y órdenes de personal.",
+   "file": "M07-L01/audio/takes/02_v1.mp3",
+   "dur": 28.22,
+   "slot": 28.72,
+   "start": 17.52,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 28.72,
+     "src": 65.0,
+     "rate": 3.308
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.54,
+     "dur": 3.4,
+     "rect": [
+      133,
+      138,
+      63,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En PA30, infotipo cero cero quince, capturamos los cinco conceptos con fecha treinta de noviembre de dos mil veintiséis y vemos la lista.",
+   "file": "M07-L01/audio/takes/03_v1.mp3",
+   "dur": 8.86,
+   "slot": 9.36,
+   "start": 46.24,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.36,
+     "src": 160.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PC00_M32_CALC_SIMU, con DL, el empleado 99138, log y cálculo de SDI en prueba, corre sin errores, periodos veintiuno y veintidós de dos mil veintiséis.",
+   "file": "M07-L01/audio/takes/04_v1.mp3",
+   "dur": 14.06,
+   "slot": 14.56,
+   "start": 55.6,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.56,
+     "src": 260.0,
+     "rate": 2.06
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.53,
+     "dur": 3.4,
+     "rect": [
+      433,
+      140,
+      61,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Tratamiento final, la RT del periodo veintidós: bruto de cuarenta y cinco mil ciento cincuenta y ocho con setenta, seis mil de la quincena más treinta y nueve mil ciento cincuenta y ocho con setenta; aguinaldo, cuatrocientos noventa y dos; prima vacacional, noventa y nueve; indemnización y prima de antigüedad, treinta y ocho mil ciento setenta y uno con setenta; pago extraordinario de vacaciones, trescientos noventa y seis; ISR del finiquito, tres mil once con setenta y cinco; ISR total, cuatro mil uno con treinta y seis; y neto, cuarenta y un mil ciento cincuenta y siete con treinta y cuatro. Esto fue SAR Solutions.",
+   "file": "M07-L01/audio/takes/05_v1.mp3",
+   "dur": 36.62,
+   "slot": 37.12,
+   "start": 70.16,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 37.12,
+     "src": 290.0,
+     "rate": 1.633
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En Excel están los datos",
+   "s": 0.0,
+   "e": 3.05
+  },
+  {
+   "text": "del caso, los días de servicio, el factor de",
+   "s": 3.05,
+   "e": 5.63
+  },
+  {
+   "text": "integración y el SDI, el tope de prima de",
+   "s": 5.63,
+   "e": 8.04
+  },
+  {
+   "text": "antigüedad, cada concepto con su fórmula, los totales del",
+   "s": 8.04,
+   "e": 11.39
+  },
+  {
+   "text": "finiquito y la liquidación, una columna con el concepto",
+   "s": 11.39,
+   "e": 14.61
+  },
+  {
+   "text": "de nómina de SAP y las notas de criterio.",
+   "s": 14.61,
+   "e": 17.02
+  },
+  {
+   "text": "En SAP, PA40, Medidas de personal, para el empleado",
+   "s": 17.52,
+   "e": 21.45
+  },
+  {
+   "text": "99138: medida Rescisión del contrato, desde el primero de",
+   "s": 21.45,
+   "e": 25.85
+  },
+  {
+   "text": "diciembre de dos mil veintiséis, motivo cero tres, Despido.",
+   "s": 25.85,
+   "e": 30.4
+  },
+  {
+   "text": "La asignación organizativa trae el área de nómina DL.",
+   "s": 30.4,
+   "e": 34.48
+  },
+  {
+   "text": "Se delimitan el sueldo base, cero cero cero ocho,",
+   "s": 34.48,
+   "e": 38.26
+  },
+  {
+   "text": "y los elementos del contrato, cero cero dieciséis, y",
+   "s": 38.26,
+   "e": 42.27
+  },
+  {
+   "text": "se omiten contingentes y órdenes de personal.",
+   "s": 42.27,
+   "e": 45.74
+  },
+  {
+   "text": "En PA30, infotipo cero cero quince, capturamos los cinco",
+   "s": 46.24,
+   "e": 49.92
+  },
+  {
+   "text": "conceptos con fecha treinta de noviembre de dos mil",
+   "s": 49.92,
+   "e": 53.26
+  },
+  {
+   "text": "veintiséis y vemos la lista.",
+   "s": 53.26,
+   "e": 55.1
+  },
+  {
+   "text": "En PC00_M32_CALC_SIMU, con DL, el empleado 99138, log y",
+   "s": 55.6,
+   "e": 60.69
+  },
+  {
+   "text": "cálculo de SDI en prueba, corre sin errores, periodos",
+   "s": 60.69,
+   "e": 65.59
+  },
+  {
+   "text": "veintiuno y veintidós de dos mil veintiséis.",
+   "s": 65.59,
+   "e": 69.66
+  },
+  {
+   "text": "En Tratamiento final, la RT del periodo veintidós: bruto",
+   "s": 70.16,
+   "e": 73.49
+  },
+  {
+   "text": "de cuarenta y cinco mil ciento cincuenta y ocho",
+   "s": 73.49,
+   "e": 76.28
+  },
+  {
+   "text": "con setenta, seis mil de la quincena más treinta",
+   "s": 76.28,
+   "e": 79.14
+  },
+  {
+   "text": "y nueve mil ciento cincuenta y ocho con setenta;",
+   "s": 79.14,
+   "e": 81.99
+  },
+  {
+   "text": "aguinaldo, cuatrocientos noventa y dos; prima vacacional, noventa y",
+   "s": 81.99,
+   "e": 85.97
+  },
+  {
+   "text": "nueve; indemnización y prima de antigüedad, treinta y ocho",
+   "s": 85.97,
+   "e": 89.42
+  },
+  {
+   "text": "mil ciento setenta y uno con setenta; pago extraordinario",
+   "s": 89.42,
+   "e": 92.81
+  },
+  {
+   "text": "de vacaciones, trescientos noventa y seis; ISR del finiquito,",
+   "s": 92.81,
+   "e": 96.44
+  },
+  {
+   "text": "tres mil once con setenta y cinco; ISR total,",
+   "s": 96.44,
+   "e": 99.11
+  },
+  {
+   "text": "cuatro mil uno con treinta y seis; y neto,",
+   "s": 99.11,
+   "e": 101.61
+  },
+  {
+   "text": "cuarenta y un mil ciento cincuenta y siete con",
+   "s": 101.61,
+   "e": 104.34
+  },
+  {
+   "text": "treinta y cuatro. Esto fue SAR Solutions.",
+   "s": 104.34,
+   "e": 106.78
+  }
+ ]
+}

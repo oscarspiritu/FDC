@@ -1,0 +1,136 @@
+1
+00:00:03,600 --> 00:00:09,190
+Bienvenido a SAR Solutions. En SM30, vista V_512W_O, damos
+
+2
+00:00:09,190 --> 00:00:14,200
+Visualizar con agrupación treinta y dos: la lista de
+
+3
+00:00:14,200 --> 00:00:16,130
+conceptos de nómina.
+
+4
+00:00:16,630 --> 00:00:21,330
+Posicionamos el concepto M415, Prima vacacional, y abrimos el
+
+5
+00:00:21,330 --> 00:00:25,490
+detalle: base cero cuatro, por veinticinco por ciento.
+
+6
+00:00:25,990 --> 00:00:29,960
+Posicionamos el nueve mil ciento veinte, Horas extra dobles:
+
+7
+00:00:29,960 --> 00:00:33,540
+base cero cuatro por veinticinco por ciento, con clase
+
+8
+00:00:33,540 --> 00:00:36,790
+de tratamiento sesenta y uno en blanco, es decir,
+
+9
+00:00:36,790 --> 00:00:37,250
+exento.
+
+10
+00:00:37,750 --> 00:00:41,390
+En el nueve mil ciento treinta, Horas extra triples:
+
+11
+00:00:41,390 --> 00:00:44,890
+base cero cuatro por treinta y siete con cincuenta
+
+12
+00:00:44,890 --> 00:00:47,760
+por ciento, y clase sesenta y uno igual a
+
+13
+00:00:47,760 --> 00:00:48,530
+B, gravado.
+
+14
+00:00:49,030 --> 00:00:56,520
+En PC00_M32_CALC_SIMU capturamos el periodo veintiuno, el empleado 99137,
+
+15
+00:00:56,520 --> 00:01:00,210
+proceso de test y log, y ejecutamos.
+
+16
+00:01:00,710 --> 00:01:05,160
+Aparece un aviso del SDI del infotipo cero trescientos
+
+17
+00:01:05,160 --> 00:01:08,940
+setenta y dos, que no afecta al ejercicio. Con
+
+18
+00:01:08,940 --> 00:01:13,140
+Control Fin vamos a Tratamiento final, PRINT NP RT,
+
+19
+00:01:13,140 --> 00:01:13,720
+Salida.
+
+20
+00:01:14,220 --> 00:01:16,810
+En la primera hoja, el bruto total es ocho
+
+21
+00:01:16,810 --> 00:01:18,350
+mil doscientos cincuenta.
+
+22
+00:01:18,850 --> 00:01:22,300
+La base gravada es seis mil ochocientos setenta y
+
+23
+00:01:22,300 --> 00:01:25,820
+cinco, el ISR bruto, quinientos treinta y tres con
+
+24
+00:01:25,820 --> 00:01:28,630
+sesenta y ocho, y el exento de la prima,
+
+25
+00:01:28,630 --> 00:01:30,110
+doscientos cincuenta.
+
+26
+00:01:30,610 --> 00:01:33,740
+El impuesto, quinientos treinta y tres con sesenta y
+
+27
+00:01:33,740 --> 00:01:37,240
+ocho; la prima vacacional, doscientos cincuenta; y el neto
+
+28
+00:01:37,240 --> 00:01:40,680
+legal, siete mil quinientos cincuenta y cinco con noventa
+
+29
+00:01:40,680 --> 00:01:41,220
+y cuatro.
+
+30
+00:01:41,720 --> 00:01:44,920
+En la cuarta hoja: nueve mil ciento veinte, ciento
+
+31
+00:01:44,920 --> 00:01:48,950
+veinticinco por nueve, mil ciento veinticinco; nueve mil ciento
+
+32
+00:01:48,950 --> 00:01:52,410
+treinta, ciento ochenta y siete con cincuenta por dos,
+
+33
+00:01:52,410 --> 00:01:56,180
+trescientos setenta y cinco; y M415, ciento veinticinco por
+
+34
+00:01:56,180 --> 00:01:59,380
+dos, doscientos cincuenta. Esto fue SAR Solutions.
+

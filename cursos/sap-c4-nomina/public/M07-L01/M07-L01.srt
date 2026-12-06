@@ -1,0 +1,124 @@
+1
+00:00:03,600 --> 00:00:06,650
+Bienvenido a SAR Solutions. En Excel están los datos
+
+2
+00:00:06,650 --> 00:00:09,230
+del caso, los días de servicio, el factor de
+
+3
+00:00:09,230 --> 00:00:11,640
+integración y el SDI, el tope de prima de
+
+4
+00:00:11,640 --> 00:00:14,990
+antigüedad, cada concepto con su fórmula, los totales del
+
+5
+00:00:14,990 --> 00:00:18,210
+finiquito y la liquidación, una columna con el concepto
+
+6
+00:00:18,210 --> 00:00:20,620
+de nómina de SAP y las notas de criterio.
+
+7
+00:00:21,120 --> 00:00:25,050
+En SAP, PA40, Medidas de personal, para el empleado
+
+8
+00:00:25,050 --> 00:00:29,450
+99138: medida Rescisión del contrato, desde el primero de
+
+9
+00:00:29,450 --> 00:00:34,000
+diciembre de dos mil veintiséis, motivo cero tres, Despido.
+
+10
+00:00:34,000 --> 00:00:38,080
+La asignación organizativa trae el área de nómina DL.
+
+11
+00:00:38,080 --> 00:00:41,860
+Se delimitan el sueldo base, cero cero cero ocho,
+
+12
+00:00:41,860 --> 00:00:45,870
+y los elementos del contrato, cero cero dieciséis, y
+
+13
+00:00:45,870 --> 00:00:49,340
+se omiten contingentes y órdenes de personal.
+
+14
+00:00:49,840 --> 00:00:53,520
+En PA30, infotipo cero cero quince, capturamos los cinco
+
+15
+00:00:53,520 --> 00:00:56,860
+conceptos con fecha treinta de noviembre de dos mil
+
+16
+00:00:56,860 --> 00:00:58,700
+veintiséis y vemos la lista.
+
+17
+00:00:59,200 --> 00:01:04,290
+En PC00_M32_CALC_SIMU, con DL, el empleado 99138, log y
+
+18
+00:01:04,290 --> 00:01:09,190
+cálculo de SDI en prueba, corre sin errores, periodos
+
+19
+00:01:09,190 --> 00:01:13,260
+veintiuno y veintidós de dos mil veintiséis.
+
+20
+00:01:13,760 --> 00:01:17,090
+En Tratamiento final, la RT del periodo veintidós: bruto
+
+21
+00:01:17,090 --> 00:01:19,880
+de cuarenta y cinco mil ciento cincuenta y ocho
+
+22
+00:01:19,880 --> 00:01:22,740
+con setenta, seis mil de la quincena más treinta
+
+23
+00:01:22,740 --> 00:01:25,590
+y nueve mil ciento cincuenta y ocho con setenta;
+
+24
+00:01:25,590 --> 00:01:29,570
+aguinaldo, cuatrocientos noventa y dos; prima vacacional, noventa y
+
+25
+00:01:29,570 --> 00:01:33,020
+nueve; indemnización y prima de antigüedad, treinta y ocho
+
+26
+00:01:33,020 --> 00:01:36,410
+mil ciento setenta y uno con setenta; pago extraordinario
+
+27
+00:01:36,410 --> 00:01:40,040
+de vacaciones, trescientos noventa y seis; ISR del finiquito,
+
+28
+00:01:40,040 --> 00:01:42,710
+tres mil once con setenta y cinco; ISR total,
+
+29
+00:01:42,710 --> 00:01:45,210
+cuatro mil uno con treinta y seis; y neto,
+
+30
+00:01:45,210 --> 00:01:47,940
+cuarenta y un mil ciento cincuenta y siete con
+
+31
+00:01:47,940 --> 00:01:50,380
+treinta y cuatro. Esto fue SAR Solutions.
+

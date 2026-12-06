@@ -1,0 +1,120 @@
+1
+00:00:03,600 --> 00:00:07,090
+Bienvenido a SAR Solutions. En PA20, para el 99138,
+
+2
+00:00:07,090 --> 00:00:10,790
+infotipo cero trescientos setenta y dos, todo: ya está
+
+3
+00:00:10,790 --> 00:00:14,010
+el registro de alta del primero de noviembre de
+
+4
+00:00:14,010 --> 00:00:18,590
+dos mil veintiséis, con cuatrocientos y cuatrocientos dieciséis con
+
+5
+00:00:18,590 --> 00:00:21,540
+cuarenta y cuatro, y la baja del primero de
+
+6
+00:00:21,540 --> 00:00:22,220
+diciembre.
+
+7
+00:00:22,720 --> 00:00:26,240
+Así se generó la alta: simulando el periodo de
+
+8
+00:00:26,240 --> 00:00:31,220
+la contratación con el área en corrección. En PC00_M32_CALC_SIMU,
+
+9
+00:00:31,220 --> 00:00:35,430
+área DL, otro periodo, veintiuno de dos mil veintiséis,
+
+10
+00:00:35,430 --> 00:00:39,870
+empleado 99138, log y Cálculo de salario diario integrado.
+
+11
+00:00:39,870 --> 00:00:43,620
+El log muestra al empleado en Números de personal
+
+12
+00:00:43,620 --> 00:00:47,220
+con éxito, con un aviso de prima vacacional que
+
+13
+00:00:47,220 --> 00:00:48,060
+no bloquea.
+
+14
+00:00:48,560 --> 00:00:52,660
+En PA03, área DL, de Corrección a Libre para
+
+15
+00:00:52,660 --> 00:00:56,290
+cálculo de nómina. Registro modificado.
+
+16
+00:00:56,790 --> 00:01:02,130
+En PC00_M32_CALC, productiva, área DL, periodo actual, con log,
+
+17
+00:01:02,130 --> 00:01:07,140
+calcula el veintidós de dos mil veintiséis, con retroactivo
+
+18
+00:01:07,140 --> 00:01:11,210
+al veintiuno del 99138. Se recortó la espera del
+
+19
+00:01:11,210 --> 00:01:11,890
+cálculo.
+
+20
+00:01:12,390 --> 00:01:15,660
+El 99137 y el 99138 están en Números de
+
+21
+00:01:15,660 --> 00:01:22,200
+personal con éxito. Estadísticas: seleccionados dos, correctos dos, rechazados
+
+22
+00:01:22,200 --> 00:01:26,640
+cero. Un aviso: el alta del infotipo cero trescientos
+
+23
+00:01:26,640 --> 00:01:30,410
+setenta y dos todavía no se notificó al IMSS;
+
+24
+00:01:30,410 --> 00:01:31,330
+no bloquea.
+
+25
+00:01:31,830 --> 00:01:35,100
+En PA03, Fin de cálculo de nómina, grabamos. Ya
+
+26
+00:01:35,100 --> 00:01:37,670
+no sale el aviso de que el cálculo de
+
+27
+00:01:37,670 --> 00:01:41,220
+nómina todavía no se efectuó para todos los números
+
+28
+00:01:41,220 --> 00:01:42,050
+de personal.
+
+29
+00:01:42,550 --> 00:01:47,130
+En PA03, Visualizar: estatus Final de la nómina, periodo
+
+30
+00:01:47,130 --> 00:01:51,720
+veintidós de dos mil veintiséis. Esto fue SAR Solutions.
+

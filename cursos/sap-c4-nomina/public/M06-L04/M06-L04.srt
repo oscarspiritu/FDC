@@ -1,0 +1,116 @@
+1
+00:00:03,600 --> 00:00:07,740
+Bienvenido a SAR Solutions. En PA03, área DL, Visualizar:
+
+2
+00:00:07,740 --> 00:00:11,600
+el periodo de nómina veintidós de dos mil veintiséis,
+
+3
+00:00:11,600 --> 00:00:15,670
+del dieciséis al treinta de noviembre, con estatus Libre
+
+4
+00:00:15,670 --> 00:00:16,540
+para nómina.
+
+5
+00:00:17,040 --> 00:00:21,560
+En PA20, empleado 99137, infotipo cero cero cero tres,
+
+6
+00:00:21,560 --> 00:00:26,170
+Liquidado a: quince de diciembre de dos mil veintiséis.
+
+7
+00:00:26,170 --> 00:00:30,860
+La empleada va adelante del área: es una inconsistencia.
+
+8
+00:00:31,360 --> 00:00:35,650
+En PC_PAYRESULT hay un resultado del periodo veintitrés, del
+
+9
+00:00:35,650 --> 00:00:39,080
+uno al quince de diciembre, aunque el área sigue
+
+10
+00:00:39,080 --> 00:00:40,220
+en el veintidós.
+
+11
+00:00:40,720 --> 00:00:44,590
+En PU01, con el empleado 99137, ejecutamos: el último
+
+12
+00:00:44,590 --> 00:00:48,320
+resultado es el periodo en curso doscientos dos mil
+
+13
+00:00:48,320 --> 00:00:53,360
+seiscientos veintitrés, con dos registros: el veintidós recalculado y
+
+14
+00:00:53,360 --> 00:00:54,380
+el veintitrés.
+
+15
+00:00:54,880 --> 00:00:57,960
+Damos Borrar y Sí. Aviso: el área de nómina
+
+16
+00:00:57,960 --> 00:01:02,760
+está bloqueada para actualización de datos maestros, aunque aparece
+
+17
+00:01:02,760 --> 00:01:04,050
+libre para nómina.
+
+18
+00:01:04,550 --> 00:01:09,070
+En PA03, Modificar, pasamos el área DL a Libre
+
+19
+00:01:09,070 --> 00:01:11,730
+para corrección y grabamos.
+
+20
+00:01:12,230 --> 00:01:15,900
+Otra vez PU01, Borrar, Sí. Tarda unos cuarenta y
+
+21
+00:01:15,900 --> 00:01:19,870
+cinco segundos y dice: el último resultado de nómina
+
+22
+00:01:19,870 --> 00:01:21,090
+ha sido borrado.
+
+23
+00:01:21,590 --> 00:01:25,550
+En PA20, infotipo cero cero cero tres, Liquidado a:
+
+24
+00:01:25,550 --> 00:01:29,830
+treinta de noviembre de dos mil veintiséis. Ya coincide
+
+25
+00:01:29,830 --> 00:01:30,760
+con el área.
+
+26
+00:01:31,260 --> 00:01:35,730
+En PC_PAYRESULT solo quedan los periodos veintiuno y veintidós
+
+27
+00:01:35,730 --> 00:01:37,310
+de dos mil veintiséis.
+
+28
+00:01:37,810 --> 00:01:42,150
+En PA03, Modificar, el área DL vuelve a Libre
+
+29
+00:01:42,150 --> 00:01:45,630
+para nómina. Esto fue SAR Solutions.
+

@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:09,010
+Bienvenido a SAR Solutions. En PA30 escribimos el empleado
+
+2
+00:00:09,010 --> 00:00:14,780
+99137, el infotipo cero trescientos setenta, subtipo cero cero
+
+3
+00:00:14,780 --> 00:00:17,020
+cero uno, y damos Crear.
+
+4
+00:00:17,520 --> 00:00:22,430
+Capturamos los datos del crédito Infonavit: número, fecha, importe,
+
+5
+00:00:22,430 --> 00:00:26,170
+el veinte por ciento y la distribución A. Grabamos:
+
+6
+00:00:26,170 --> 00:00:27,340
+registro creado.
+
+7
+00:00:27,840 --> 00:00:35,270
+En PC00_M32_CALC_SIMU, con DL, el empleado 99137, proceso de
+
+8
+00:00:35,270 --> 00:00:40,350
+test, log, y Cálculo de SDI con Prueba de
+
+9
+00:00:40,350 --> 00:00:40,850
+SDI.
+
+10
+00:00:41,350 --> 00:00:44,680
+En el log abrimos Cálculo de deducciones de crédito
+
+11
+00:00:44,680 --> 00:00:48,590
+INFO/FONA, ELSE, P cero trescientos setenta, y damos Salida.
+
+12
+00:00:48,590 --> 00:00:52,770
+La tabla trae: aportación del crédito, barra trescientos ochenta
+
+13
+00:00:52,770 --> 00:00:55,840
+y uno, mil quinientos sesenta y uno con sesenta
+
+14
+00:00:55,840 --> 00:00:59,490
+y cinco; seguro de vivienda, barra trescientos ochenta y
+
+15
+00:00:59,490 --> 00:01:03,020
+siete, quince; y el saldo, barra trescientos ochenta y
+
+16
+00:01:03,020 --> 00:01:06,930
+tres, doscientos cuarenta y ocho mil cuatrocientos treinta y
+
+17
+00:01:06,930 --> 00:01:10,130
+ocho con treinta y cinco. Esto fue SAR Solutions.
+

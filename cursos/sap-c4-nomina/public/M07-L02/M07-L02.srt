@@ -1,0 +1,80 @@
+1
+00:00:03,600 --> 00:00:08,370
+Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo
+
+2
+00:00:08,370 --> 00:00:13,230
+cero doscientos sesenta y siete, subtipo mil doscientos, damos
+
+3
+00:00:13,230 --> 00:00:17,610
+Crear. Importe siete mil quinientos pesos, fecha de pago
+
+4
+00:00:17,610 --> 00:00:21,760
+catorce de noviembre de dos mil veintiséis, motivo AG
+
+5
+00:00:21,760 --> 00:00:26,060
+cero uno, identificador uno. Grabamos: registro creado.
+
+6
+00:00:26,560 --> 00:00:31,880
+En PC00_M32_CALC_SIMU, con DL y el empleado 99137, ponemos
+
+7
+00:00:31,880 --> 00:00:37,190
+el motivo de liquidación especial AG cero uno, liquidación
+
+8
+00:00:37,190 --> 00:00:41,590
+especial A, uno, catorce de noviembre de dos mil
+
+9
+00:00:41,590 --> 00:00:45,810
+veintiséis, proceso de test y log. No se marca
+
+10
+00:00:45,810 --> 00:00:50,120
+el cálculo de SDI: no se permite en liquidación
+
+11
+00:00:50,120 --> 00:00:50,940
+especial.
+
+12
+00:00:51,440 --> 00:00:54,380
+El log dice pago de nómina extra uno el
+
+13
+00:00:54,380 --> 00:00:58,300
+catorce de noviembre: ya no es el periodo veintiuno.
+
+14
+00:00:58,800 --> 00:01:02,430
+En Tratamiento final, PRINT NP RT: mil doscientos, Aguinaldo,
+
+15
+00:01:02,430 --> 00:01:06,600
+siete mil quinientos; exento, barra cuatrocientos veintitrés, tres mil
+
+16
+00:01:06,600 --> 00:01:10,050
+doscientos cincuenta y siete con diez; base gravada, barra
+
+17
+00:01:10,050 --> 00:01:13,620
+cuatrocientos diez, cuatro mil doscientos cuarenta y dos con
+
+18
+00:01:13,620 --> 00:01:17,190
+noventa; impuesto del aguinaldo, ochenta y uno con cuarenta;
+
+19
+00:01:17,190 --> 00:01:20,760
+y neto legal, siete mil cuatrocientos dieciocho con sesenta.
+
+20
+00:01:20,760 --> 00:01:22,130
+Esto fue SAR Solutions.
+

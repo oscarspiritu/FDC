@@ -1,0 +1,56 @@
+1
+00:00:03,600 --> 00:00:08,180
+Bienvenido a SAR Solutions. En la transacción PA20, Visualizar
+
+2
+00:00:08,180 --> 00:00:12,610
+datos maestros de personal, escribimos el número de personal
+
+3
+00:00:12,610 --> 00:00:16,300
+99137 y vamos a la selección directa por infotipo.
+
+4
+00:00:16,800 --> 00:00:22,040
+El infotipo cero cero cero uno, Asignación organizativa, dice:
+
+5
+00:00:22,040 --> 00:00:27,360
+sociedad DLM1, división de personal DLM1, subdivisión cero cero
+
+6
+00:00:27,360 --> 00:00:31,580
+cero uno, grupo de empleados uno, Activos, área de
+
+7
+00:00:31,580 --> 00:00:34,370
+empleados MC y área de nómina DL.
+
+8
+00:00:34,870 --> 00:00:39,260
+En el infotipo cero cero cero nueve, Relación bancaria,
+
+9
+00:00:39,260 --> 00:00:42,380
+la vía de pago es C, cheque, sin cuenta
+
+10
+00:00:42,380 --> 00:00:45,650
+bancaria, y la moneda es pesos mexicanos.
+
+11
+00:00:46,150 --> 00:00:50,210
+En el infotipo cero cero cero ocho, Emolumentos básicos:
+
+12
+00:00:50,210 --> 00:00:53,830
+convenio cero uno, área cero uno, grupo NIVEL cero
+
+13
+00:00:53,830 --> 00:00:57,240
+uno, y el concepto cero ocho ocho cero, Salario
+
+14
+00:00:57,240 --> 00:01:01,730
+quincenal, siete mil quinientos pesos. Esto fue SAR Solutions.
+

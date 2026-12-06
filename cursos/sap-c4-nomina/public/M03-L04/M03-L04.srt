@@ -1,0 +1,136 @@
+1
+00:00:03,600 --> 00:00:07,930
+Bienvenido a SAR Solutions. En el menú SAP vamos
+
+2
+00:00:07,930 --> 00:00:13,160
+a Recursos Humanos, Cálculo de la nómina, América, México.
+
+3
+00:00:13,160 --> 00:00:18,030
+Ahí están las carpetas de Seguridad Social: el cálculo
+
+4
+00:00:18,030 --> 00:00:23,530
+del SDI, PC00_M32_CCSD0, y la generación de notificaciones al
+
+5
+00:00:23,530 --> 00:00:25,420
+IMSS, PC00_M32_CAFL0.
+
+6
+00:00:25,920 --> 00:00:31,430
+Ejecutamos PC00_M32_CCSD0 con área DL, empleado 99137, log, y
+
+7
+00:00:31,430 --> 00:00:36,490
+Cálculo de salario diario integrado, pero sin proceso de
+
+8
+00:00:36,490 --> 00:00:40,920
+test. SAP responde: se debe ejecutar la nómina en
+
+9
+00:00:40,920 --> 00:00:43,900
+modo prueba para calcular el SDI.
+
+10
+00:00:44,400 --> 00:00:47,860
+Lo repetimos con Proceso de test y Cálculo de
+
+11
+00:00:47,860 --> 00:00:50,860
+salario diario integrado, y ejecutamos.
+
+12
+00:00:51,360 --> 00:00:55,590
+El log dice: un empleado correcto, periodos veintiuno y
+
+13
+00:00:55,590 --> 00:01:00,290
+veintidós de dos mil veintiséis. En Tratamiento final, MXSJC,
+
+14
+00:01:00,290 --> 00:01:02,210
+Finalizar cálculo de SDI.
+
+15
+00:01:02,710 --> 00:01:02,730
+En el detalle del cálculo del salario diario integrado
+
+16
+00:01:02,730 --> 00:01:02,750
+base de cotización, al primero y al dieciséis de
+
+17
+00:01:02,750 --> 00:01:02,780
+noviembre: SDI fijo, quinientos treinta y seis con noventa
+
+18
+00:01:02,780 --> 00:01:02,800
+y nueve; variable, cero; tope mínimo, ciento veintidós con
+
+19
+00:01:02,800 --> 00:01:02,820
+sesenta y uno; tope máximo, dos mil setecientos catorce
+
+20
+00:01:02,820 --> 00:01:02,840
+con veinticinco; y SBC, quinientos treinta y seis con
+
+21
+00:01:02,840 --> 00:01:02,850
+noventa y nueve.
+
+22
+00:01:03,350 --> 00:01:08,760
+Ahora PC00_M32_CAFL0, con otro periodo, del primero al treinta
+
+23
+00:01:08,760 --> 00:01:14,070
+de noviembre, formato Preliminar, que no genera archivos, con
+
+24
+00:01:14,070 --> 00:01:16,690
+altas, modificaciones y bajas.
+
+25
+00:01:17,190 --> 00:01:21,160
+En Altas aparece el empleado 99137, válida desde el
+
+26
+00:01:21,160 --> 00:01:25,370
+primero de noviembre, con SBC de quinientos veinte con
+
+27
+00:01:25,370 --> 00:01:26,770
+cincuenta y cinco.
+
+28
+00:01:27,270 --> 00:01:30,200
+Modificaciones y bajas están vacías.
+
+29
+00:01:30,700 --> 00:01:33,710
+En Avisos: el aviso con fecha de movimiento primero
+
+30
+00:01:33,710 --> 00:01:37,000
+de noviembre es extemporáneo respecto a la fecha actual,
+
+31
+00:01:37,000 --> 00:01:38,360
+dieciséis de noviembre.
+
+32
+00:01:38,860 --> 00:01:43,920
+En Errores y advertencias: no existe documento de identificación,
+
+33
+00:01:43,920 --> 00:01:47,970
+infotipo cero uno ochenta y cinco, subtipo cero dos,
+
+34
+00:01:47,970 --> 00:01:51,630
+el RFC. Falta ese dato. Esto fue SAR Solutions.
+

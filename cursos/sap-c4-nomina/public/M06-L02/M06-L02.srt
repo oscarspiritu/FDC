@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:10,680
+Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU hacemos la selección
+
+2
+00:00:10,680 --> 00:00:14,620
+con log, sin marcar el cálculo del SDI.
+
+3
+00:00:15,120 --> 00:00:17,910
+Al ejecutar, el log marca un error en Procesar
+
+4
+00:00:17,910 --> 00:00:21,320
+datos básicos, P cero trescientos setenta y dos, Lectura
+
+5
+00:00:21,320 --> 00:00:24,660
+de datos del salario diario integrado: no existen datos
+
+6
+00:00:24,660 --> 00:00:28,060
+relevantes en el infotipo cero trescientos setenta y dos
+
+7
+00:00:28,060 --> 00:00:31,160
+para el primero de noviembre de dos mil veintiséis.
+
+8
+00:00:31,160 --> 00:00:32,860
+El empleado queda rechazado.
+
+9
+00:00:33,360 --> 00:00:38,150
+La causa: el empleado no tiene infotipo cero trescientos
+
+10
+00:00:38,150 --> 00:00:40,370
+setenta y dos, el del SDI.
+
+11
+00:00:40,870 --> 00:00:45,790
+Regresamos y marcamos Cálculo de salario diario integrado y
+
+12
+00:00:45,790 --> 00:00:49,790
+Prueba de SDI, sin update. Así la nómina calcula
+
+13
+00:00:49,790 --> 00:00:50,370
+el SDI.
+
+14
+00:00:50,870 --> 00:00:55,200
+Ejecutamos y en Cálculo de Seguridad Social, MXSI, Salida:
+
+15
+00:00:55,200 --> 00:00:58,870
+el SDI ya se calcula. SDI fijo, quinientos veinte
+
+16
+00:00:58,870 --> 00:01:03,500
+con cincuenta y cinco; salario diario, quinientos; quince días
+
+17
+00:01:03,500 --> 00:01:06,040
+cotizados. Esto fue SAR Solutions.
+

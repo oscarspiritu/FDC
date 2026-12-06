@@ -1,0 +1,52 @@
+1
+00:00:03,600 --> 00:00:07,230
+Bienvenido a SAR Solutions. Partimos de la pantalla anterior
+
+2
+00:00:07,230 --> 00:00:09,950
+para ver cómo SAP organiza los periodos de la
+
+3
+00:00:09,950 --> 00:00:10,370
+nómina.
+
+4
+00:00:10,870 --> 00:00:14,100
+En la transacción PA03, con el área de nómina
+
+5
+00:00:14,100 --> 00:00:18,270
+DL, damos Visualizar. El registro de gestión dice: periodo
+
+6
+00:00:18,270 --> 00:00:22,220
+de cálculo veintiuno de dos mil veintiséis, del primero
+
+7
+00:00:22,220 --> 00:00:26,600
+al quince de noviembre; periodo límite para retroactivos, uno
+
+8
+00:00:26,600 --> 00:00:30,120
+de dos mil veintiséis; estado: Creado nuevamente.
+
+9
+00:00:30,620 --> 00:00:34,260
+En SE16N, tabla T549Q, con parámetro de periodo cero
+
+10
+00:00:34,260 --> 00:00:37,900
+dos y año dos mil veintiséis, vemos los veinticuatro
+
+11
+00:00:37,900 --> 00:00:41,480
+periodos quincenales del año con su fecha de inicio
+
+12
+00:00:41,480 --> 00:00:44,630
+y fin. El periodo veintiuno es del primero al
+
+13
+00:00:44,630 --> 00:00:47,710
+quince de noviembre. Esto fue SAR Solutions.
+

@@ -1,0 +1,92 @@
+1
+00:00:03,600 --> 00:00:06,950
+Bienvenido a SAR Solutions. En la tabla RT de
+
+2
+00:00:06,950 --> 00:00:10,900
+SAP, al final, están los conceptos cero cero ochenta,
+
+3
+00:00:10,900 --> 00:00:15,660
+mil trescientos, mil cuatrocientos uno, seis mil doscientos uno,
+
+4
+00:00:15,660 --> 00:00:19,460
+nueve mil ciento veinte, nueve mil ciento treinta y
+
+5
+00:00:19,460 --> 00:00:21,170
+M415, con sus importes.
+
+6
+00:00:21,670 --> 00:00:25,230
+En la página anterior: barra trescientos ochenta y uno,
+
+7
+00:00:25,230 --> 00:00:29,830
+Infonavit; trescientos ochenta y siete, seguro de vivienda; trescientos
+
+8
+00:00:29,830 --> 00:00:33,060
+noventa y uno, cuota obrera; y de la cuatrocientos
+
+9
+00:00:33,060 --> 00:00:36,040
+a la cuatrocientos dos, la base y el impuesto;
+
+10
+00:00:36,040 --> 00:00:38,370
+el ISR es la cuatrocientos cuarenta.
+
+11
+00:00:38,870 --> 00:00:43,810
+En Facturama, Consultar, Nóminas, folio uno, abrimos el recibo
+
+12
+00:00:43,810 --> 00:00:44,610
+de nómina.
+
+13
+00:00:45,110 --> 00:00:48,850
+En la tabla de percepciones, cada clave interna, cero
+
+14
+00:00:48,850 --> 00:00:53,080
+cero ochenta, mil cuatrocientos uno, mil trescientos, M415 y
+
+15
+00:00:53,080 --> 00:00:56,670
+nueve mil ciento veinte a nueve mil ciento treinta,
+
+16
+00:00:56,670 --> 00:00:59,070
+queda junto a su tipo del SAT y su
+
+17
+00:00:59,070 --> 00:01:00,690
+parte gravada y exenta.
+
+18
+00:01:01,190 --> 00:01:05,590
+En deducciones y otros pagos: barra cuatrocientos cuarenta es
+
+19
+00:01:05,590 --> 00:01:10,200
+el ISR; trescientos noventa y uno, Seguridad social; trescientos
+
+20
+00:01:10,200 --> 00:01:14,310
+ochenta y uno, Crédito de vivienda; trescientos ochenta y
+
+21
+00:01:14,310 --> 00:01:17,620
+siete y seis mil doscientos uno, Otros; y cero
+
+22
+00:01:17,620 --> 00:01:21,010
+cero dos, Subsidio para el empleo. Esto fue SAR
+
+23
+00:01:21,010 --> 00:01:21,730
+Solutions.
+

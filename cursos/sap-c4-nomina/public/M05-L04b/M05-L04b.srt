@@ -1,0 +1,128 @@
+1
+00:00:03,600 --> 00:00:09,010
+Bienvenido a SAR Solutions. En PA20 abrimos los datos
+
+2
+00:00:09,010 --> 00:00:12,380
+maestros de la trabajadora 99137.
+
+3
+00:00:12,880 --> 00:00:16,360
+En el infotipo cero cero cero nueve, Relación bancaria
+
+4
+00:00:16,360 --> 00:00:20,020
+principal: país MX, clave de banco mil quinientos treinta
+
+5
+00:00:20,020 --> 00:00:22,790
+y dos, cuenta cero cero noventa y nueve mil
+
+6
+00:00:22,790 --> 00:00:25,620
+ciento treinta y siete, cero cero uno, y vía
+
+7
+00:00:25,620 --> 00:00:27,810
+de pago T, Transferencia bancaria.
+
+8
+00:00:28,310 --> 00:00:32,500
+En PC_PAYRESULT, con el empleado 99137, vemos los resultados
+
+9
+00:00:32,500 --> 00:00:35,780
+de la nómina y abrimos el del periodo veintidós
+
+10
+00:00:35,780 --> 00:00:39,270
+de dos mil veintiséis, del dieciséis al treinta de
+
+11
+00:00:39,270 --> 00:00:39,970
+noviembre.
+
+12
+00:00:40,470 --> 00:00:43,410
+En la tabla BT, Informaciones de pago, la barra
+
+13
+00:00:43,410 --> 00:00:47,410
+quinientos cincuenta y nueve, Transferencia bancaria, es de once
+
+14
+00:00:47,410 --> 00:00:50,780
+mil seiscientos diecisiete pesos, con vía T, banco mil
+
+15
+00:00:50,780 --> 00:00:53,650
+quinientos treinta y dos y la misma cuenta. De
+
+16
+00:00:53,650 --> 00:00:55,090
+aquí lee la dispersión.
+
+17
+00:00:55,590 --> 00:01:03,090
+En PC00_M32_CDTA capturamos área DL, periodo actual y empleado
+
+18
+00:01:03,090 --> 00:01:07,330
+99137, con la casilla Test marcada.
+
+19
+00:01:07,830 --> 00:01:10,730
+La lista de prueba, en tres páginas: datos del
+
+20
+00:01:10,730 --> 00:01:14,380
+empleado; la transferencia de DLM1 al banco mil quinientos
+
+21
+00:01:14,380 --> 00:01:17,340
+treinta y dos, cuenta cero cero noventa y nueve
+
+22
+00:01:17,340 --> 00:01:20,610
+mil ciento treinta y siete, por once mil seiscientos
+
+23
+00:01:20,610 --> 00:01:24,390
+diecisiete, con el concepto Salario; y una transferencia sin
+
+24
+00:01:24,390 --> 00:01:24,770
+error.
+
+25
+00:01:25,270 --> 00:01:28,370
+Quitamos la marca de Test y ejecutamos.
+
+26
+00:01:28,870 --> 00:01:32,130
+En la lista real: fecha de lanzamiento diecisiete de
+
+27
+00:01:32,130 --> 00:01:35,960
+noviembre de dos mil veintiséis, una transferencia sin error,
+
+28
+00:01:35,960 --> 00:01:39,410
+importe total de once mil seiscientos diecisiete pesos.
+
+29
+00:01:39,910 --> 00:01:44,240
+Si volvemos a ejecutar en prueba, dice: transferencias ya
+
+30
+00:01:44,240 --> 00:01:48,640
+realizadas, una, con la fecha del diecisiete de noviembre.
+
+31
+00:01:48,640 --> 00:01:51,980
+SAP no deja pagar dos veces la misma nómina.
+
+32
+00:01:51,980 --> 00:01:53,730
+Esto fue SAR Solutions.
+

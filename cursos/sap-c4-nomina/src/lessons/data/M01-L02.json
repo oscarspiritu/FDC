@@ -1,0 +1,136 @@
+{
+ "id": "M01-L02",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 1",
+ "titulo": "Periodos y calendario",
+ "videoSeg": 44.61,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Partimos de la pantalla anterior para ver cómo SAP organiza los periodos de la nómina.",
+   "file": "M01-L02/audio/takes/01_v1.mp3",
+   "dur": 6.77,
+   "slot": 7.27,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.27,
+     "src": 0.0,
+     "rate": 1.238
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la transacción PA03, con el área de nómina DL, damos Visualizar. El registro de gestión dice: periodo de cálculo veintiuno de dos mil veintiséis, del primero al quince de noviembre; periodo límite para retroactivos, uno de dos mil veintiséis; estado: Creado nuevamente.",
+   "file": "M01-L02/audio/takes/02_v1.mp3",
+   "dur": 19.25,
+   "slot": 19.75,
+   "start": 7.27,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.75,
+     "src": 9.0,
+     "rate": 1.165
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En SE16N, tabla T549Q, con parámetro de periodo cero dos y año dos mil veintiséis, vemos los veinticuatro periodos quincenales del año con su fecha de inicio y fin. El periodo veintiuno es del primero al quince de noviembre. Esto fue SAR Solutions.",
+   "file": "M01-L02/audio/takes/03_v1.mp3",
+   "dur": 17.09,
+   "slot": 17.59,
+   "start": 27.02,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.59,
+     "src": 32.0,
+     "rate": 1.41
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.7,
+     "dur": 3.4,
+     "rect": [
+      322,
+      999,
+      52,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Partimos de la pantalla anterior",
+   "s": 0.0,
+   "e": 3.63
+  },
+  {
+   "text": "para ver cómo SAP organiza los periodos de la",
+   "s": 3.63,
+   "e": 6.35
+  },
+  {
+   "text": "nómina.",
+   "s": 6.35,
+   "e": 6.77
+  },
+  {
+   "text": "En la transacción PA03, con el área de nómina",
+   "s": 7.27,
+   "e": 10.5
+  },
+  {
+   "text": "DL, damos Visualizar. El registro de gestión dice: periodo",
+   "s": 10.5,
+   "e": 14.67
+  },
+  {
+   "text": "de cálculo veintiuno de dos mil veintiséis, del primero",
+   "s": 14.67,
+   "e": 18.62
+  },
+  {
+   "text": "al quince de noviembre; periodo límite para retroactivos, uno",
+   "s": 18.62,
+   "e": 23.0
+  },
+  {
+   "text": "de dos mil veintiséis; estado: Creado nuevamente.",
+   "s": 23.0,
+   "e": 26.52
+  },
+  {
+   "text": "En SE16N, tabla T549Q, con parámetro de periodo cero",
+   "s": 27.02,
+   "e": 30.66
+  },
+  {
+   "text": "dos y año dos mil veintiséis, vemos los veinticuatro",
+   "s": 30.66,
+   "e": 34.3
+  },
+  {
+   "text": "periodos quincenales del año con su fecha de inicio",
+   "s": 34.3,
+   "e": 37.88
+  },
+  {
+   "text": "y fin. El periodo veintiuno es del primero al",
+   "s": 37.88,
+   "e": 41.03
+  },
+  {
+   "text": "quince de noviembre. Esto fue SAR Solutions.",
+   "s": 41.03,
+   "e": 44.11
+  }
+ ]
+}

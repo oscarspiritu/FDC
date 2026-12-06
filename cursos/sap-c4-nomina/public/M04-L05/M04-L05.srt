@@ -1,0 +1,100 @@
+1
+00:00:03,600 --> 00:00:09,380
+Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo
+
+2
+00:00:09,380 --> 00:00:14,220
+dos mil seis, subtipo cero uno, periodo Todo, damos
+
+3
+00:00:14,220 --> 00:00:15,260
+Visualizar.
+
+4
+00:00:15,760 --> 00:00:21,810
+En Visualizar contingente: cantidad del contingente doce, liquidación cero.
+
+5
+00:00:22,310 --> 00:00:25,800
+En PA30, del doce al trece de noviembre de
+
+6
+00:00:25,800 --> 00:00:30,290
+dos mil veintiséis, infotipo dos mil uno, subtipo cero
+
+7
+00:00:30,290 --> 00:00:32,290
+doscientos, damos Crear.
+
+8
+00:00:32,790 --> 00:00:36,520
+El sistema calcula dieciséis horas, dos días, con consumo
+
+9
+00:00:36,520 --> 00:00:39,800
+del contingente de dos. Grabamos: registro creado.
+
+10
+00:00:40,300 --> 00:00:43,990
+Al visualizar el contingente, la liquidación es dos de
+
+11
+00:00:43,990 --> 00:00:44,670
+doce días.
+
+12
+00:00:45,170 --> 00:00:49,730
+En PA30, infotipo cero cero quince, concepto M415, Crear:
+
+13
+00:00:49,730 --> 00:00:53,240
+cantidad dos días y fecha de origen trece de
+
+14
+00:00:53,240 --> 00:00:57,480
+noviembre. Grabamos. En el video primero se tecleó la
+
+15
+00:00:57,480 --> 00:01:01,150
+fecha en el campo equivocado y se corrigió; el
+
+16
+00:01:01,150 --> 00:01:04,030
+aviso de pasado de nómina es normal.
+
+17
+00:01:04,530 --> 00:01:09,690
+En PC00_M32_CALC_SIMU, con DL, el empleado, proceso de test,
+
+18
+00:01:09,690 --> 00:01:13,130
+log, y Cálculo de SDI con Prueba de SDI,
+
+19
+00:01:13,130 --> 00:01:14,420
+damos Ejecutar.
+
+20
+00:01:14,920 --> 00:01:21,250
+Un empleado procesado correctamente, periodo veintiuno. En Tratamiento final,
+
+21
+00:01:21,250 --> 00:01:22,890
+PRINT NP RT, Salida.
+
+22
+00:01:23,390 --> 00:01:27,040
+Arriba, el bruto total es siete mil quinientos.
+
+23
+00:01:27,540 --> 00:01:32,340
+Abajo: M415, Prima vacacional, quinientos por dos, mil pesos,
+
+24
+00:01:32,340 --> 00:01:36,050
+y el neto legal, seis mil ochocientos treinta y
+
+25
+00:01:36,050 --> 00:01:39,590
+cuatro con dieciocho. Esto fue SAR Solutions.
+

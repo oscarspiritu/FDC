@@ -1,0 +1,300 @@
+{
+ "id": "M06-L05",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 6",
+ "titulo": "Cancelar y retimbrar",
+ "videoSeg": 82.62,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Esta práctica es en el portal de pruebas. En Consultar, Nóminas, folio dos, el recibo tiene fecha de pago trece de noviembre de dos mil veintiséis y periodo del dieciséis al treinta de noviembre: ese es el error.",
+   "file": "M06-L05/audio/takes/01_v1.mp3",
+   "dur": 16.13,
+   "slot": 16.63,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.63,
+     "src": 0.0,
+     "rate": 2.105
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.51,
+     "dur": 3.4,
+     "rect": [
+      1477,
+      188,
+      110,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Nómina, Crear nómina: grupo General, del dieciséis al treinta de noviembre, pago el treinta de noviembre, quince días, con la descripción Sustituto folio dos. Guardar y continuar.",
+   "file": "M06-L05/audio/takes/02_v1.mp3",
+   "dur": 12.7,
+   "slot": 13.2,
+   "start": 16.63,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.2,
+     "src": 35.0,
+     "rate": 2.273
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Detalles del grupo copiamos los conceptos de la trabajadora. El total es seis mil novecientos siete con cincuenta y tres.",
+   "file": "M06-L05/audio/takes/03_v1.mp3",
+   "dur": 7.18,
+   "slot": 7.68,
+   "start": 29.83,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.68,
+     "src": 65.0,
+     "rate": 1.302
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Guardar y revisar, Generar grupo de nóminas, Generar: confirmamos el timbrado de un recibo.",
+   "file": "M06-L05/audio/takes/04_v1.mp3",
+   "dur": 6.22,
+   "slot": 6.72,
+   "start": 37.51,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.72,
+     "src": 75.0,
+     "rate": 2.976
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Historial, Actualizar: Timbrado completo, folio tres, timbrado con éxito.",
+   "file": "M06-L05/audio/takes/05_v1.mp3",
+   "dur": 6.94,
+   "slot": 7.44,
+   "start": 44.23,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.44,
+     "src": 95.0,
+     "rate": 2.688
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Consultar, Nóminas, folio tres: el folio fiscal del sustituto y la fecha de pago treinta de noviembre de dos mil veintiséis.",
+   "file": "M06-L05/audio/takes/06_v1.mp3",
+   "dur": 7.73,
+   "slot": 8.23,
+   "start": 51.67,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.23,
+     "src": 115.0,
+     "rate": 3.645
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      1477,
+      189,
+      110,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ahora el folio dos, Cancelar. Motivo cero uno, y en el CFDI que sustituye al cancelado capturamos el UUID del folio tres. Confirmamos con Sí.",
+   "file": "M06-L05/audio/takes/07_v1.mp3",
+   "dur": 12.94,
+   "slot": 13.44,
+   "start": 59.9,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.44,
+     "src": 145.0,
+     "rate": 3.72
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.44,
+     "dur": 3.4,
+     "rect": [
+      1051,
+      134,
+      73,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Aviso: factura cancelada sin autorización. El folio dos queda marcado como cancelado en la lista. Esto fue SAR Solutions.",
+   "file": "M06-L05/audio/takes/08_v1.mp3",
+   "dur": 8.78,
+   "slot": 9.28,
+   "start": 73.34,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.28,
+     "src": 195.0,
+     "rate": 2.5
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Esta práctica es en el",
+   "s": 0.0,
+   "e": 3.42
+  },
+  {
+   "text": "portal de pruebas. En Consultar, Nóminas, folio dos, el",
+   "s": 3.42,
+   "e": 7.18
+  },
+  {
+   "text": "recibo tiene fecha de pago trece de noviembre de",
+   "s": 7.18,
+   "e": 10.46
+  },
+  {
+   "text": "dos mil veintiséis y periodo del dieciséis al treinta",
+   "s": 10.46,
+   "e": 14.08
+  },
+  {
+   "text": "de noviembre: ese es el error.",
+   "s": 14.08,
+   "e": 16.13
+  },
+  {
+   "text": "En Nómina, Crear nómina: grupo General, del dieciséis al",
+   "s": 16.63,
+   "e": 20.6
+  },
+  {
+   "text": "treinta de noviembre, pago el treinta de noviembre, quince",
+   "s": 20.6,
+   "e": 24.72
+  },
+  {
+   "text": "días, con la descripción Sustituto folio dos. Guardar y",
+   "s": 24.72,
+   "e": 28.62
+  },
+  {
+   "text": "continuar.",
+   "s": 28.62,
+   "e": 29.33
+  },
+  {
+   "text": "En Detalles del grupo copiamos los conceptos de la",
+   "s": 29.83,
+   "e": 32.77
+  },
+  {
+   "text": "trabajadora. El total es seis mil novecientos siete con",
+   "s": 32.77,
+   "e": 36.01
+  },
+  {
+   "text": "cincuenta y tres.",
+   "s": 36.01,
+   "e": 37.01
+  },
+  {
+   "text": "Guardar y revisar, Generar grupo de nóminas, Generar: confirmamos",
+   "s": 37.51,
+   "e": 42.0
+  },
+  {
+   "text": "el timbrado de un recibo.",
+   "s": 42.0,
+   "e": 43.73
+  },
+  {
+   "text": "En Historial, Actualizar: Timbrado completo, folio tres, timbrado con",
+   "s": 44.23,
+   "e": 50.61
+  },
+  {
+   "text": "éxito.",
+   "s": 50.61,
+   "e": 51.17
+  },
+  {
+   "text": "En Consultar, Nóminas, folio tres: el folio fiscal del",
+   "s": 51.67,
+   "e": 55.01
+  },
+  {
+   "text": "sustituto y la fecha de pago treinta de noviembre",
+   "s": 55.01,
+   "e": 58.04
+  },
+  {
+   "text": "de dos mil veintiséis.",
+   "s": 58.04,
+   "e": 59.4
+  },
+  {
+   "text": "Ahora el folio dos, Cancelar. Motivo cero uno, y",
+   "s": 59.9,
+   "e": 64.37
+  },
+  {
+   "text": "en el CFDI que sustituye al cancelado capturamos el",
+   "s": 64.37,
+   "e": 69.12
+  },
+  {
+   "text": "UUID del folio tres. Confirmamos con Sí.",
+   "s": 69.12,
+   "e": 72.84
+  },
+  {
+   "text": "Aviso: factura cancelada sin autorización. El folio dos queda",
+   "s": 73.34,
+   "e": 77.84
+  },
+  {
+   "text": "marcado como cancelado en la lista. Esto fue SAR",
+   "s": 77.84,
+   "e": 81.38
+  },
+  {
+   "text": "Solutions.",
+   "s": 81.38,
+   "e": 82.12
+  }
+ ]
+}

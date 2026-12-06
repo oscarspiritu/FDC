@@ -1,0 +1,84 @@
+1
+00:00:03,600 --> 00:00:07,880
+Bienvenido a SAR Solutions. En Excel, en la hoja
+
+2
+00:00:07,880 --> 00:00:13,690
+Movimientos, están el registro patronal, la fecha de presentación
+
+3
+00:00:13,690 --> 00:00:18,420
+y los cuatro movimientos con NSS, nombre, CURP, tipo,
+
+4
+00:00:18,420 --> 00:00:19,490
+fecha y SBC.
+
+5
+00:00:19,990 --> 00:00:22,930
+La fecha límite es de cinco días hábiles. Las
+
+6
+00:00:22,930 --> 00:00:27,310
+altas del primero de noviembre salen extemporáneas, la modificación
+
+7
+00:00:27,310 --> 00:00:29,720
+está en plazo y la baja todavía no se
+
+8
+00:00:29,720 --> 00:00:30,770
+puede presentar.
+
+9
+00:00:31,270 --> 00:00:35,760
+En la hoja Layout IDSE están los diecinueve campos
+
+10
+00:00:35,760 --> 00:00:40,870
+con su posición y largo: registro patronal, NSS, nombres,
+
+11
+00:00:40,870 --> 00:00:45,450
+SBC sin punto, tipo de trabajador, tipo de salario,
+
+12
+00:00:45,450 --> 00:00:50,750
+fecha, UMF, tipo de movimiento, guía, clave del trabajador,
+
+13
+00:00:50,750 --> 00:00:55,330
+causa de baja, CURP e identificador nueve. El total
+
+14
+00:00:55,330 --> 00:00:57,570
+es ciento sesenta y ocho.
+
+15
+00:00:58,070 --> 00:01:01,080
+En la hoja Archivo IDSE, las cuatro líneas están
+
+16
+00:01:01,080 --> 00:01:04,280
+armadas con fórmulas; en la barra de fórmulas vemos
+
+17
+00:01:04,280 --> 00:01:05,970
+cómo se rellena cada campo.
+
+18
+00:01:06,470 --> 00:01:09,270
+En la línea de la baja, el SBC va
+
+19
+00:01:09,270 --> 00:01:11,650
+en ceros y la causa es ocho.
+
+20
+00:01:12,150 --> 00:01:15,810
+Las cuatro líneas miden ciento sesenta y ocho y
+
+21
+00:01:15,810 --> 00:01:19,160
+el control dice OK. Esto fue SAR Solutions.
+

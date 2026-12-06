@@ -1,0 +1,310 @@
+{
+ "id": "M07-L02b",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 7",
+ "titulo": "UMA, aguinaldo y PTU",
+ "videoSeg": 119.57,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En SM30, vista V_T511P, Visualizar, con agrupación de países treinta y dos, están las constantes de nómina. La fila UMA, Unidad de Medida y Actualización, del primero de febrero de dos mil veintiséis al treinta y uno de diciembre de nueve mil novecientos noventa y nueve, vale ciento diecisiete con treinta y uno pesos.",
+   "file": "M07-L02b/audio/takes/01_v1.mp3",
+   "dur": 24.05,
+   "slot": 24.55,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 24.55,
+     "src": 0.0,
+     "rate": 1.222
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PC00_M32_CALC_SIMU capturamos el empleado 99137, el motivo AG cero uno, liquidación especial A, uno, catorce de noviembre de dos mil veintiséis, proceso de test y log. Al teclear el identificador se abre un momento la ayuda del tipo de nómina y se elige A.",
+   "file": "M07-L02b/audio/takes/02_v1.mp3",
+   "dur": 19.42,
+   "slot": 19.92,
+   "start": 24.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.92,
+     "src": 30.0,
+     "rate": 2.761
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El log dice un empleado correcto y un aviso de que la fecha de pago es inferior a la del último cálculo, normal en una simulación. En Pago de nómina extra, Tratamiento final, PRINT NP RT, Salida.",
+   "file": "M07-L02b/audio/takes/03_v1.mp3",
+   "dur": 13.49,
+   "slot": 13.99,
+   "start": 44.47,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.99,
+     "src": 85.0,
+     "rate": 1.787
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "La RT trae el aguinaldo de siete mil quinientos, exento por tres mil quinientos diecinueve con treinta, gravado por tres mil novecientos ochenta con setenta, ISR del aguinaldo de setecientos trece con treinta y dos y neto de seis mil setecientos ochenta y seis con sesenta y ocho.",
+   "file": "M07-L02b/audio/takes/04_v1.mp3",
+   "dur": 17.9,
+   "slot": 18.4,
+   "start": 58.46,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.4,
+     "src": 110.0,
+     "rate": 1.63
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Regresamos a la selección: motivo RU cero uno, borramos el identificador y ponemos fecha treinta de noviembre de dos mil veintiséis.",
+   "file": "M07-L02b/audio/takes/05_v1.mp3",
+   "dur": 9.17,
+   "slot": 9.67,
+   "start": 76.86,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.67,
+     "src": 140.0,
+     "rate": 2.585
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El log dice pago de nómina extra el treinta de noviembre. En Tratamiento final, PRINT NP RT, Salida.",
+   "file": "M07-L02b/audio/takes/06_v1.mp3",
+   "dur": 7.34,
+   "slot": 7.84,
+   "start": 86.53,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.84,
+     "src": 165.0,
+     "rate": 2.551
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.47,
+     "dur": 3.4,
+     "rect": [
+      165,
+      615,
+      87,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "La RT de PTU trae M cuatrocientos diez, Reparto de utilidades, ocho mil pesos; exento, mil setecientos cincuenta y nueve con sesenta y cinco; gravado, seis mil doscientos cuarenta con treinta y cinco; ISR de la PTU, mil ciento dieciocho con treinta; y neto de seis mil ochocientos ochenta y uno con setenta. Esto fue SAR Solutions.",
+   "file": "M07-L02b/audio/takes/07_v1.mp3",
+   "dur": 24.7,
+   "slot": 25.2,
+   "start": 94.37,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 25.2,
+     "src": 185.0,
+     "rate": 1.198
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En SM30, vista V_T511P, Visualizar,",
+   "s": 0.0,
+   "e": 4.44
+  },
+  {
+   "text": "con agrupación de países treinta y dos, están las",
+   "s": 4.44,
+   "e": 7.9
+  },
+  {
+   "text": "constantes de nómina. La fila UMA, Unidad de Medida",
+   "s": 7.9,
+   "e": 11.5
+  },
+  {
+   "text": "y Actualización, del primero de febrero de dos mil",
+   "s": 11.5,
+   "e": 15.02
+  },
+  {
+   "text": "veintiséis al treinta y uno de diciembre de nueve",
+   "s": 15.02,
+   "e": 18.48
+  },
+  {
+   "text": "mil novecientos noventa y nueve, vale ciento diecisiete con",
+   "s": 18.48,
+   "e": 22.64
+  },
+  {
+   "text": "treinta y uno pesos.",
+   "s": 22.64,
+   "e": 24.05
+  },
+  {
+   "text": "En PC00_M32_CALC_SIMU capturamos el empleado 99137, el motivo AG",
+   "s": 24.55,
+   "e": 29.42
+  },
+  {
+   "text": "cero uno, liquidación especial A, uno, catorce de noviembre",
+   "s": 29.42,
+   "e": 33.92
+  },
+  {
+   "text": "de dos mil veintiséis, proceso de test y log.",
+   "s": 33.92,
+   "e": 37.34
+  },
+  {
+   "text": "Al teclear el identificador se abre un momento la",
+   "s": 37.34,
+   "e": 41.08
+  },
+  {
+   "text": "ayuda del tipo de nómina y se elige A.",
+   "s": 41.08,
+   "e": 43.97
+  },
+  {
+   "text": "El log dice un empleado correcto y un aviso",
+   "s": 44.47,
+   "e": 47.51
+  },
+  {
+   "text": "de que la fecha de pago es inferior a",
+   "s": 47.51,
+   "e": 50.12
+  },
+  {
+   "text": "la del último cálculo, normal en una simulación. En",
+   "s": 50.12,
+   "e": 53.72
+  },
+  {
+   "text": "Pago de nómina extra, Tratamiento final, PRINT NP RT,",
+   "s": 53.72,
+   "e": 57.47
+  },
+  {
+   "text": "Salida.",
+   "s": 57.47,
+   "e": 57.96
+  },
+  {
+   "text": "La RT trae el aguinaldo de siete mil quinientos,",
+   "s": 58.46,
+   "e": 61.58
+  },
+  {
+   "text": "exento por tres mil quinientos diecinueve con treinta, gravado",
+   "s": 61.58,
+   "e": 65.62
+  },
+  {
+   "text": "por tres mil novecientos ochenta con setenta, ISR del",
+   "s": 65.62,
+   "e": 69.07
+  },
+  {
+   "text": "aguinaldo de setecientos trece con treinta y dos y",
+   "s": 69.07,
+   "e": 72.32
+  },
+  {
+   "text": "neto de seis mil setecientos ochenta y seis con",
+   "s": 72.32,
+   "e": 75.38
+  },
+  {
+   "text": "sesenta y ocho.",
+   "s": 75.38,
+   "e": 76.36
+  },
+  {
+   "text": "Regresamos a la selección: motivo RU cero uno, borramos",
+   "s": 76.86,
+   "e": 80.74
+  },
+  {
+   "text": "el identificador y ponemos fecha treinta de noviembre de",
+   "s": 80.74,
+   "e": 84.69
+  },
+  {
+   "text": "dos mil veintiséis.",
+   "s": 84.69,
+   "e": 86.03
+  },
+  {
+   "text": "El log dice pago de nómina extra el treinta",
+   "s": 86.53,
+   "e": 89.72
+  },
+  {
+   "text": "de noviembre. En Tratamiento final, PRINT NP RT, Salida.",
+   "s": 89.72,
+   "e": 93.87
+  },
+  {
+   "text": "La RT de PTU trae M cuatrocientos diez, Reparto",
+   "s": 94.37,
+   "e": 97.94
+  },
+  {
+   "text": "de utilidades, ocho mil pesos; exento, mil setecientos cincuenta",
+   "s": 97.94,
+   "e": 102.81
+  },
+  {
+   "text": "y nueve con sesenta y cinco; gravado, seis mil",
+   "s": 102.81,
+   "e": 106.3
+  },
+  {
+   "text": "doscientos cuarenta con treinta y cinco; ISR de la",
+   "s": 106.3,
+   "e": 110.1
+  },
+  {
+   "text": "PTU, mil ciento dieciocho con treinta; y neto de",
+   "s": 110.1,
+   "e": 113.75
+  },
+  {
+   "text": "seis mil ochocientos ochenta y uno con setenta. Esto",
+   "s": 113.75,
+   "e": 117.7
+  },
+  {
+   "text": "fue SAR Solutions.",
+   "s": 117.7,
+   "e": 119.07
+  }
+ ]
+}

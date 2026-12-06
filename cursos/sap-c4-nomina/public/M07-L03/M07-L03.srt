@@ -1,0 +1,84 @@
+1
+00:00:03,600 --> 00:00:08,900
+Bienvenido a SAR Solutions. En PA30, empleado 99137, infotipo
+
+2
+00:00:08,900 --> 00:00:14,300
+cero doscientos sesenta y siete, subtipo M cuatrocientos diez,
+
+3
+00:00:14,300 --> 00:00:15,340
+damos Crear.
+
+4
+00:00:15,840 --> 00:00:20,460
+En Crear pagos complementarios de nómina especial: importe ocho
+
+5
+00:00:20,460 --> 00:00:23,400
+mil pesos y motivo RU cero uno. La fecha
+
+6
+00:00:23,400 --> 00:00:27,220
+de pago, treinta de noviembre de dos mil veintiséis,
+
+7
+00:00:27,220 --> 00:00:29,860
+y el tipo de nómina A los propone el
+
+8
+00:00:29,860 --> 00:00:31,180
+sistema. Grabamos.
+
+9
+00:00:31,680 --> 00:00:37,130
+En PC00_M32_CALC_SIMU, con DL, el empleado 99137, motivo de
+
+10
+00:00:37,130 --> 00:00:43,130
+liquidación especial RU cero uno, liquidación especial A, treinta
+
+11
+00:00:43,130 --> 00:00:47,830
+de noviembre de dos mil veintiséis, proceso de test
+
+12
+00:00:47,830 --> 00:00:51,250
+y log. Sin cálculo de SDI, que SAP no
+
+13
+00:00:51,250 --> 00:00:53,740
+permite en nómina especial.
+
+14
+00:00:54,240 --> 00:01:00,300
+La estadística dice un empleado procesado correctamente. Abrimos Cálculo
+
+15
+00:01:00,300 --> 00:01:05,090
+de impuestos, MXTAX, Calcula retenciones a cuenta de ISR.
+
+16
+00:01:05,590 --> 00:01:09,640
+En Salida: reparto de utilidades, barra cuatrocientos cincuenta y
+
+17
+00:01:09,640 --> 00:01:13,500
+cuatro, ocho mil pesos; exento, mil seiscientos veintiocho con
+
+18
+00:01:13,500 --> 00:01:17,300
+cincuenta y cinco; base gravada, seis mil trescientos setenta
+
+19
+00:01:17,300 --> 00:01:20,350
+y uno con cuarenta y cinco; impuesto del reparto,
+
+20
+00:01:20,350 --> 00:01:23,590
+ciento veintidós con treinta y cinco, que es también
+
+21
+00:01:23,590 --> 00:01:26,210
+el impuesto total. Esto fue SAR Solutions.
+

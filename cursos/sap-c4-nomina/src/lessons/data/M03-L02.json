@@ -1,0 +1,176 @@
+{
+ "id": "M03-L02",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 3",
+ "titulo": "Cuotas del IMSS",
+ "videoSeg": 69.27,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU capturamos DL, el periodo actual y el empleado 99137, con proceso de test, log, y Cálculo de SDI con Prueba de SDI.",
+   "file": "M03-L02/audio/takes/01_v1.mp3",
+   "dur": 16.13,
+   "slot": 16.63,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.63,
+     "src": 0.0,
+     "rate": 1.203
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.08,
+     "dur": 3.4,
+     "rect": [
+      301,
+      357,
+      63,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el log, en Cálculo de Seguridad Social, MXSI, Calcula bases y contribuciones del IMSS, damos Salida. El salario diario integrado es quinientos veinte con cincuenta y cinco. Hay quince días base y días cotizados por ramo: trece o doce, por la falta y la incapacidad capturadas en el módulo cuatro.",
+   "file": "M03-L02/audio/takes/02_v1.mp3",
+   "dur": 17.9,
+   "slot": 18.4,
+   "start": 16.63,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.4,
+     "src": 20.0,
+     "rate": 1.359
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Seguimos en la salida. Las bases por ramo: enfermedad, seis mil setecientos sesenta y siete con quince; invalidez, seis mil doscientos cuarenta y seis con sesenta; riesgo de trabajo, igual; SAR, siete mil doscientos ochenta y siete con setenta; cesantía e Infonavit, seis mil doscientos cuarenta y seis con sesenta. Las cuotas del patrón y del trabajador van de la barra trescientos cuarenta a la trescientos cincuenta y siete. La aportación patronal es mil veintiséis con setenta y cinco, y la del trabajador, ciento sesenta y uno con setenta y cuatro. Esto fue SAR Solutions.",
+   "file": "M03-L02/audio/takes/03_v1.mp3",
+   "dur": 33.74,
+   "slot": 34.24,
+   "start": 35.03,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 34.24,
+     "src": 45.0,
+     "rate": 0.628
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU capturamos DL, el",
+   "s": 0.0,
+   "e": 6.67
+  },
+  {
+   "text": "periodo actual y el empleado 99137, con proceso de",
+   "s": 6.67,
+   "e": 11.65
+  },
+  {
+   "text": "test, log, y Cálculo de SDI con Prueba de",
+   "s": 11.65,
+   "e": 15.73
+  },
+  {
+   "text": "SDI.",
+   "s": 15.73,
+   "e": 16.13
+  },
+  {
+   "text": "En el log, en Cálculo de Seguridad Social, MXSI,",
+   "s": 16.63,
+   "e": 19.55
+  },
+  {
+   "text": "Calcula bases y contribuciones del IMSS, damos Salida. El",
+   "s": 19.55,
+   "e": 23.02
+  },
+  {
+   "text": "salario diario integrado es quinientos veinte con cincuenta y",
+   "s": 23.02,
+   "e": 26.74
+  },
+  {
+   "text": "cinco. Hay quince días base y días cotizados por",
+   "s": 26.74,
+   "e": 29.66
+  },
+  {
+   "text": "ramo: trece o doce, por la falta y la",
+   "s": 29.66,
+   "e": 31.91
+  },
+  {
+   "text": "incapacidad capturadas en el módulo cuatro.",
+   "s": 31.91,
+   "e": 34.53
+  },
+  {
+   "text": "Seguimos en la salida. Las bases por ramo: enfermedad,",
+   "s": 35.03,
+   "e": 38.24
+  },
+  {
+   "text": "seis mil setecientos sesenta y siete con quince; invalidez,",
+   "s": 38.24,
+   "e": 41.75
+  },
+  {
+   "text": "seis mil doscientos cuarenta y seis con sesenta; riesgo",
+   "s": 41.75,
+   "e": 45.03
+  },
+  {
+   "text": "de trabajo, igual; SAR, siete mil doscientos ochenta y",
+   "s": 45.03,
+   "e": 48.24
+  },
+  {
+   "text": "siete con setenta; cesantía e Infonavit, seis mil doscientos",
+   "s": 48.24,
+   "e": 51.81
+  },
+  {
+   "text": "cuarenta y seis con sesenta. Las cuotas del patrón",
+   "s": 51.81,
+   "e": 54.79
+  },
+  {
+   "text": "y del trabajador van de la barra trescientos cuarenta",
+   "s": 54.79,
+   "e": 57.94
+  },
+  {
+   "text": "a la trescientos cincuenta y siete. La aportación patronal",
+   "s": 57.94,
+   "e": 61.39
+  },
+  {
+   "text": "es mil veintiséis con setenta y cinco, y la",
+   "s": 61.39,
+   "e": 63.95
+  },
+  {
+   "text": "del trabajador, ciento sesenta y uno con setenta y",
+   "s": 63.95,
+   "e": 66.93
+  },
+  {
+   "text": "cuatro. Esto fue SAR Solutions.",
+   "s": 66.93,
+   "e": 68.77
+  }
+ ]
+}

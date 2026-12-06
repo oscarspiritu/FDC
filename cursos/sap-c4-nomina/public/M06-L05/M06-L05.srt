@@ -1,0 +1,100 @@
+1
+00:00:03,600 --> 00:00:07,020
+Bienvenido a SAR Solutions. Esta práctica es en el
+
+2
+00:00:07,020 --> 00:00:10,780
+portal de pruebas. En Consultar, Nóminas, folio dos, el
+
+3
+00:00:10,780 --> 00:00:14,060
+recibo tiene fecha de pago trece de noviembre de
+
+4
+00:00:14,060 --> 00:00:17,680
+dos mil veintiséis y periodo del dieciséis al treinta
+
+5
+00:00:17,680 --> 00:00:19,730
+de noviembre: ese es el error.
+
+6
+00:00:20,230 --> 00:00:24,200
+En Nómina, Crear nómina: grupo General, del dieciséis al
+
+7
+00:00:24,200 --> 00:00:28,320
+treinta de noviembre, pago el treinta de noviembre, quince
+
+8
+00:00:28,320 --> 00:00:32,220
+días, con la descripción Sustituto folio dos. Guardar y
+
+9
+00:00:32,220 --> 00:00:32,930
+continuar.
+
+10
+00:00:33,430 --> 00:00:36,370
+En Detalles del grupo copiamos los conceptos de la
+
+11
+00:00:36,370 --> 00:00:39,610
+trabajadora. El total es seis mil novecientos siete con
+
+12
+00:00:39,610 --> 00:00:40,610
+cincuenta y tres.
+
+13
+00:00:41,110 --> 00:00:45,600
+Guardar y revisar, Generar grupo de nóminas, Generar: confirmamos
+
+14
+00:00:45,600 --> 00:00:47,330
+el timbrado de un recibo.
+
+15
+00:00:47,830 --> 00:00:54,210
+En Historial, Actualizar: Timbrado completo, folio tres, timbrado con
+
+16
+00:00:54,210 --> 00:00:54,770
+éxito.
+
+17
+00:00:55,270 --> 00:00:58,610
+En Consultar, Nóminas, folio tres: el folio fiscal del
+
+18
+00:00:58,610 --> 00:01:01,640
+sustituto y la fecha de pago treinta de noviembre
+
+19
+00:01:01,640 --> 00:01:03,000
+de dos mil veintiséis.
+
+20
+00:01:03,500 --> 00:01:07,970
+Ahora el folio dos, Cancelar. Motivo cero uno, y
+
+21
+00:01:07,970 --> 00:01:12,720
+en el CFDI que sustituye al cancelado capturamos el
+
+22
+00:01:12,720 --> 00:01:16,440
+UUID del folio tres. Confirmamos con Sí.
+
+23
+00:01:16,940 --> 00:01:21,440
+Aviso: factura cancelada sin autorización. El folio dos queda
+
+24
+00:01:21,440 --> 00:01:24,980
+marcado como cancelado en la lista. Esto fue SAR
+
+25
+00:01:24,980 --> 00:01:25,720
+Solutions.
+
