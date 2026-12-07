@@ -1,0 +1,206 @@
+{
+ "id": "M06-L04",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 6",
+ "titulo": "Un pago de varias facturas en SAP",
+ "videoSeg": 65.32,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En F-28 capturamos fecha once de noviembre, referencia DEP-CDN-cero uno, banco 113100, importe doscientos setenta y ocho con cero cinco y cliente 139502.",
+   "file": "M06-L04/audio/takes/01_v1.mp3",
+   "dur": 16.3,
+   "slot": 16.8,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.8,
+     "src": 0.0,
+     "rate": 1.488
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.24,
+     "dur": 3.4,
+     "rect": [
+      139,
+      327,
+      72,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 15.27,
+     "dur": 3.4,
+     "rect": [
+      163,
+      194,
+      66,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Tratar partidas, las tres facturas quedan asignadas: ciento treinta y dos con veinticuatro más treinta y cinco con sesenta y uno más ciento diez con veinte, doscientos setenta y ocho con cero cinco. Sin asignar: cero.",
+   "file": "M06-L04/audio/takes/02_v1.mp3",
+   "dur": 13.73,
+   "slot": 14.23,
+   "start": 16.8,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.23,
+     "src": 25.0,
+     "rate": 0.492
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Documento, Simular: banco y cliente, doscientos setenta y ocho con cero cinco.",
+   "file": "M06-L04/audio/takes/03_v1.mp3",
+   "dur": 5.81,
+   "slot": 6.31,
+   "start": 31.03,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.31,
+     "src": 32.0,
+     "rate": 1.268
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Contabilizamos: documento 1400000015 en la sociedad DLM1.",
+   "file": "M06-L04/audio/takes/04_v1.mp3",
+   "dur": 6.77,
+   "slot": 7.27,
+   "start": 37.34,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.27,
+     "src": 40.0,
+     "rate": 0.963
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FBL5N, compensadas: las tres facturas y el pago DZ de doscientos setenta y ocho con cero cinco, el once de noviembre. También se ven la factura anulada 90041259 y su anulación. Saldo cero. Esto fue SAR Solutions.",
+   "file": "M06-L04/audio/takes/05_v1.mp3",
+   "dur": 20.21,
+   "slot": 20.71,
+   "start": 44.61,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.71,
+     "src": 47.0,
+     "rate": 1.169
+    }
+   ],
+   "hl": [
+    {
+     "at": 14.17,
+     "dur": 3.4,
+     "rect": [
+      1233,
+      453,
+      87,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En F-28 capturamos fecha once",
+   "s": 0.0,
+   "e": 5.19
+  },
+  {
+   "text": "de noviembre, referencia DEP-CDN-cero uno, banco 113100, importe doscientos",
+   "s": 5.19,
+   "e": 12.02
+  },
+  {
+   "text": "setenta y ocho con cero cinco y cliente 139502.",
+   "s": 12.02,
+   "e": 16.3
+  },
+  {
+   "text": "En Tratar partidas, las tres facturas quedan asignadas: ciento",
+   "s": 16.8,
+   "e": 20.74
+  },
+  {
+   "text": "treinta y dos con veinticuatro más treinta y cinco",
+   "s": 20.74,
+   "e": 23.92
+  },
+  {
+   "text": "con sesenta y uno más ciento diez con veinte,",
+   "s": 23.92,
+   "e": 26.78
+  },
+  {
+   "text": "doscientos setenta y ocho con cero cinco. Sin asignar:",
+   "s": 26.78,
+   "e": 30.21
+  },
+  {
+   "text": "cero.",
+   "s": 30.21,
+   "e": 30.53
+  },
+  {
+   "text": "En Documento, Simular: banco y cliente, doscientos setenta y",
+   "s": 31.03,
+   "e": 35.39
+  },
+  {
+   "text": "ocho con cero cinco.",
+   "s": 35.39,
+   "e": 36.84
+  },
+  {
+   "text": "Contabilizamos: documento 1400000015 en la sociedad DLM1.",
+   "s": 37.34,
+   "e": 44.11
+  },
+  {
+   "text": "En FBL5N, compensadas: las tres facturas y el pago",
+   "s": 44.61,
+   "e": 49.4
+  },
+  {
+   "text": "DZ de doscientos setenta y ocho con cero cinco,",
+   "s": 49.4,
+   "e": 53.9
+  },
+  {
+   "text": "el once de noviembre. También se ven la factura",
+   "s": 53.9,
+   "e": 58.4
+  },
+  {
+   "text": "anulada 90041259 y su anulación. Saldo cero. Esto fue",
+   "s": 58.4,
+   "e": 63.48
+  },
+  {
+   "text": "SAR Solutions.",
+   "s": 63.48,
+   "e": 64.82
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "id": "M03-L06b",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 3",
+ "titulo": "Timbrado en el sandbox",
+ "videoSeg": 92.77,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En SAP, VF03, escribimos la factura 90041254 y damos Enter.",
+   "file": "M03-L06b/audio/takes/01_v1.mp3",
+   "dur": 10.85,
+   "slot": 11.35,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.35,
+     "src": 0.0,
+     "rate": 0.705
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El resumen: cliente 139504, seis piezas de detergente, valor neto doscientos setenta e impuesto cuarenta y tres con veinte.",
+   "file": "M03-L06b/audio/takes/02_v1.mp3",
+   "dur": 10.85,
+   "slot": 11.35,
+   "start": 11.35,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.35,
+     "src": 8.0,
+     "rate": 1.233
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.36,
+     "dur": 3.4,
+     "rect": [
+      171,
+      165,
+      72,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Minimizamos SAP: queda el sandbox de Facturama, dev punto facturama punto mx.",
+   "file": "M03-L06b/audio/takes/03_v1.mp3",
+   "dur": 5.81,
+   "slot": 6.31,
+   "start": 22.7,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.31,
+     "src": 22.0,
+     "rate": 0.475
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Crear Factura, el emisor de prueba EKU nueve cero cero tres uno siete tres C nueve, el cliente URE, método PPD y forma de pago noventa y nueve.",
+   "file": "M03-L06b/audio/takes/04_v1.mp3",
+   "dur": 10.46,
+   "slot": 10.96,
+   "start": 29.01,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.96,
+     "src": 25.0,
+     "rate": 1.825
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      1772,
+      986,
+      114,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "El producto DLM-COM-08, Detergente en polvo de un kilo, clave cuarenta y siete millones ciento treinta y un mil ochocientos once, unidad H87, cantidad seis. Subtotal doscientos setenta, IVA cuarenta y tres con veinte, total trescientos trece con veinte.",
+   "file": "M03-L06b/audio/takes/05_v1.mp3",
+   "dur": 17.74,
+   "slot": 18.24,
+   "start": 39.97,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.24,
+     "src": 45.0,
+     "rate": 1.096
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.44,
+     "dur": 3.4,
+     "rect": [
+      264,
+      725,
+      101,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Damos Crear Factura: su factura se ha generado exitosamente. Ver en consultar.",
+   "file": "M03-L06b/audio/takes/06_v1.mp3",
+   "dur": 5.74,
+   "slot": 6.24,
+   "start": 58.21,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.24,
+     "src": 65.0,
+     "rate": 1.603
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.04,
+     "dur": 3.4,
+     "rect": [
+      45,
+      347,
+      100,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 4.09,
+     "dur": 3.4,
+     "rect": [
+      997,
+      344,
+      126,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el folio tres, el detalle: el folio fiscal, el UUID que empieza con b cero ocho nueve cinco c ocho tres, el certificado, los conceptos y el IVA.",
+   "file": "M03-L06b/audio/takes/07_v1.mp3",
+   "dur": 11.26,
+   "slot": 11.76,
+   "start": 64.45,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.76,
+     "src": 75.0,
+     "rate": 1.276
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Abajo: el código QR, la cadena original del complemento de certificación, el sello digital del CFDI y del SAT, la fecha de certificación y el RFC del PAC. Esto fue SAR Solutions.",
+   "file": "M03-L06b/audio/takes/08_v1.mp3",
+   "dur": 16.06,
+   "slot": 16.56,
+   "start": 76.21,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.56,
+     "src": 90.0,
+     "rate": 1.159
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En SAP, VF03, escribimos la",
+   "s": 0.0,
+   "e": 6.94
+  },
+  {
+   "text": "factura 90041254 y damos Enter.",
+   "s": 6.94,
+   "e": 10.85
+  },
+  {
+   "text": "El resumen: cliente 139504, seis piezas de detergente, valor",
+   "s": 11.35,
+   "e": 16.73
+  },
+  {
+   "text": "neto doscientos setenta e impuesto cuarenta y tres con",
+   "s": 16.73,
+   "e": 21.57
+  },
+  {
+   "text": "veinte.",
+   "s": 21.57,
+   "e": 22.2
+  },
+  {
+   "text": "Minimizamos SAP: queda el sandbox de Facturama, dev punto",
+   "s": 22.7,
+   "e": 27.06
+  },
+  {
+   "text": "facturama punto mx.",
+   "s": 27.06,
+   "e": 28.51
+  },
+  {
+   "text": "En Crear Factura, el emisor de prueba EKU nueve",
+   "s": 29.01,
+   "e": 32.45
+  },
+  {
+   "text": "cero cero tres uno siete tres C nueve, el",
+   "s": 32.45,
+   "e": 35.45
+  },
+  {
+   "text": "cliente URE, método PPD y forma de pago noventa",
+   "s": 35.45,
+   "e": 38.88
+  },
+  {
+   "text": "y nueve.",
+   "s": 38.88,
+   "e": 39.47
+  },
+  {
+   "text": "El producto DLM-COM-08, Detergente en polvo de un kilo,",
+   "s": 39.97,
+   "e": 43.89
+  },
+  {
+   "text": "clave cuarenta y siete millones ciento treinta y un",
+   "s": 43.89,
+   "e": 47.52
+  },
+  {
+   "text": "mil ochocientos once, unidad H87, cantidad seis. Subtotal doscientos",
+   "s": 47.52,
+   "e": 52.37
+  },
+  {
+   "text": "setenta, IVA cuarenta y tres con veinte, total trescientos",
+   "s": 52.37,
+   "e": 56.5
+  },
+  {
+   "text": "trece con veinte.",
+   "s": 56.5,
+   "e": 57.71
+  },
+  {
+   "text": "Damos Crear Factura: su factura se ha generado exitosamente.",
+   "s": 58.21,
+   "e": 62.68
+  },
+  {
+   "text": "Ver en consultar.",
+   "s": 62.68,
+   "e": 63.95
+  },
+  {
+   "text": "En el folio tres, el detalle: el folio fiscal,",
+   "s": 64.45,
+   "e": 68.05
+  },
+  {
+   "text": "el UUID que empieza con b cero ocho nueve",
+   "s": 68.05,
+   "e": 71.25
+  },
+  {
+   "text": "cinco c ocho tres, el certificado, los conceptos y",
+   "s": 71.25,
+   "e": 75.16
+  },
+  {
+   "text": "el IVA.",
+   "s": 75.16,
+   "e": 75.71
+  },
+  {
+   "text": "Abajo: el código QR, la cadena original del complemento",
+   "s": 76.21,
+   "e": 81.26
+  },
+  {
+   "text": "de certificación, el sello digital del CFDI y del",
+   "s": 81.26,
+   "e": 85.75
+  },
+  {
+   "text": "SAT, la fecha de certificación y el RFC del",
+   "s": 85.75,
+   "e": 89.7
+  },
+  {
+   "text": "PAC. Esto fue SAR Solutions.",
+   "s": 89.7,
+   "e": 92.27
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+1
+00:00:03,600 --> 00:00:09,450
+Bienvenido a SAR Solutions. En F-28 capturamos la cabecera:
+
+2
+00:00:09,450 --> 00:00:16,200
+banco 113100, importe ciento cincuenta, cliente 139504. Damos Tratar
+
+3
+00:00:16,200 --> 00:00:17,090
+partidas.
+
+4
+00:00:17,590 --> 00:00:23,540
+Aparecen dos facturas. Desactivamos la 1400000008 con doble clic
+
+5
+00:00:23,540 --> 00:00:24,840
+en su importe.
+
+6
+00:00:25,340 --> 00:00:30,130
+En la factura 1400000004, en la pestaña Pago parcial,
+
+7
+00:00:30,130 --> 00:00:35,560
+ponemos Importe de pago ciento cincuenta. Sin asignar: cero.
+
+8
+00:00:36,060 --> 00:00:44,250
+Al simular: banco, ciento cincuenta; cliente, ciento cincuenta. Contabilizamos:
+
+9
+00:00:44,250 --> 00:00:46,430
+documento 1400000011.
+
+10
+00:00:46,930 --> 00:00:52,150
+En FBL5N, partidas abiertas: la factura de trescientos trece
+
+11
+00:00:52,150 --> 00:00:56,240
+con veinte y el pago de menos ciento cincuenta,
+
+12
+00:00:56,240 --> 00:01:01,280
+ambos con referencia 90041254. El saldo insoluto es ciento
+
+13
+00:01:01,280 --> 00:01:03,540
+sesenta y tres con veinte.
+
+14
+00:01:04,040 --> 00:01:07,980
+En F-28, segundo pago de ciento sesenta y tres
+
+15
+00:01:07,980 --> 00:01:13,020
+con veinte. Desactivamos la 1400000008; quedan la factura y
+
+16
+00:01:13,020 --> 00:01:16,020
+el pago parcial. Sin asignar: cero.
+
+17
+00:01:16,520 --> 00:01:22,130
+Simulamos y contabilizamos: banco y cliente, ciento sesenta y
+
+18
+00:01:22,130 --> 00:01:25,620
+tres con veinte. Documento 1400000012.
+
+19
+00:01:26,120 --> 00:01:30,110
+En partidas compensadas: la factura de trescientos trece con
+
+20
+00:01:30,110 --> 00:01:32,980
+veinte, el pago de ciento cincuenta y el de
+
+21
+00:01:32,980 --> 00:01:36,240
+ciento sesenta y tres con veinte, en verde. Saldo
+
+22
+00:01:36,240 --> 00:01:38,170
+cero. Esto fue SAR Solutions.
+

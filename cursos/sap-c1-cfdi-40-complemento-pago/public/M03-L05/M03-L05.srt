@@ -1,0 +1,164 @@
+1
+00:00:03,600 --> 00:00:08,170
+Bienvenido a SAR Solutions. En F-29, Anticipo del cliente,
+
+2
+00:00:08,170 --> 00:00:12,810
+capturamos la cabecera: fecha dieciséis de noviembre de dos
+
+3
+00:00:12,810 --> 00:00:18,250
+mil veintiséis, referencia ANT-FLT-cero cero cero uno, cliente 139504
+
+4
+00:00:18,250 --> 00:00:21,790
+con indicador A, y banco 113100 por cinco mil
+
+5
+00:00:21,790 --> 00:00:24,860
+seiscientos: lo que realmente se cobró.
+
+6
+00:00:25,360 --> 00:00:28,650
+En la posición, el anticipo es de cinco mil
+
+7
+00:00:28,650 --> 00:00:33,480
+ochocientos, con indicador VK y calcular impuestos: el impuesto
+
+8
+00:00:33,480 --> 00:00:35,010
+sale de ochocientos.
+
+9
+00:00:35,510 --> 00:00:39,410
+Al simular, el saldo es doscientos: es la retención
+
+10
+00:00:39,410 --> 00:00:41,170
+que el cliente no pagó.
+
+11
+00:00:41,670 --> 00:00:47,460
+Agregamos otra posición: clave cuarenta, cuenta 154150, doscientos pesos,
+
+12
+00:00:47,460 --> 00:00:51,190
+sin indicador de IVA, con el texto IVA retenido
+
+13
+00:00:51,190 --> 00:00:53,810
+cuatro por ciento sobre anticipo.
+
+14
+00:00:54,310 --> 00:01:00,630
+Al simular, son cinco partidas con saldo cero. Grabamos:
+
+15
+00:01:00,630 --> 00:01:03,000
+documento 1400000032.
+
+16
+00:01:03,500 --> 00:01:09,130
+Ahora la factura, en FB70: cliente 139504, referencia FLT-cero
+
+17
+00:01:09,130 --> 00:01:14,410
+cero cero uno, importe once mil doscientos. Aviso: existen
+
+18
+00:01:14,410 --> 00:01:18,040
+cinco mil ochocientos pesos de anticipo.
+
+19
+00:01:18,540 --> 00:01:23,970
+Las partidas: la cuenta 809000 al haber por diez
+
+20
+00:01:23,970 --> 00:01:28,050
+mil, con VK, y la 154150 al debe por
+
+21
+00:01:28,050 --> 00:01:29,630
+cuatrocientos.
+
+22
+00:01:30,130 --> 00:01:33,490
+En el detalle de la 809000, en Objeto PA,
+
+23
+00:01:33,490 --> 00:01:38,650
+capturamos cliente, organización DLM1, canal diez y sector cero
+
+24
+00:01:38,650 --> 00:01:43,070
+cero: la cuenta de ingresos pide imputación de costes.
+
+25
+00:01:43,570 --> 00:01:48,110
+En la pestaña Impuestos, VK por mil seiscientos.
+
+26
+00:01:48,610 --> 00:01:54,210
+Al simular: cliente, once mil doscientos; ingreso, diez mil;
+
+27
+00:01:54,210 --> 00:02:00,660
+retención, cuatrocientos; IVA, mil seiscientos. Documento 1800000000.
+
+28
+00:02:01,160 --> 00:02:09,150
+En F-39, cliente 139504, factura 1800000000, referencia APL-ANT-cero cero
+
+29
+00:02:09,150 --> 00:02:16,260
+cero uno. En Tratar anticipos, trasladado: cinco mil ochocientos.
+
+30
+00:02:16,760 --> 00:02:20,590
+Agregamos la clave cero uno al cliente por doscientos,
+
+31
+00:02:20,590 --> 00:02:24,140
+con el texto Retención del anticipo ya incluida en
+
+32
+00:02:24,140 --> 00:02:27,260
+la factura, y la clave cincuenta a la 154150
+
+33
+00:02:27,260 --> 00:02:31,870
+por doscientos, Reverso IVA retenido del anticipo. Seis partidas,
+
+34
+00:02:31,870 --> 00:02:32,650
+saldo cero.
+
+35
+00:02:33,150 --> 00:02:36,890
+Grabamos: documento 1600000000.
+
+36
+00:02:37,390 --> 00:02:41,940
+En FBL5N, cliente 139504, todas las partidas al diecisiete
+
+37
+00:02:41,940 --> 00:02:46,650
+de noviembre, con operaciones CME: las partidas normales son
+
+38
+00:02:46,650 --> 00:02:51,590
+once mil doscientos menos cinco mil ochocientos más doscientos,
+
+39
+00:02:51,590 --> 00:02:55,820
+cinco mil seiscientos por cobrar. El anticipo A, cinco
+
+40
+00:02:55,820 --> 00:03:00,770
+mil ochocientos y menos cinco mil ochocientos, está compensado.
+
+41
+00:03:00,770 --> 00:03:02,570
+Esto fue SAR Solutions.
+

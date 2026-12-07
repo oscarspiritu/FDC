@@ -1,0 +1,72 @@
+1
+00:00:03,600 --> 00:00:06,720
+Esta práctica es en el portal de pruebas. En
+
+2
+00:00:06,720 --> 00:00:10,410
+Consultar, el folio treinta es la factura de origen:
+
+3
+00:00:10,410 --> 00:00:14,670
+arroz, doce por veinticinco, trescientos pesos, IVA cero por
+
+4
+00:00:14,670 --> 00:00:15,170
+ciento.
+
+5
+00:00:15,670 --> 00:00:23,810
+En Crear Factura, cliente URE180429TM6, tipo Factura, ingreso, forma
+
+6
+00:00:23,810 --> 00:00:25,970
+de pago cero tres.
+
+7
+00:00:26,470 --> 00:00:31,630
+En opciones adicionales, CFDI relacionados: cero dos, Nota de
+
+8
+00:00:31,630 --> 00:00:34,850
+débito de los documentos relacionados.
+
+9
+00:00:35,350 --> 00:00:39,160
+Escribimos el UUID del folio treinta, que empieza con
+
+10
+00:00:39,160 --> 00:00:41,970
+treinta y siete cero seis dos a cero a.
+
+11
+00:00:42,470 --> 00:00:45,630
+Arroz blanco de un kilo, cantidad doce. A la
+
+12
+00:00:45,630 --> 00:00:49,940
+descripción le agregamos: diferencia de precio. El precio es
+
+13
+00:00:49,940 --> 00:00:53,170
+uno con cincuenta, dieciocho pesos, IVA cero.
+
+14
+00:00:53,670 --> 00:00:56,050
+Su factura se ha generado exitosamente.
+
+15
+00:00:56,550 --> 00:01:00,130
+En el folio treinta y dos: ingreso por dieciocho
+
+16
+00:01:00,130 --> 00:01:03,870
+pesos, con su folio fiscal, y el CFDI relacionado,
+
+17
+00:01:03,870 --> 00:01:06,780
+treinta y siete cero seis dos a cero a,
+
+18
+00:01:06,780 --> 00:01:10,210
+con relación cero dos. Esto fue SAR Solutions.
+

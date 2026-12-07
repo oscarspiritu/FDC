@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:09,150
+Bienvenido a SAR Solutions. En XD03 abrimos el cliente
+
+2
+00:00:09,150 --> 00:00:13,970
+139510, DLM1, diez, cero cero, en Datos de área
+
+3
+00:00:13,970 --> 00:00:19,820
+de ventas, pestaña Factura: Incoterm FCA Nuevo Laredo, DL
+
+4
+00:00:19,820 --> 00:00:22,700
+treinta e impuestos exentos.
+
+5
+00:00:23,200 --> 00:00:27,420
+En la pestaña Ventas, la moneda es USD.
+
+6
+00:00:27,920 --> 00:00:33,490
+En Datos generales, Dirección: Laredo, Texas, Estados Unidos.
+
+7
+00:00:33,990 --> 00:00:37,540
+En Datos de control, el número de identificación fiscal
+
+8
+00:00:37,540 --> 00:00:40,390
+uno es noventa y ocho guion siete seis cinco
+
+9
+00:00:40,390 --> 00:00:42,780
+cuatro tres dos uno: es el Tax ID del
+
+10
+00:00:42,780 --> 00:00:43,490
+extranjero.
+
+11
+00:00:43,990 --> 00:00:49,590
+En MM03, material DLM-COM-01, en Selección de vistas elegimos
+
+12
+00:00:49,590 --> 00:00:56,280
+Comercio exterior: Exportación, con los niveles centro DLM1, organización
+
+13
+00:00:56,280 --> 00:00:58,850
+de ventas DLM1 y canal diez.
+
+14
+00:00:59,350 --> 00:01:03,760
+En la pestaña Comercio exterior, Exportación, el código de
+
+15
+00:01:03,760 --> 00:01:07,790
+mercancía es dos mil doscientos uno, diez, cero cero,
+
+16
+00:01:07,790 --> 00:01:11,590
+Agua mineral y agua natural envasada, con unidad L
+
+17
+00:01:11,590 --> 00:01:14,930
+y país de origen MX. Esto fue SAR Solutions.
+

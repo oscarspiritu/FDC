@@ -1,0 +1,68 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 27.0,
+   "way": [],
+   "hl": [
+    [
+     "CFDI_PAYTERMSV",
+     [
+      171,
+      192,
+      150,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 27.0,
+   "srcEnd": 35.0,
+   "way": [],
+   "hl": [
+    [
+     "90041252",
+     [
+      739,
+      39,
+      116,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 35.0,
+   "srcEnd": 48.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 48.0,
+   "srcEnd": 55.0,
+   "way": [],
+   "hl": [
+    [
+     "90041258",
+     [
+      740,
+      41,
+      116,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 55.0,
+   "srcEnd": 72.3,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

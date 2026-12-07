@@ -1,0 +1,76 @@
+1
+00:00:03,600 --> 00:00:10,160
+Bienvenido a SAR Solutions. En la transacción XD03, Visualizar
+
+2
+00:00:10,160 --> 00:00:16,510
+cliente, escribimos el deudor 139501, sociedad DLM1, área de
+
+3
+00:00:16,510 --> 00:00:19,580
+ventas DLM1, diez, cero cero.
+
+4
+00:00:20,080 --> 00:00:24,350
+En la pestaña Dirección están el nombre, Abarrotes El
+
+5
+00:00:24,350 --> 00:00:27,650
+Sol S.A. de C.V., y el código postal cero
+
+6
+00:00:27,650 --> 00:00:29,340
+seis mil seiscientos.
+
+7
+00:00:29,840 --> 00:00:34,100
+En Datos de control, en Información fiscal, el número
+
+8
+00:00:34,100 --> 00:00:37,870
+de identificación fiscal uno es el RFC AES cero
+
+9
+00:00:37,870 --> 00:00:40,840
+uno cero uno cero uno AB uno, de doce
+
+10
+00:00:40,840 --> 00:00:45,740
+caracteres: persona moral. La casilla Persona física está sin
+
+11
+00:00:45,740 --> 00:00:46,300
+marcar.
+
+12
+00:00:46,800 --> 00:00:51,060
+Con otro cliente, el 139508: su RFC tiene trece
+
+13
+00:00:51,060 --> 00:00:55,950
+caracteres, FIFC ochocientos cero uno cero uno AB uno,
+
+14
+00:00:55,950 --> 00:01:00,850
+y Persona física está marcada. En Dirección, el código
+
+15
+00:01:00,850 --> 00:01:03,020
+postal es cincuenta mil.
+
+16
+00:01:03,520 --> 00:01:08,050
+El 139509 es Público en General: código postal cero
+
+17
+00:01:08,050 --> 00:01:11,150
+tres mil cien, RFC genérico X A X X
+
+18
+00:01:11,150 --> 00:01:14,880
+cero uno cero uno cero uno cero cero cero,
+
+19
+00:01:14,880 --> 00:01:19,410
+con Persona física marcada. Esto fue SAR Solutions.
+

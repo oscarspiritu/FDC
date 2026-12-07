@@ -1,0 +1,186 @@
+{
+ "id": "M08-L01b",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 8",
+ "titulo": "Taller: anulación",
+ "videoSeg": 73.26,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En VF11, Anular factura, escribimos el documento 90041264 y damos Enter.",
+   "file": "M08-L01b/audio/takes/01_v1.mp3",
+   "dur": 10.22,
+   "slot": 10.72,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.72,
+     "src": 0.0,
+     "rate": 1.119
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.47,
+     "dur": 3.4,
+     "rect": [
+      30,
+      299,
+      85,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "El resumen trae la factura F uno y la Anulación de factura, ambas por doscientos ochenta y cinco.",
+   "file": "M08-L01b/audio/takes/02_v1.mp3",
+   "dur": 6.22,
+   "slot": 6.72,
+   "start": 10.72,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.72,
+     "src": 12.0,
+     "rate": 1.19
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Grabamos: documento 90041265 grabado. Es la anulación.",
+   "file": "M08-L01b/audio/takes/03_v1.mp3",
+   "dur": 6.7,
+   "slot": 7.2,
+   "start": 17.44,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.2,
+     "src": 20.0,
+     "rate": 1.389
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "La entrega 80019907 vuelve a estar pendiente. Facturamos otra vez: doscientos ochenta y cinco más cuarenta y cinco con sesenta. Documento 90041266 grabado.",
+   "file": "M08-L01b/audio/takes/04_v1.mp3",
+   "dur": 15.17,
+   "slot": 15.67,
+   "start": 24.64,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.67,
+     "src": 30.0,
+     "rate": 1.595
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En VA03, pedido 20926, flujo de documentos: pedido, entrega, salida de mercancías, factura 90041264 con documento 1400000019, compensado; anulación 90041265 con documento 0100000002, compensado; y factura 90041266 con documento 1400000020, no compensado. Esto fue SAR Solutions.",
+   "file": "M08-L01b/audio/takes/05_v1.mp3",
+   "dur": 32.45,
+   "slot": 32.95,
+   "start": 40.31,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 32.95,
+     "src": 55.0,
+     "rate": 1.102
+    }
+   ],
+   "hl": [
+    {
+     "at": 16.88,
+     "dur": 3.4,
+     "rect": [
+      207,
+      398,
+      82,
+      27
+     ],
+     "zoom": true
+    },
+    {
+     "at": 23.53,
+     "dur": 3.4,
+     "rect": [
+      161,
+      443,
+      100,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En VF11, Anular factura, escribimos",
+   "s": 0.0,
+   "e": 6.5
+  },
+  {
+   "text": "el documento 90041264 y damos Enter.",
+   "s": 6.5,
+   "e": 10.22
+  },
+  {
+   "text": "El resumen trae la factura F uno y la",
+   "s": 10.72,
+   "e": 13.12
+  },
+  {
+   "text": "Anulación de factura, ambas por doscientos ochenta y cinco.",
+   "s": 13.12,
+   "e": 16.94
+  },
+  {
+   "text": "Grabamos: documento 90041265 grabado. Es la anulación.",
+   "s": 17.44,
+   "e": 24.14
+  },
+  {
+   "text": "La entrega 80019907 vuelve a estar pendiente. Facturamos otra",
+   "s": 24.64,
+   "e": 30.69
+  },
+  {
+   "text": "vez: doscientos ochenta y cinco más cuarenta y cinco",
+   "s": 30.69,
+   "e": 35.84
+  },
+  {
+   "text": "con sesenta. Documento 90041266 grabado.",
+   "s": 35.84,
+   "e": 39.81
+  },
+  {
+   "text": "En VA03, pedido 20926, flujo de documentos: pedido, entrega,",
+   "s": 40.31,
+   "e": 47.39
+  },
+  {
+   "text": "salida de mercancías, factura 90041264 con documento 1400000019, compensado;",
+   "s": 47.39,
+   "e": 56.36
+  },
+  {
+   "text": "anulación 90041265 con documento 0100000002, compensado; y factura 90041266",
+   "s": 56.36,
+   "e": 65.21
+  },
+  {
+   "text": "con documento 1400000020, no compensado. Esto fue SAR Solutions.",
+   "s": 65.21,
+   "e": 72.76
+  }
+ ]
+}

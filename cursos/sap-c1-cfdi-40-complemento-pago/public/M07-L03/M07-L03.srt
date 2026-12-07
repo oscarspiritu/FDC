@@ -1,0 +1,112 @@
+1
+00:00:03,600 --> 00:00:09,120
+Bienvenido a SAR Solutions. En FBL5N vemos las partidas
+
+2
+00:00:09,120 --> 00:00:13,340
+del cliente 139510: la factura y el cobro.
+
+3
+00:00:13,840 --> 00:00:21,260
+En VF03, la factura 90041262: agua purificada en dólares.
+
+4
+00:00:21,760 --> 00:00:25,100
+En Pasar a, Cabecera, Comercio exterior y Aduana, están
+
+5
+00:00:25,100 --> 00:00:27,900
+los datos de exportación de la factura en SAP.
+
+6
+00:00:28,400 --> 00:00:33,280
+Pasamos al portal de pruebas. En Crear Factura: tipo
+
+7
+00:00:33,280 --> 00:00:39,290
+Factura, cliente SOUTHWEST GROCERS INC, moneda USD y exportación
+
+8
+00:00:39,290 --> 00:00:40,140
+cero dos.
+
+9
+00:00:40,640 --> 00:00:45,410
+Rechazo CFDI cuarenta mil ciento veintidós: cuando se registre
+
+10
+00:00:45,410 --> 00:00:49,170
+el valor cero dos, se debe incluir el Complemento
+
+11
+00:00:49,170 --> 00:00:51,250
+para Comercio Exterior. OK.
+
+12
+00:00:51,750 --> 00:00:55,860
+Cambiamos el tipo a Factura Comercio Exterior; la exportación
+
+13
+00:00:55,860 --> 00:00:58,280
+queda en cero dos, Definitiva A uno.
+
+14
+00:00:58,780 --> 00:01:02,710
+En Complementos: clave de pedimento A uno, Incoterm FCA,
+
+15
+00:01:02,710 --> 00:01:06,280
+tipo de cambio en dólares, el domicilio del emisor,
+
+16
+00:01:06,280 --> 00:01:09,790
+código postal cuarenta y dos mil quinientos uno, y
+
+17
+00:01:09,790 --> 00:01:13,080
+el del receptor, Laredo, Texas, Estados Unidos.
+
+18
+00:01:13,580 --> 00:01:17,070
+Volvemos a agregar el producto para que aparezcan los
+
+19
+00:01:17,070 --> 00:01:21,210
+campos de mercancía: número de identificación, fracción dos mil
+
+20
+00:01:21,210 --> 00:01:24,640
+doscientos uno, diez, cero dos, cero uno, cantidad y
+
+21
+00:01:24,640 --> 00:01:27,070
+unidad de aduana, y valor en dólares.
+
+22
+00:01:27,570 --> 00:01:29,060
+Enviamos al PAC.
+
+23
+00:01:29,560 --> 00:01:33,210
+Su factura se ha generado exitosamente. Ver en consultar.
+
+24
+00:01:33,710 --> 00:01:38,730
+En el folio doce: Factura Comercio Exterior, exportación cero
+
+25
+00:01:38,730 --> 00:01:42,930
+dos, pedimento A uno, FCA, tipo de cambio dieciocho
+
+26
+00:01:42,930 --> 00:01:47,450
+con seis seis siete ocho, los domicilios, la mercancía,
+
+27
+00:01:47,450 --> 00:01:51,570
+total cincuenta y cinco dólares, QR y sellos. Esto
+
+28
+00:01:51,570 --> 00:01:53,050
+fue SAR Solutions.
+

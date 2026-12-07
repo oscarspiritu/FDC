@@ -1,0 +1,268 @@
+{
+ "id": "M02-L04",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 2",
+ "titulo": "Corregir cinco clientes",
+ "videoSeg": 76.71,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En XD02, Modificar cliente, escribimos el deudor 139511, sociedad DLM1, área DLM1, diez, cero cero.",
+   "file": "M02-L04/audio/takes/01_v1.mp3",
+   "dur": 13.49,
+   "slot": 13.99,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.99,
+     "src": 0.0,
+     "rate": 0.357
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.78,
+     "dur": 3.4,
+     "rect": [
+      183,
+      206,
+      105,
+      36
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Dirección, el nombre trae el régimen societario escrito como SA de CV. Lo corregimos y damos Grabar: se han efectuado modificaciones.",
+   "file": "M02-L04/audio/takes/02_v1.mp3",
+   "dur": 9.82,
+   "slot": 10.32,
+   "start": 13.99,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.32,
+     "src": 5.0,
+     "rate": 2.422
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En el 139512, en Dirección, el código postal cero mil mil cambia a sesenta y cuatro mil. Grabamos.",
+   "file": "M02-L04/audio/takes/03_v1.mp3",
+   "dur": 8.78,
+   "slot": 9.28,
+   "start": 24.31,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.28,
+     "src": 30.0,
+     "rate": 2.694
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.14,
+     "dur": 3.4,
+     "rect": [
+      129,
+      135,
+      75,
+      38
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el 139513, en Dirección, la región JAL se cambia a NL, y aparece Nuevo León. Grabamos.",
+   "file": "M02-L04/audio/takes/04_v1.mp3",
+   "dur": 10.46,
+   "slot": 10.96,
+   "start": 33.59,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.96,
+     "src": 55.0,
+     "rate": 2.281
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.31,
+     "dur": 3.4,
+     "rect": [
+      129,
+      135,
+      75,
+      38
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el 139514, en Datos de control, tenía el RFC genérico y persona física marcada. Escribimos el RFC FLP cero cuatro cero cuatro cero cuatro DE cuatro, desmarcamos Persona física y grabamos.",
+   "file": "M02-L04/audio/takes/05_v1.mp3",
+   "dur": 16.3,
+   "slot": 16.8,
+   "start": 44.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.8,
+     "src": 80.0,
+     "rate": 1.786
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.11,
+     "dur": 3.4,
+     "rect": [
+      129,
+      135,
+      75,
+      38
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el 139515, en Datos de área de ventas, pestaña Factura, el IVA repercutido tenía clasificación cero, Exento; lo cambiamos a uno, Sujeto a impuestos, y grabamos. Esto fue SAR Solutions.",
+   "file": "M02-L04/audio/takes/06_v1.mp3",
+   "dur": 14.86,
+   "slot": 15.36,
+   "start": 61.35,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.36,
+     "src": 110.0,
+     "rate": 3.19
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.08,
+     "dur": 3.4,
+     "rect": [
+      129,
+      135,
+      75,
+      38
+     ],
+     "zoom": true
+    },
+    {
+     "at": 3.57,
+     "dur": 3.4,
+     "rect": [
+      1400,
+      90,
+      66,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En XD02, Modificar cliente, escribimos",
+   "s": 0.0,
+   "e": 7.12
+  },
+  {
+   "text": "el deudor 139511, sociedad DLM1, área DLM1, diez, cero",
+   "s": 7.12,
+   "e": 12.95
+  },
+  {
+   "text": "cero.",
+   "s": 12.95,
+   "e": 13.49
+  },
+  {
+   "text": "En Dirección, el nombre trae el régimen societario escrito",
+   "s": 13.99,
+   "e": 18.24
+  },
+  {
+   "text": "como SA de CV. Lo corregimos y damos Grabar:",
+   "s": 18.24,
+   "e": 21.46
+  },
+  {
+   "text": "se han efectuado modificaciones.",
+   "s": 21.46,
+   "e": 23.81
+  },
+  {
+   "text": "En el 139512, en Dirección, el código postal cero",
+   "s": 24.31,
+   "e": 28.75
+  },
+  {
+   "text": "mil mil cambia a sesenta y cuatro mil. Grabamos.",
+   "s": 28.75,
+   "e": 33.09
+  },
+  {
+   "text": "En el 139513, en Dirección, la región JAL se",
+   "s": 33.59,
+   "e": 38.82
+  },
+  {
+   "text": "cambia a NL, y aparece Nuevo León. Grabamos.",
+   "s": 38.82,
+   "e": 44.05
+  },
+  {
+   "text": "En el 139514, en Datos de control, tenía el",
+   "s": 44.55,
+   "e": 48.3
+  },
+  {
+   "text": "RFC genérico y persona física marcada. Escribimos el RFC",
+   "s": 48.3,
+   "e": 53.18
+  },
+  {
+   "text": "FLP cero cuatro cero cuatro cero cuatro DE cuatro,",
+   "s": 53.18,
+   "e": 57.54
+  },
+  {
+   "text": "desmarcamos Persona física y grabamos.",
+   "s": 57.54,
+   "e": 60.85
+  },
+  {
+   "text": "En el 139515, en Datos de área de ventas,",
+   "s": 61.35,
+   "e": 64.66
+  },
+  {
+   "text": "pestaña Factura, el IVA repercutido tenía clasificación cero, Exento;",
+   "s": 64.66,
+   "e": 70.23
+  },
+  {
+   "text": "lo cambiamos a uno, Sujeto a impuestos, y grabamos.",
+   "s": 70.23,
+   "e": 74.35
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 74.35,
+   "e": 76.21
+  }
+ ]
+}

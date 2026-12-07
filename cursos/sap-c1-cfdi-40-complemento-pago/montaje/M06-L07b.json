@@ -1,0 +1,165 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 20.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      64,
+      356,
+      99,
+      27
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 20.0,
+   "srcEnd": 40.0,
+   "way": [],
+   "hl": [
+    [
+     "ERR-PUE",
+     [
+      1338,
+      287,
+      77,
+      27
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 40.0,
+   "srcEnd": 60.0,
+   "way": [],
+   "hl": [
+    [
+     "Importe",
+     [
+      393,
+      399,
+      69,
+      32
+     ],
+     true
+    ],
+    [
+     "Crear Factura",
+     [
+      64,
+      356,
+      99,
+      27
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 60.0,
+   "srcEnd": 90.0,
+   "way": [],
+   "hl": [
+    [
+     "Consultar",
+     [
+      1479,
+      198,
+      111,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 90.0,
+   "srcEnd": 145.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 145.0,
+   "srcEnd": 180.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 180.0,
+   "srcEnd": 190.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 190.0,
+   "srcEnd": 210.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      64,
+      356,
+      99,
+      27
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 210.0,
+   "srcEnd": 240.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 240.0,
+   "srcEnd": 255.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 255.0,
+   "srcEnd": 265.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      64,
+      356,
+      99,
+      27
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 265.0,
+   "srcEnd": 275.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 275.0,
+   "srcEnd": 300.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 300.0,
+   "srcEnd": 347.3,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+1
+00:00:03,600 --> 00:00:09,720
+Bienvenido a SAR Solutions. En SAP, en VF03, Visualizar
+
+2
+00:00:09,720 --> 00:00:16,850
+factura, abrimos la 90041254: una factura normal, sin anulación.
+
+3
+00:00:17,350 --> 00:00:22,740
+Ahora la 90041259. En su flujo de documentos vemos
+
+4
+00:00:22,740 --> 00:00:28,130
+que tiene una anulación, la 90041260: en SAP queda
+
+5
+00:00:28,130 --> 00:00:33,090
+anulada, pero falta ver el estatus de su CFDI.
+
+6
+00:00:33,590 --> 00:00:36,990
+Para eso vamos a Facturama, Consultar. Es la lista
+
+7
+00:00:36,990 --> 00:00:41,080
+de facturas emitidas. Abrimos Más filtros y elegimos Status.
+
+8
+00:00:41,580 --> 00:00:46,670
+Con Status Activas aparecen solo los CFDI vigentes.
+
+9
+00:00:47,170 --> 00:00:51,700
+Con Canceladas aparecen los folios diecisiete, catorce, trece, diez
+
+10
+00:00:51,700 --> 00:00:53,390
+y cuatro, con borde rojo.
+
+11
+00:00:53,890 --> 00:00:58,590
+Con Pendientes no hay facturas: ninguna cancelación espera respuesta.
+
+12
+00:00:59,090 --> 00:01:02,810
+Abrimos el folio cuatro: su UUID empieza con cincuenta
+
+13
+00:01:02,810 --> 00:01:05,570
+y tres d sesenta cero once, hay un botón
+
+14
+00:01:05,570 --> 00:01:08,260
+Acuse y la marca Comprobante cancelado.
+
+15
+00:01:08,760 --> 00:01:11,450
+El folio cinco está vigente y trae un folio
+
+16
+00:01:11,450 --> 00:01:14,770
+relacionado, el cincuenta y tres d sesenta cero once,
+
+17
+00:01:14,770 --> 00:01:16,340
+con relación cero cuatro.
+
+18
+00:01:16,840 --> 00:01:21,930
+El folio tres está vigente; su total, trescientos trece
+
+19
+00:01:21,930 --> 00:01:26,190
+con veinte, es el de la factura 90041254. Esto
+
+20
+00:01:26,190 --> 00:01:27,860
+fue SAR Solutions.
+

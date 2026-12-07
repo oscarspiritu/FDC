@@ -1,0 +1,63 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 15.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 15.0,
+   "srcEnd": 25.0,
+   "way": [],
+   "hl": [
+    [
+     "Ventas",
+     [
+      1072,
+      38,
+      77,
+      36
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 25.0,
+   "srcEnd": 35.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 35.0,
+   "srcEnd": 45.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 45.0,
+   "srcEnd": 75.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 75.0,
+   "srcEnd": 114.0,
+   "way": [],
+   "hl": [
+    [
+     "Comercio",
+     [
+      336,
+      429,
+      79,
+      30
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

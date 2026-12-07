@@ -1,0 +1,48 @@
+1
+00:00:03,600 --> 00:00:10,100
+Bienvenido a SAR Solutions. En VF11, Anular factura, escribimos
+
+2
+00:00:10,100 --> 00:00:13,820
+el documento 90041264 y damos Enter.
+
+3
+00:00:14,320 --> 00:00:16,720
+El resumen trae la factura F uno y la
+
+4
+00:00:16,720 --> 00:00:20,540
+Anulación de factura, ambas por doscientos ochenta y cinco.
+
+5
+00:00:21,040 --> 00:00:27,740
+Grabamos: documento 90041265 grabado. Es la anulación.
+
+6
+00:00:28,240 --> 00:00:34,290
+La entrega 80019907 vuelve a estar pendiente. Facturamos otra
+
+7
+00:00:34,290 --> 00:00:39,440
+vez: doscientos ochenta y cinco más cuarenta y cinco
+
+8
+00:00:39,440 --> 00:00:43,410
+con sesenta. Documento 90041266 grabado.
+
+9
+00:00:43,910 --> 00:00:50,990
+En VA03, pedido 20926, flujo de documentos: pedido, entrega,
+
+10
+00:00:50,990 --> 00:00:59,960
+salida de mercancías, factura 90041264 con documento 1400000019, compensado;
+
+11
+00:00:59,960 --> 00:01:08,810
+anulación 90041265 con documento 0100000002, compensado; y factura 90041266
+
+12
+00:01:08,810 --> 00:01:16,360
+con documento 1400000020, no compensado. Esto fue SAR Solutions.
+

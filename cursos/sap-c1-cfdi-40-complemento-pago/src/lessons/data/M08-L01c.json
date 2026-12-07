@@ -1,0 +1,216 @@
+{
+ "id": "M08-L01c",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 8",
+ "titulo": "Taller: cobros",
+ "videoSeg": 89.59,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En F-28: referencia DEP-AES-NOV, banco 113100, doscientos veinte con cuarenta, cliente 139501. En Tratar partidas hay una partida y Sin asignar es cero.",
+   "file": "M08-L01c/audio/takes/01_v1.mp3",
+   "dur": 17.57,
+   "slot": 18.07,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.07,
+     "src": 0.0,
+     "rate": 1.66
+    }
+   ],
+   "hl": [
+    {
+     "at": 10.83,
+     "dur": 3.4,
+     "rect": [
+      138,
+      516,
+      78,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Simulamos: banco y cliente, doscientos veinte con cuarenta. Contabilizamos: documento 1400000021.",
+   "file": "M08-L01c/audio/takes/02_v1.mp3",
+   "dur": 8.54,
+   "slot": 9.04,
+   "start": 18.07,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.04,
+     "src": 30.0,
+     "rate": 1.659
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En F-28: DEP-MLP-NOV, trescientos treinta con sesenta, cliente 139504. Aparecen la 1400000008, de trescientos pesos y de otra lección, y la 1400000020, de trescientos treinta con sesenta. Desactivamos la de trescientos.",
+   "file": "M08-L01c/audio/takes/03_v1.mp3",
+   "dur": 21.82,
+   "slot": 22.32,
+   "start": 27.11,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 22.32,
+     "src": 45.0,
+     "rate": 1.568
+    }
+   ],
+   "hl": [
+    {
+     "at": 13.55,
+     "dur": 3.4,
+     "rect": [
+      12,
+      276,
+      116,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Simulamos y contabilizamos: banco y cliente, trescientos treinta con sesenta. Documento 1400000022.",
+   "file": "M08-L01c/audio/takes/04_v1.mp3",
+   "dur": 8.38,
+   "slot": 8.88,
+   "start": 49.43,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.88,
+     "src": 80.0,
+     "rate": 1.689
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FBL5N, cliente 139501, compensadas: la factura y el cobro del mes, y los de la lección uno del módulo tres. Saldo cero.",
+   "file": "M08-L01c/audio/takes/05_v1.mp3",
+   "dur": 12.38,
+   "slot": 12.88,
+   "start": 58.31,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.88,
+     "src": 95.0,
+     "rate": 1.553
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FBL5N, cliente 139504, abiertas: solo queda la factura 90041257, de trescientos pesos, de antes del taller. Las del mes están liquidadas. Esto fue SAR Solutions.",
+   "file": "M08-L01c/audio/takes/06_v1.mp3",
+   "dur": 17.9,
+   "slot": 18.4,
+   "start": 71.19,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.4,
+     "src": 115.0,
+     "rate": 1.63
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En F-28: referencia DEP-AES-NOV, banco",
+   "s": 0.0,
+   "e": 6.51
+  },
+  {
+   "text": "113100, doscientos veinte con cuarenta, cliente 139501. En Tratar",
+   "s": 6.51,
+   "e": 12.93
+  },
+  {
+   "text": "partidas hay una partida y Sin asignar es cero.",
+   "s": 12.93,
+   "e": 17.57
+  },
+  {
+   "text": "Simulamos: banco y cliente, doscientos veinte con cuarenta. Contabilizamos:",
+   "s": 18.07,
+   "e": 24.74
+  },
+  {
+   "text": "documento 1400000021.",
+   "s": 24.74,
+   "e": 26.61
+  },
+  {
+   "text": "En F-28: DEP-MLP-NOV, trescientos treinta con sesenta, cliente 139504.",
+   "s": 27.11,
+   "e": 34.18
+  },
+  {
+   "text": "Aparecen la 1400000008, de trescientos pesos y de otra",
+   "s": 34.18,
+   "e": 39.64
+  },
+  {
+   "text": "lección, y la 1400000020, de trescientos treinta con sesenta.",
+   "s": 39.64,
+   "e": 45.8
+  },
+  {
+   "text": "Desactivamos la de trescientos.",
+   "s": 45.8,
+   "e": 48.93
+  },
+  {
+   "text": "Simulamos y contabilizamos: banco y cliente, trescientos treinta con",
+   "s": 49.43,
+   "e": 55.24
+  },
+  {
+   "text": "sesenta. Documento 1400000022.",
+   "s": 55.24,
+   "e": 57.81
+  },
+  {
+   "text": "En FBL5N, cliente 139501, compensadas: la factura y el",
+   "s": 58.31,
+   "e": 63.88
+  },
+  {
+   "text": "cobro del mes, y los de la lección uno",
+   "s": 63.88,
+   "e": 67.8
+  },
+  {
+   "text": "del módulo tres. Saldo cero.",
+   "s": 67.8,
+   "e": 70.69
+  },
+  {
+   "text": "En FBL5N, cliente 139504, abiertas: solo queda la factura",
+   "s": 71.19,
+   "e": 77.49
+  },
+  {
+   "text": "90041257, de trescientos pesos, de antes del taller. Las",
+   "s": 77.49,
+   "e": 83.68
+  },
+  {
+   "text": "del mes están liquidadas. Esto fue SAR Solutions.",
+   "s": 83.68,
+   "e": 89.09
+  }
+ ]
+}

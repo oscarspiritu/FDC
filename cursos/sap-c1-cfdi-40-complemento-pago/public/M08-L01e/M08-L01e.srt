@@ -1,0 +1,72 @@
+1
+00:00:03,600 --> 00:00:08,420
+Bienvenido a SAR Solutions. En SAP, FB03, el documento
+
+2
+00:00:08,420 --> 00:00:13,600
+1400000021: el cobro de doscientos veinte con cuarenta con
+
+3
+00:00:13,600 --> 00:00:15,650
+referencia DEP-AES-NOV.
+
+4
+00:00:16,150 --> 00:00:21,340
+Y el 1400000022: el cobro de trescientos treinta con
+
+5
+00:00:21,340 --> 00:00:24,530
+sesenta, banco y cliente 139504.
+
+6
+00:00:25,030 --> 00:00:28,570
+En el portal de pruebas, en Consultar, el folio
+
+7
+00:00:28,570 --> 00:00:32,930
+veinticuatro: Pagar cuatro punto cero, Pagar esta factura.
+
+8
+00:00:33,430 --> 00:00:37,780
+Fecha once de noviembre de dos mil veintiséis, forma
+
+9
+00:00:37,780 --> 00:00:43,730
+cero tres, monto doscientos veinte con cuarenta, operación DEP-AES-NOV.
+
+10
+00:00:44,230 --> 00:00:48,900
+Parcialidad uno, saldo anterior doscientos veinte con cuarenta, pagado
+
+11
+00:00:48,900 --> 00:00:53,040
+doscientos veinte con cuarenta, insoluto cero. IVA treinta con
+
+12
+00:00:53,040 --> 00:00:53,640
+cuarenta.
+
+13
+00:00:54,140 --> 00:00:58,270
+Se timbra el complemento: folio veintiséis.
+
+14
+00:00:58,770 --> 00:01:05,300
+Mismo proceso con el folio veinticinco: trescientos treinta con
+
+15
+00:01:05,300 --> 00:01:09,550
+sesenta y DEP-MLP-NOV. Folio veintisiete.
+
+16
+00:01:10,050 --> 00:01:15,050
+En Consultar, los folios veintiséis y veintisiete dicen Complemento
+
+17
+00:01:15,050 --> 00:01:18,410
+de pago, efecto P, Pago, total cero. Esto fue
+
+18
+00:01:18,410 --> 00:01:19,460
+SAR Solutions.
+

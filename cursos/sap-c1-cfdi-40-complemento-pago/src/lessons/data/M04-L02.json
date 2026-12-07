@@ -1,0 +1,327 @@
+{
+ "id": "M04-L02",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 4",
+ "titulo": "Los diez rechazos comunes",
+ "videoSeg": 92.22,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. Este video junta los diez rechazos más comunes al timbrar. Todo es en ambiente de pruebas, sin validez fiscal.",
+   "file": "M04-L02/audio/takes/01_v1.mp3",
+   "dur": 8.62,
+   "slot": 9.12,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.12,
+     "src": 0.0,
+     "rate": 0.658
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Uno: el nombre del receptor no corresponde al RFC. El mensaje dice que debe pertenecer al nombre asociado al RFC registrado.",
+   "file": "M04-L02/audio/takes/02_v1.mp3",
+   "dur": 10.94,
+   "slot": 11.44,
+   "start": 9.12,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.44,
+     "src": 6.0,
+     "rate": 2.01
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Dos: el código postal del receptor. El domicilio fiscal debe encontrarse en la lista de RFC inscritos no cancelados.",
+   "file": "M04-L02/audio/takes/03_v1.mp3",
+   "dur": 9.17,
+   "slot": 9.67,
+   "start": 20.56,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.67,
+     "src": 29.0,
+     "rate": 2.378
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Tres: exportación sin complemento. El error CFDI cuarenta mil ciento veintidós avisa que exportación cero dos exige el Complemento de Comercio Exterior.",
+   "file": "M04-L02/audio/takes/04_v1.mp3",
+   "dur": 10.54,
+   "slot": 11.04,
+   "start": 30.23,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.04,
+     "src": 52.0,
+     "rate": 2.174
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Cuatro: factura global sin información global: un receptor público en general sin el nodo de Información global.",
+   "file": "M04-L02/audio/takes/05_v1.mp3",
+   "dur": 7.42,
+   "slot": 7.92,
+   "start": 41.27,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.92,
+     "src": 76.0,
+     "rate": 3.03
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Cinco: periodicidad cero cinco sin el régimen seiscientos veintiuno. La periodicidad bimestral es solo para ese régimen.",
+   "file": "M04-L02/audio/takes/06_v1.mp3",
+   "dur": 8.06,
+   "slot": 8.56,
+   "start": 49.19,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.56,
+     "src": 100.0,
+     "rate": 2.453
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Seis: el año de la global no corresponde al ejercicio de la fecha de emisión.",
+   "file": "M04-L02/audio/takes/07_v1.mp3",
+   "dur": 5.18,
+   "slot": 5.68,
+   "start": 57.75,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.68,
+     "src": 121.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Siete: en la Carta Porte, el código postal de una ubicación no existe en el catálogo o no corresponde con estado y municipio.",
+   "file": "M04-L02/audio/takes/08_v1.mp3",
+   "dur": 7.73,
+   "slot": 8.23,
+   "start": 63.43,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.23,
+     "src": 144.0,
+     "rate": 3.281
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ocho y nueve, del complemento de pago: el importe pagado debe ser menor o igual al saldo anterior, y la fecha del pago no debe ser futura.",
+   "file": "M04-L02/audio/takes/09_v1.mp3",
+   "dur": 8.38,
+   "slot": 8.88,
+   "start": 71.66,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.88,
+     "src": 171.0,
+     "rate": 2.815
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Diez: el saldo anterior debe ser mayor a cero; la factura ya estaba liquidada.",
+   "file": "M04-L02/audio/takes/10_v1.mp3",
+   "dur": 5.5,
+   "slot": 6.0,
+   "start": 80.54,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.0,
+     "src": 196.0,
+     "rate": 3.5
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Antes de timbrar, revisa estos diez puntos. Esto fue SAR Solutions.",
+   "file": "M04-L02/audio/takes/11_v1.mp3",
+   "dur": 5.18,
+   "slot": 5.68,
+   "start": 86.54,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.68,
+     "src": 217.0,
+     "rate": 1.232
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. Este video junta los diez",
+   "s": 0.0,
+   "e": 3.36
+  },
+  {
+   "text": "rechazos más comunes al timbrar. Todo es en ambiente",
+   "s": 3.36,
+   "e": 6.66
+  },
+  {
+   "text": "de pruebas, sin validez fiscal.",
+   "s": 6.66,
+   "e": 8.62
+  },
+  {
+   "text": "Uno: el nombre del receptor no corresponde al RFC.",
+   "s": 9.12,
+   "e": 13.6
+  },
+  {
+   "text": "El mensaje dice que debe pertenecer al nombre asociado",
+   "s": 13.6,
+   "e": 18.45
+  },
+  {
+   "text": "al RFC registrado.",
+   "s": 18.45,
+   "e": 20.06
+  },
+  {
+   "text": "Dos: el código postal del receptor. El domicilio fiscal",
+   "s": 20.56,
+   "e": 24.98
+  },
+  {
+   "text": "debe encontrarse en la lista de RFC inscritos no",
+   "s": 24.98,
+   "e": 28.85
+  },
+  {
+   "text": "cancelados.",
+   "s": 28.85,
+   "e": 29.73
+  },
+  {
+   "text": "Tres: exportación sin complemento. El error CFDI cuarenta mil",
+   "s": 30.23,
+   "e": 34.52
+  },
+  {
+   "text": "ciento veintidós avisa que exportación cero dos exige el",
+   "s": 34.52,
+   "e": 38.45
+  },
+  {
+   "text": "Complemento de Comercio Exterior.",
+   "s": 38.45,
+   "e": 40.77
+  },
+  {
+   "text": "Cuatro: factura global sin información global: un receptor público",
+   "s": 41.27,
+   "e": 45.68
+  },
+  {
+   "text": "en general sin el nodo de Información global.",
+   "s": 45.68,
+   "e": 48.69
+  },
+  {
+   "text": "Cinco: periodicidad cero cinco sin el régimen seiscientos veintiuno.",
+   "s": 49.19,
+   "e": 53.8
+  },
+  {
+   "text": "La periodicidad bimestral es solo para ese régimen.",
+   "s": 53.8,
+   "e": 57.25
+  },
+  {
+   "text": "Seis: el año de la global no corresponde al",
+   "s": 57.75,
+   "e": 60.68
+  },
+  {
+   "text": "ejercicio de la fecha de emisión.",
+   "s": 60.68,
+   "e": 62.93
+  },
+  {
+   "text": "Siete: en la Carta Porte, el código postal de",
+   "s": 63.43,
+   "e": 66.26
+  },
+  {
+   "text": "una ubicación no existe en el catálogo o no",
+   "s": 66.26,
+   "e": 68.96
+  },
+  {
+   "text": "corresponde con estado y municipio.",
+   "s": 68.96,
+   "e": 71.16
+  },
+  {
+   "text": "Ocho y nueve, del complemento de pago: el importe",
+   "s": 71.66,
+   "e": 74.68
+  },
+  {
+   "text": "pagado debe ser menor o igual al saldo anterior,",
+   "s": 74.68,
+   "e": 77.64
+  },
+  {
+   "text": "y la fecha del pago no debe ser futura.",
+   "s": 77.64,
+   "e": 80.04
+  },
+  {
+   "text": "Diez: el saldo anterior debe ser mayor a cero;",
+   "s": 80.54,
+   "e": 83.83
+  },
+  {
+   "text": "la factura ya estaba liquidada.",
+   "s": 83.83,
+   "e": 86.04
+  },
+  {
+   "text": "Antes de timbrar, revisa estos diez puntos. Esto fue",
+   "s": 86.54,
+   "e": 90.62
+  },
+  {
+   "text": "SAR Solutions.",
+   "s": 90.62,
+   "e": 91.72
+  }
+ ]
+}

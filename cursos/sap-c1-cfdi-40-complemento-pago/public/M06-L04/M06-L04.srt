@@ -1,0 +1,64 @@
+1
+00:00:03,600 --> 00:00:08,790
+Bienvenido a SAR Solutions. En F-28 capturamos fecha once
+
+2
+00:00:08,790 --> 00:00:15,620
+de noviembre, referencia DEP-CDN-cero uno, banco 113100, importe doscientos
+
+3
+00:00:15,620 --> 00:00:19,900
+setenta y ocho con cero cinco y cliente 139502.
+
+4
+00:00:20,400 --> 00:00:24,340
+En Tratar partidas, las tres facturas quedan asignadas: ciento
+
+5
+00:00:24,340 --> 00:00:27,520
+treinta y dos con veinticuatro más treinta y cinco
+
+6
+00:00:27,520 --> 00:00:30,380
+con sesenta y uno más ciento diez con veinte,
+
+7
+00:00:30,380 --> 00:00:33,810
+doscientos setenta y ocho con cero cinco. Sin asignar:
+
+8
+00:00:33,810 --> 00:00:34,130
+cero.
+
+9
+00:00:34,630 --> 00:00:38,990
+En Documento, Simular: banco y cliente, doscientos setenta y
+
+10
+00:00:38,990 --> 00:00:40,440
+ocho con cero cinco.
+
+11
+00:00:40,940 --> 00:00:47,710
+Contabilizamos: documento 1400000015 en la sociedad DLM1.
+
+12
+00:00:48,210 --> 00:00:53,000
+En FBL5N, compensadas: las tres facturas y el pago
+
+13
+00:00:53,000 --> 00:00:57,500
+DZ de doscientos setenta y ocho con cero cinco,
+
+14
+00:00:57,500 --> 00:01:02,000
+el once de noviembre. También se ven la factura
+
+15
+00:01:02,000 --> 00:01:07,080
+anulada 90041259 y su anulación. Saldo cero. Esto fue
+
+16
+00:01:07,080 --> 00:01:08,420
+SAR Solutions.
+

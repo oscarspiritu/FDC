@@ -1,0 +1,112 @@
+1
+00:00:03,600 --> 00:00:06,400
+Esta práctica es en el portal de pruebas. En
+
+2
+00:00:06,400 --> 00:00:09,640
+Crear Factura usamos un cliente de prueba con datos
+
+3
+00:00:09,640 --> 00:00:12,820
+erróneos, PUE, forma cero tres y un detergente por
+
+4
+00:00:12,820 --> 00:00:14,540
+cincuenta y dos con veinte.
+
+5
+00:00:15,040 --> 00:00:20,260
+Primer rechazo: el campo Nombre del receptor debe pertenecer
+
+6
+00:00:20,260 --> 00:00:24,430
+al nombre asociado al RFC registrado en el campo
+
+7
+00:00:24,430 --> 00:00:26,780
+RFC del receptor. Damos OK.
+
+8
+00:00:27,280 --> 00:00:32,490
+Editamos al cliente: corregimos el nombre a UNIVERSIDAD ROBOTICA
+
+9
+00:00:32,490 --> 00:00:35,180
+ESPAÑOLA, guardamos y reenviamos.
+
+10
+00:00:35,680 --> 00:00:40,730
+Segundo rechazo: el domicilio fiscal del receptor debe encontrarse
+
+11
+00:00:40,730 --> 00:00:44,180
+en la lista de RFC inscritos no cancelados en
+
+12
+00:00:44,180 --> 00:00:45,020
+el SAT. OK.
+
+13
+00:00:45,520 --> 00:00:48,680
+El código postal estaba mal: cambia de cero mil
+
+14
+00:00:48,680 --> 00:00:51,780
+mil a ochenta y seis mil novecientos noventa y
+
+15
+00:00:51,780 --> 00:00:53,660
+uno. Guardamos y reenviamos.
+
+16
+00:00:54,160 --> 00:00:57,230
+Se timbra el folio diez, aunque el régimen del
+
+17
+00:00:57,230 --> 00:01:01,170
+receptor sigue en seiscientos veintiséis. Ver en consultar.
+
+18
+00:01:01,670 --> 00:01:04,590
+En el detalle del folio diez, el receptor tiene
+
+19
+00:01:04,590 --> 00:01:06,520
+régimen seiscientos veintiséis.
+
+20
+00:01:07,020 --> 00:01:10,870
+Lo cancelamos con el motivo cero dos, comprobante emitido
+
+21
+00:01:10,870 --> 00:01:14,990
+con errores sin relación. Factura cancelada sin autorización.
+
+22
+00:01:15,490 --> 00:01:18,820
+En Crear Factura, con el mismo cliente, damos Editar
+
+23
+00:01:18,820 --> 00:01:22,670
+Cliente, cambiamos el régimen a seiscientos uno y guardamos.
+
+24
+00:01:23,170 --> 00:01:27,780
+Detergente por cincuenta y dos con veinte: Crear Factura.
+
+25
+00:01:28,280 --> 00:01:32,630
+En el folio once, la factura correcta: receptor UNIVERSIDAD
+
+26
+00:01:32,630 --> 00:01:37,280
+ROBOTICA ESPAÑOLA, código postal ochenta y seis mil novecientos
+
+27
+00:01:37,280 --> 00:01:41,120
+noventa y uno, régimen seiscientos uno. Esto fue SAR
+
+28
+00:01:41,120 --> 00:01:41,860
+Solutions.
+

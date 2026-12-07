@@ -1,0 +1,40 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 10.0,
+   "way": [],
+   "hl": [
+    [
+     "CFDI_MATNR_ASGNV",
+     [
+      171,
+      192,
+      169,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 10.0,
+   "srcEnd": 22.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 22.0,
+   "srcEnd": 38.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 38.0,
+   "srcEnd": 61.9,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

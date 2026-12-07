@@ -1,0 +1,340 @@
+{
+ "id": "M05-L03",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 5",
+ "titulo": "Nota de crédito en SAP",
+ "videoSeg": 93.97,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En VA01 elegimos la clase G dos, Solicitud de abono, área DLM1, diez, cero cero. Damos Crear con referencia, en la pestaña Factura escribimos 90041256 y damos Tomar.",
+   "file": "M05-L03/audio/takes/01_v1.mp3",
+   "dur": 17.81,
+   "slot": 18.31,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.31,
+     "src": 0.0,
+     "rate": 1.912
+    }
+   ],
+   "hl": [
+    {
+     "at": 13.53,
+     "dur": 3.4,
+     "rect": [
+      48,
+      330,
+      63,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Se copian el cliente, la condición de pago y el bloqueo de factura cero ocho, Verificar abono. Número de pedido del cliente: NC-90041256.",
+   "file": "M05-L03/audio/takes/02_v1.mp3",
+   "dur": 11.26,
+   "slot": 11.76,
+   "start": 18.31,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.76,
+     "src": 35.0,
+     "rate": 0.85
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.01,
+     "dur": 3.4,
+     "rect": [
+      156,
+      357,
+      80,
+      27
+     ],
+     "zoom": true
+    },
+    {
+     "at": 9.87,
+     "dur": 3.4,
+     "rect": [
+      139,
+      219,
+      111,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la posición, DLM-COM-06, dos piezas. En el detalle de la posición, Condiciones, PR cero cero a veinticinco pesos: valor neto cincuenta.",
+   "file": "M05-L03/audio/takes/03_v1.mp3",
+   "dur": 12.38,
+   "slot": 12.88,
+   "start": 30.07,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.88,
+     "src": 45.0,
+     "rate": 2.717
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.04,
+     "dur": 3.4,
+     "rect": [
+      88,
+      464,
+      96,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 5.88,
+     "dur": 3.4,
+     "rect": [
+      415,
+      225,
+      108,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Ventas, el motivo de pedido es ciento cuatro, Mercancías deterioradas. Grabamos: la solicitud de abono 60000265 se ha grabado.",
+   "file": "M05-L03/audio/takes/04_v1.mp3",
+   "dur": 10.13,
+   "slot": 10.63,
+   "start": 42.95,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.63,
+     "src": 80.0,
+     "rate": 2.352
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.92,
+     "dur": 3.4,
+     "rect": [
+      149,
+      995,
+      76,
+      35
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VA02, con la solicitud 60000265, revisamos el bloqueo de factura: queda libre.",
+   "file": "M05-L03/audio/takes/05_v1.mp3",
+   "dur": 7.9,
+   "slot": 8.4,
+   "start": 53.58,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.4,
+     "src": 105.0,
+     "rate": 2.381
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.14,
+     "dur": 3.4,
+     "rect": [
+      1001,
+      39,
+      104,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VF01, con el documento 60000265: Abono G dos, dos piezas, cincuenta pesos, impuesto cero. Grabamos: documento 90041270.",
+   "file": "M05-L03/audio/takes/06_v1.mp3",
+   "dur": 15.1,
+   "slot": 15.6,
+   "start": 61.98,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.6,
+     "src": 125.0,
+     "rate": 1.923
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.82,
+     "dur": 3.4,
+     "rect": [
+      30,
+      299,
+      85,
+      35
+     ],
+     "zoom": true
+    },
+    {
+     "at": 13.59,
+     "dur": 3.4,
+     "rect": [
+      115,
+      999,
+      79,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VF03, Finanzas, el documento contable 1400000027: cliente 139505 por cincuenta al haber y la cuenta 809000 por cincuenta al debe. Esto fue SAR Solutions.",
+   "file": "M05-L03/audio/takes/07_v1.mp3",
+   "dur": 15.89,
+   "slot": 16.39,
+   "start": 77.58,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.39,
+     "src": 155.0,
+     "rate": 2.129
+    }
+   ],
+   "hl": [
+    {
+     "at": 10.09,
+     "dur": 3.4,
+     "rect": [
+      159,
+      395,
+      67,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En VA01 elegimos la clase",
+   "s": 0.0,
+   "e": 4.97
+  },
+  {
+   "text": "G dos, Solicitud de abono, área DLM1, diez, cero",
+   "s": 4.97,
+   "e": 9.47
+  },
+  {
+   "text": "cero. Damos Crear con referencia, en la pestaña Factura",
+   "s": 9.47,
+   "e": 14.62
+  },
+  {
+   "text": "escribimos 90041256 y damos Tomar.",
+   "s": 14.62,
+   "e": 17.81
+  },
+  {
+   "text": "Se copian el cliente, la condición de pago y",
+   "s": 18.31,
+   "e": 21.98
+  },
+  {
+   "text": "el bloqueo de factura cero ocho, Verificar abono. Número",
+   "s": 21.98,
+   "e": 26.65
+  },
+  {
+   "text": "de pedido del cliente: NC-90041256.",
+   "s": 26.65,
+   "e": 29.57
+  },
+  {
+   "text": "En la posición, DLM-COM-06, dos piezas. En el detalle",
+   "s": 30.07,
+   "e": 34.89
+  },
+  {
+   "text": "de la posición, Condiciones, PR cero cero a veinticinco",
+   "s": 34.89,
+   "e": 39.9
+  },
+  {
+   "text": "pesos: valor neto cincuenta.",
+   "s": 39.9,
+   "e": 42.45
+  },
+  {
+   "text": "En Ventas, el motivo de pedido es ciento cuatro,",
+   "s": 42.95,
+   "e": 46.78
+  },
+  {
+   "text": "Mercancías deterioradas. Grabamos: la solicitud de abono 60000265 se",
+   "s": 46.78,
+   "e": 52.2
+  },
+  {
+   "text": "ha grabado.",
+   "s": 52.2,
+   "e": 53.08
+  },
+  {
+   "text": "En VA02, con la solicitud 60000265, revisamos el bloqueo",
+   "s": 53.58,
+   "e": 59.11
+  },
+  {
+   "text": "de factura: queda libre.",
+   "s": 59.11,
+   "e": 61.48
+  },
+  {
+   "text": "En VF01, con el documento 60000265: Abono G dos,",
+   "s": 61.98,
+   "e": 67.97
+  },
+  {
+   "text": "dos piezas, cincuenta pesos, impuesto cero. Grabamos: documento 90041270.",
+   "s": 67.97,
+   "e": 77.08
+  },
+  {
+   "text": "En VF03, Finanzas, el documento contable 1400000027: cliente 139505",
+   "s": 77.58,
+   "e": 84.49
+  },
+  {
+   "text": "por cincuenta al haber y la cuenta 809000 por",
+   "s": 84.49,
+   "e": 89.14
+  },
+  {
+   "text": "cincuenta al debe. Esto fue SAR Solutions.",
+   "s": 89.14,
+   "e": 93.47
+  }
+ ]
+}

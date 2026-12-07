@@ -1,0 +1,56 @@
+1
+00:00:03,600 --> 00:00:09,940
+Bienvenido a SAR Solutions. En VF03, la factura 90041263:
+
+2
+00:00:09,940 --> 00:00:16,060
+veinte piezas, ciento noventa más treinta con cuarenta.
+
+3
+00:00:16,560 --> 00:00:22,340
+La 90041266: treinta piezas, doscientos ochenta y cinco más
+
+4
+00:00:22,340 --> 00:00:25,180
+cuarenta y cinco con sesenta.
+
+5
+00:00:25,680 --> 00:00:29,600
+En el portal de pruebas, Crear Factura: cliente de
+
+6
+00:00:29,600 --> 00:00:33,750
+prueba, noventa y nueve y PPD, DLM-COM-01 por veinte.
+
+7
+00:00:33,750 --> 00:00:37,900
+En opciones adicionales ponemos Exportación cero dos.
+
+8
+00:00:38,400 --> 00:00:42,620
+Rechazo: falta el Complemento para Comercio Exterior.
+
+9
+00:00:43,120 --> 00:00:47,080
+Cambiamos Exportación a cero uno y damos Crear Factura:
+
+10
+00:00:47,080 --> 00:00:51,330
+su factura se ha generado exitosamente. Folio veinticuatro.
+
+11
+00:00:51,830 --> 00:00:59,320
+Crear nueva factura: DLM-COM-01 por treinta. Folio veinticinco.
+
+12
+00:00:59,820 --> 00:01:04,550
+En Consultar, los folios veinticuatro y veinticinco están vigentes,
+
+13
+00:01:04,550 --> 00:01:07,650
+con los mismos totales que SAP. Esto fue SAR
+
+14
+00:01:07,650 --> 00:01:08,360
+Solutions.
+

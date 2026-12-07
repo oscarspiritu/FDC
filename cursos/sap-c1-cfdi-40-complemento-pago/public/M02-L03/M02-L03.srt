@@ -1,0 +1,96 @@
+1
+00:00:03,600 --> 00:00:08,780
+Bienvenido a SAR Solutions. En Facturama, en Catálogos, Clientes,
+
+2
+00:00:08,780 --> 00:00:12,530
+vemos la lista con RFC, correo y código postal.
+
+3
+00:00:13,030 --> 00:00:18,480
+Editamos al cliente URE180429TM6: nombre, RFC, uso G cero
+
+4
+00:00:18,480 --> 00:00:23,740
+tres, régimen seiscientos uno y código postal ochenta y
+
+5
+00:00:23,740 --> 00:00:27,090
+seis mil novecientos noventa y uno.
+
+6
+00:00:27,590 --> 00:00:30,490
+La lista de régimen fiscal solo trae regímenes de
+
+7
+00:00:30,490 --> 00:00:35,340
+personas morales: seiscientos uno, seiscientos tres, seiscientos diez, seiscientos
+
+8
+00:00:35,340 --> 00:00:40,840
+veinte, seiscientos veintidós, seiscientos veintitrés, seiscientos veinticuatro y seiscientos
+
+9
+00:00:40,840 --> 00:00:41,490
+veintiséis.
+
+10
+00:00:41,990 --> 00:00:44,960
+En el uso de la factura: CP cero uno,
+
+11
+00:00:44,960 --> 00:00:47,530
+G cero uno a G cero tres, I cero
+
+12
+00:00:47,530 --> 00:00:50,020
+uno a I cero ocho y S cero uno.
+
+13
+00:00:50,020 --> 00:00:52,900
+No aparecen D cero uno a D diez, las
+
+14
+00:00:52,900 --> 00:00:57,640
+deducciones personales, que son solo para personas físicas.
+
+15
+00:00:58,140 --> 00:01:02,710
+Cerramos y editamos PÚBLICO EN GENERAL: RFC genérico, régimen
+
+16
+00:01:02,710 --> 00:01:06,680
+seiscientos dieciséis, uso S cero uno y código postal
+
+17
+00:01:06,680 --> 00:01:09,230
+cuarenta y dos mil quinientos uno.
+
+18
+00:01:09,730 --> 00:01:12,160
+Su lista de régimen trae los de personas físicas:
+
+19
+00:01:12,160 --> 00:01:16,370
+seiscientos cinco, seiscientos seis, seiscientos siete, seiscientos ocho, seiscientos
+
+20
+00:01:16,370 --> 00:01:20,430
+diez, seiscientos once, seiscientos doce, seiscientos catorce, seiscientos quince,
+
+21
+00:01:20,430 --> 00:01:25,140
+seiscientos dieciséis, seiscientos veintiuno, seiscientos veinticinco y seiscientos veintiséis.
+
+22
+00:01:25,640 --> 00:01:28,590
+En el uso de la factura sí aparecen D
+
+23
+00:01:28,590 --> 00:01:31,060
+cero uno a D diez y S cero uno.
+
+24
+00:01:31,560 --> 00:01:35,690
+Cerramos sin guardar cambios. Esto fue SAR Solutions.
+

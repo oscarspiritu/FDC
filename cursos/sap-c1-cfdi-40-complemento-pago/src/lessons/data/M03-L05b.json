@@ -1,0 +1,305 @@
+{
+ "id": "M03-L05b",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 3",
+ "titulo": "CFDI de anticipo con relación 07",
+ "videoSeg": 94.46,
+ "segs": [
+  {
+   "texto": "Esta práctica es en el portal de pruebas. En Crear Factura elegimos tipo Factura, cliente URE, forma de pago cero tres y método PUE.",
+   "file": "M03-L05b/audio/takes/01_v1.mp3",
+   "dur": 11.26,
+   "slot": 11.76,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.76,
+     "src": 0.0,
+     "rate": 1.276
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.44,
+     "dur": 3.4,
+     "rect": [
+      64,
+      356,
+      99,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Con el botón de más damos de alta el producto Anticipo: clave ochenta y cuatro millones ciento once mil quinientos seis, unidad ACT, descripción Anticipo del bien o servicio, cinco mil pesos, con IVA dieciséis por ciento y retención de IVA cuatro por ciento. Guardamos.",
+   "file": "M03-L05b/audio/takes/02_v1.mp3",
+   "dur": 17.98,
+   "slot": 18.48,
+   "start": 11.76,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.48,
+     "src": 15.0,
+     "rate": 2.976
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Subtotal cinco mil, IVA ochocientos, retención doscientos, total cinco mil seiscientos. Damos Crear Factura: folio cuarenta y siete.",
+   "file": "M03-L05b/audio/takes/03_v1.mp3",
+   "dur": 9.82,
+   "slot": 10.32,
+   "start": 30.24,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.32,
+     "src": 70.0,
+     "rate": 2.907
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.59,
+     "dur": 3.4,
+     "rect": [
+      64,
+      357,
+      99,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Creamos otra factura, forma noventa y nueve, método PPD. En opciones adicionales, CFDI relacionado: cero siete, CFDI por aplicación de anticipo, con el folio cuarenta y siete.",
+   "file": "M03-L05b/audio/takes/04_v1.mp3",
+   "dur": 13.82,
+   "slot": 14.32,
+   "start": 40.56,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.32,
+     "src": 100.0,
+     "rate": 1.397
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El concepto es el flete por diez mil pesos con IVA dieciséis por ciento y retención cuatro por ciento: total once mil doscientos. Folio cuarenta y ocho.",
+   "file": "M03-L05b/audio/takes/05_v1.mp3",
+   "dur": 9.65,
+   "slot": 10.15,
+   "start": 54.88,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.15,
+     "src": 120.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ahora una Nota de crédito, forma treinta, Aplicación de anticipos, método PUE, con relación cero siete al folio cuarenta y ocho.",
+   "file": "M03-L05b/audio/takes/06_v1.mp3",
+   "dur": 9.17,
+   "slot": 9.67,
+   "start": 65.03,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.67,
+     "src": 180.0,
+     "rate": 3.102
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El concepto es el anticipo por cinco mil pesos, con IVA y retención: total cinco mil seiscientos. Folio cuarenta y nueve.",
+   "file": "M03-L05b/audio/takes/07_v1.mp3",
+   "dur": 9.02,
+   "slot": 9.52,
+   "start": 74.7,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.52,
+     "src": 210.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Consultar vemos los folios cuarenta y siete, cuarenta y ocho y cuarenta y nueve, con su relación cero siete y la retención de IVA en cada uno. Esto fue SAR Solutions.",
+   "file": "M03-L05b/audio/takes/08_v1.mp3",
+   "dur": 9.74,
+   "slot": 10.24,
+   "start": 84.22,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.24,
+     "src": 260.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      1479,
+      198,
+      111,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Esta práctica es en el portal de pruebas. En",
+   "s": 0.0,
+   "e": 3.81
+  },
+  {
+   "text": "Crear Factura elegimos tipo Factura, cliente URE, forma de",
+   "s": 3.81,
+   "e": 8.83
+  },
+  {
+   "text": "pago cero tres y método PUE.",
+   "s": 8.83,
+   "e": 11.26
+  },
+  {
+   "text": "Con el botón de más damos de alta el",
+   "s": 11.76,
+   "e": 14.2
+  },
+  {
+   "text": "producto Anticipo: clave ochenta y cuatro millones ciento once",
+   "s": 14.2,
+   "e": 18.41
+  },
+  {
+   "text": "mil quinientos seis, unidad ACT, descripción Anticipo del bien",
+   "s": 18.41,
+   "e": 22.62
+  },
+  {
+   "text": "o servicio, cinco mil pesos, con IVA dieciséis por",
+   "s": 22.62,
+   "e": 26.01
+  },
+  {
+   "text": "ciento y retención de IVA cuatro por ciento. Guardamos.",
+   "s": 26.01,
+   "e": 29.74
+  },
+  {
+   "text": "Subtotal cinco mil, IVA ochocientos, retención doscientos, total cinco",
+   "s": 30.24,
+   "e": 35.49
+  },
+  {
+   "text": "mil seiscientos. Damos Crear Factura: folio cuarenta y siete.",
+   "s": 35.49,
+   "e": 40.06
+  },
+  {
+   "text": "Creamos otra factura, forma noventa y nueve, método PPD.",
+   "s": 40.56,
+   "e": 45.03
+  },
+  {
+   "text": "En opciones adicionales, CFDI relacionado: cero siete, CFDI por",
+   "s": 45.03,
+   "e": 50.07
+  },
+  {
+   "text": "aplicación de anticipo, con el folio cuarenta y siete.",
+   "s": 50.07,
+   "e": 54.38
+  },
+  {
+   "text": "El concepto es el flete por diez mil pesos",
+   "s": 54.88,
+   "e": 57.58
+  },
+  {
+   "text": "con IVA dieciséis por ciento y retención cuatro por",
+   "s": 57.58,
+   "e": 60.86
+  },
+  {
+   "text": "ciento: total once mil doscientos. Folio cuarenta y ocho.",
+   "s": 60.86,
+   "e": 64.53
+  },
+  {
+   "text": "Ahora una Nota de crédito, forma treinta, Aplicación de",
+   "s": 65.03,
+   "e": 69.03
+  },
+  {
+   "text": "anticipos, método PUE, con relación cero siete al folio",
+   "s": 69.03,
+   "e": 73.04
+  },
+  {
+   "text": "cuarenta y ocho.",
+   "s": 73.04,
+   "e": 74.2
+  },
+  {
+   "text": "El concepto es el anticipo por cinco mil pesos,",
+   "s": 74.7,
+   "e": 78.26
+  },
+  {
+   "text": "con IVA y retención: total cinco mil seiscientos. Folio",
+   "s": 78.26,
+   "e": 82.43
+  },
+  {
+   "text": "cuarenta y nueve.",
+   "s": 82.43,
+   "e": 83.72
+  },
+  {
+   "text": "En Consultar vemos los folios cuarenta y siete, cuarenta",
+   "s": 84.22,
+   "e": 87.51
+  },
+  {
+   "text": "y ocho y cuarenta y nueve, con su relación",
+   "s": 87.51,
+   "e": 89.97
+  },
+  {
+   "text": "cero siete y la retención de IVA en cada",
+   "s": 89.97,
+   "e": 92.32
+  },
+  {
+   "text": "uno. Esto fue SAR Solutions.",
+   "s": 92.32,
+   "e": 93.96
+  }
+ ]
+}

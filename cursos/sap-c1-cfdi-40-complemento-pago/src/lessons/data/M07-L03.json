@@ -1,0 +1,386 @@
+{
+ "id": "M07-L03",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 7",
+ "titulo": "Rechazo CFDI40122 y comercio exterior",
+ "videoSeg": 109.95,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En FBL5N vemos las partidas del cliente 139510: la factura y el cobro.",
+   "file": "M07-L03/audio/takes/01_v1.mp3",
+   "dur": 9.74,
+   "slot": 10.24,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.24,
+     "src": 0.0,
+     "rate": 0.488
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.36,
+     "dur": 3.4,
+     "rect": [
+      210,
+      147,
+      69,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VF03, la factura 90041262: agua purificada en dólares.",
+   "file": "M07-L03/audio/takes/02_v1.mp3",
+   "dur": 7.42,
+   "slot": 7.92,
+   "start": 10.24,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.92,
+     "src": 5.0,
+     "rate": 2.525
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.2,
+     "dur": 3.4,
+     "rect": [
+      739,
+      39,
+      116,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Pasar a, Cabecera, Comercio exterior y Aduana, están los datos de exportación de la factura en SAP.",
+   "file": "M07-L03/audio/takes/03_v1.mp3",
+   "dur": 6.14,
+   "slot": 6.64,
+   "start": 18.16,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.64,
+     "src": 25.0,
+     "rate": 2.41
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Pasamos al portal de pruebas. En Crear Factura: tipo Factura, cliente SOUTHWEST GROCERS INC, moneda USD y exportación cero dos.",
+   "file": "M07-L03/audio/takes/04_v1.mp3",
+   "dur": 11.74,
+   "slot": 12.24,
+   "start": 24.8,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.24,
+     "src": 41.0,
+     "rate": 2.778
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.65,
+     "dur": 3.4,
+     "rect": [
+      45,
+      347,
+      100,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 6.07,
+     "dur": 3.4,
+     "rect": [
+      279,
+      444,
+      103,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Rechazo CFDI cuarenta mil ciento veintidós: cuando se registre el valor cero dos, se debe incluir el Complemento para Comercio Exterior. OK.",
+   "file": "M07-L03/audio/takes/05_v1.mp3",
+   "dur": 10.61,
+   "slot": 11.11,
+   "start": 37.04,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.11,
+     "src": 75.0,
+     "rate": 1.35
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Cambiamos el tipo a Factura Comercio Exterior; la exportación queda en cero dos, Definitiva A uno.",
+   "file": "M07-L03/audio/takes/06_v1.mp3",
+   "dur": 6.53,
+   "slot": 7.03,
+   "start": 48.15,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.03,
+     "src": 90.0,
+     "rate": 2.134
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Complementos: clave de pedimento A uno, Incoterm FCA, tipo de cambio en dólares, el domicilio del emisor, código postal cuarenta y dos mil quinientos uno, y el del receptor, Laredo, Texas, Estados Unidos.",
+   "file": "M07-L03/audio/takes/07_v1.mp3",
+   "dur": 14.3,
+   "slot": 14.8,
+   "start": 55.18,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.8,
+     "src": 105.0,
+     "rate": 3.716
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Volvemos a agregar el producto para que aparezcan los campos de mercancía: número de identificación, fracción dos mil doscientos uno, diez, cero dos, cero uno, cantidad y unidad de aduana, y valor en dólares.",
+   "file": "M07-L03/audio/takes/08_v1.mp3",
+   "dur": 13.49,
+   "slot": 13.99,
+   "start": 69.98,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.99,
+     "src": 160.0,
+     "rate": 3.574
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Enviamos al PAC.",
+   "file": "M07-L03/audio/takes/09_v1.mp3",
+   "dur": 1.49,
+   "slot": 1.99,
+   "start": 83.97,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 1.99,
+     "src": 210.0,
+     "rate": 2.513
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Su factura se ha generado exitosamente. Ver en consultar.",
+   "file": "M07-L03/audio/takes/10_v1.mp3",
+   "dur": 3.65,
+   "slot": 4.15,
+   "start": 85.96,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.15,
+     "src": 215.0,
+     "rate": 2.41
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.16,
+     "dur": 3.4,
+     "rect": [
+      997,
+      344,
+      126,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el folio doce: Factura Comercio Exterior, exportación cero dos, pedimento A uno, FCA, tipo de cambio dieciocho con seis seis siete ocho, los domicilios, la mercancía, total cincuenta y cinco dólares, QR y sellos. Esto fue SAR Solutions.",
+   "file": "M07-L03/audio/takes/11_v1.mp3",
+   "dur": 19.34,
+   "slot": 19.84,
+   "start": 90.11,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.84,
+     "src": 225.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En FBL5N vemos las partidas",
+   "s": 0.0,
+   "e": 5.52
+  },
+  {
+   "text": "del cliente 139510: la factura y el cobro.",
+   "s": 5.52,
+   "e": 9.74
+  },
+  {
+   "text": "En VF03, la factura 90041262: agua purificada en dólares.",
+   "s": 10.24,
+   "e": 17.66
+  },
+  {
+   "text": "En Pasar a, Cabecera, Comercio exterior y Aduana, están",
+   "s": 18.16,
+   "e": 21.5
+  },
+  {
+   "text": "los datos de exportación de la factura en SAP.",
+   "s": 21.5,
+   "e": 24.3
+  },
+  {
+   "text": "Pasamos al portal de pruebas. En Crear Factura: tipo",
+   "s": 24.8,
+   "e": 29.68
+  },
+  {
+   "text": "Factura, cliente SOUTHWEST GROCERS INC, moneda USD y exportación",
+   "s": 29.68,
+   "e": 35.69
+  },
+  {
+   "text": "cero dos.",
+   "s": 35.69,
+   "e": 36.54
+  },
+  {
+   "text": "Rechazo CFDI cuarenta mil ciento veintidós: cuando se registre",
+   "s": 37.04,
+   "e": 41.81
+  },
+  {
+   "text": "el valor cero dos, se debe incluir el Complemento",
+   "s": 41.81,
+   "e": 45.57
+  },
+  {
+   "text": "para Comercio Exterior. OK.",
+   "s": 45.57,
+   "e": 47.65
+  },
+  {
+   "text": "Cambiamos el tipo a Factura Comercio Exterior; la exportación",
+   "s": 48.15,
+   "e": 52.26
+  },
+  {
+   "text": "queda en cero dos, Definitiva A uno.",
+   "s": 52.26,
+   "e": 54.68
+  },
+  {
+   "text": "En Complementos: clave de pedimento A uno, Incoterm FCA,",
+   "s": 55.18,
+   "e": 59.11
+  },
+  {
+   "text": "tipo de cambio en dólares, el domicilio del emisor,",
+   "s": 59.11,
+   "e": 62.68
+  },
+  {
+   "text": "código postal cuarenta y dos mil quinientos uno, y",
+   "s": 62.68,
+   "e": 66.19
+  },
+  {
+   "text": "el del receptor, Laredo, Texas, Estados Unidos.",
+   "s": 66.19,
+   "e": 69.48
+  },
+  {
+   "text": "Volvemos a agregar el producto para que aparezcan los",
+   "s": 69.98,
+   "e": 73.47
+  },
+  {
+   "text": "campos de mercancía: número de identificación, fracción dos mil",
+   "s": 73.47,
+   "e": 77.61
+  },
+  {
+   "text": "doscientos uno, diez, cero dos, cero uno, cantidad y",
+   "s": 77.61,
+   "e": 81.04
+  },
+  {
+   "text": "unidad de aduana, y valor en dólares.",
+   "s": 81.04,
+   "e": 83.47
+  },
+  {
+   "text": "Enviamos al PAC.",
+   "s": 83.97,
+   "e": 85.46
+  },
+  {
+   "text": "Su factura se ha generado exitosamente. Ver en consultar.",
+   "s": 85.96,
+   "e": 89.61
+  },
+  {
+   "text": "En el folio doce: Factura Comercio Exterior, exportación cero",
+   "s": 90.11,
+   "e": 95.13
+  },
+  {
+   "text": "dos, pedimento A uno, FCA, tipo de cambio dieciocho",
+   "s": 95.13,
+   "e": 99.33
+  },
+  {
+   "text": "con seis seis siete ocho, los domicilios, la mercancía,",
+   "s": 99.33,
+   "e": 103.85
+  },
+  {
+   "text": "total cincuenta y cinco dólares, QR y sellos. Esto",
+   "s": 103.85,
+   "e": 107.97
+  },
+  {
+   "text": "fue SAR Solutions.",
+   "s": 107.97,
+   "e": 109.45
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 15.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      64,
+      356,
+      99,
+      27
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 15.0,
+   "srcEnd": 70.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 70.0,
+   "srcEnd": 100.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      64,
+      357,
+      99,
+      27
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 100.0,
+   "srcEnd": 120.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 120.0,
+   "srcEnd": 180.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 180.0,
+   "srcEnd": 210.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 210.0,
+   "srcEnd": 260.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 260.0,
+   "srcEnd": 314.8,
+   "way": [],
+   "hl": [
+    [
+     "Consultar",
+     [
+      1479,
+      198,
+      111,
+      33
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

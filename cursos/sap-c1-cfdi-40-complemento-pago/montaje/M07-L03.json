@@ -1,0 +1,125 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 5.0,
+   "way": [],
+   "hl": [
+    [
+     "139510",
+     [
+      210,
+      147,
+      69,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 5.0,
+   "srcEnd": 25.0,
+   "way": [],
+   "hl": [
+    [
+     "90041262",
+     [
+      739,
+      39,
+      116,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 25.0,
+   "srcEnd": 41.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 41.0,
+   "srcEnd": 75.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      45,
+      347,
+      100,
+      29
+     ],
+     true
+    ],
+    [
+     "SOUTHWEST",
+     [
+      279,
+      444,
+      103,
+      33
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 75.0,
+   "srcEnd": 90.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 90.0,
+   "srcEnd": 105.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 105.0,
+   "srcEnd": 160.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 160.0,
+   "srcEnd": 210.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 210.0,
+   "srcEnd": 215.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 215.0,
+   "srcEnd": 225.0,
+   "way": [],
+   "hl": [
+    [
+     "Ver en consultar",
+     [
+      997,
+      344,
+      126,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 225.0,
+   "srcEnd": 330.6,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

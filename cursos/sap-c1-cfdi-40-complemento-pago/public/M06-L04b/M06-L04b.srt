@@ -1,0 +1,108 @@
+1
+00:00:03,600 --> 00:00:06,540
+Esta práctica es en el portal de pruebas. En
+
+2
+00:00:06,540 --> 00:00:09,940
+Consultar, el folio treinta y cuatro es una factura
+
+3
+00:00:09,940 --> 00:00:12,940
+PPD de ciento treinta y dos con veinticuatro.
+
+4
+00:00:13,440 --> 00:00:16,290
+Los folios treinta y cinco y treinta y seis
+
+5
+00:00:16,290 --> 00:00:19,400
+son facturas PPD de treinta y cinco con sesenta
+
+6
+00:00:19,400 --> 00:00:21,650
+y uno y de ciento diez con veinte.
+
+7
+00:00:22,150 --> 00:00:30,210
+En Crear Factura, cliente URE180429TM6, tipo Complemento de pago.
+
+8
+00:00:30,710 --> 00:00:34,110
+Pago uno: fecha once de noviembre de dos mil
+
+9
+00:00:34,110 --> 00:00:36,280
+veintiséis, forma cero tres.
+
+10
+00:00:36,780 --> 00:00:40,500
+Monto doscientos setenta y ocho con cero cinco y
+
+11
+00:00:40,500 --> 00:00:42,590
+operación DEP-CDN-cero uno.
+
+12
+00:00:43,090 --> 00:00:47,470
+Primer documento relacionado: factura original folio treinta y cuatro,
+
+13
+00:00:47,470 --> 00:00:51,230
+pagado ciento treinta y dos con veinticuatro, insoluto cero.
+
+14
+00:00:51,730 --> 00:00:54,830
+Con el botón de más, el segundo: folio treinta
+
+15
+00:00:54,830 --> 00:00:57,870
+y cinco, pagado treinta y cinco con sesenta y
+
+16
+00:00:57,870 --> 00:00:59,150
+uno, insoluto cero.
+
+17
+00:00:59,650 --> 00:01:02,610
+Otra vez el botón de más, el tercero: folio
+
+18
+00:01:02,610 --> 00:01:06,390
+treinta y seis, pagado ciento diez con veinte, insoluto
+
+19
+00:01:06,390 --> 00:01:09,830
+cero. La suma de los pagados es doscientos setenta
+
+20
+00:01:09,830 --> 00:01:12,650
+y ocho con cero cinco, igual al monto del
+
+21
+00:01:12,650 --> 00:01:12,990
+pago.
+
+22
+00:01:13,490 --> 00:01:18,190
+Su factura se ha generado exitosamente. Ver en consultar.
+
+23
+00:01:18,690 --> 00:01:21,520
+En el folio treinta y nueve: Complemento P con
+
+24
+00:01:21,520 --> 00:01:24,280
+un pago de doscientos setenta y ocho con cero
+
+25
+00:01:24,280 --> 00:01:28,160
+cinco y tres documentos relacionados, treinta y cuatro, treinta
+
+26
+00:01:28,160 --> 00:01:30,490
+y cinco y treinta y seis, cada uno con
+
+27
+00:01:30,490 --> 00:01:32,830
+insoluto cero. Esto fue SAR Solutions.
+

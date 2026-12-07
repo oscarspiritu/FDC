@@ -1,0 +1,80 @@
+1
+00:00:03,600 --> 00:00:08,570
+Bienvenido a SAR Solutions. En VA01 elegimos la clase
+
+2
+00:00:08,570 --> 00:00:13,070
+G dos, Solicitud de abono, área DLM1, diez, cero
+
+3
+00:00:13,070 --> 00:00:18,220
+cero. Damos Crear con referencia, en la pestaña Factura
+
+4
+00:00:18,220 --> 00:00:21,410
+escribimos 90041256 y damos Tomar.
+
+5
+00:00:21,910 --> 00:00:25,580
+Se copian el cliente, la condición de pago y
+
+6
+00:00:25,580 --> 00:00:30,250
+el bloqueo de factura cero ocho, Verificar abono. Número
+
+7
+00:00:30,250 --> 00:00:33,170
+de pedido del cliente: NC-90041256.
+
+8
+00:00:33,670 --> 00:00:38,490
+En la posición, DLM-COM-06, dos piezas. En el detalle
+
+9
+00:00:38,490 --> 00:00:43,500
+de la posición, Condiciones, PR cero cero a veinticinco
+
+10
+00:00:43,500 --> 00:00:46,050
+pesos: valor neto cincuenta.
+
+11
+00:00:46,550 --> 00:00:50,380
+En Ventas, el motivo de pedido es ciento cuatro,
+
+12
+00:00:50,380 --> 00:00:55,800
+Mercancías deterioradas. Grabamos: la solicitud de abono 60000265 se
+
+13
+00:00:55,800 --> 00:00:56,680
+ha grabado.
+
+14
+00:00:57,180 --> 00:01:02,710
+En VA02, con la solicitud 60000265, revisamos el bloqueo
+
+15
+00:01:02,710 --> 00:01:05,080
+de factura: queda libre.
+
+16
+00:01:05,580 --> 00:01:11,570
+En VF01, con el documento 60000265: Abono G dos,
+
+17
+00:01:11,570 --> 00:01:20,680
+dos piezas, cincuenta pesos, impuesto cero. Grabamos: documento 90041270.
+
+18
+00:01:21,180 --> 00:01:28,090
+En VF03, Finanzas, el documento contable 1400000027: cliente 139505
+
+19
+00:01:28,090 --> 00:01:32,740
+por cincuenta al haber y la cuenta 809000 por
+
+20
+00:01:32,740 --> 00:01:37,070
+cincuenta al debe. Esto fue SAR Solutions.
+

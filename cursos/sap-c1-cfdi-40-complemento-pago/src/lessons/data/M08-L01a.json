@@ -1,0 +1,284 @@
+{
+ "id": "M08-L01a",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 8",
+ "titulo": "Taller: facturas del mes",
+ "videoSeg": 83.89,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En este taller cerramos el mes. En VA01 la clase de pedido venía en LI, del último uso: la cambiamos a TA.",
+   "file": "M08-L01a/audio/takes/01_v1.mp3",
+   "dur": 11.66,
+   "slot": 12.16,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.16,
+     "src": 0.0,
+     "rate": 1.234
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Cliente 139501, pedido AES-NOV-cero uno, veinte piezas, PR cero cero a nueve con cincuenta: valor neto ciento noventa pesos, condición DL treinta. El pedido estándar 20925 se ha grabado.",
+   "file": "M08-L01a/audio/takes/02_v1.mp3",
+   "dur": 18.94,
+   "slot": 19.44,
+   "start": 12.16,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.44,
+     "src": 15.0,
+     "rate": 2.058
+    }
+   ],
+   "hl": [
+    {
+     "at": 16.5,
+     "dur": 3.4,
+     "rect": [
+      150,
+      996,
+      52,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VL01N, picking de veinte y Contabilizar salida: la entrega 80019906 se grabó.",
+   "file": "M08-L01a/audio/takes/03_v1.mp3",
+   "dur": 8.93,
+   "slot": 9.43,
+   "start": 31.6,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.43,
+     "src": 55.0,
+     "rate": 2.121
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.95,
+     "dur": 3.4,
+     "rect": [
+      484,
+      90,
+      105,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 6.52,
+     "dur": 3.4,
+     "rect": [
+      93,
+      996,
+      76,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VF01: ciento noventa más impuesto de treinta con cuarenta. Documento 90041263 grabado.",
+   "file": "M08-L01a/audio/takes/04_v1.mp3",
+   "dur": 8.45,
+   "slot": 8.95,
+   "start": 41.03,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.95,
+     "src": 75.0,
+     "rate": 3.352
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.44,
+     "dur": 3.4,
+     "rect": [
+      115,
+      999,
+      79,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Otro pedido, cliente 139504, MLP-NOV-cero uno, treinta piezas a nueve con cincuenta: doscientos ochenta y cinco. El pedido 20926 se ha grabado.",
+   "file": "M08-L01a/audio/takes/05_v1.mp3",
+   "dur": 13.9,
+   "slot": 14.4,
+   "start": 49.98,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.4,
+     "src": 105.0,
+     "rate": 2.778
+    }
+   ],
+   "hl": [
+    {
+     "at": 11.56,
+     "dur": 3.4,
+     "rect": [
+      150,
+      996,
+      52,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Picking de treinta: la entrega 80019907 se grabó.",
+   "file": "M08-L01a/audio/takes/06_v1.mp3",
+   "dur": 5.98,
+   "slot": 6.48,
+   "start": 64.38,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.48,
+     "src": 145.0,
+     "rate": 3.086
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En VF01: doscientos ochenta y cinco más impuesto de cuarenta y cinco con sesenta. Documento 90041264 grabado. Esto fue SAR Solutions.",
+   "file": "M08-L01a/audio/takes/07_v1.mp3",
+   "dur": 12.53,
+   "slot": 13.03,
+   "start": 70.86,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.03,
+     "src": 165.0,
+     "rate": 2.502
+    }
+   ],
+   "hl": [
+    {
+     "at": 8.27,
+     "dur": 3.4,
+     "rect": [
+      115,
+      999,
+      79,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En este taller cerramos el",
+   "s": 0.0,
+   "e": 4.77
+  },
+  {
+   "text": "mes. En VA01 la clase de pedido venía en",
+   "s": 4.77,
+   "e": 8.3
+  },
+  {
+   "text": "LI, del último uso: la cambiamos a TA.",
+   "s": 8.3,
+   "e": 11.66
+  },
+  {
+   "text": "Cliente 139501, pedido AES-NOV-cero uno, veinte piezas, PR cero",
+   "s": 12.16,
+   "e": 18.68
+  },
+  {
+   "text": "cero a nueve con cincuenta: valor neto ciento noventa",
+   "s": 18.68,
+   "e": 24.17
+  },
+  {
+   "text": "pesos, condición DL treinta. El pedido estándar 20925 se",
+   "s": 24.17,
+   "e": 29.96
+  },
+  {
+   "text": "ha grabado.",
+   "s": 29.96,
+   "e": 31.1
+  },
+  {
+   "text": "En VL01N, picking de veinte y Contabilizar salida: la",
+   "s": 31.6,
+   "e": 37.59
+  },
+  {
+   "text": "entrega 80019906 se grabó.",
+   "s": 37.59,
+   "e": 40.53
+  },
+  {
+   "text": "En VF01: ciento noventa más impuesto de treinta con",
+   "s": 41.03,
+   "e": 45.93
+  },
+  {
+   "text": "cuarenta. Documento 90041263 grabado.",
+   "s": 45.93,
+   "e": 49.48
+  },
+  {
+   "text": "Otro pedido, cliente 139504, MLP-NOV-cero uno, treinta piezas a",
+   "s": 49.98,
+   "e": 56.19
+  },
+  {
+   "text": "nueve con cincuenta: doscientos ochenta y cinco. El pedido",
+   "s": 56.19,
+   "e": 61.91
+  },
+  {
+   "text": "20926 se ha grabado.",
+   "s": 61.91,
+   "e": 63.88
+  },
+  {
+   "text": "Picking de treinta: la entrega 80019907 se grabó.",
+   "s": 64.38,
+   "e": 70.36
+  },
+  {
+   "text": "En VF01: doscientos ochenta y cinco más impuesto de",
+   "s": 70.86,
+   "e": 75.74
+  },
+  {
+   "text": "cuarenta y cinco con sesenta. Documento 90041264 grabado. Esto",
+   "s": 75.74,
+   "e": 81.67
+  },
+  {
+   "text": "fue SAR Solutions.",
+   "s": 81.67,
+   "e": 83.39
+  }
+ ]
+}

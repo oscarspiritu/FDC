@@ -1,0 +1,96 @@
+1
+00:00:03,600 --> 00:00:08,710
+Bienvenido a SAR Solutions. En VA01, clase TA, área
+
+2
+00:00:08,710 --> 00:00:13,820
+DLM1, diez, cero cero, el solicitante es el 139510.
+
+3
+00:00:13,820 --> 00:00:18,730
+Se copian del cliente la moneda USD, la condición
+
+4
+00:00:18,730 --> 00:00:22,940
+DL treinta y el Incoterm FCA Nuevo Laredo.
+
+5
+00:00:23,440 --> 00:00:27,910
+La posición: DLM-COM-01, cien piezas, con el precio PR
+
+6
+00:00:27,910 --> 00:00:31,810
+cero cero de cero con cincuenta y cinco dólares
+
+7
+00:00:31,810 --> 00:00:35,620
+capturado a mano. El valor neto es cincuenta y
+
+8
+00:00:35,620 --> 00:00:36,780
+cinco dólares.
+
+9
+00:00:37,280 --> 00:00:42,850
+Grabamos: el pedido estándar 20924 se ha grabado.
+
+10
+00:00:43,350 --> 00:00:47,800
+En VL01N, con el pedido 20924, ponemos cien en
+
+11
+00:00:47,800 --> 00:00:53,220
+el picking y damos Contabilizar salida de mercancías: la
+
+12
+00:00:53,220 --> 00:00:55,730
+entrega 80019905 se grabó.
+
+13
+00:00:56,230 --> 00:01:01,660
+En VF01 facturamos la entrega 80019905: factura F dos,
+
+14
+00:01:01,660 --> 00:01:07,900
+cincuenta y cinco dólares, impuesto cero. SAP avisa: documento
+
+15
+00:01:07,900 --> 00:01:14,040
+90041262 grabado, con datos de comercio exterior incompletos.
+
+16
+00:01:14,540 --> 00:01:19,090
+En VF02, con el 90041262, en Pasar a, Cabecera,
+
+17
+00:01:19,090 --> 00:01:24,220
+Comercio exterior y Aduana, el semáforo está en rojo.
+
+18
+00:01:24,220 --> 00:01:29,340
+Capturamos modo de transporte en la frontera, tres, y
+
+19
+00:01:29,340 --> 00:01:33,310
+nacional, tres: el semáforo pasa a verde.
+
+20
+00:01:33,810 --> 00:01:38,900
+Grabamos: documento 90041262 grabado.
+
+21
+00:01:39,400 --> 00:01:44,630
+En Finanzas, el documento 1400000016: cliente 139510 por cincuenta
+
+22
+00:01:44,630 --> 00:01:49,300
+y cinco dólares, mil diecisiete con cincuenta pesos, contra
+
+23
+00:01:49,300 --> 00:01:54,530
+la cuenta 800000, Ingresos ventas internacional, cincuenta y cinco
+
+24
+00:01:54,530 --> 00:01:57,060
+dólares. Esto fue SAR Solutions.
+

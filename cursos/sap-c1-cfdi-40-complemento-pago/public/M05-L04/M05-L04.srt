@@ -1,0 +1,104 @@
+1
+00:00:03,600 --> 00:00:08,360
+Bienvenido a SAR Solutions. En VA01 elegimos la clase
+
+2
+00:00:08,360 --> 00:00:12,130
+L dos, Solicitud de nota de cargo, y damos
+
+3
+00:00:12,130 --> 00:00:17,510
+Crear con referencia. Escribimos la factura 90041257 y damos
+
+4
+00:00:17,510 --> 00:00:18,050
+Tomar.
+
+5
+00:00:18,550 --> 00:00:22,540
+Se copia la cabecera, cliente y condición de pago,
+
+6
+00:00:22,540 --> 00:00:26,620
+con el bloqueo cero nueve, Verificar nota de cargo.
+
+7
+00:00:26,620 --> 00:00:29,970
+Número de pedido del cliente: ND-90041257.
+
+8
+00:00:30,470 --> 00:00:35,830
+En la posición, DLM-COM-06, doce piezas. En Condiciones, PR
+
+9
+00:00:35,830 --> 00:00:40,460
+cero cero a uno con cincuenta: valor neto dieciocho
+
+10
+00:00:40,460 --> 00:00:41,010
+pesos.
+
+11
+00:00:41,510 --> 00:00:46,800
+En Ventas, el motivo es doscientos. Grabamos: la solicitud
+
+12
+00:00:46,800 --> 00:00:50,440
+de nota de cargo 70000428 se ha grabado.
+
+13
+00:00:50,940 --> 00:00:55,070
+En VA02, con la 70000428, vemos el bloqueo cero
+
+14
+00:00:55,070 --> 00:00:58,770
+nueve. En la lista no hay una opción vacía
+
+15
+00:00:58,770 --> 00:01:00,440
+para quitarlo aquí.
+
+16
+00:01:00,940 --> 00:01:05,690
+Lo liberamos en V.23, Liberar pedidos para su facturación:
+
+17
+00:01:05,690 --> 00:01:11,170
+organización de ventas DLM1, documento 70000428, Borrar bloqueos de
+
+18
+00:01:11,170 --> 00:01:15,760
+factura. Consulta de seguridad: Sí. En la lista marcamos
+
+19
+00:01:15,760 --> 00:01:19,520
+la línea y damos Borrar bloqueo. Si damos clic
+
+20
+00:01:19,520 --> 00:01:23,700
+sin marcar la línea, SAP dice: seleccione una línea
+
+21
+00:01:23,700 --> 00:01:24,270
+válida.
+
+22
+00:01:24,770 --> 00:01:29,970
+En VF01, con el 70000428: Nota de cargo L
+
+23
+00:01:29,970 --> 00:01:36,190
+dos, dieciocho pesos. Documento 90041271 grabado.
+
+24
+00:01:36,690 --> 00:01:44,160
+En VF03, Finanzas: documento 1400000028, cliente 139504 por dieciocho
+
+25
+00:01:44,160 --> 00:01:48,820
+al debe y la 809000 por dieciocho al haber.
+
+26
+00:01:48,820 --> 00:01:51,310
+Esto fue SAR Solutions.
+

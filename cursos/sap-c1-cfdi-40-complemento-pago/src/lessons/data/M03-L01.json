@@ -1,0 +1,345 @@
+{
+ "id": "M03-L01",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 3",
+ "titulo": "Pedido, entrega y factura",
+ "videoSeg": 91.83,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En VA01, Crear pedido, elegimos la clase TA y el área de ventas DLM1, diez, cero cero.",
+   "file": "M03-L01/audio/takes/01_v1.mp3",
+   "dur": 10.78,
+   "slot": 11.28,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.28,
+     "src": 0.0,
+     "rate": 0.887
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Como solicitante ponemos el cliente 139501 y como número de pedido del cliente OC-AES-cero cero veintiuno. La condición de pago es DL treinta.",
+   "file": "M03-L01/audio/takes/02_v1.mp3",
+   "dur": 12.46,
+   "slot": 12.96,
+   "start": 11.28,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.96,
+     "src": 10.0,
+     "rate": 0.772
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.76,
+     "dur": 3.4,
+     "rect": [
+      139,
+      165,
+      69,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 6.53,
+     "dur": 3.4,
+     "rect": [
+      139,
+      221,
+      67,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la posición capturamos DLM-COM-08, cinco piezas. SAP avisa: falta la condición obligatoria PR cero cero.",
+   "file": "M03-L01/audio/takes/03_v1.mp3",
+   "dur": 10.22,
+   "slot": 10.72,
+   "start": 24.24,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.72,
+     "src": 20.0,
+     "rate": 0.933
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.08,
+     "dur": 3.4,
+     "rect": [
+      84,
+      629,
+      99,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Escribimos el precio, cuarenta y cinco pesos, en la columna Importe. El valor neto es doscientos veinticinco.",
+   "file": "M03-L01/audio/takes/04_v1.mp3",
+   "dur": 7.49,
+   "slot": 7.99,
+   "start": 34.96,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.99,
+     "src": 30.0,
+     "rate": 1.502
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.72,
+     "dur": 3.4,
+     "rect": [
+      1102,
+      599,
+      75,
+      36
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Grabamos: el pedido estándar 20923 se ha grabado. El aviso de sesión remota está difuminado.",
+   "file": "M03-L01/audio/takes/05_v1.mp3",
+   "dur": 8.62,
+   "slot": 9.12,
+   "start": 42.95,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.12,
+     "src": 42.0,
+     "rate": 2.522
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.32,
+     "dur": 3.4,
+     "rect": [
+      151,
+      999,
+      52,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VL01N, con el pedido 20923, ponemos cinco en el picking y damos Contabilizar salida de mercancías: la entrega 80019904 se grabó.",
+   "file": "M03-L01/audio/takes/06_v1.mp3",
+   "dur": 12.94,
+   "slot": 13.44,
+   "start": 52.07,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.44,
+     "src": 65.0,
+     "rate": 2.307
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.22,
+     "dur": 3.4,
+     "rect": [
+      484,
+      90,
+      107,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 10.76,
+     "dur": 3.4,
+     "rect": [
+      93,
+      996,
+      76,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VF01 facturamos la entrega 80019904: valor neto doscientos veinticinco, impuesto treinta y seis. El documento 90041258 se grabó.",
+   "file": "M03-L01/audio/takes/07_v1.mp3",
+   "dur": 15.34,
+   "slot": 15.84,
+   "start": 65.51,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.84,
+     "src": 96.0,
+     "rate": 2.02
+    }
+   ],
+   "hl": [
+    {
+     "at": 12.83,
+     "dur": 3.4,
+     "rect": [
+      115,
+      999,
+      79,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VF03 abrimos la factura 90041258 en modo visualizar. Esto fue SAR Solutions.",
+   "file": "M03-L01/audio/takes/08_v1.mp3",
+   "dur": 9.98,
+   "slot": 10.48,
+   "start": 81.35,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.48,
+     "src": 128.0,
+     "rate": 2.013
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.01,
+     "dur": 3.4,
+     "rect": [
+      740,
+      39,
+      116,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En VA01, Crear pedido, elegimos",
+   "s": 0.0,
+   "e": 5.68
+  },
+  {
+   "text": "la clase TA y el área de ventas DLM1,",
+   "s": 5.68,
+   "e": 9.24
+  },
+  {
+   "text": "diez, cero cero.",
+   "s": 9.24,
+   "e": 10.78
+  },
+  {
+   "text": "Como solicitante ponemos el cliente 139501 y como número",
+   "s": 11.28,
+   "e": 16.26
+  },
+  {
+   "text": "de pedido del cliente OC-AES-cero cero veintiuno. La condición",
+   "s": 16.26,
+   "e": 21.78
+  },
+  {
+   "text": "de pago es DL treinta.",
+   "s": 21.78,
+   "e": 23.74
+  },
+  {
+   "text": "En la posición capturamos DLM-COM-08, cinco piezas. SAP avisa:",
+   "s": 24.24,
+   "e": 30.22
+  },
+  {
+   "text": "falta la condición obligatoria PR cero cero.",
+   "s": 30.22,
+   "e": 34.46
+  },
+  {
+   "text": "Escribimos el precio, cuarenta y cinco pesos, en la",
+   "s": 34.96,
+   "e": 38.5
+  },
+  {
+   "text": "columna Importe. El valor neto es doscientos veinticinco.",
+   "s": 38.5,
+   "e": 42.45
+  },
+  {
+   "text": "Grabamos: el pedido estándar 20923 se ha grabado. El",
+   "s": 42.95,
+   "e": 47.88
+  },
+  {
+   "text": "aviso de sesión remota está difuminado.",
+   "s": 47.88,
+   "e": 51.57
+  },
+  {
+   "text": "En VL01N, con el pedido 20923, ponemos cinco en",
+   "s": 52.07,
+   "e": 56.78
+  },
+  {
+   "text": "el picking y damos Contabilizar salida de mercancías: la",
+   "s": 56.78,
+   "e": 62.4
+  },
+  {
+   "text": "entrega 80019904 se grabó.",
+   "s": 62.4,
+   "e": 65.01
+  },
+  {
+   "text": "En VF01 facturamos la entrega 80019904: valor neto doscientos",
+   "s": 65.51,
+   "e": 72.76
+  },
+  {
+   "text": "veinticinco, impuesto treinta y seis. El documento 90041258 se",
+   "s": 72.76,
+   "e": 80.14
+  },
+  {
+   "text": "grabó.",
+   "s": 80.14,
+   "e": 80.85
+  },
+  {
+   "text": "En VF03 abrimos la factura 90041258 en modo visualizar.",
+   "s": 81.35,
+   "e": 88.39
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 88.39,
+   "e": 91.33
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "id": "M01-L03",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 1",
+ "titulo": "Estatus de las facturas",
+ "videoSeg": 84.76,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En SAP, en VF03, Visualizar factura, abrimos la 90041254: una factura normal, sin anulación.",
+   "file": "M01-L03/audio/takes/01_v1.mp3",
+   "dur": 13.25,
+   "slot": 13.75,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.75,
+     "src": 0.0,
+     "rate": 1.455
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.99,
+     "dur": 3.4,
+     "rect": [
+      740,
+      39,
+      116,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Ahora la 90041259. En su flujo de documentos vemos que tiene una anulación, la 90041260: en SAP queda anulada, pero falta ver el estatus de su CFDI.",
+   "file": "M01-L03/audio/takes/02_v1.mp3",
+   "dur": 15.74,
+   "slot": 16.24,
+   "start": 13.75,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.24,
+     "src": 20.0,
+     "rate": 1.847
+    }
+   ],
+   "hl": [
+    {
+     "at": 8.0,
+     "dur": 3.4,
+     "rect": [
+      219,
+      333,
+      81,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Para eso vamos a Facturama, Consultar. Es la lista de facturas emitidas. Abrimos Más filtros y elegimos Status.",
+   "file": "M01-L03/audio/takes/03_v1.mp3",
+   "dur": 7.49,
+   "slot": 7.99,
+   "start": 29.99,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.99,
+     "src": 50.0,
+     "rate": 1.252
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con Status Activas aparecen solo los CFDI vigentes.",
+   "file": "M01-L03/audio/takes/04_v1.mp3",
+   "dur": 5.09,
+   "slot": 5.59,
+   "start": 37.98,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.59,
+     "src": 60.0,
+     "rate": 3.578
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con Canceladas aparecen los folios diecisiete, catorce, trece, diez y cuatro, con borde rojo.",
+   "file": "M01-L03/audio/takes/05_v1.mp3",
+   "dur": 6.22,
+   "slot": 6.72,
+   "start": 43.57,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.72,
+     "src": 80.0,
+     "rate": 2.976
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con Pendientes no hay facturas: ninguna cancelación espera respuesta.",
+   "file": "M01-L03/audio/takes/06_v1.mp3",
+   "dur": 4.7,
+   "slot": 5.2,
+   "start": 50.29,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.2,
+     "src": 100.0,
+     "rate": 2.885
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Abrimos el folio cuatro: su UUID empieza con cincuenta y tres d sesenta cero once, hay un botón Acuse y la marca Comprobante cancelado.",
+   "file": "M01-L03/audio/takes/07_v1.mp3",
+   "dur": 9.17,
+   "slot": 9.67,
+   "start": 55.49,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.67,
+     "src": 115.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El folio cinco está vigente y trae un folio relacionado, el cincuenta y tres d sesenta cero once, con relación cero cuatro.",
+   "file": "M01-L03/audio/takes/08_v1.mp3",
+   "dur": 7.58,
+   "slot": 8.08,
+   "start": 65.16,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.08,
+     "src": 155.0,
+     "rate": 3.713
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El folio tres está vigente; su total, trescientos trece con veinte, es el de la factura 90041254. Esto fue SAR Solutions.",
+   "file": "M01-L03/audio/takes/09_v1.mp3",
+   "dur": 11.02,
+   "slot": 11.52,
+   "start": 73.24,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.52,
+     "src": 185.0,
+     "rate": 3.22
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En SAP, en VF03, Visualizar",
+   "s": 0.0,
+   "e": 6.12
+  },
+  {
+   "text": "factura, abrimos la 90041254: una factura normal, sin anulación.",
+   "s": 6.12,
+   "e": 13.25
+  },
+  {
+   "text": "Ahora la 90041259. En su flujo de documentos vemos",
+   "s": 13.75,
+   "e": 19.14
+  },
+  {
+   "text": "que tiene una anulación, la 90041260: en SAP queda",
+   "s": 19.14,
+   "e": 24.53
+  },
+  {
+   "text": "anulada, pero falta ver el estatus de su CFDI.",
+   "s": 24.53,
+   "e": 29.49
+  },
+  {
+   "text": "Para eso vamos a Facturama, Consultar. Es la lista",
+   "s": 29.99,
+   "e": 33.39
+  },
+  {
+   "text": "de facturas emitidas. Abrimos Más filtros y elegimos Status.",
+   "s": 33.39,
+   "e": 37.48
+  },
+  {
+   "text": "Con Status Activas aparecen solo los CFDI vigentes.",
+   "s": 37.98,
+   "e": 43.07
+  },
+  {
+   "text": "Con Canceladas aparecen los folios diecisiete, catorce, trece, diez",
+   "s": 43.57,
+   "e": 48.1
+  },
+  {
+   "text": "y cuatro, con borde rojo.",
+   "s": 48.1,
+   "e": 49.79
+  },
+  {
+   "text": "Con Pendientes no hay facturas: ninguna cancelación espera respuesta.",
+   "s": 50.29,
+   "e": 54.99
+  },
+  {
+   "text": "Abrimos el folio cuatro: su UUID empieza con cincuenta",
+   "s": 55.49,
+   "e": 59.21
+  },
+  {
+   "text": "y tres d sesenta cero once, hay un botón",
+   "s": 59.21,
+   "e": 61.97
+  },
+  {
+   "text": "Acuse y la marca Comprobante cancelado.",
+   "s": 61.97,
+   "e": 64.66
+  },
+  {
+   "text": "El folio cinco está vigente y trae un folio",
+   "s": 65.16,
+   "e": 67.85
+  },
+  {
+   "text": "relacionado, el cincuenta y tres d sesenta cero once,",
+   "s": 67.85,
+   "e": 71.17
+  },
+  {
+   "text": "con relación cero cuatro.",
+   "s": 71.17,
+   "e": 72.74
+  },
+  {
+   "text": "El folio tres está vigente; su total, trescientos trece",
+   "s": 73.24,
+   "e": 78.33
+  },
+  {
+   "text": "con veinte, es el de la factura 90041254. Esto",
+   "s": 78.33,
+   "e": 82.59
+  },
+  {
+   "text": "fue SAR Solutions.",
+   "s": 82.59,
+   "e": 84.26
+  }
+ ]
+}

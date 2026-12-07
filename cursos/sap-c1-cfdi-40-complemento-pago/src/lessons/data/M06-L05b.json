@@ -1,0 +1,333 @@
+{
+ "id": "M06-L05b",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 6",
+ "titulo": "Complemento de pago en dólares",
+ "videoSeg": 97.31,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En FBL5N, cliente 139510, DLM1, con las partidas compensadas el once de noviembre, damos F8.",
+   "file": "M06-L05b/audio/takes/01_v1.mp3",
+   "dur": 12.05,
+   "slot": 12.55,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.55,
+     "src": 0.0,
+     "rate": 0.797
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.22,
+     "dur": 3.4,
+     "rect": [
+      271,
+      161,
+      75,
+      38
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "La RV 1400000016, de la factura 90041262, por mil diecisiete con cincuenta pesos, y la DZ 1400000017, compensadas.",
+   "file": "M06-L05b/audio/takes/02_v1.mp3",
+   "dur": 14.21,
+   "slot": 14.71,
+   "start": 12.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.71,
+     "src": 10.0,
+     "rate": 1.02
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.35,
+     "dur": 3.4,
+     "rect": [
+      625,
+      435,
+      101,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 3.59,
+     "dur": 3.4,
+     "rect": [
+      1236,
+      437,
+      82,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 10.82,
+     "dur": 3.4,
+     "rect": [
+      625,
+      453,
+      108,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el portal de pruebas, la factura folio ocho está en dólares: cincuenta y cinco, con tipo de cambio dieciocho con cincuenta e IVA cero por ciento.",
+   "file": "M06-L05b/audio/takes/03_v1.mp3",
+   "dur": 9.1,
+   "slot": 9.6,
+   "start": 27.26,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.6,
+     "src": 25.0,
+     "rate": 1.042
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con Pagar cuatro punto cero, Pagar esta factura, se abre el complemento con la factura ocho relacionada.",
+   "file": "M06-L05b/audio/takes/04_v1.mp3",
+   "dur": 6.29,
+   "slot": 6.79,
+   "start": 36.86,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.79,
+     "src": 35.0,
+     "rate": 1.473
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Pago uno: fecha once de noviembre, forma cero tres, moneda USD, monto cincuenta y cinco, tipo de cambio dieciocho con cincuenta y operación DEP-SWG-cero uno.",
+   "file": "M06-L05b/audio/takes/05_v1.mp3",
+   "dur": 14.3,
+   "slot": 14.8,
+   "start": 43.65,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.8,
+     "src": 45.0,
+     "rate": 2.365
+    }
+   ],
+   "hl": [
+    {
+     "at": 12.35,
+     "dur": 3.4,
+     "rect": [
+      1329,
+      623,
+      82,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el documento relacionado: moneda USD, equivalencia uno, saldo anterior cincuenta y cinco, pagado cincuenta y cinco, insoluto cero. IVA cero por ciento con base cincuenta y cinco.",
+   "file": "M06-L05b/audio/takes/06_v1.mp3",
+   "dur": 11.66,
+   "slot": 12.16,
+   "start": 58.45,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.16,
+     "src": 80.0,
+     "rate": 2.056
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Su factura se ha generado exitosamente. Ver en consultar.",
+   "file": "M06-L05b/audio/takes/07_v1.mp3",
+   "dur": 4.61,
+   "slot": 5.11,
+   "start": 70.61,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.11,
+     "src": 105.0,
+     "rate": 1.957
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El folio nueve es el Complemento de pago, con su folio fiscal.",
+   "file": "M06-L05b/audio/takes/08_v1.mp3",
+   "dur": 3.89,
+   "slot": 4.39,
+   "start": 75.72,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.39,
+     "src": 115.0,
+     "rate": 3.417
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Abajo: forma cero tres, DEP-SWG-cero uno, fecha, moneda USD, monto cincuenta y cinco, y el documento relacionado en dólares con insoluto cero. También el QR y los sellos. Esto fue SAR Solutions.",
+   "file": "M06-L05b/audio/takes/09_v1.mp3",
+   "dur": 16.7,
+   "slot": 17.2,
+   "start": 80.11,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.2,
+     "src": 130.0,
+     "rate": 1.378
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En FBL5N, cliente 139510, DLM1,",
+   "s": 0.0,
+   "e": 6.03
+  },
+  {
+   "text": "con las partidas compensadas el once de noviembre, damos",
+   "s": 6.03,
+   "e": 11.74
+  },
+  {
+   "text": "F8.",
+   "s": 11.74,
+   "e": 12.05
+  },
+  {
+   "text": "La RV 1400000016, de la factura 90041262, por mil",
+   "s": 12.55,
+   "e": 18.71
+  },
+  {
+   "text": "diecisiete con cincuenta pesos, y la DZ 1400000017, compensadas.",
+   "s": 18.71,
+   "e": 26.76
+  },
+  {
+   "text": "En el portal de pruebas, la factura folio ocho",
+   "s": 27.26,
+   "e": 30.13
+  },
+  {
+   "text": "está en dólares: cincuenta y cinco, con tipo de",
+   "s": 30.13,
+   "e": 33.06
+  },
+  {
+   "text": "cambio dieciocho con cincuenta e IVA cero por ciento.",
+   "s": 33.06,
+   "e": 36.36
+  },
+  {
+   "text": "Con Pagar cuatro punto cero, Pagar esta factura, se",
+   "s": 36.86,
+   "e": 39.97
+  },
+  {
+   "text": "abre el complemento con la factura ocho relacionada.",
+   "s": 39.97,
+   "e": 43.15
+  },
+  {
+   "text": "Pago uno: fecha once de noviembre, forma cero tres,",
+   "s": 43.65,
+   "e": 48.36
+  },
+  {
+   "text": "moneda USD, monto cincuenta y cinco, tipo de cambio",
+   "s": 48.36,
+   "e": 53.06
+  },
+  {
+   "text": "dieciocho con cincuenta y operación DEP-SWG-cero uno.",
+   "s": 53.06,
+   "e": 57.95
+  },
+  {
+   "text": "En el documento relacionado: moneda USD, equivalencia uno, saldo",
+   "s": 58.45,
+   "e": 62.64
+  },
+  {
+   "text": "anterior cincuenta y cinco, pagado cincuenta y cinco, insoluto",
+   "s": 62.64,
+   "e": 66.7
+  },
+  {
+   "text": "cero. IVA cero por ciento con base cincuenta y",
+   "s": 66.7,
+   "e": 69.72
+  },
+  {
+   "text": "cinco.",
+   "s": 69.72,
+   "e": 70.11
+  },
+  {
+   "text": "Su factura se ha generado exitosamente. Ver en consultar.",
+   "s": 70.61,
+   "e": 75.22
+  },
+  {
+   "text": "El folio nueve es el Complemento de pago, con",
+   "s": 75.72,
+   "e": 78.59
+  },
+  {
+   "text": "su folio fiscal.",
+   "s": 78.59,
+   "e": 79.61
+  },
+  {
+   "text": "Abajo: forma cero tres, DEP-SWG-cero uno, fecha, moneda USD,",
+   "s": 80.11,
+   "e": 85.36
+  },
+  {
+   "text": "monto cincuenta y cinco, y el documento relacionado en",
+   "s": 85.36,
+   "e": 90.08
+  },
+  {
+   "text": "dólares con insoluto cero. También el QR y los",
+   "s": 90.08,
+   "e": 94.1
+  },
+  {
+   "text": "sellos. Esto fue SAR Solutions.",
+   "s": 94.1,
+   "e": 96.81
+  }
+ ]
+}

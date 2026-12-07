@@ -1,0 +1,101 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 12.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 12.0,
+   "srcEnd": 22.0,
+   "way": [],
+   "hl": [
+    [
+     "90041266",
+     [
+      740,
+      39,
+      116,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 22.0,
+   "srcEnd": 65.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      45,
+      287,
+      100,
+      33
+     ],
+     true
+    ],
+    [
+     "DLM-COM-01",
+     [
+      273,
+      693,
+      109,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 65.0,
+   "srcEnd": 90.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 90.0,
+   "srcEnd": 125.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      46,
+      347,
+      100,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 125.0,
+   "srcEnd": 170.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 170.0,
+   "srcEnd": 210.8,
+   "way": [],
+   "hl": [
+    [
+     "Consultar",
+     [
+      1477,
+      189,
+      110,
+      33
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

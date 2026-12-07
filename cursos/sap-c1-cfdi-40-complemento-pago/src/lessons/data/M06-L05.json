@@ -1,0 +1,196 @@
+{
+ "id": "M06-L05",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 6",
+ "titulo": "Pago en dólares en SAP",
+ "videoSeg": 68.79,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En F-28 capturamos la fecha, moneda USD, referencia DEP-SWG-cero uno, banco 113100, importe cincuenta y cinco y cliente 139510.",
+   "file": "M06-L05/audio/takes/01_v1.mp3",
+   "dur": 16.7,
+   "slot": 17.2,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.2,
+     "src": 0.0,
+     "rate": 1.453
+    }
+   ],
+   "hl": [
+    {
+     "at": 8.22,
+     "dur": 3.4,
+     "rect": [
+      141,
+      222,
+      79,
+      27
+     ],
+     "zoom": true
+    },
+    {
+     "at": 15.55,
+     "dur": 3.4,
+     "rect": [
+      161,
+      194,
+      64,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Tratar partidas aparecen dos partidas en dólares, cinco con cincuenta y cincuenta y cinco. Desactivamos la de cinco con cincuenta con doble clic. Sin asignar: cero.",
+   "file": "M06-L05/audio/takes/02_v1.mp3",
+   "dur": 11.26,
+   "slot": 11.76,
+   "start": 17.2,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.76,
+     "src": 25.0,
+     "rate": 1.105
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Al simular: banco, cincuenta y cinco dólares; cliente, cincuenta y cinco dólares, con tipo de cambio dieciocho con cincuenta.",
+   "file": "M06-L05/audio/takes/03_v1.mp3",
+   "dur": 8.3,
+   "slot": 8.8,
+   "start": 28.96,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.8,
+     "src": 38.0,
+     "rate": 1.136
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Contabilizamos con Control S: documento 1400000017.",
+   "file": "M06-L05/audio/takes/04_v1.mp3",
+   "dur": 5.33,
+   "slot": 5.83,
+   "start": 37.76,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.83,
+     "src": 48.0,
+     "rate": 1.201
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FBL5N, cliente 139510, compensadas: la RV 1400000016, de la factura 90041262, por mil diecisiete con cincuenta pesos, y la DZ 1400000017, menos mil diecisiete con cincuenta. Saldo cero. Esto fue SAR Solutions.",
+   "file": "M06-L05/audio/takes/05_v1.mp3",
+   "dur": 24.7,
+   "slot": 25.2,
+   "start": 43.59,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 25.2,
+     "src": 55.0,
+     "rate": 1.238
+    }
+   ],
+   "hl": [
+    {
+     "at": 14.63,
+     "dur": 3.4,
+     "rect": [
+      625,
+      453,
+      108,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En F-28 capturamos la fecha,",
+   "s": 0.0,
+   "e": 6.11
+  },
+  {
+   "text": "moneda USD, referencia DEP-SWG-cero uno, banco 113100, importe cincuenta",
+   "s": 6.11,
+   "e": 13.97
+  },
+  {
+   "text": "y cinco y cliente 139510.",
+   "s": 13.97,
+   "e": 16.7
+  },
+  {
+   "text": "En Tratar partidas aparecen dos partidas en dólares, cinco",
+   "s": 17.2,
+   "e": 21.16
+  },
+  {
+   "text": "con cincuenta y cincuenta y cinco. Desactivamos la de",
+   "s": 21.16,
+   "e": 24.77
+  },
+  {
+   "text": "cinco con cincuenta con doble clic. Sin asignar: cero.",
+   "s": 24.77,
+   "e": 28.46
+  },
+  {
+   "text": "Al simular: banco, cincuenta y cinco dólares; cliente, cincuenta",
+   "s": 28.96,
+   "e": 33.28
+  },
+  {
+   "text": "y cinco dólares, con tipo de cambio dieciocho con",
+   "s": 33.28,
+   "e": 36.59
+  },
+  {
+   "text": "cincuenta.",
+   "s": 36.59,
+   "e": 37.26
+  },
+  {
+   "text": "Contabilizamos con Control S: documento 1400000017.",
+   "s": 37.76,
+   "e": 43.09
+  },
+  {
+   "text": "En FBL5N, cliente 139510, compensadas: la RV 1400000016, de",
+   "s": 43.59,
+   "e": 50.56
+  },
+  {
+   "text": "la factura 90041262, por mil diecisiete con cincuenta pesos,",
+   "s": 50.56,
+   "e": 57.65
+  },
+  {
+   "text": "y la DZ 1400000017, menos mil diecisiete con cincuenta.",
+   "s": 57.65,
+   "e": 64.15
+  },
+  {
+   "text": "Saldo cero. Esto fue SAR Solutions.",
+   "s": 64.15,
+   "e": 68.29
+  }
+ ]
+}

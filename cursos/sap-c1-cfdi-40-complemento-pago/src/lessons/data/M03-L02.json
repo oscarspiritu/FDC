@@ -1,0 +1,137 @@
+{
+ "id": "M03-L02",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 3",
+ "titulo": "Claves del SAT en el material",
+ "videoSeg": 46.38,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En SM30 escribimos CFDI_MATNR_ASGNV y damos Visualizar.",
+   "file": "M03-L02/audio/takes/01_v1.mp3",
+   "dur": 8.93,
+   "slot": 9.43,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.43,
+     "src": 0.0,
+     "rate": 1.06
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.66,
+     "dur": 3.4,
+     "rect": [
+      171,
+      192,
+      169,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Vemos la lista de quince materiales con su código de producto o servicio del SAT y su descripción.",
+   "file": "M03-L02/audio/takes/02_v1.mp3",
+   "dur": 5.9,
+   "slot": 6.4,
+   "start": 9.43,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.4,
+     "src": 10.0,
+     "rate": 1.875
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ahora CFDI_UOM_ASGNV: cada unidad de SAP tiene su clave de unidad del SAT. Kilo, KG a KGM; litro, L a LTR; unidad de actividad, UA a E48; pieza, PI a H87.",
+   "file": "M03-L02/audio/takes/03_v1.mp3",
+   "dur": 20.38,
+   "slot": 20.88,
+   "start": 15.83,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.88,
+     "src": 22.0,
+     "rate": 0.766
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Y CFDI_PRODCODEV es el catálogo de claves de producto o servicio: doce entradas. Esto fue SAR Solutions.",
+   "file": "M03-L02/audio/takes/04_v1.mp3",
+   "dur": 9.17,
+   "slot": 9.67,
+   "start": 36.71,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.67,
+     "src": 38.0,
+     "rate": 2.472
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En SM30 escribimos CFDI_MATNR_ASGNV y",
+   "s": 0.0,
+   "e": 7.08
+  },
+  {
+   "text": "damos Visualizar.",
+   "s": 7.08,
+   "e": 8.93
+  },
+  {
+   "text": "Vemos la lista de quince materiales con su código",
+   "s": 9.43,
+   "e": 12.41
+  },
+  {
+   "text": "de producto o servicio del SAT y su descripción.",
+   "s": 12.41,
+   "e": 15.33
+  },
+  {
+   "text": "Ahora CFDI_UOM_ASGNV: cada unidad de SAP tiene su clave",
+   "s": 15.83,
+   "e": 23.25
+  },
+  {
+   "text": "de unidad del SAT. Kilo, KG a KGM; litro,",
+   "s": 23.25,
+   "e": 28.79
+  },
+  {
+   "text": "L a LTR; unidad de actividad, UA a E48;",
+   "s": 28.79,
+   "e": 34.05
+  },
+  {
+   "text": "pieza, PI a H87.",
+   "s": 34.05,
+   "e": 36.21
+  },
+  {
+   "text": "Y CFDI_PRODCODEV es el catálogo de claves de producto",
+   "s": 36.71,
+   "e": 41.43
+  },
+  {
+   "text": "o servicio: doce entradas. Esto fue SAR Solutions.",
+   "s": 41.43,
+   "e": 45.88
+  }
+ ]
+}

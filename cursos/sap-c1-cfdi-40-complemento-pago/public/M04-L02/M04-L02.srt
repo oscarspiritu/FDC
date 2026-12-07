@@ -1,0 +1,112 @@
+1
+00:00:03,600 --> 00:00:06,960
+Bienvenido a SAR Solutions. Este video junta los diez
+
+2
+00:00:06,960 --> 00:00:10,260
+rechazos más comunes al timbrar. Todo es en ambiente
+
+3
+00:00:10,260 --> 00:00:12,220
+de pruebas, sin validez fiscal.
+
+4
+00:00:12,720 --> 00:00:17,200
+Uno: el nombre del receptor no corresponde al RFC.
+
+5
+00:00:17,200 --> 00:00:22,050
+El mensaje dice que debe pertenecer al nombre asociado
+
+6
+00:00:22,050 --> 00:00:23,660
+al RFC registrado.
+
+7
+00:00:24,160 --> 00:00:28,580
+Dos: el código postal del receptor. El domicilio fiscal
+
+8
+00:00:28,580 --> 00:00:32,450
+debe encontrarse en la lista de RFC inscritos no
+
+9
+00:00:32,450 --> 00:00:33,330
+cancelados.
+
+10
+00:00:33,830 --> 00:00:38,120
+Tres: exportación sin complemento. El error CFDI cuarenta mil
+
+11
+00:00:38,120 --> 00:00:42,050
+ciento veintidós avisa que exportación cero dos exige el
+
+12
+00:00:42,050 --> 00:00:44,370
+Complemento de Comercio Exterior.
+
+13
+00:00:44,870 --> 00:00:49,280
+Cuatro: factura global sin información global: un receptor público
+
+14
+00:00:49,280 --> 00:00:52,290
+en general sin el nodo de Información global.
+
+15
+00:00:52,790 --> 00:00:57,400
+Cinco: periodicidad cero cinco sin el régimen seiscientos veintiuno.
+
+16
+00:00:57,400 --> 00:01:00,850
+La periodicidad bimestral es solo para ese régimen.
+
+17
+00:01:01,350 --> 00:01:04,280
+Seis: el año de la global no corresponde al
+
+18
+00:01:04,280 --> 00:01:06,530
+ejercicio de la fecha de emisión.
+
+19
+00:01:07,030 --> 00:01:09,860
+Siete: en la Carta Porte, el código postal de
+
+20
+00:01:09,860 --> 00:01:12,560
+una ubicación no existe en el catálogo o no
+
+21
+00:01:12,560 --> 00:01:14,760
+corresponde con estado y municipio.
+
+22
+00:01:15,260 --> 00:01:18,280
+Ocho y nueve, del complemento de pago: el importe
+
+23
+00:01:18,280 --> 00:01:21,240
+pagado debe ser menor o igual al saldo anterior,
+
+24
+00:01:21,240 --> 00:01:23,640
+y la fecha del pago no debe ser futura.
+
+25
+00:01:24,140 --> 00:01:27,430
+Diez: el saldo anterior debe ser mayor a cero;
+
+26
+00:01:27,430 --> 00:01:29,640
+la factura ya estaba liquidada.
+
+27
+00:01:30,140 --> 00:01:34,220
+Antes de timbrar, revisa estos diez puntos. Esto fue
+
+28
+00:01:34,220 --> 00:01:35,320
+SAR Solutions.
+

@@ -1,0 +1,56 @@
+1
+00:00:03,600 --> 00:00:08,220
+Esta práctica es en el portal de pruebas. En
+
+2
+00:00:08,220 --> 00:00:14,620
+Crear Factura, cliente URE180429TM6, forma de pago cero tres.
+
+3
+00:00:15,120 --> 00:00:21,050
+DLM-COM-08, Detergente, cantidad cuatro: ciento ochenta más IVA de
+
+4
+00:00:21,050 --> 00:00:25,730
+veintiocho con ochenta, doscientos ocho con ochenta.
+
+5
+00:00:26,230 --> 00:00:30,120
+Su factura se ha generado exitosamente. Ver en consultar.
+
+6
+00:00:30,620 --> 00:00:33,420
+En el folio cuarenta y dos: la factura de
+
+7
+00:00:33,420 --> 00:00:36,760
+doscientos ocho con ochenta, con su folio fiscal.
+
+8
+00:00:37,260 --> 00:00:40,650
+Damos Cancelar y se abre la lista de motivos:
+
+9
+00:00:40,650 --> 00:00:43,960
+cero uno, cero dos, cero tres y cero cuatro.
+
+10
+00:00:44,460 --> 00:00:48,130
+Elegimos cero tres, No se llevó a cabo la
+
+11
+00:00:48,130 --> 00:00:52,520
+operación. El campo de CFDI sustituto no aparece.
+
+12
+00:00:53,020 --> 00:00:57,560
+Damos Sí: factura cancelada sin autorización. OK.
+
+13
+00:00:58,060 --> 00:01:00,790
+En el folio cuarenta y dos aparece la marca
+
+14
+00:01:00,790 --> 00:01:03,720
+Comprobante cancelado. Esto fue SAR Solutions.
+

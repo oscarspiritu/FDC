@@ -1,0 +1,252 @@
+{
+ "id": "M08-L01d",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 8",
+ "titulo": "Taller: rechazo y timbrado",
+ "videoSeg": 65.26,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En VF03, la factura 90041263: veinte piezas, ciento noventa más treinta con cuarenta.",
+   "file": "M08-L01d/audio/takes/01_v1.mp3",
+   "dur": 12.46,
+   "slot": 12.96,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.96,
+     "src": 0.0,
+     "rate": 0.926
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "La 90041266: treinta piezas, doscientos ochenta y cinco más cuarenta y cinco con sesenta.",
+   "file": "M08-L01d/audio/takes/02_v1.mp3",
+   "dur": 8.62,
+   "slot": 9.12,
+   "start": 12.96,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.12,
+     "src": 12.0,
+     "rate": 1.096
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      740,
+      39,
+      116,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el portal de pruebas, Crear Factura: cliente de prueba, noventa y nueve y PPD, DLM-COM-01 por veinte. En opciones adicionales ponemos Exportación cero dos.",
+   "file": "M08-L01d/audio/takes/03_v1.mp3",
+   "dur": 12.22,
+   "slot": 12.72,
+   "start": 22.08,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.72,
+     "src": 22.0,
+     "rate": 3.381
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.53,
+     "dur": 3.4,
+     "rect": [
+      45,
+      287,
+      100,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 5.94,
+     "dur": 3.4,
+     "rect": [
+      273,
+      693,
+      109,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Rechazo: falta el Complemento para Comercio Exterior.",
+   "file": "M08-L01d/audio/takes/04_v1.mp3",
+   "dur": 4.22,
+   "slot": 4.72,
+   "start": 34.8,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.72,
+     "src": 65.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Cambiamos Exportación a cero uno y damos Crear Factura: su factura se ha generado exitosamente. Folio veinticuatro.",
+   "file": "M08-L01d/audio/takes/05_v1.mp3",
+   "dur": 8.21,
+   "slot": 8.71,
+   "start": 39.52,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.71,
+     "src": 90.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.53,
+     "dur": 3.4,
+     "rect": [
+      46,
+      347,
+      100,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Crear nueva factura: DLM-COM-01 por treinta. Folio veinticinco.",
+   "file": "M08-L01d/audio/takes/06_v1.mp3",
+   "dur": 7.49,
+   "slot": 7.99,
+   "start": 48.23,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.99,
+     "src": 125.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Consultar, los folios veinticuatro y veinticinco están vigentes, con los mismos totales que SAP. Esto fue SAR Solutions.",
+   "file": "M08-L01d/audio/takes/07_v1.mp3",
+   "dur": 8.54,
+   "slot": 9.04,
+   "start": 56.22,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.04,
+     "src": 170.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      1477,
+      189,
+      110,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En VF03, la factura 90041263:",
+   "s": 0.0,
+   "e": 6.34
+  },
+  {
+   "text": "veinte piezas, ciento noventa más treinta con cuarenta.",
+   "s": 6.34,
+   "e": 12.46
+  },
+  {
+   "text": "La 90041266: treinta piezas, doscientos ochenta y cinco más",
+   "s": 12.96,
+   "e": 18.74
+  },
+  {
+   "text": "cuarenta y cinco con sesenta.",
+   "s": 18.74,
+   "e": 21.58
+  },
+  {
+   "text": "En el portal de pruebas, Crear Factura: cliente de",
+   "s": 22.08,
+   "e": 26.0
+  },
+  {
+   "text": "prueba, noventa y nueve y PPD, DLM-COM-01 por veinte.",
+   "s": 26.0,
+   "e": 30.15
+  },
+  {
+   "text": "En opciones adicionales ponemos Exportación cero dos.",
+   "s": 30.15,
+   "e": 34.3
+  },
+  {
+   "text": "Rechazo: falta el Complemento para Comercio Exterior.",
+   "s": 34.8,
+   "e": 39.02
+  },
+  {
+   "text": "Cambiamos Exportación a cero uno y damos Crear Factura:",
+   "s": 39.52,
+   "e": 43.48
+  },
+  {
+   "text": "su factura se ha generado exitosamente. Folio veinticuatro.",
+   "s": 43.48,
+   "e": 47.73
+  },
+  {
+   "text": "Crear nueva factura: DLM-COM-01 por treinta. Folio veinticinco.",
+   "s": 48.23,
+   "e": 55.72
+  },
+  {
+   "text": "En Consultar, los folios veinticuatro y veinticinco están vigentes,",
+   "s": 56.22,
+   "e": 60.95
+  },
+  {
+   "text": "con los mismos totales que SAP. Esto fue SAR",
+   "s": 60.95,
+   "e": 64.05
+  },
+  {
+   "text": "Solutions.",
+   "s": 64.05,
+   "e": 64.76
+  }
+ ]
+}

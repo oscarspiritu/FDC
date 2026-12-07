@@ -1,0 +1,331 @@
+{
+ "id": "M06-L03",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 6",
+ "titulo": "Parcialidades en SAP",
+ "videoSeg": 95.07,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En F-28 capturamos la cabecera: banco 113100, importe ciento cincuenta, cliente 139504. Damos Tratar partidas.",
+   "file": "M06-L03/audio/takes/01_v1.mp3",
+   "dur": 13.49,
+   "slot": 13.99,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.99,
+     "src": 0.0,
+     "rate": 2.144
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.05,
+     "dur": 3.4,
+     "rect": [
+      139,
+      327,
+      70,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 10.16,
+     "dur": 3.4,
+     "rect": [
+      168,
+      194,
+      67,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Aparecen dos facturas. Desactivamos la 1400000008 con doble clic en su importe.",
+   "file": "M06-L03/audio/takes/02_v1.mp3",
+   "dur": 7.25,
+   "slot": 7.75,
+   "start": 13.99,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.75,
+     "src": 30.0,
+     "rate": 0.645
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.18,
+     "dur": 3.4,
+     "rect": [
+      10,
+      275,
+      118,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la factura 1400000004, en la pestaña Pago parcial, ponemos Importe de pago ciento cincuenta. Sin asignar: cero.",
+   "file": "M06-L03/audio/takes/03_v1.mp3",
+   "dur": 10.22,
+   "slot": 10.72,
+   "start": 21.74,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.72,
+     "src": 35.0,
+     "rate": 1.399
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.86,
+     "dur": 3.4,
+     "rect": [
+      12,
+      248,
+      116,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 3.19,
+     "dur": 3.4,
+     "rect": [
+      933,
+      41,
+      54,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Al simular: banco, ciento cincuenta; cliente, ciento cincuenta. Contabilizamos: documento 1400000011.",
+   "file": "M06-L03/audio/takes/04_v1.mp3",
+   "dur": 10.37,
+   "slot": 10.87,
+   "start": 32.46,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.87,
+     "src": 50.0,
+     "rate": 1.38
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FBL5N, partidas abiertas: la factura de trescientos trece con veinte y el pago de menos ciento cincuenta, ambos con referencia 90041254. El saldo insoluto es ciento sesenta y tres con veinte.",
+   "file": "M06-L03/audio/takes/05_v1.mp3",
+   "dur": 16.61,
+   "slot": 17.11,
+   "start": 43.33,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 17.11,
+     "src": 65.0,
+     "rate": 1.169
+    }
+   ],
+   "hl": [
+    {
+     "at": 10.73,
+     "dur": 3.4,
+     "rect": [
+      1236,
+      437,
+      82,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En F-28, segundo pago de ciento sesenta y tres con veinte. Desactivamos la 1400000008; quedan la factura y el pago parcial. Sin asignar: cero.",
+   "file": "M06-L03/audio/takes/06_v1.mp3",
+   "dur": 11.98,
+   "slot": 12.48,
+   "start": 60.44,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.48,
+     "src": 85.0,
+     "rate": 3.205
+    }
+   ],
+   "hl": [
+    {
+     "at": 5.93,
+     "dur": 3.4,
+     "rect": [
+      12,
+      302,
+      115,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Simulamos y contabilizamos: banco y cliente, ciento sesenta y tres con veinte. Documento 1400000012.",
+   "file": "M06-L03/audio/takes/07_v1.mp3",
+   "dur": 9.1,
+   "slot": 9.6,
+   "start": 72.92,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.6,
+     "src": 125.0,
+     "rate": 2.083
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En partidas compensadas: la factura de trescientos trece con veinte, el pago de ciento cincuenta y el de ciento sesenta y tres con veinte, en verde. Saldo cero. Esto fue SAR Solutions.",
+   "file": "M06-L03/audio/takes/08_v1.mp3",
+   "dur": 12.05,
+   "slot": 12.55,
+   "start": 82.52,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.55,
+     "src": 145.0,
+     "rate": 2.048
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En F-28 capturamos la cabecera:",
+   "s": 0.0,
+   "e": 5.85
+  },
+  {
+   "text": "banco 113100, importe ciento cincuenta, cliente 139504. Damos Tratar",
+   "s": 5.85,
+   "e": 12.6
+  },
+  {
+   "text": "partidas.",
+   "s": 12.6,
+   "e": 13.49
+  },
+  {
+   "text": "Aparecen dos facturas. Desactivamos la 1400000008 con doble clic",
+   "s": 13.99,
+   "e": 19.94
+  },
+  {
+   "text": "en su importe.",
+   "s": 19.94,
+   "e": 21.24
+  },
+  {
+   "text": "En la factura 1400000004, en la pestaña Pago parcial,",
+   "s": 21.74,
+   "e": 26.53
+  },
+  {
+   "text": "ponemos Importe de pago ciento cincuenta. Sin asignar: cero.",
+   "s": 26.53,
+   "e": 31.96
+  },
+  {
+   "text": "Al simular: banco, ciento cincuenta; cliente, ciento cincuenta. Contabilizamos:",
+   "s": 32.46,
+   "e": 40.65
+  },
+  {
+   "text": "documento 1400000011.",
+   "s": 40.65,
+   "e": 42.83
+  },
+  {
+   "text": "En FBL5N, partidas abiertas: la factura de trescientos trece",
+   "s": 43.33,
+   "e": 48.55
+  },
+  {
+   "text": "con veinte y el pago de menos ciento cincuenta,",
+   "s": 48.55,
+   "e": 52.64
+  },
+  {
+   "text": "ambos con referencia 90041254. El saldo insoluto es ciento",
+   "s": 52.64,
+   "e": 57.68
+  },
+  {
+   "text": "sesenta y tres con veinte.",
+   "s": 57.68,
+   "e": 59.94
+  },
+  {
+   "text": "En F-28, segundo pago de ciento sesenta y tres",
+   "s": 60.44,
+   "e": 64.38
+  },
+  {
+   "text": "con veinte. Desactivamos la 1400000008; quedan la factura y",
+   "s": 64.38,
+   "e": 69.42
+  },
+  {
+   "text": "el pago parcial. Sin asignar: cero.",
+   "s": 69.42,
+   "e": 72.42
+  },
+  {
+   "text": "Simulamos y contabilizamos: banco y cliente, ciento sesenta y",
+   "s": 72.92,
+   "e": 78.53
+  },
+  {
+   "text": "tres con veinte. Documento 1400000012.",
+   "s": 78.53,
+   "e": 82.02
+  },
+  {
+   "text": "En partidas compensadas: la factura de trescientos trece con",
+   "s": 82.52,
+   "e": 86.51
+  },
+  {
+   "text": "veinte, el pago de ciento cincuenta y el de",
+   "s": 86.51,
+   "e": 89.38
+  },
+  {
+   "text": "ciento sesenta y tres con veinte, en verde. Saldo",
+   "s": 89.38,
+   "e": 92.64
+  },
+  {
+   "text": "cero. Esto fue SAR Solutions.",
+   "s": 92.64,
+   "e": 94.57
+  }
+ ]
+}

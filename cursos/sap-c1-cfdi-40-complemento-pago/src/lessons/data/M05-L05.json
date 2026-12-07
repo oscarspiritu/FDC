@@ -1,0 +1,270 @@
+{
+ "id": "M05-L05",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 5",
+ "titulo": "Cancelar y sustituir en SAP",
+ "videoSeg": 78.46,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En VF01 facturamos la entrega 80019899: factura F dos, diez piezas, noventa y cinco más quince con veinte. Documento 90041259 grabado.",
+   "file": "M05-L05/audio/takes/01_v1.mp3",
+   "dur": 16.46,
+   "slot": 16.96,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.96,
+     "src": 0.0,
+     "rate": 2.123
+    }
+   ],
+   "hl": [
+    {
+     "at": 14.33,
+     "dur": 3.4,
+     "rect": [
+      115,
+      999,
+      79,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Para anularla, usamos VF11, Anular factura, con el documento 90041259, y Enter.",
+   "file": "M05-L05/audio/takes/02_v1.mp3",
+   "dur": 9.41,
+   "slot": 9.91,
+   "start": 16.96,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.91,
+     "src": 36.0,
+     "rate": 1.11
+    }
+   ],
+   "hl": [
+    {
+     "at": 6.87,
+     "dur": 3.4,
+     "rect": [
+      30,
+      299,
+      85,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Se ven la factura F uno y la Anulación de factura, las dos por noventa y cinco.",
+   "file": "M05-L05/audio/takes/03_v1.mp3",
+   "dur": 5.09,
+   "slot": 5.59,
+   "start": 26.87,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.59,
+     "src": 47.0,
+     "rate": 1.968
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Grabamos: documento 90041260 grabado. Es la anulación.",
+   "file": "M05-L05/audio/takes/04_v1.mp3",
+   "dur": 6.94,
+   "slot": 7.44,
+   "start": 32.46,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.44,
+     "src": 58.0,
+     "rate": 1.882
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.17,
+     "dur": 3.4,
+     "rect": [
+      115,
+      999,
+      79,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "La misma entrega 80019899 vuelve a estar pendiente de facturar. Facturamos otra vez: documento 90041261, la factura sustituta.",
+   "file": "M05-L05/audio/takes/05_v1.mp3",
+   "dur": 13.66,
+   "slot": 14.16,
+   "start": 39.9,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.16,
+     "src": 72.0,
+     "rate": 1.695
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.9,
+     "dur": 3.4,
+     "rect": [
+      115,
+      999,
+      79,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VA03, pedido 20918, flujo de documentos: pedido, entrega, factura 90041259 compensada, anulación 90041260 compensada y factura 90041261, con documento contable 1400000014, no compensado. Esto fue SAR Solutions.",
+   "file": "M05-L05/audio/takes/06_v1.mp3",
+   "dur": 23.9,
+   "slot": 24.4,
+   "start": 54.06,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 24.4,
+     "src": 96.0,
+     "rate": 1.033
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.4,
+     "dur": 3.4,
+     "rect": [
+      178,
+      194,
+      63,
+      30
+     ],
+     "zoom": true
+    },
+    {
+     "at": 7.34,
+     "dur": 3.4,
+     "rect": [
+      165,
+      372,
+      97,
+      32
+     ],
+     "zoom": true
+    },
+    {
+     "at": 10.82,
+     "dur": 3.4,
+     "rect": [
+      208,
+      420,
+      83,
+      30
+     ],
+     "zoom": true
+    },
+    {
+     "at": 14.19,
+     "dur": 3.4,
+     "rect": [
+      165,
+      468,
+      97,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En VF01 facturamos la entrega",
+   "s": 0.0,
+   "e": 5.86
+  },
+  {
+   "text": "80019899: factura F dos, diez piezas, noventa y cinco",
+   "s": 5.86,
+   "e": 11.32
+  },
+  {
+   "text": "más quince con veinte. Documento 90041259 grabado.",
+   "s": 11.32,
+   "e": 16.46
+  },
+  {
+   "text": "Para anularla, usamos VF11, Anular factura, con el documento",
+   "s": 16.96,
+   "e": 24.2
+  },
+  {
+   "text": "90041259, y Enter.",
+   "s": 24.2,
+   "e": 26.37
+  },
+  {
+   "text": "Se ven la factura F uno y la Anulación",
+   "s": 26.87,
+   "e": 29.35
+  },
+  {
+   "text": "de factura, las dos por noventa y cinco.",
+   "s": 29.35,
+   "e": 31.96
+  },
+  {
+   "text": "Grabamos: documento 90041260 grabado. Es la anulación.",
+   "s": 32.46,
+   "e": 39.4
+  },
+  {
+   "text": "La misma entrega 80019899 vuelve a estar pendiente de",
+   "s": 39.9,
+   "e": 45.69
+  },
+  {
+   "text": "facturar. Facturamos otra vez: documento 90041261, la factura sustituta.",
+   "s": 45.69,
+   "e": 53.56
+  },
+  {
+   "text": "En VA03, pedido 20918, flujo de documentos: pedido, entrega,",
+   "s": 54.06,
+   "e": 60.89
+  },
+  {
+   "text": "factura 90041259 compensada, anulación 90041260 compensada y factura 90041261,",
+   "s": 60.89,
+   "e": 69.77
+  },
+  {
+   "text": "con documento contable 1400000014, no compensado. Esto fue SAR",
+   "s": 69.77,
+   "e": 76.82
+  },
+  {
+   "text": "Solutions.",
+   "s": 76.82,
+   "e": 77.96
+  }
+ ]
+}

@@ -1,0 +1,480 @@
+{
+ "id": "M06-L03b",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 6",
+ "titulo": "Parcialidades en el sandbox",
+ "videoSeg": 124.83,
+ "segs": [
+  {
+   "texto": "Esta práctica es en el portal de pruebas. En Consultar, el folio treinta y tres es la factura PPD de trescientos trece con veinte, de detergente, sin pagos.",
+   "file": "M06-L03b/audio/takes/01_v1.mp3",
+   "dur": 10.22,
+   "slot": 10.72,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.72,
+     "src": 0.0,
+     "rate": 1.866
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.55,
+     "dur": 3.4,
+     "rect": [
+      1481,
+      203,
+      107,
+      29
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Crear Factura, cliente URE180429TM6, tipo Complemento de pago.",
+   "file": "M06-L03b/audio/takes/02_v1.mp3",
+   "dur": 8.38,
+   "slot": 8.88,
+   "start": 10.72,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.88,
+     "src": 20.0,
+     "rate": 1.126
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      64,
+      356,
+      99,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Pago uno: fecha once de noviembre de dos mil veintiséis y forma cero tres.",
+   "file": "M06-L03b/audio/takes/03_v1.mp3",
+   "dur": 5.18,
+   "slot": 5.68,
+   "start": 19.6,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.68,
+     "src": 30.0,
+     "rate": 2.641
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Monto ciento cincuenta, operación DEP-MLP-cero uno, y como factura original el folio treinta y tres.",
+   "file": "M06-L03b/audio/takes/04_v1.mp3",
+   "dur": 7.82,
+   "slot": 8.32,
+   "start": 25.28,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.32,
+     "src": 45.0,
+     "rate": 2.404
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.26,
+     "dur": 3.4,
+     "rect": [
+      1336,
+      284,
+      79,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el documento relacionado: parcialidad uno, saldo anterior trescientos trece con veinte, pagado ciento cincuenta, insoluto ciento sesenta y tres con veinte. El IVA: base ciento veintinueve con treinta y uno, IVA veinte con sesenta y nueve.",
+   "file": "M06-L03b/audio/takes/05_v1.mp3",
+   "dur": 14.3,
+   "slot": 14.8,
+   "start": 33.6,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.8,
+     "src": 65.0,
+     "rate": 0.676
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Damos Crear Factura: el complemento uno, folio treinta y siete. Luego Crear nueva factura.",
+   "file": "M06-L03b/audio/takes/06_v1.mp3",
+   "dur": 6.94,
+   "slot": 7.44,
+   "start": 48.4,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.44,
+     "src": 75.0,
+     "rate": 2.688
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.06,
+     "dur": 3.4,
+     "rect": [
+      64,
+      356,
+      99,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "De nuevo cliente URE, tipo Complemento de pago.",
+   "file": "M06-L03b/audio/takes/07_v1.mp3",
+   "dur": 4.13,
+   "slot": 4.63,
+   "start": 55.84,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.63,
+     "src": 95.0,
+     "rate": 2.16
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Pago dos: fecha once de noviembre, forma cero tres, monto ciento sesenta y tres con veinte, operación DEP-MLP-cero dos. Buscamos la factura original.",
+   "file": "M06-L03b/audio/takes/08_v1.mp3",
+   "dur": 11.33,
+   "slot": 11.83,
+   "start": 60.47,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.83,
+     "src": 105.0,
+     "rate": 0.845
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El navegador tarda en responder; en el video se recortó la espera.",
+   "file": "M06-L03b/audio/takes/09_v1.mp3",
+   "dur": 4.54,
+   "slot": 5.04,
+   "start": 72.3,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.04,
+     "src": 115.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Buscamos por URE y elegimos el folio treinta y tres.",
+   "file": "M06-L03b/audio/takes/10_v1.mp3",
+   "dur": 4.37,
+   "slot": 4.87,
+   "start": 77.34,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.87,
+     "src": 275.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Facturama llena solo: parcialidad dos, saldo anterior ciento sesenta y tres con veinte, pagado ciento sesenta y tres con veinte, insoluto cero. El IVA: base ciento cuarenta con sesenta y nueve, IVA veintidós con cincuenta y uno.",
+   "file": "M06-L03b/audio/takes/11_v1.mp3",
+   "dur": 14.86,
+   "slot": 15.36,
+   "start": 82.21,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.36,
+     "src": 295.0,
+     "rate": 0.651
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El formulario está completo.",
+   "file": "M06-L03b/audio/takes/12_v1.mp3",
+   "dur": 2.21,
+   "slot": 2.71,
+   "start": 97.57,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 2.71,
+     "src": 305.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Damos Crear Factura: su factura se ha generado exitosamente. Ver en consultar.",
+   "file": "M06-L03b/audio/takes/13_v1.mp3",
+   "dur": 5.98,
+   "slot": 6.48,
+   "start": 100.28,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.48,
+     "src": 405.0,
+     "rate": 3.086
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.06,
+     "dur": 3.4,
+     "rect": [
+      64,
+      356,
+      99,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el folio treinta y ocho: Complemento P, total cero. Abajo: forma cero tres, DEP-MLP-cero dos, monto ciento sesenta y tres con veinte, y el documento relacionado, folio treinta y tres, parcialidad dos, insoluto cero. Esto fue SAR Solutions.",
+   "file": "M06-L03b/audio/takes/14_v1.mp3",
+   "dur": 17.57,
+   "slot": 18.07,
+   "start": 106.76,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.07,
+     "src": 425.0,
+     "rate": 1.97
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Esta práctica es en el portal de pruebas. En",
+   "s": 0.0,
+   "e": 2.94
+  },
+  {
+   "text": "Consultar, el folio treinta y tres es la factura",
+   "s": 2.94,
+   "e": 6.15
+  },
+  {
+   "text": "PPD de trescientos trece con veinte, de detergente, sin",
+   "s": 6.15,
+   "e": 9.82
+  },
+  {
+   "text": "pagos.",
+   "s": 9.82,
+   "e": 10.22
+  },
+  {
+   "text": "En Crear Factura, cliente URE180429TM6, tipo Complemento de pago.",
+   "s": 10.72,
+   "e": 19.1
+  },
+  {
+   "text": "Pago uno: fecha once de noviembre de dos mil",
+   "s": 19.6,
+   "e": 22.72
+  },
+  {
+   "text": "veintiséis y forma cero tres.",
+   "s": 22.72,
+   "e": 24.78
+  },
+  {
+   "text": "Monto ciento cincuenta, operación DEP-MLP-cero uno, y como factura",
+   "s": 25.28,
+   "e": 30.49
+  },
+  {
+   "text": "original el folio treinta y tres.",
+   "s": 30.49,
+   "e": 33.1
+  },
+  {
+   "text": "En el documento relacionado: parcialidad uno, saldo anterior trescientos",
+   "s": 33.6,
+   "e": 37.94
+  },
+  {
+   "text": "trece con veinte, pagado ciento cincuenta, insoluto ciento sesenta",
+   "s": 37.94,
+   "e": 41.93
+  },
+  {
+   "text": "y tres con veinte. El IVA: base ciento veintinueve",
+   "s": 41.93,
+   "e": 44.94
+  },
+  {
+   "text": "con treinta y uno, IVA veinte con sesenta y",
+   "s": 44.94,
+   "e": 47.54
+  },
+  {
+   "text": "nueve.",
+   "s": 47.54,
+   "e": 47.9
+  },
+  {
+   "text": "Damos Crear Factura: el complemento uno, folio treinta y",
+   "s": 48.4,
+   "e": 52.77
+  },
+  {
+   "text": "siete. Luego Crear nueva factura.",
+   "s": 52.77,
+   "e": 55.34
+  },
+  {
+   "text": "De nuevo cliente URE, tipo Complemento de pago.",
+   "s": 55.84,
+   "e": 59.97
+  },
+  {
+   "text": "Pago dos: fecha once de noviembre, forma cero tres,",
+   "s": 60.47,
+   "e": 64.4
+  },
+  {
+   "text": "monto ciento sesenta y tres con veinte, operación DEP-MLP-cero",
+   "s": 64.4,
+   "e": 69.18
+  },
+  {
+   "text": "dos. Buscamos la factura original.",
+   "s": 69.18,
+   "e": 71.8
+  },
+  {
+   "text": "El navegador tarda en responder; en el video se",
+   "s": 72.3,
+   "e": 75.58
+  },
+  {
+   "text": "recortó la espera.",
+   "s": 75.58,
+   "e": 76.84
+  },
+  {
+   "text": "Buscamos por URE y elegimos el folio treinta y",
+   "s": 77.34,
+   "e": 81.28
+  },
+  {
+   "text": "tres.",
+   "s": 81.28,
+   "e": 81.71
+  },
+  {
+   "text": "Facturama llena solo: parcialidad dos, saldo anterior ciento sesenta",
+   "s": 82.21,
+   "e": 86.72
+  },
+  {
+   "text": "y tres con veinte, pagado ciento sesenta y tres",
+   "s": 86.72,
+   "e": 89.84
+  },
+  {
+   "text": "con veinte, insoluto cero. El IVA: base ciento cuarenta",
+   "s": 89.84,
+   "e": 93.49
+  },
+  {
+   "text": "con sesenta y nueve, IVA veintidós con cincuenta y",
+   "s": 93.49,
+   "e": 96.8
+  },
+  {
+   "text": "uno.",
+   "s": 96.8,
+   "e": 97.07
+  },
+  {
+   "text": "El formulario está completo.",
+   "s": 97.57,
+   "e": 99.78
+  },
+  {
+   "text": "Damos Crear Factura: su factura se ha generado exitosamente.",
+   "s": 100.28,
+   "e": 104.94
+  },
+  {
+   "text": "Ver en consultar.",
+   "s": 104.94,
+   "e": 106.26
+  },
+  {
+   "text": "En el folio treinta y ocho: Complemento P, total",
+   "s": 106.76,
+   "e": 110.3
+  },
+  {
+   "text": "cero. Abajo: forma cero tres, DEP-MLP-cero dos, monto ciento",
+   "s": 110.3,
+   "e": 114.73
+  },
+  {
+   "text": "sesenta y tres con veinte, y el documento relacionado,",
+   "s": 114.73,
+   "e": 118.72
+  },
+  {
+   "text": "folio treinta y tres, parcialidad dos, insoluto cero. Esto",
+   "s": 118.72,
+   "e": 123.0
+  },
+  {
+   "text": "fue SAR Solutions.",
+   "s": 123.0,
+   "e": 124.33
+  }
+ ]
+}

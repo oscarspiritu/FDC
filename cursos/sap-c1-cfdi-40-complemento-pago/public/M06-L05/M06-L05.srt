@@ -1,0 +1,56 @@
+1
+00:00:03,600 --> 00:00:09,710
+Bienvenido a SAR Solutions. En F-28 capturamos la fecha,
+
+2
+00:00:09,710 --> 00:00:17,570
+moneda USD, referencia DEP-SWG-cero uno, banco 113100, importe cincuenta
+
+3
+00:00:17,570 --> 00:00:20,300
+y cinco y cliente 139510.
+
+4
+00:00:20,800 --> 00:00:24,760
+En Tratar partidas aparecen dos partidas en dólares, cinco
+
+5
+00:00:24,760 --> 00:00:28,370
+con cincuenta y cincuenta y cinco. Desactivamos la de
+
+6
+00:00:28,370 --> 00:00:32,060
+cinco con cincuenta con doble clic. Sin asignar: cero.
+
+7
+00:00:32,560 --> 00:00:36,880
+Al simular: banco, cincuenta y cinco dólares; cliente, cincuenta
+
+8
+00:00:36,880 --> 00:00:40,190
+y cinco dólares, con tipo de cambio dieciocho con
+
+9
+00:00:40,190 --> 00:00:40,860
+cincuenta.
+
+10
+00:00:41,360 --> 00:00:46,690
+Contabilizamos con Control S: documento 1400000017.
+
+11
+00:00:47,190 --> 00:00:54,160
+En FBL5N, cliente 139510, compensadas: la RV 1400000016, de
+
+12
+00:00:54,160 --> 00:01:01,250
+la factura 90041262, por mil diecisiete con cincuenta pesos,
+
+13
+00:01:01,250 --> 00:01:07,750
+y la DZ 1400000017, menos mil diecisiete con cincuenta.
+
+14
+00:01:07,750 --> 00:01:11,890
+Saldo cero. Esto fue SAR Solutions.
+

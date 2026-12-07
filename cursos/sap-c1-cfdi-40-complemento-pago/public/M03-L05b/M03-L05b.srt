@@ -1,0 +1,104 @@
+1
+00:00:03,600 --> 00:00:07,410
+Esta práctica es en el portal de pruebas. En
+
+2
+00:00:07,410 --> 00:00:12,430
+Crear Factura elegimos tipo Factura, cliente URE, forma de
+
+3
+00:00:12,430 --> 00:00:14,860
+pago cero tres y método PUE.
+
+4
+00:00:15,360 --> 00:00:17,800
+Con el botón de más damos de alta el
+
+5
+00:00:17,800 --> 00:00:22,010
+producto Anticipo: clave ochenta y cuatro millones ciento once
+
+6
+00:00:22,010 --> 00:00:26,220
+mil quinientos seis, unidad ACT, descripción Anticipo del bien
+
+7
+00:00:26,220 --> 00:00:29,610
+o servicio, cinco mil pesos, con IVA dieciséis por
+
+8
+00:00:29,610 --> 00:00:33,340
+ciento y retención de IVA cuatro por ciento. Guardamos.
+
+9
+00:00:33,840 --> 00:00:39,090
+Subtotal cinco mil, IVA ochocientos, retención doscientos, total cinco
+
+10
+00:00:39,090 --> 00:00:43,660
+mil seiscientos. Damos Crear Factura: folio cuarenta y siete.
+
+11
+00:00:44,160 --> 00:00:48,630
+Creamos otra factura, forma noventa y nueve, método PPD.
+
+12
+00:00:48,630 --> 00:00:53,670
+En opciones adicionales, CFDI relacionado: cero siete, CFDI por
+
+13
+00:00:53,670 --> 00:00:57,980
+aplicación de anticipo, con el folio cuarenta y siete.
+
+14
+00:00:58,480 --> 00:01:01,180
+El concepto es el flete por diez mil pesos
+
+15
+00:01:01,180 --> 00:01:04,460
+con IVA dieciséis por ciento y retención cuatro por
+
+16
+00:01:04,460 --> 00:01:08,130
+ciento: total once mil doscientos. Folio cuarenta y ocho.
+
+17
+00:01:08,630 --> 00:01:12,630
+Ahora una Nota de crédito, forma treinta, Aplicación de
+
+18
+00:01:12,630 --> 00:01:16,640
+anticipos, método PUE, con relación cero siete al folio
+
+19
+00:01:16,640 --> 00:01:17,800
+cuarenta y ocho.
+
+20
+00:01:18,300 --> 00:01:21,860
+El concepto es el anticipo por cinco mil pesos,
+
+21
+00:01:21,860 --> 00:01:26,030
+con IVA y retención: total cinco mil seiscientos. Folio
+
+22
+00:01:26,030 --> 00:01:27,320
+cuarenta y nueve.
+
+23
+00:01:27,820 --> 00:01:31,110
+En Consultar vemos los folios cuarenta y siete, cuarenta
+
+24
+00:01:31,110 --> 00:01:33,570
+y ocho y cuarenta y nueve, con su relación
+
+25
+00:01:33,570 --> 00:01:35,920
+cero siete y la retención de IVA en cada
+
+26
+00:01:35,920 --> 00:01:37,560
+uno. Esto fue SAR Solutions.
+

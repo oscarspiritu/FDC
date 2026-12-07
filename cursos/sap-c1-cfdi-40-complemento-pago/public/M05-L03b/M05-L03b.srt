@@ -1,0 +1,76 @@
+1
+00:00:03,600 --> 00:00:06,870
+Esta práctica es en el portal de pruebas. En
+
+2
+00:00:06,870 --> 00:00:11,020
+Consultar, el folio veintinueve es la factura de origen:
+
+3
+00:00:11,020 --> 00:00:15,700
+arroz, diez por veinticinco, doscientos cincuenta, IVA cero por
+
+4
+00:00:15,700 --> 00:00:16,220
+ciento.
+
+5
+00:00:16,720 --> 00:00:23,940
+En Crear Factura, cliente URE180429TM6, tipo Nota de crédito,
+
+6
+00:00:23,940 --> 00:00:26,780
+forma de pago cero tres.
+
+7
+00:00:27,280 --> 00:00:31,500
+En Editar Cliente cambiamos el uso del CFDI a
+
+8
+00:00:31,500 --> 00:00:33,660
+G cero dos y guardamos.
+
+9
+00:00:34,160 --> 00:00:39,390
+En Ver opciones adicionales, CFDI relacionados: cero uno, Nota
+
+10
+00:00:39,390 --> 00:00:42,940
+de crédito de los documentos relacionados.
+
+11
+00:00:43,440 --> 00:00:48,080
+Escribimos el UUID del folio veintinueve, que empieza con
+
+12
+00:00:48,080 --> 00:00:50,690
+a ocho d tres nueve cero tres a.
+
+13
+00:00:51,190 --> 00:00:56,520
+DLM-COM-06, Arroz blanco de un kilo, cantidad dos: cincuenta
+
+14
+00:00:56,520 --> 00:00:58,920
+pesos, IVA cero por ciento.
+
+15
+00:00:59,420 --> 00:01:03,880
+Su factura se ha generado exitosamente. Ver en consultar.
+
+16
+00:01:04,380 --> 00:01:08,280
+En el folio treinta y uno: egreso por cincuenta
+
+17
+00:01:08,280 --> 00:01:12,350
+pesos, con su folio fiscal, y el CFDI relacionado
+
+18
+00:01:12,350 --> 00:01:15,340
+a ocho d tres nueve cero tres a, con
+
+19
+00:01:15,340 --> 00:01:18,830
+relación cero uno. Esto fue SAR Solutions.
+

@@ -1,0 +1,354 @@
+{
+ "id": "M06-L04b",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 6",
+ "titulo": "Complemento con tres facturas",
+ "videoSeg": 89.73,
+ "segs": [
+  {
+   "texto": "Esta práctica es en el portal de pruebas. En Consultar, el folio treinta y cuatro es una factura PPD de ciento treinta y dos con veinticuatro.",
+   "file": "M06-L04b/audio/takes/01_v1.mp3",
+   "dur": 9.34,
+   "slot": 9.84,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.84,
+     "src": 0.0,
+     "rate": 2.033
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.56,
+     "dur": 3.4,
+     "rect": [
+      1479,
+      198,
+      111,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Los folios treinta y cinco y treinta y seis son facturas PPD de treinta y cinco con sesenta y uno y de ciento diez con veinte.",
+   "file": "M06-L04b/audio/takes/02_v1.mp3",
+   "dur": 8.21,
+   "slot": 8.71,
+   "start": 9.84,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.71,
+     "src": 20.0,
+     "rate": 1.722
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Crear Factura, cliente URE180429TM6, tipo Complemento de pago.",
+   "file": "M06-L04b/audio/takes/03_v1.mp3",
+   "dur": 8.06,
+   "slot": 8.56,
+   "start": 18.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.56,
+     "src": 35.0,
+     "rate": 2.336
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      64,
+      356,
+      99,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Pago uno: fecha once de noviembre de dos mil veintiséis, forma cero tres.",
+   "file": "M06-L04b/audio/takes/04_v1.mp3",
+   "dur": 5.57,
+   "slot": 6.07,
+   "start": 27.11,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.07,
+     "src": 55.0,
+     "rate": 1.647
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Monto doscientos setenta y ocho con cero cinco y operación DEP-CDN-cero uno.",
+   "file": "M06-L04b/audio/takes/05_v1.mp3",
+   "dur": 5.81,
+   "slot": 6.31,
+   "start": 33.18,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.31,
+     "src": 65.0,
+     "rate": 1.585
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.11,
+     "dur": 3.4,
+     "rect": [
+      1338,
+      287,
+      77,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Primer documento relacionado: factura original folio treinta y cuatro, pagado ciento treinta y dos con veinticuatro, insoluto cero.",
+   "file": "M06-L04b/audio/takes/06_v1.mp3",
+   "dur": 8.14,
+   "slot": 8.64,
+   "start": 39.49,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.64,
+     "src": 75.0,
+     "rate": 1.736
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con el botón de más, el segundo: folio treinta y cinco, pagado treinta y cinco con sesenta y uno, insoluto cero.",
+   "file": "M06-L04b/audio/takes/07_v1.mp3",
+   "dur": 7.42,
+   "slot": 7.92,
+   "start": 48.13,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 7.92,
+     "src": 90.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Otra vez el botón de más, el tercero: folio treinta y seis, pagado ciento diez con veinte, insoluto cero. La suma de los pagados es doscientos setenta y ocho con cero cinco, igual al monto del pago.",
+   "file": "M06-L04b/audio/takes/08_v1.mp3",
+   "dur": 13.34,
+   "slot": 13.84,
+   "start": 56.05,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.84,
+     "src": 125.0,
+     "rate": 2.168
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Su factura se ha generado exitosamente. Ver en consultar.",
+   "file": "M06-L04b/audio/takes/09_v1.mp3",
+   "dur": 4.7,
+   "slot": 5.2,
+   "start": 69.89,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.2,
+     "src": 155.0,
+     "rate": 2.885
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.9,
+     "dur": 3.4,
+     "rect": [
+      1005,
+      351,
+      127,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el folio treinta y nueve: Complemento P con un pago de doscientos setenta y ocho con cero cinco y tres documentos relacionados, treinta y cuatro, treinta y cinco y treinta y seis, cada uno con insoluto cero. Esto fue SAR Solutions.",
+   "file": "M06-L04b/audio/takes/10_v1.mp3",
+   "dur": 14.14,
+   "slot": 14.64,
+   "start": 75.09,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.64,
+     "src": 170.0,
+     "rate": 2.602
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Esta práctica es en el portal de pruebas. En",
+   "s": 0.0,
+   "e": 2.94
+  },
+  {
+   "text": "Consultar, el folio treinta y cuatro es una factura",
+   "s": 2.94,
+   "e": 6.34
+  },
+  {
+   "text": "PPD de ciento treinta y dos con veinticuatro.",
+   "s": 6.34,
+   "e": 9.34
+  },
+  {
+   "text": "Los folios treinta y cinco y treinta y seis",
+   "s": 9.84,
+   "e": 12.69
+  },
+  {
+   "text": "son facturas PPD de treinta y cinco con sesenta",
+   "s": 12.69,
+   "e": 15.8
+  },
+  {
+   "text": "y uno y de ciento diez con veinte.",
+   "s": 15.8,
+   "e": 18.05
+  },
+  {
+   "text": "En Crear Factura, cliente URE180429TM6, tipo Complemento de pago.",
+   "s": 18.55,
+   "e": 26.61
+  },
+  {
+   "text": "Pago uno: fecha once de noviembre de dos mil",
+   "s": 27.11,
+   "e": 30.51
+  },
+  {
+   "text": "veintiséis, forma cero tres.",
+   "s": 30.51,
+   "e": 32.68
+  },
+  {
+   "text": "Monto doscientos setenta y ocho con cero cinco y",
+   "s": 33.18,
+   "e": 36.9
+  },
+  {
+   "text": "operación DEP-CDN-cero uno.",
+   "s": 36.9,
+   "e": 38.99
+  },
+  {
+   "text": "Primer documento relacionado: factura original folio treinta y cuatro,",
+   "s": 39.49,
+   "e": 43.87
+  },
+  {
+   "text": "pagado ciento treinta y dos con veinticuatro, insoluto cero.",
+   "s": 43.87,
+   "e": 47.63
+  },
+  {
+   "text": "Con el botón de más, el segundo: folio treinta",
+   "s": 48.13,
+   "e": 51.23
+  },
+  {
+   "text": "y cinco, pagado treinta y cinco con sesenta y",
+   "s": 51.23,
+   "e": 54.27
+  },
+  {
+   "text": "uno, insoluto cero.",
+   "s": 54.27,
+   "e": 55.55
+  },
+  {
+   "text": "Otra vez el botón de más, el tercero: folio",
+   "s": 56.05,
+   "e": 59.01
+  },
+  {
+   "text": "treinta y seis, pagado ciento diez con veinte, insoluto",
+   "s": 59.01,
+   "e": 62.79
+  },
+  {
+   "text": "cero. La suma de los pagados es doscientos setenta",
+   "s": 62.79,
+   "e": 66.23
+  },
+  {
+   "text": "y ocho con cero cinco, igual al monto del",
+   "s": 66.23,
+   "e": 69.05
+  },
+  {
+   "text": "pago.",
+   "s": 69.05,
+   "e": 69.39
+  },
+  {
+   "text": "Su factura se ha generado exitosamente. Ver en consultar.",
+   "s": 69.89,
+   "e": 74.59
+  },
+  {
+   "text": "En el folio treinta y nueve: Complemento P con",
+   "s": 75.09,
+   "e": 77.92
+  },
+  {
+   "text": "un pago de doscientos setenta y ocho con cero",
+   "s": 77.92,
+   "e": 80.68
+  },
+  {
+   "text": "cinco y tres documentos relacionados, treinta y cuatro, treinta",
+   "s": 80.68,
+   "e": 84.56
+  },
+  {
+   "text": "y cinco y treinta y seis, cada uno con",
+   "s": 84.56,
+   "e": 86.89
+  },
+  {
+   "text": "insoluto cero. Esto fue SAR Solutions.",
+   "s": 86.89,
+   "e": 89.23
+  }
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "id": "M06-L02",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 6",
+ "titulo": "Registrar el cobro",
+ "videoSeg": 79.17,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En F-28, Pago entrante, capturamos los datos de cabecera: fecha once de noviembre de dos mil veintiséis y referencia DEP-AES-cero uno.",
+   "file": "M06-L02/audio/takes/01_v1.mp3",
+   "dur": 13.01,
+   "slot": 13.51,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.51,
+     "src": 0.0,
+     "rate": 0.74
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En los datos bancarios: cuenta 113100 e importe doscientos sesenta y uno.",
+   "file": "M06-L02/audio/takes/02_v1.mp3",
+   "dur": 6.05,
+   "slot": 6.55,
+   "start": 13.51,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.55,
+     "src": 10.0,
+     "rate": 0.763
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.17,
+     "dur": 3.4,
+     "rect": [
+      139,
+      327,
+      70,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Selección de partidas abiertas: cuenta 139501, clase D.",
+   "file": "M06-L02/audio/takes/03_v1.mp3",
+   "dur": 6.29,
+   "slot": 6.79,
+   "start": 20.06,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.79,
+     "src": 15.0,
+     "rate": 1.031
+    }
+   ],
+   "hl": [
+    {
+     "at": 4.15,
+     "dur": 3.4,
+     "rect": [
+      136,
+      515,
+      79,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Tratar partidas, la factura 1400000009, de doscientos sesenta y uno, queda asignada. Sin asignar: cero.",
+   "file": "M06-L02/audio/takes/04_v1.mp3",
+   "dur": 9.74,
+   "slot": 10.24,
+   "start": 26.85,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.24,
+     "src": 22.0,
+     "rate": 0.977
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.45,
+     "dur": 3.4,
+     "rect": [
+      13,
+      251,
+      116,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Documento, Simular: cargo, clave cuarenta, banco 113100 por doscientos sesenta y uno; abono, clave quince, cliente 139501 por doscientos sesenta y uno.",
+   "file": "M06-L02/audio/takes/05_v1.mp3",
+   "dur": 12.38,
+   "slot": 12.88,
+   "start": 37.09,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.88,
+     "src": 32.0,
+     "rate": 1.009
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.73,
+     "dur": 3.4,
+     "rect": [
+      63,
+      62,
+      69,
+      33
+     ],
+     "zoom": true
+    },
+    {
+     "at": 9.09,
+     "dur": 3.4,
+     "rect": [
+      153,
+      356,
+      71,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Contabilizamos con Control S: el documento 1400000010 se contabilizó en la sociedad DLM1.",
+   "file": "M06-L02/audio/takes/06_v1.mp3",
+   "dur": 8.14,
+   "slot": 8.64,
+   "start": 49.97,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.64,
+     "src": 45.0,
+     "rate": 0.81
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FBL5N, partidas compensadas: la RV 1400000009, de la factura 90041258, y la DZ 1400000010, en verde, compensadas el once de noviembre. El saldo es cero. Esto fue SAR Solutions.",
+   "file": "M06-L02/audio/takes/07_v1.mp3",
+   "dur": 20.06,
+   "slot": 20.56,
+   "start": 58.61,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 20.56,
+     "src": 52.0,
+     "rate": 2.014
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En F-28, Pago entrante, capturamos",
+   "s": 0.0,
+   "e": 5.04
+  },
+  {
+   "text": "los datos de cabecera: fecha once de noviembre de",
+   "s": 5.04,
+   "e": 9.03
+  },
+  {
+   "text": "dos mil veintiséis y referencia DEP-AES-cero uno.",
+   "s": 9.03,
+   "e": 13.01
+  },
+  {
+   "text": "En los datos bancarios: cuenta 113100 e importe doscientos",
+   "s": 13.51,
+   "e": 18.38
+  },
+  {
+   "text": "sesenta y uno.",
+   "s": 18.38,
+   "e": 19.56
+  },
+  {
+   "text": "En Selección de partidas abiertas: cuenta 139501, clase D.",
+   "s": 20.06,
+   "e": 26.35
+  },
+  {
+   "text": "En Tratar partidas, la factura 1400000009, de doscientos sesenta",
+   "s": 26.85,
+   "e": 32.79
+  },
+  {
+   "text": "y uno, queda asignada. Sin asignar: cero.",
+   "s": 32.79,
+   "e": 36.59
+  },
+  {
+   "text": "En Documento, Simular: cargo, clave cuarenta, banco 113100 por",
+   "s": 37.09,
+   "e": 42.14
+  },
+  {
+   "text": "doscientos sesenta y uno; abono, clave quince, cliente 139501",
+   "s": 42.14,
+   "e": 47.11
+  },
+  {
+   "text": "por doscientos sesenta y uno.",
+   "s": 47.11,
+   "e": 49.47
+  },
+  {
+   "text": "Contabilizamos con Control S: el documento 1400000010 se contabilizó",
+   "s": 49.97,
+   "e": 56.26
+  },
+  {
+   "text": "en la sociedad DLM1.",
+   "s": 56.26,
+   "e": 58.11
+  },
+  {
+   "text": "En FBL5N, partidas compensadas: la RV 1400000009, de la",
+   "s": 58.61,
+   "e": 64.88
+  },
+  {
+   "text": "factura 90041258, y la DZ 1400000010, en verde, compensadas",
+   "s": 64.88,
+   "e": 71.6
+  },
+  {
+   "text": "el once de noviembre. El saldo es cero. Esto",
+   "s": 71.6,
+   "e": 76.62
+  },
+  {
+   "text": "fue SAR Solutions.",
+   "s": 76.62,
+   "e": 78.67
+  }
+ ]
+}

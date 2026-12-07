@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:08,640
+Bienvenido a SAR Solutions. En F-28, Pago entrante, capturamos
+
+2
+00:00:08,640 --> 00:00:12,630
+los datos de cabecera: fecha once de noviembre de
+
+3
+00:00:12,630 --> 00:00:16,610
+dos mil veintiséis y referencia DEP-AES-cero uno.
+
+4
+00:00:17,110 --> 00:00:21,980
+En los datos bancarios: cuenta 113100 e importe doscientos
+
+5
+00:00:21,980 --> 00:00:23,160
+sesenta y uno.
+
+6
+00:00:23,660 --> 00:00:29,950
+En Selección de partidas abiertas: cuenta 139501, clase D.
+
+7
+00:00:30,450 --> 00:00:36,390
+En Tratar partidas, la factura 1400000009, de doscientos sesenta
+
+8
+00:00:36,390 --> 00:00:40,190
+y uno, queda asignada. Sin asignar: cero.
+
+9
+00:00:40,690 --> 00:00:45,740
+En Documento, Simular: cargo, clave cuarenta, banco 113100 por
+
+10
+00:00:45,740 --> 00:00:50,710
+doscientos sesenta y uno; abono, clave quince, cliente 139501
+
+11
+00:00:50,710 --> 00:00:53,070
+por doscientos sesenta y uno.
+
+12
+00:00:53,570 --> 00:00:59,860
+Contabilizamos con Control S: el documento 1400000010 se contabilizó
+
+13
+00:00:59,860 --> 00:01:01,710
+en la sociedad DLM1.
+
+14
+00:01:02,210 --> 00:01:08,480
+En FBL5N, partidas compensadas: la RV 1400000009, de la
+
+15
+00:01:08,480 --> 00:01:15,200
+factura 90041258, y la DZ 1400000010, en verde, compensadas
+
+16
+00:01:15,200 --> 00:01:20,220
+el once de noviembre. El saldo es cero. Esto
+
+17
+00:01:20,220 --> 00:01:22,270
+fue SAR Solutions.
+

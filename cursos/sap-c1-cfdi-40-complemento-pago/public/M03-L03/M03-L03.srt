@@ -1,0 +1,40 @@
+1
+00:00:03,600 --> 00:00:10,120
+Bienvenido a SAR Solutions. En SM30, tabla CFDI_PAYTERMSV, Visualizar:
+
+2
+00:00:10,120 --> 00:00:14,040
+están las dos condiciones de pago de DLM y
+
+3
+00:00:14,040 --> 00:00:16,460
+su método de pago del SAT.
+
+4
+00:00:16,960 --> 00:00:23,350
+En VF03, la factura 90041252 es de contado. Vemos
+
+5
+00:00:23,350 --> 00:00:24,780
+su resumen.
+
+6
+00:00:25,280 --> 00:00:30,090
+En la cabecera, en Datos sobre precios: condiciones de
+
+7
+00:00:30,090 --> 00:00:32,940
+pago DL cero cero, Contado, PUE.
+
+8
+00:00:33,440 --> 00:00:38,290
+Ahora la factura 90041258, a crédito.
+
+9
+00:00:38,790 --> 00:00:44,130
+En su cabecera: condiciones de pago DL treinta, Crédito
+
+10
+00:00:44,130 --> 00:00:48,200
+treinta días, PPD. Esto fue SAR Solutions.
+

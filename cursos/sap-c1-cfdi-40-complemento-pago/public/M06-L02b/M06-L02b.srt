@@ -1,0 +1,104 @@
+1
+00:00:03,600 --> 00:00:10,270
+Bienvenido a SAR Solutions. En SAP, FBL5N, cliente 139501,
+
+2
+00:00:10,270 --> 00:00:16,710
+DLM1, con las partidas compensadas el once de noviembre,
+
+3
+00:00:16,710 --> 00:00:17,740
+damos F8.
+
+4
+00:00:18,240 --> 00:00:24,490
+La RV 1400000009, de la factura 90041258, por doscientos
+
+5
+00:00:24,490 --> 00:00:30,190
+sesenta y uno, y la DZ 1400000010, menos doscientos
+
+6
+00:00:30,190 --> 00:00:34,540
+sesenta y uno, compensadas. Saldo cero.
+
+7
+00:00:35,040 --> 00:00:38,830
+Pasamos al portal de pruebas. En Consultar, la factura
+
+8
+00:00:38,830 --> 00:00:41,980
+PPD, folio seis, de doscientos sesenta y uno.
+
+9
+00:00:42,480 --> 00:00:45,680
+Con el botón Pagar cuatro punto cero, Pagar esta
+
+10
+00:00:45,680 --> 00:00:48,750
+factura, se abre el Complemento de pago con la
+
+11
+00:00:48,750 --> 00:00:50,620
+factura seis ya relacionada.
+
+12
+00:00:51,120 --> 00:00:54,630
+Pago uno: fecha once de noviembre de dos mil
+
+13
+00:00:54,630 --> 00:00:59,510
+veintiséis, forma de pago cero tres, monto doscientos sesenta
+
+14
+00:00:59,510 --> 00:01:03,100
+y uno y número de operación DEP-AES-cero uno.
+
+15
+00:01:03,600 --> 00:01:07,290
+En Documentos relacionados: el UUID de la factura seis,
+
+16
+00:01:07,290 --> 00:01:11,640
+parcialidad uno, saldo anterior doscientos sesenta y uno, importe
+
+17
+00:01:11,640 --> 00:01:15,260
+pagado doscientos sesenta y uno y saldo insoluto cero.
+
+18
+00:01:15,260 --> 00:01:19,010
+El IVA: base doscientos veinticinco, IVA treinta y seis.
+
+19
+00:01:19,510 --> 00:01:23,810
+Su factura se ha generado exitosamente. Ver en consultar.
+
+20
+00:01:24,310 --> 00:01:28,880
+En el folio siete: Complemento de pago, efecto P,
+
+21
+00:01:28,880 --> 00:01:33,170
+uso CP cero uno, concepto Pago, total cero con
+
+22
+00:01:33,170 --> 00:01:35,970
+moneda XXX, y su folio fiscal.
+
+23
+00:01:36,470 --> 00:01:40,610
+Abajo: forma de pago cero tres, DEP-AES-cero uno, fecha,
+
+24
+00:01:40,610 --> 00:01:44,900
+monto doscientos sesenta y uno, y el documento relacionado
+
+25
+00:01:44,900 --> 00:01:48,750
+con saldo anterior, pagado e insoluto. También el QR
+
+26
+00:01:48,750 --> 00:01:51,490
+y los sellos. Esto fue SAR Solutions.
+

@@ -1,0 +1,112 @@
+1
+00:00:03,600 --> 00:00:06,800
+Esta práctica es en el portal de pruebas. En
+
+2
+00:00:06,800 --> 00:00:10,570
+Consultar, el folio veintitrés es una factura PPD de
+
+3
+00:00:10,570 --> 00:00:14,060
+ciento treinta y dos con veinticuatro, sin pago.
+
+4
+00:00:14,560 --> 00:00:17,780
+En Pagar cuatro punto cero, Pagar esta factura, se
+
+5
+00:00:17,780 --> 00:00:21,710
+abre el formulario con la factura relacionada: saldo anterior
+
+6
+00:00:21,710 --> 00:00:25,260
+ciento treinta y dos con veinticuatro, parcialidad uno.
+
+7
+00:00:25,760 --> 00:00:29,510
+Capturamos fecha, forma cero tres, monto ciento cincuenta y
+
+8
+00:00:29,510 --> 00:00:30,780
+número de operación.
+
+9
+00:00:31,280 --> 00:00:34,940
+El importe pagado, ciento cincuenta, deja un saldo insoluto
+
+10
+00:00:34,940 --> 00:00:37,860
+de menos diecisiete con setenta y seis. El IVA:
+
+11
+00:00:37,860 --> 00:00:40,900
+ciento veintinueve con treinta y uno y veinte con
+
+12
+00:00:40,900 --> 00:00:41,890
+sesenta y nueve.
+
+13
+00:00:42,390 --> 00:00:46,140
+Damos Crear Factura y sale: fueron encontrados estos errores.
+
+14
+00:00:46,140 --> 00:00:48,910
+Uno: el importe pagado debe ser menor o igual
+
+15
+00:00:48,910 --> 00:00:51,560
+al saldo anterior. No se puede pagar más de
+
+16
+00:00:51,560 --> 00:00:53,890
+lo que se debe en esa factura. Dos: la
+
+17
+00:00:53,890 --> 00:00:56,540
+fecha del pago no debe ser futura. La fecha
+
+18
+00:00:56,540 --> 00:00:58,880
+era la de hoy, pero la hora todavía no
+
+19
+00:00:58,880 --> 00:01:01,400
+llegaba; hay que revisar también la hora.
+
+20
+00:01:01,900 --> 00:01:05,910
+Corregimos: fecha trece de noviembre, monto ciento treinta y
+
+21
+00:01:05,910 --> 00:01:09,450
+dos con veinticuatro, pagado ciento treinta y dos con
+
+22
+00:01:09,450 --> 00:01:13,650
+veinticuatro, insoluto cero. IVA ciento catorce y dieciocho con
+
+23
+00:01:13,650 --> 00:01:14,520
+veinticuatro.
+
+24
+00:01:15,020 --> 00:01:19,240
+Su factura se ha generado exitosamente. Ver en consultar.
+
+25
+00:01:19,740 --> 00:01:24,020
+En el folio veintiocho: Complemento P, forma cero tres,
+
+26
+00:01:24,020 --> 00:01:29,150
+DEP-URE-F veintitrés, monto ciento treinta y dos con veinticuatro.
+
+27
+00:01:29,150 --> 00:01:34,900
+Documento relacionado, folio veintitrés, saldo anterior, pagado e insoluto
+
+28
+00:01:34,900 --> 00:01:37,160
+cero. Esto fue SAR Solutions.
+

@@ -1,0 +1,104 @@
+1
+00:00:03,600 --> 00:00:10,540
+Bienvenido a SAR Solutions. En SAP, VF03, escribimos la
+
+2
+00:00:10,540 --> 00:00:14,450
+factura 90041254 y damos Enter.
+
+3
+00:00:14,950 --> 00:00:20,330
+El resumen: cliente 139504, seis piezas de detergente, valor
+
+4
+00:00:20,330 --> 00:00:25,170
+neto doscientos setenta e impuesto cuarenta y tres con
+
+5
+00:00:25,170 --> 00:00:25,800
+veinte.
+
+6
+00:00:26,300 --> 00:00:30,660
+Minimizamos SAP: queda el sandbox de Facturama, dev punto
+
+7
+00:00:30,660 --> 00:00:32,110
+facturama punto mx.
+
+8
+00:00:32,610 --> 00:00:36,050
+En Crear Factura, el emisor de prueba EKU nueve
+
+9
+00:00:36,050 --> 00:00:39,050
+cero cero tres uno siete tres C nueve, el
+
+10
+00:00:39,050 --> 00:00:42,480
+cliente URE, método PPD y forma de pago noventa
+
+11
+00:00:42,480 --> 00:00:43,070
+y nueve.
+
+12
+00:00:43,570 --> 00:00:47,490
+El producto DLM-COM-08, Detergente en polvo de un kilo,
+
+13
+00:00:47,490 --> 00:00:51,120
+clave cuarenta y siete millones ciento treinta y un
+
+14
+00:00:51,120 --> 00:00:55,970
+mil ochocientos once, unidad H87, cantidad seis. Subtotal doscientos
+
+15
+00:00:55,970 --> 00:01:00,100
+setenta, IVA cuarenta y tres con veinte, total trescientos
+
+16
+00:01:00,100 --> 00:01:01,310
+trece con veinte.
+
+17
+00:01:01,810 --> 00:01:06,280
+Damos Crear Factura: su factura se ha generado exitosamente.
+
+18
+00:01:06,280 --> 00:01:07,550
+Ver en consultar.
+
+19
+00:01:08,050 --> 00:01:11,650
+En el folio tres, el detalle: el folio fiscal,
+
+20
+00:01:11,650 --> 00:01:14,850
+el UUID que empieza con b cero ocho nueve
+
+21
+00:01:14,850 --> 00:01:18,760
+cinco c ocho tres, el certificado, los conceptos y
+
+22
+00:01:18,760 --> 00:01:19,310
+el IVA.
+
+23
+00:01:19,810 --> 00:01:24,860
+Abajo: el código QR, la cadena original del complemento
+
+24
+00:01:24,860 --> 00:01:29,350
+de certificación, el sello digital del CFDI y del
+
+25
+00:01:29,350 --> 00:01:33,300
+SAT, la fecha de certificación y el RFC del
+
+26
+00:01:33,300 --> 00:01:35,870
+PAC. Esto fue SAR Solutions.
+

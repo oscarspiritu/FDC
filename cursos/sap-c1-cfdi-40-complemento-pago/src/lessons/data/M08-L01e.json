@@ -1,0 +1,277 @@
+{
+ "id": "M08-L01e",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 8",
+ "titulo": "Taller: complementos de pago",
+ "videoSeg": 76.36,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En SAP, FB03, el documento 1400000021: el cobro de doscientos veinte con cuarenta con referencia DEP-AES-NOV.",
+   "file": "M08-L01e/audio/takes/01_v1.mp3",
+   "dur": 12.05,
+   "slot": 12.55,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.55,
+     "src": 0.0,
+     "rate": 0.956
+    }
+   ],
+   "hl": [
+    {
+     "at": 10.59,
+     "dur": 3.4,
+     "rect": [
+      141,
+      221,
+      108,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Y el 1400000022: el cobro de trescientos treinta con sesenta, banco y cliente 139504.",
+   "file": "M08-L01e/audio/takes/02_v1.mp3",
+   "dur": 8.38,
+   "slot": 8.88,
+   "start": 12.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.88,
+     "src": 12.0,
+     "rate": 1.464
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.29,
+     "dur": 3.4,
+     "rect": [
+      159,
+      392,
+      69,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el portal de pruebas, en Consultar, el folio veinticuatro: Pagar cuatro punto cero, Pagar esta factura.",
+   "file": "M08-L01e/audio/takes/03_v1.mp3",
+   "dur": 7.9,
+   "slot": 8.4,
+   "start": 21.43,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 8.4,
+     "src": 25.0,
+     "rate": 2.381
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.69,
+     "dur": 3.4,
+     "rect": [
+      1477,
+      188,
+      109,
+      36
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Fecha once de noviembre de dos mil veintiséis, forma cero tres, monto doscientos veinte con cuarenta, operación DEP-AES-NOV.",
+   "file": "M08-L01e/audio/takes/04_v1.mp3",
+   "dur": 10.3,
+   "slot": 10.8,
+   "start": 29.83,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.8,
+     "src": 45.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Parcialidad uno, saldo anterior doscientos veinte con cuarenta, pagado doscientos veinte con cuarenta, insoluto cero. IVA treinta con cuarenta.",
+   "file": "M08-L01e/audio/takes/05_v1.mp3",
+   "dur": 9.41,
+   "slot": 9.91,
+   "start": 40.63,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.91,
+     "src": 90.0,
+     "rate": 3.027
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Se timbra el complemento: folio veintiséis.",
+   "file": "M08-L01e/audio/takes/06_v1.mp3",
+   "dur": 4.13,
+   "slot": 4.63,
+   "start": 50.54,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.63,
+     "src": 120.0,
+     "rate": 3.24
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Mismo proceso con el folio veinticinco: trescientos treinta con sesenta y DEP-MLP-NOV. Folio veintisiete.",
+   "file": "M08-L01e/audio/takes/07_v1.mp3",
+   "dur": 10.78,
+   "slot": 11.28,
+   "start": 55.17,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.28,
+     "src": 135.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Consultar, los folios veintiséis y veintisiete dicen Complemento de pago, efecto P, Pago, total cero. Esto fue SAR Solutions.",
+   "file": "M08-L01e/audio/takes/08_v1.mp3",
+   "dur": 9.41,
+   "slot": 9.91,
+   "start": 66.45,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.91,
+     "src": 240.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      1477,
+      134,
+      110,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En SAP, FB03, el documento",
+   "s": 0.0,
+   "e": 4.82
+  },
+  {
+   "text": "1400000021: el cobro de doscientos veinte con cuarenta con",
+   "s": 4.82,
+   "e": 10.0
+  },
+  {
+   "text": "referencia DEP-AES-NOV.",
+   "s": 10.0,
+   "e": 12.05
+  },
+  {
+   "text": "Y el 1400000022: el cobro de trescientos treinta con",
+   "s": 12.55,
+   "e": 17.74
+  },
+  {
+   "text": "sesenta, banco y cliente 139504.",
+   "s": 17.74,
+   "e": 20.93
+  },
+  {
+   "text": "En el portal de pruebas, en Consultar, el folio",
+   "s": 21.43,
+   "e": 24.97
+  },
+  {
+   "text": "veinticuatro: Pagar cuatro punto cero, Pagar esta factura.",
+   "s": 24.97,
+   "e": 29.33
+  },
+  {
+   "text": "Fecha once de noviembre de dos mil veintiséis, forma",
+   "s": 29.83,
+   "e": 34.18
+  },
+  {
+   "text": "cero tres, monto doscientos veinte con cuarenta, operación DEP-AES-NOV.",
+   "s": 34.18,
+   "e": 40.13
+  },
+  {
+   "text": "Parcialidad uno, saldo anterior doscientos veinte con cuarenta, pagado",
+   "s": 40.63,
+   "e": 45.3
+  },
+  {
+   "text": "doscientos veinte con cuarenta, insoluto cero. IVA treinta con",
+   "s": 45.3,
+   "e": 49.44
+  },
+  {
+   "text": "cuarenta.",
+   "s": 49.44,
+   "e": 50.04
+  },
+  {
+   "text": "Se timbra el complemento: folio veintiséis.",
+   "s": 50.54,
+   "e": 54.67
+  },
+  {
+   "text": "Mismo proceso con el folio veinticinco: trescientos treinta con",
+   "s": 55.17,
+   "e": 61.7
+  },
+  {
+   "text": "sesenta y DEP-MLP-NOV. Folio veintisiete.",
+   "s": 61.7,
+   "e": 65.95
+  },
+  {
+   "text": "En Consultar, los folios veintiséis y veintisiete dicen Complemento",
+   "s": 66.45,
+   "e": 71.45
+  },
+  {
+   "text": "de pago, efecto P, Pago, total cero. Esto fue",
+   "s": 71.45,
+   "e": 74.81
+  },
+  {
+   "text": "SAR Solutions.",
+   "s": 74.81,
+   "e": 75.86
+  }
+ ]
+}

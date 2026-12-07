@@ -1,0 +1,216 @@
+{
+ "id": "M07-L02",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 7",
+ "titulo": "Datos de exportación",
+ "videoSeg": 71.83,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En XD03 abrimos el cliente 139510, DLM1, diez, cero cero, en Datos de área de ventas, pestaña Factura: Incoterm FCA Nuevo Laredo, DL treinta e impuestos exentos.",
+   "file": "M07-L02/audio/takes/01_v1.mp3",
+   "dur": 19.1,
+   "slot": 19.6,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.6,
+     "src": 0.0,
+     "rate": 0.765
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la pestaña Ventas, la moneda es USD.",
+   "file": "M07-L02/audio/takes/02_v1.mp3",
+   "dur": 4.22,
+   "slot": 4.72,
+   "start": 19.6,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.72,
+     "src": 15.0,
+     "rate": 2.119
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.11,
+     "dur": 3.4,
+     "rect": [
+      1072,
+      38,
+      77,
+      36
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Datos generales, Dirección: Laredo, Texas, Estados Unidos.",
+   "file": "M07-L02/audio/takes/03_v1.mp3",
+   "dur": 5.57,
+   "slot": 6.07,
+   "start": 24.32,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.07,
+     "src": 25.0,
+     "rate": 1.647
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En Datos de control, el número de identificación fiscal uno es noventa y ocho guion siete seis cinco cuatro tres dos uno: es el Tax ID del extranjero.",
+   "file": "M07-L02/audio/takes/04_v1.mp3",
+   "dur": 9.5,
+   "slot": 10.0,
+   "start": 30.39,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.0,
+     "src": 35.0,
+     "rate": 1.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En MM03, material DLM-COM-01, en Selección de vistas elegimos Comercio exterior: Exportación, con los niveles centro DLM1, organización de ventas DLM1 y canal diez.",
+   "file": "M07-L02/audio/takes/05_v1.mp3",
+   "dur": 14.86,
+   "slot": 15.36,
+   "start": 40.39,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.36,
+     "src": 45.0,
+     "rate": 1.953
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En la pestaña Comercio exterior, Exportación, el código de mercancía es dos mil doscientos uno, diez, cero cero, Agua mineral y agua natural envasada, con unidad L y país de origen MX. Esto fue SAR Solutions.",
+   "file": "M07-L02/audio/takes/06_v1.mp3",
+   "dur": 15.58,
+   "slot": 16.08,
+   "start": 55.75,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.08,
+     "src": 75.0,
+     "rate": 2.425
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.65,
+     "dur": 3.4,
+     "rect": [
+      336,
+      429,
+      79,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En XD03 abrimos el cliente",
+   "s": 0.0,
+   "e": 5.55
+  },
+  {
+   "text": "139510, DLM1, diez, cero cero, en Datos de área",
+   "s": 5.55,
+   "e": 10.37
+  },
+  {
+   "text": "de ventas, pestaña Factura: Incoterm FCA Nuevo Laredo, DL",
+   "s": 10.37,
+   "e": 16.22
+  },
+  {
+   "text": "treinta e impuestos exentos.",
+   "s": 16.22,
+   "e": 19.1
+  },
+  {
+   "text": "En la pestaña Ventas, la moneda es USD.",
+   "s": 19.6,
+   "e": 23.82
+  },
+  {
+   "text": "En Datos generales, Dirección: Laredo, Texas, Estados Unidos.",
+   "s": 24.32,
+   "e": 29.89
+  },
+  {
+   "text": "En Datos de control, el número de identificación fiscal",
+   "s": 30.39,
+   "e": 33.94
+  },
+  {
+   "text": "uno es noventa y ocho guion siete seis cinco",
+   "s": 33.94,
+   "e": 36.79
+  },
+  {
+   "text": "cuatro tres dos uno: es el Tax ID del",
+   "s": 36.79,
+   "e": 39.18
+  },
+  {
+   "text": "extranjero.",
+   "s": 39.18,
+   "e": 39.89
+  },
+  {
+   "text": "En MM03, material DLM-COM-01, en Selección de vistas elegimos",
+   "s": 40.39,
+   "e": 45.99
+  },
+  {
+   "text": "Comercio exterior: Exportación, con los niveles centro DLM1, organización",
+   "s": 45.99,
+   "e": 52.68
+  },
+  {
+   "text": "de ventas DLM1 y canal diez.",
+   "s": 52.68,
+   "e": 55.25
+  },
+  {
+   "text": "En la pestaña Comercio exterior, Exportación, el código de",
+   "s": 55.75,
+   "e": 60.16
+  },
+  {
+   "text": "mercancía es dos mil doscientos uno, diez, cero cero,",
+   "s": 60.16,
+   "e": 64.19
+  },
+  {
+   "text": "Agua mineral y agua natural envasada, con unidad L",
+   "s": 64.19,
+   "e": 67.99
+  },
+  {
+   "text": "y país de origen MX. Esto fue SAR Solutions.",
+   "s": 67.99,
+   "e": 71.33
+  }
+ ]
+}

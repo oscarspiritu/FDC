@@ -1,0 +1,245 @@
+{
+ "id": "M02-L02",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 2",
+ "titulo": "RFC, nombre y código postal",
+ "videoSeg": 76.31,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En la transacción XD03, Visualizar cliente, escribimos el deudor 139501, sociedad DLM1, área de ventas DLM1, diez, cero cero.",
+   "file": "M02-L02/audio/takes/01_v1.mp3",
+   "dur": 15.98,
+   "slot": 16.48,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.48,
+     "src": 0.0,
+     "rate": 0.607
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.31,
+     "dur": 3.4,
+     "rect": [
+      181,
+      203,
+      106,
+      42
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la pestaña Dirección están el nombre, Abarrotes El Sol S.A. de C.V., y el código postal cero seis mil seiscientos.",
+   "file": "M02-L02/audio/takes/02_v1.mp3",
+   "dur": 9.26,
+   "slot": 9.76,
+   "start": 16.48,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.76,
+     "src": 10.0,
+     "rate": 1.025
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.71,
+     "dur": 3.4,
+     "rect": [
+      4,
+      198,
+      88,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Datos de control, en Información fiscal, el número de identificación fiscal uno es el RFC AES cero uno cero uno cero uno AB uno, de doce caracteres: persona moral. La casilla Persona física está sin marcar.",
+   "file": "M02-L02/audio/takes/03_v1.mp3",
+   "dur": 16.46,
+   "slot": 16.96,
+   "start": 26.24,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.96,
+     "src": 20.0,
+     "rate": 0.59
+    }
+   ],
+   "hl": [
+    {
+     "at": 0,
+     "dur": 3.4,
+     "rect": [
+      105,
+      200,
+      133,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 13.62,
+     "dur": 3.4,
+     "rect": [
+      529,
+      599,
+      75,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Con otro cliente, el 139508: su RFC tiene trece caracteres, FIFC ochocientos cero uno cero uno AB uno, y Persona física está marcada. En Dirección, el código postal es cincuenta mil.",
+   "file": "M02-L02/audio/takes/04_v1.mp3",
+   "dur": 16.22,
+   "slot": 16.72,
+   "start": 43.2,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.72,
+     "src": 30.0,
+     "rate": 1.495
+    }
+   ],
+   "hl": [
+    {
+     "at": 11.81,
+     "dur": 3.4,
+     "rect": [
+      4,
+      198,
+      88,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "El 139509 es Público en General: código postal cero tres mil cien, RFC genérico X A X X cero uno cero uno cero uno cero cero cero, con Persona física marcada. Esto fue SAR Solutions.",
+   "file": "M02-L02/audio/takes/05_v1.mp3",
+   "dur": 15.89,
+   "slot": 16.39,
+   "start": 59.92,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.39,
+     "src": 55.0,
+     "rate": 2.691
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En la transacción XD03, Visualizar",
+   "s": 0.0,
+   "e": 6.56
+  },
+  {
+   "text": "cliente, escribimos el deudor 139501, sociedad DLM1, área de",
+   "s": 6.56,
+   "e": 12.91
+  },
+  {
+   "text": "ventas DLM1, diez, cero cero.",
+   "s": 12.91,
+   "e": 15.98
+  },
+  {
+   "text": "En la pestaña Dirección están el nombre, Abarrotes El",
+   "s": 16.48,
+   "e": 20.75
+  },
+  {
+   "text": "Sol S.A. de C.V., y el código postal cero",
+   "s": 20.75,
+   "e": 24.05
+  },
+  {
+   "text": "seis mil seiscientos.",
+   "s": 24.05,
+   "e": 25.74
+  },
+  {
+   "text": "En Datos de control, en Información fiscal, el número",
+   "s": 26.24,
+   "e": 30.5
+  },
+  {
+   "text": "de identificación fiscal uno es el RFC AES cero",
+   "s": 30.5,
+   "e": 34.27
+  },
+  {
+   "text": "uno cero uno cero uno AB uno, de doce",
+   "s": 34.27,
+   "e": 37.24
+  },
+  {
+   "text": "caracteres: persona moral. La casilla Persona física está sin",
+   "s": 37.24,
+   "e": 42.14
+  },
+  {
+   "text": "marcar.",
+   "s": 42.14,
+   "e": 42.7
+  },
+  {
+   "text": "Con otro cliente, el 139508: su RFC tiene trece",
+   "s": 43.2,
+   "e": 47.46
+  },
+  {
+   "text": "caracteres, FIFC ochocientos cero uno cero uno AB uno,",
+   "s": 47.46,
+   "e": 52.35
+  },
+  {
+   "text": "y Persona física está marcada. En Dirección, el código",
+   "s": 52.35,
+   "e": 57.25
+  },
+  {
+   "text": "postal es cincuenta mil.",
+   "s": 57.25,
+   "e": 59.42
+  },
+  {
+   "text": "El 139509 es Público en General: código postal cero",
+   "s": 59.92,
+   "e": 64.45
+  },
+  {
+   "text": "tres mil cien, RFC genérico X A X X",
+   "s": 64.45,
+   "e": 67.55
+  },
+  {
+   "text": "cero uno cero uno cero uno cero cero cero,",
+   "s": 67.55,
+   "e": 71.28
+  },
+  {
+   "text": "con Persona física marcada. Esto fue SAR Solutions.",
+   "s": 71.28,
+   "e": 75.81
+  }
+ ]
+}

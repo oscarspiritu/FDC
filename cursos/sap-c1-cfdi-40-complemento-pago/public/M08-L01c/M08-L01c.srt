@@ -1,0 +1,68 @@
+1
+00:00:03,600 --> 00:00:10,110
+Bienvenido a SAR Solutions. En F-28: referencia DEP-AES-NOV, banco
+
+2
+00:00:10,110 --> 00:00:16,530
+113100, doscientos veinte con cuarenta, cliente 139501. En Tratar
+
+3
+00:00:16,530 --> 00:00:21,170
+partidas hay una partida y Sin asignar es cero.
+
+4
+00:00:21,670 --> 00:00:28,340
+Simulamos: banco y cliente, doscientos veinte con cuarenta. Contabilizamos:
+
+5
+00:00:28,340 --> 00:00:30,210
+documento 1400000021.
+
+6
+00:00:30,710 --> 00:00:37,780
+En F-28: DEP-MLP-NOV, trescientos treinta con sesenta, cliente 139504.
+
+7
+00:00:37,780 --> 00:00:43,240
+Aparecen la 1400000008, de trescientos pesos y de otra
+
+8
+00:00:43,240 --> 00:00:49,400
+lección, y la 1400000020, de trescientos treinta con sesenta.
+
+9
+00:00:49,400 --> 00:00:52,530
+Desactivamos la de trescientos.
+
+10
+00:00:53,030 --> 00:00:58,840
+Simulamos y contabilizamos: banco y cliente, trescientos treinta con
+
+11
+00:00:58,840 --> 00:01:01,410
+sesenta. Documento 1400000022.
+
+12
+00:01:01,910 --> 00:01:07,480
+En FBL5N, cliente 139501, compensadas: la factura y el
+
+13
+00:01:07,480 --> 00:01:11,400
+cobro del mes, y los de la lección uno
+
+14
+00:01:11,400 --> 00:01:14,290
+del módulo tres. Saldo cero.
+
+15
+00:01:14,790 --> 00:01:21,090
+En FBL5N, cliente 139504, abiertas: solo queda la factura
+
+16
+00:01:21,090 --> 00:01:27,280
+90041257, de trescientos pesos, de antes del taller. Las
+
+17
+00:01:27,280 --> 00:01:32,690
+del mes están liquidadas. Esto fue SAR Solutions.
+

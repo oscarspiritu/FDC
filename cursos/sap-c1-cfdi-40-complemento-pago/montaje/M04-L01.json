@@ -1,0 +1,147 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 20.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      46,
+      347,
+      100,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 20.0,
+   "srcEnd": 35.0,
+   "way": [],
+   "hl": [
+    [
+     "Nombre",
+     [
+      791,
+      249,
+      69,
+      35
+     ],
+     true
+    ],
+    [
+     "RFC",
+     [
+      825,
+      275,
+      52,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 35.0,
+   "srcEnd": 60.0,
+   "way": [],
+   "hl": [
+    [
+     "UNIVERSIDAD",
+     [
+      279,
+      444,
+      112,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 60.0,
+   "srcEnd": 75.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 75.0,
+   "srcEnd": 100.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 100.0,
+   "srcEnd": 110.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 110.0,
+   "srcEnd": 135.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 135.0,
+   "srcEnd": 160.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 160.0,
+   "srcEnd": 195.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      46,
+      347,
+      100,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 195.0,
+   "srcEnd": 215.0,
+   "way": [],
+   "hl": [
+    [
+     "Crear Factura",
+     [
+      45,
+      347,
+      100,
+      29
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 215.0,
+   "srcEnd": 241.0,
+   "way": [],
+   "hl": [
+    [
+     "UNIVERSIDAD",
+     [
+      306,
+      564,
+      98,
+      30
+     ],
+     true
+    ]
+   ]
+  }
+ ]
+}

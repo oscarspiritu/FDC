@@ -1,0 +1,72 @@
+1
+00:00:03,600 --> 00:00:08,370
+Bienvenido a SAR Solutions. En este taller cerramos el
+
+2
+00:00:08,370 --> 00:00:11,900
+mes. En VA01 la clase de pedido venía en
+
+3
+00:00:11,900 --> 00:00:15,260
+LI, del último uso: la cambiamos a TA.
+
+4
+00:00:15,760 --> 00:00:22,280
+Cliente 139501, pedido AES-NOV-cero uno, veinte piezas, PR cero
+
+5
+00:00:22,280 --> 00:00:27,770
+cero a nueve con cincuenta: valor neto ciento noventa
+
+6
+00:00:27,770 --> 00:00:33,560
+pesos, condición DL treinta. El pedido estándar 20925 se
+
+7
+00:00:33,560 --> 00:00:34,700
+ha grabado.
+
+8
+00:00:35,200 --> 00:00:41,190
+En VL01N, picking de veinte y Contabilizar salida: la
+
+9
+00:00:41,190 --> 00:00:44,130
+entrega 80019906 se grabó.
+
+10
+00:00:44,630 --> 00:00:49,530
+En VF01: ciento noventa más impuesto de treinta con
+
+11
+00:00:49,530 --> 00:00:53,080
+cuarenta. Documento 90041263 grabado.
+
+12
+00:00:53,580 --> 00:00:59,790
+Otro pedido, cliente 139504, MLP-NOV-cero uno, treinta piezas a
+
+13
+00:00:59,790 --> 00:01:05,510
+nueve con cincuenta: doscientos ochenta y cinco. El pedido
+
+14
+00:01:05,510 --> 00:01:07,480
+20926 se ha grabado.
+
+15
+00:01:07,980 --> 00:01:13,960
+Picking de treinta: la entrega 80019907 se grabó.
+
+16
+00:01:14,460 --> 00:01:19,340
+En VF01: doscientos ochenta y cinco más impuesto de
+
+17
+00:01:19,340 --> 00:01:25,270
+cuarenta y cinco con sesenta. Documento 90041264 grabado. Esto
+
+18
+00:01:25,270 --> 00:01:26,990
+fue SAR Solutions.
+

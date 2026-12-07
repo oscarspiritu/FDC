@@ -1,0 +1,523 @@
+{
+ "id": "M03-L05",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 3",
+ "titulo": "Anticipo con retención de IVA",
+ "videoSeg": 179.47,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En F-29, Anticipo del cliente, capturamos la cabecera: fecha dieciséis de noviembre de dos mil veintiséis, referencia ANT-FLT-cero cero cero uno, cliente 139504 con indicador A, y banco 113100 por cinco mil seiscientos: lo que realmente se cobró.",
+   "file": "M03-L05/audio/takes/01_v1.mp3",
+   "dur": 21.26,
+   "slot": 21.76,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 21.76,
+     "src": 0.0,
+     "rate": 1.838
+    }
+   ],
+   "hl": [
+    {
+     "at": 13.72,
+     "dur": 3.4,
+     "rect": [
+      106,
+      138,
+      72,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la posición, el anticipo es de cinco mil ochocientos, con indicador VK y calcular impuestos: el impuesto sale de ochocientos.",
+   "file": "M03-L05/audio/takes/02_v1.mp3",
+   "dur": 9.65,
+   "slot": 10.15,
+   "start": 21.76,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 10.15,
+     "src": 40.0,
+     "rate": 1.97
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Al simular, el saldo es doscientos: es la retención que el cliente no pagó.",
+   "file": "M03-L05/audio/takes/03_v1.mp3",
+   "dur": 5.66,
+   "slot": 6.16,
+   "start": 31.91,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.16,
+     "src": 60.0,
+     "rate": 1.623
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Agregamos otra posición: clave cuarenta, cuenta 154150, doscientos pesos, sin indicador de IVA, con el texto IVA retenido cuatro por ciento sobre anticipo.",
+   "file": "M03-L05/audio/takes/04_v1.mp3",
+   "dur": 12.14,
+   "slot": 12.64,
+   "start": 38.07,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.64,
+     "src": 70.0,
+     "rate": 2.373
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Al simular, son cinco partidas con saldo cero. Grabamos: documento 1400000032.",
+   "file": "M03-L05/audio/takes/05_v1.mp3",
+   "dur": 8.69,
+   "slot": 9.19,
+   "start": 50.71,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.19,
+     "src": 100.0,
+     "rate": 1.632
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Ahora la factura, en FB70: cliente 139504, referencia FLT-cero cero cero uno, importe once mil doscientos. Aviso: existen cinco mil ochocientos pesos de anticipo.",
+   "file": "M03-L05/audio/takes/06_v1.mp3",
+   "dur": 14.54,
+   "slot": 15.04,
+   "start": 59.9,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.04,
+     "src": 115.0,
+     "rate": 1.33
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.74,
+     "dur": 3.4,
+     "rect": [
+      139,
+      246,
+      72,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Las partidas: la cuenta 809000 al haber por diez mil, con VK, y la 154150 al debe por cuatrocientos.",
+   "file": "M03-L05/audio/takes/07_v1.mp3",
+   "dur": 11.09,
+   "slot": 11.59,
+   "start": 74.94,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.59,
+     "src": 135.0,
+     "rate": 1.726
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.26,
+     "dur": 3.4,
+     "rect": [
+      4,
+      624,
+      118,
+      36
+     ],
+     "zoom": true
+    },
+    {
+     "at": 7.03,
+     "dur": 3.4,
+     "rect": [
+      3,
+      651,
+      120,
+      38
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En el detalle de la 809000, en Objeto PA, capturamos cliente, organización DLM1, canal diez y sector cero cero: la cuenta de ingresos pide imputación de costes.",
+   "file": "M03-L05/audio/takes/08_v1.mp3",
+   "dur": 12.94,
+   "slot": 13.44,
+   "start": 86.53,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.44,
+     "src": 155.0,
+     "rate": 1.86
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.22,
+     "dur": 3.4,
+     "rect": [
+      57,
+      363,
+      78,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En la pestaña Impuestos, VK por mil seiscientos.",
+   "file": "M03-L05/audio/takes/09_v1.mp3",
+   "dur": 4.54,
+   "slot": 5.04,
+   "start": 99.97,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.04,
+     "src": 180.0,
+     "rate": 1.984
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Al simular: cliente, once mil doscientos; ingreso, diez mil; retención, cuatrocientos; IVA, mil seiscientos. Documento 1800000000.",
+   "file": "M03-L05/audio/takes/10_v1.mp3",
+   "dur": 12.05,
+   "slot": 12.55,
+   "start": 105.01,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.55,
+     "src": 190.0,
+     "rate": 1.594
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En F-39, cliente 139504, factura 1800000000, referencia APL-ANT-cero cero cero uno. En Tratar anticipos, trasladado: cinco mil ochocientos.",
+   "file": "M03-L05/audio/takes/11_v1.mp3",
+   "dur": 15.1,
+   "slot": 15.6,
+   "start": 117.56,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.6,
+     "src": 210.0,
+     "rate": 1.603
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.45,
+     "dur": 3.4,
+     "rect": [
+      152,
+      329,
+      67,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Agregamos la clave cero uno al cliente por doscientos, con el texto Retención del anticipo ya incluida en la factura, y la clave cincuenta a la 154150 por doscientos, Reverso IVA retenido del anticipo. Seis partidas, saldo cero.",
+   "file": "M03-L05/audio/takes/12_v1.mp3",
+   "dur": 15.89,
+   "slot": 16.39,
+   "start": 133.16,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.39,
+     "src": 235.0,
+     "rate": 1.83
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Grabamos: documento 1600000000.",
+   "file": "M03-L05/audio/takes/13_v1.mp3",
+   "dur": 3.74,
+   "slot": 4.24,
+   "start": 149.55,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.24,
+     "src": 265.0,
+     "rate": 2.358
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En FBL5N, cliente 139504, todas las partidas al diecisiete de noviembre, con operaciones CME: las partidas normales son once mil doscientos menos cinco mil ochocientos más doscientos, cinco mil seiscientos por cobrar. El anticipo A, cinco mil ochocientos y menos cinco mil ochocientos, está compensado. Esto fue SAR Solutions.",
+   "file": "M03-L05/audio/takes/14_v1.mp3",
+   "dur": 25.18,
+   "slot": 25.68,
+   "start": 153.79,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 25.68,
+     "src": 275.0,
+     "rate": 1.028
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.99,
+     "dur": 3.4,
+     "rect": [
+      274,
+      164,
+      72,
+      35
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En F-29, Anticipo del cliente,",
+   "s": 0.0,
+   "e": 4.57
+  },
+  {
+   "text": "capturamos la cabecera: fecha dieciséis de noviembre de dos",
+   "s": 4.57,
+   "e": 9.21
+  },
+  {
+   "text": "mil veintiséis, referencia ANT-FLT-cero cero cero uno, cliente 139504",
+   "s": 9.21,
+   "e": 14.65
+  },
+  {
+   "text": "con indicador A, y banco 113100 por cinco mil",
+   "s": 14.65,
+   "e": 18.19
+  },
+  {
+   "text": "seiscientos: lo que realmente se cobró.",
+   "s": 18.19,
+   "e": 21.26
+  },
+  {
+   "text": "En la posición, el anticipo es de cinco mil",
+   "s": 21.76,
+   "e": 25.05
+  },
+  {
+   "text": "ochocientos, con indicador VK y calcular impuestos: el impuesto",
+   "s": 25.05,
+   "e": 29.88
+  },
+  {
+   "text": "sale de ochocientos.",
+   "s": 29.88,
+   "e": 31.41
+  },
+  {
+   "text": "Al simular, el saldo es doscientos: es la retención",
+   "s": 31.91,
+   "e": 35.81
+  },
+  {
+   "text": "que el cliente no pagó.",
+   "s": 35.81,
+   "e": 37.57
+  },
+  {
+   "text": "Agregamos otra posición: clave cuarenta, cuenta 154150, doscientos pesos,",
+   "s": 38.07,
+   "e": 43.86
+  },
+  {
+   "text": "sin indicador de IVA, con el texto IVA retenido",
+   "s": 43.86,
+   "e": 47.59
+  },
+  {
+   "text": "cuatro por ciento sobre anticipo.",
+   "s": 47.59,
+   "e": 50.21
+  },
+  {
+   "text": "Al simular, son cinco partidas con saldo cero. Grabamos:",
+   "s": 50.71,
+   "e": 57.03
+  },
+  {
+   "text": "documento 1400000032.",
+   "s": 57.03,
+   "e": 59.4
+  },
+  {
+   "text": "Ahora la factura, en FB70: cliente 139504, referencia FLT-cero",
+   "s": 59.9,
+   "e": 65.53
+  },
+  {
+   "text": "cero cero uno, importe once mil doscientos. Aviso: existen",
+   "s": 65.53,
+   "e": 70.81
+  },
+  {
+   "text": "cinco mil ochocientos pesos de anticipo.",
+   "s": 70.81,
+   "e": 74.44
+  },
+  {
+   "text": "Las partidas: la cuenta 809000 al haber por diez",
+   "s": 74.94,
+   "e": 80.37
+  },
+  {
+   "text": "mil, con VK, y la 154150 al debe por",
+   "s": 80.37,
+   "e": 84.45
+  },
+  {
+   "text": "cuatrocientos.",
+   "s": 84.45,
+   "e": 86.03
+  },
+  {
+   "text": "En el detalle de la 809000, en Objeto PA,",
+   "s": 86.53,
+   "e": 89.89
+  },
+  {
+   "text": "capturamos cliente, organización DLM1, canal diez y sector cero",
+   "s": 89.89,
+   "e": 95.05
+  },
+  {
+   "text": "cero: la cuenta de ingresos pide imputación de costes.",
+   "s": 95.05,
+   "e": 99.47
+  },
+  {
+   "text": "En la pestaña Impuestos, VK por mil seiscientos.",
+   "s": 99.97,
+   "e": 104.51
+  },
+  {
+   "text": "Al simular: cliente, once mil doscientos; ingreso, diez mil;",
+   "s": 105.01,
+   "e": 110.61
+  },
+  {
+   "text": "retención, cuatrocientos; IVA, mil seiscientos. Documento 1800000000.",
+   "s": 110.61,
+   "e": 117.06
+  },
+  {
+   "text": "En F-39, cliente 139504, factura 1800000000, referencia APL-ANT-cero cero",
+   "s": 117.56,
+   "e": 125.55
+  },
+  {
+   "text": "cero uno. En Tratar anticipos, trasladado: cinco mil ochocientos.",
+   "s": 125.55,
+   "e": 132.66
+  },
+  {
+   "text": "Agregamos la clave cero uno al cliente por doscientos,",
+   "s": 133.16,
+   "e": 136.99
+  },
+  {
+   "text": "con el texto Retención del anticipo ya incluida en",
+   "s": 136.99,
+   "e": 140.54
+  },
+  {
+   "text": "la factura, y la clave cincuenta a la 154150",
+   "s": 140.54,
+   "e": 143.66
+  },
+  {
+   "text": "por doscientos, Reverso IVA retenido del anticipo. Seis partidas,",
+   "s": 143.66,
+   "e": 148.27
+  },
+  {
+   "text": "saldo cero.",
+   "s": 148.27,
+   "e": 149.05
+  },
+  {
+   "text": "Grabamos: documento 1600000000.",
+   "s": 149.55,
+   "e": 153.29
+  },
+  {
+   "text": "En FBL5N, cliente 139504, todas las partidas al diecisiete",
+   "s": 153.79,
+   "e": 158.34
+  },
+  {
+   "text": "de noviembre, con operaciones CME: las partidas normales son",
+   "s": 158.34,
+   "e": 163.05
+  },
+  {
+   "text": "once mil doscientos menos cinco mil ochocientos más doscientos,",
+   "s": 163.05,
+   "e": 167.99
+  },
+  {
+   "text": "cinco mil seiscientos por cobrar. El anticipo A, cinco",
+   "s": 167.99,
+   "e": 172.22
+  },
+  {
+   "text": "mil ochocientos y menos cinco mil ochocientos, está compensado.",
+   "s": 172.22,
+   "e": 177.17
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 177.17,
+   "e": 178.97
+  }
+ ]
+}

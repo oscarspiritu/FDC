@@ -1,0 +1,365 @@
+{
+ "id": "M07-L04",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 7",
+ "titulo": "Factura de exportación en SAP",
+ "videoSeg": 113.96,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En VA01, clase TA, área DLM1, diez, cero cero, el solicitante es el 139510. Se copian del cliente la moneda USD, la condición DL treinta y el Incoterm FCA Nuevo Laredo.",
+   "file": "M07-L04/audio/takes/01_v1.mp3",
+   "dur": 19.34,
+   "slot": 19.84,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.84,
+     "src": 0.0,
+     "rate": 1.008
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "La posición: DLM-COM-01, cien piezas, con el precio PR cero cero de cero con cincuenta y cinco dólares capturado a mano. El valor neto es cincuenta y cinco dólares.",
+   "file": "M07-L04/audio/takes/02_v1.mp3",
+   "dur": 13.34,
+   "slot": 13.84,
+   "start": 19.84,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.84,
+     "src": 20.0,
+     "rate": 1.084
+    }
+   ],
+   "hl": [
+    {
+     "at": 0.66,
+     "dur": 3.4,
+     "rect": [
+      88,
+      627,
+      96,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Grabamos: el pedido estándar 20924 se ha grabado.",
+   "file": "M07-L04/audio/takes/03_v1.mp3",
+   "dur": 5.57,
+   "slot": 6.07,
+   "start": 33.68,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.07,
+     "src": 35.0,
+     "rate": 1.977
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.9,
+     "dur": 3.4,
+     "rect": [
+      151,
+      999,
+      52,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VL01N, con el pedido 20924, ponemos cien en el picking y damos Contabilizar salida de mercancías: la entrega 80019905 se grabó.",
+   "file": "M07-L04/audio/takes/04_v1.mp3",
+   "dur": 12.38,
+   "slot": 12.88,
+   "start": 39.75,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.88,
+     "src": 47.0,
+     "rate": 3.339
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.89,
+     "dur": 3.4,
+     "rect": [
+      196,
+      302,
+      61,
+      30
+     ],
+     "zoom": true
+    },
+    {
+     "at": 5.89,
+     "dur": 3.4,
+     "rect": [
+      484,
+      90,
+      107,
+      29
+     ],
+     "zoom": true
+    },
+    {
+     "at": 10.27,
+     "dur": 3.4,
+     "rect": [
+      30,
+      299,
+      85,
+      35
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VF01 facturamos la entrega 80019905: factura F dos, cincuenta y cinco dólares, impuesto cero. SAP avisa: documento 90041262 grabado, con datos de comercio exterior incompletos.",
+   "file": "M07-L04/audio/takes/05_v1.mp3",
+   "dur": 17.81,
+   "slot": 18.31,
+   "start": 52.63,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.31,
+     "src": 90.0,
+     "rate": 1.638
+    }
+   ],
+   "hl": [
+    {
+     "at": 11.34,
+     "dur": 3.4,
+     "rect": [
+      108,
+      998,
+      73,
+      27
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En VF02, con el 90041262, en Pasar a, Cabecera, Comercio exterior y Aduana, el semáforo está en rojo. Capturamos modo de transporte en la frontera, tres, y nacional, tres: el semáforo pasa a verde.",
+   "file": "M07-L04/audio/takes/06_v1.mp3",
+   "dur": 18.77,
+   "slot": 19.27,
+   "start": 70.94,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 19.27,
+     "src": 120.0,
+     "rate": 2.854
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.12,
+     "dur": 3.4,
+     "rect": [
+      734,
+      39,
+      115,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Grabamos: documento 90041262 grabado.",
+   "file": "M07-L04/audio/takes/07_v1.mp3",
+   "dur": 5.09,
+   "slot": 5.59,
+   "start": 90.21,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 5.59,
+     "src": 175.0,
+     "rate": 1.789
+    }
+   ],
+   "hl": [
+    {
+     "at": 2.35,
+     "dur": 3.4,
+     "rect": [
+      139,
+      192,
+      85,
+      33
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En Finanzas, el documento 1400000016: cliente 139510 por cincuenta y cinco dólares, mil diecisiete con cincuenta pesos, contra la cuenta 800000, Ingresos ventas internacional, cincuenta y cinco dólares. Esto fue SAR Solutions.",
+   "file": "M07-L04/audio/takes/08_v1.mp3",
+   "dur": 17.66,
+   "slot": 18.16,
+   "start": 95.8,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.16,
+     "src": 185.0,
+     "rate": 1.156
+    }
+   ],
+   "hl": [
+    {
+     "at": 1.63,
+     "dur": 3.4,
+     "rect": [
+      24,
+      269,
+      96,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En VA01, clase TA, área",
+   "s": 0.0,
+   "e": 5.11
+  },
+  {
+   "text": "DLM1, diez, cero cero, el solicitante es el 139510.",
+   "s": 5.11,
+   "e": 10.22
+  },
+  {
+   "text": "Se copian del cliente la moneda USD, la condición",
+   "s": 10.22,
+   "e": 15.13
+  },
+  {
+   "text": "DL treinta y el Incoterm FCA Nuevo Laredo.",
+   "s": 15.13,
+   "e": 19.34
+  },
+  {
+   "text": "La posición: DLM-COM-01, cien piezas, con el precio PR",
+   "s": 19.84,
+   "e": 24.31
+  },
+  {
+   "text": "cero cero de cero con cincuenta y cinco dólares",
+   "s": 24.31,
+   "e": 28.21
+  },
+  {
+   "text": "capturado a mano. El valor neto es cincuenta y",
+   "s": 28.21,
+   "e": 32.02
+  },
+  {
+   "text": "cinco dólares.",
+   "s": 32.02,
+   "e": 33.18
+  },
+  {
+   "text": "Grabamos: el pedido estándar 20924 se ha grabado.",
+   "s": 33.68,
+   "e": 39.25
+  },
+  {
+   "text": "En VL01N, con el pedido 20924, ponemos cien en",
+   "s": 39.75,
+   "e": 44.2
+  },
+  {
+   "text": "el picking y damos Contabilizar salida de mercancías: la",
+   "s": 44.2,
+   "e": 49.62
+  },
+  {
+   "text": "entrega 80019905 se grabó.",
+   "s": 49.62,
+   "e": 52.13
+  },
+  {
+   "text": "En VF01 facturamos la entrega 80019905: factura F dos,",
+   "s": 52.63,
+   "e": 58.06
+  },
+  {
+   "text": "cincuenta y cinco dólares, impuesto cero. SAP avisa: documento",
+   "s": 58.06,
+   "e": 64.3
+  },
+  {
+   "text": "90041262 grabado, con datos de comercio exterior incompletos.",
+   "s": 64.3,
+   "e": 70.44
+  },
+  {
+   "text": "En VF02, con el 90041262, en Pasar a, Cabecera,",
+   "s": 70.94,
+   "e": 75.49
+  },
+  {
+   "text": "Comercio exterior y Aduana, el semáforo está en rojo.",
+   "s": 75.49,
+   "e": 80.62
+  },
+  {
+   "text": "Capturamos modo de transporte en la frontera, tres, y",
+   "s": 80.62,
+   "e": 85.74
+  },
+  {
+   "text": "nacional, tres: el semáforo pasa a verde.",
+   "s": 85.74,
+   "e": 89.71
+  },
+  {
+   "text": "Grabamos: documento 90041262 grabado.",
+   "s": 90.21,
+   "e": 95.3
+  },
+  {
+   "text": "En Finanzas, el documento 1400000016: cliente 139510 por cincuenta",
+   "s": 95.8,
+   "e": 101.03
+  },
+  {
+   "text": "y cinco dólares, mil diecisiete con cincuenta pesos, contra",
+   "s": 101.03,
+   "e": 105.7
+  },
+  {
+   "text": "la cuenta 800000, Ingresos ventas internacional, cincuenta y cinco",
+   "s": 105.7,
+   "e": 110.93
+  },
+  {
+   "text": "dólares. Esto fue SAR Solutions.",
+   "s": 110.93,
+   "e": 113.46
+  }
+ ]
+}

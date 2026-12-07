@@ -1,0 +1,72 @@
+1
+00:00:03,600 --> 00:00:10,720
+Bienvenido a SAR Solutions. En XD02, Modificar cliente, escribimos
+
+2
+00:00:10,720 --> 00:00:16,550
+el deudor 139511, sociedad DLM1, área DLM1, diez, cero
+
+3
+00:00:16,550 --> 00:00:17,090
+cero.
+
+4
+00:00:17,590 --> 00:00:21,840
+En Dirección, el nombre trae el régimen societario escrito
+
+5
+00:00:21,840 --> 00:00:25,060
+como SA de CV. Lo corregimos y damos Grabar:
+
+6
+00:00:25,060 --> 00:00:27,410
+se han efectuado modificaciones.
+
+7
+00:00:27,910 --> 00:00:32,350
+En el 139512, en Dirección, el código postal cero
+
+8
+00:00:32,350 --> 00:00:36,690
+mil mil cambia a sesenta y cuatro mil. Grabamos.
+
+9
+00:00:37,190 --> 00:00:42,420
+En el 139513, en Dirección, la región JAL se
+
+10
+00:00:42,420 --> 00:00:47,650
+cambia a NL, y aparece Nuevo León. Grabamos.
+
+11
+00:00:48,150 --> 00:00:51,900
+En el 139514, en Datos de control, tenía el
+
+12
+00:00:51,900 --> 00:00:56,780
+RFC genérico y persona física marcada. Escribimos el RFC
+
+13
+00:00:56,780 --> 00:01:01,140
+FLP cero cuatro cero cuatro cero cuatro DE cuatro,
+
+14
+00:01:01,140 --> 00:01:04,450
+desmarcamos Persona física y grabamos.
+
+15
+00:01:04,950 --> 00:01:08,260
+En el 139515, en Datos de área de ventas,
+
+16
+00:01:08,260 --> 00:01:13,830
+pestaña Factura, el IVA repercutido tenía clasificación cero, Exento;
+
+17
+00:01:13,830 --> 00:01:17,950
+lo cambiamos a uno, Sujeto a impuestos, y grabamos.
+
+18
+00:01:17,950 --> 00:01:19,810
+Esto fue SAR Solutions.
+

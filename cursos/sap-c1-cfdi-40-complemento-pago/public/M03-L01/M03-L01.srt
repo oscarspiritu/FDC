@@ -1,0 +1,80 @@
+1
+00:00:03,600 --> 00:00:09,280
+Bienvenido a SAR Solutions. En VA01, Crear pedido, elegimos
+
+2
+00:00:09,280 --> 00:00:12,840
+la clase TA y el área de ventas DLM1,
+
+3
+00:00:12,840 --> 00:00:14,380
+diez, cero cero.
+
+4
+00:00:14,880 --> 00:00:19,860
+Como solicitante ponemos el cliente 139501 y como número
+
+5
+00:00:19,860 --> 00:00:25,380
+de pedido del cliente OC-AES-cero cero veintiuno. La condición
+
+6
+00:00:25,380 --> 00:00:27,340
+de pago es DL treinta.
+
+7
+00:00:27,840 --> 00:00:33,820
+En la posición capturamos DLM-COM-08, cinco piezas. SAP avisa:
+
+8
+00:00:33,820 --> 00:00:38,060
+falta la condición obligatoria PR cero cero.
+
+9
+00:00:38,560 --> 00:00:42,100
+Escribimos el precio, cuarenta y cinco pesos, en la
+
+10
+00:00:42,100 --> 00:00:46,050
+columna Importe. El valor neto es doscientos veinticinco.
+
+11
+00:00:46,550 --> 00:00:51,480
+Grabamos: el pedido estándar 20923 se ha grabado. El
+
+12
+00:00:51,480 --> 00:00:55,170
+aviso de sesión remota está difuminado.
+
+13
+00:00:55,670 --> 00:01:00,380
+En VL01N, con el pedido 20923, ponemos cinco en
+
+14
+00:01:00,380 --> 00:01:06,000
+el picking y damos Contabilizar salida de mercancías: la
+
+15
+00:01:06,000 --> 00:01:08,610
+entrega 80019904 se grabó.
+
+16
+00:01:09,110 --> 00:01:16,360
+En VF01 facturamos la entrega 80019904: valor neto doscientos
+
+17
+00:01:16,360 --> 00:01:23,740
+veinticinco, impuesto treinta y seis. El documento 90041258 se
+
+18
+00:01:23,740 --> 00:01:24,450
+grabó.
+
+19
+00:01:24,950 --> 00:01:31,990
+En VF03 abrimos la factura 90041258 en modo visualizar.
+
+20
+00:01:31,990 --> 00:01:34,930
+Esto fue SAR Solutions.
+

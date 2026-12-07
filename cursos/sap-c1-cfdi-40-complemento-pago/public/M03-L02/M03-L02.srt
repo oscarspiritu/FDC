@@ -1,0 +1,40 @@
+1
+00:00:03,600 --> 00:00:10,680
+Bienvenido a SAR Solutions. En SM30 escribimos CFDI_MATNR_ASGNV y
+
+2
+00:00:10,680 --> 00:00:12,530
+damos Visualizar.
+
+3
+00:00:13,030 --> 00:00:16,010
+Vemos la lista de quince materiales con su código
+
+4
+00:00:16,010 --> 00:00:18,930
+de producto o servicio del SAT y su descripción.
+
+5
+00:00:19,430 --> 00:00:26,850
+Ahora CFDI_UOM_ASGNV: cada unidad de SAP tiene su clave
+
+6
+00:00:26,850 --> 00:00:32,390
+de unidad del SAT. Kilo, KG a KGM; litro,
+
+7
+00:00:32,390 --> 00:00:37,650
+L a LTR; unidad de actividad, UA a E48;
+
+8
+00:00:37,650 --> 00:00:39,810
+pieza, PI a H87.
+
+9
+00:00:40,310 --> 00:00:45,030
+Y CFDI_PRODCODEV es el catálogo de claves de producto
+
+10
+00:00:45,030 --> 00:00:49,480
+o servicio: doce entradas. Esto fue SAR Solutions.
+
