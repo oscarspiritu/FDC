@@ -1,0 +1,316 @@
+{
+ "id": "M04-L04",
+ "curso": "CFDI 4.0 y complemento de pago",
+ "modulo": "Módulo 4",
+ "titulo": "Taller: cinco facturas rechazadas",
+ "videoSeg": 107.55,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En este taller repasamos cinco rechazos reales del PAC. Son pruebas en un ambiente sandbox, sin validez fiscal.",
+   "file": "M04-L04/audio/takes/01_v1.mp3",
+   "dur": 8.93,
+   "slot": 9.43,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.43,
+     "src": 0.0,
+     "rate": 0.636
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Primer rechazo: el nombre del receptor. El mensaje dice que el campo Nombre del receptor debe pertenecer al nombre asociado al RFC. Se corrige copiando el nombre tal como viene en la Constancia de Situación Fiscal, sin el régimen societario si así viene ahí.",
+   "file": "M04-L04/audio/takes/02_v1.mp3",
+   "dur": 15.65,
+   "slot": 16.15,
+   "start": 9.43,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.15,
+     "src": 6.0,
+     "rate": 1.424
+    }
+   ],
+   "hl": [
+    {
+     "at": 3.79,
+     "dur": 3.4,
+     "rect": [
+      792,
+      251,
+      69,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "Segundo rechazo: el código postal del receptor. El PAC avisa que el domicilio fiscal del receptor debe estar en la lista de RFC inscritos. Se corrige usando el código postal de la Constancia de Situación Fiscal.",
+   "file": "M04-L04/audio/takes/03_v1.mp3",
+   "dur": 13.97,
+   "slot": 14.47,
+   "start": 25.58,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 14.47,
+     "src": 29.0,
+     "rate": 1.589
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Tercer rechazo: la clave CFDI cuarenta mil ciento veintidós. Cuando la exportación es cero dos, la factura exige el Complemento de Comercio Exterior. Se corrige agregando ese complemento.",
+   "file": "M04-L04/audio/takes/04_v1.mp3",
+   "dur": 13.18,
+   "slot": 13.68,
+   "start": 40.05,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.68,
+     "src": 52.0,
+     "rate": 1.754
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Cuarto rechazo: la factura global. Aquí vemos tres errores. Primero, falta el nodo de Información Global: hay que llenar periodicidad, meses y año. Segundo, la periodicidad cero cinco, bimestral, solo es para el régimen seiscientos veintiuno. Y tercero, el año queda fuera de rango, así que debe corresponder al periodo que se factura.",
+   "file": "M04-L04/audio/takes/05_v1.mp3",
+   "dur": 21.34,
+   "slot": 21.84,
+   "start": 53.73,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 21.84,
+     "src": 76.0,
+     "rate": 2.656
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Quinto rechazo: la Carta Porte. El código postal de una ubicación no está en el catálogo, o no coincide con su estado y municipio. Se corrige usando un código postal válido del catálogo que corresponda a ese estado y municipio.",
+   "file": "M04-L04/audio/takes/06_v1.mp3",
+   "dur": 15.26,
+   "slot": 15.76,
+   "start": 75.57,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.76,
+     "src": 134.0,
+     "rate": 1.713
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Como extra, dos errores del complemento de pago. El importe pagado no puede ser mayor que el saldo anterior, y la fecha del pago, con su hora, no puede ser futura.",
+   "file": "M04-L04/audio/takes/07_v1.mp3",
+   "dur": 10.85,
+   "slot": 11.35,
+   "start": 91.33,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.35,
+     "src": 161.0,
+     "rate": 2.203
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Antes de timbrar, revisa estos puntos. Esto fue SAR Solutions.",
+   "file": "M04-L04/audio/takes/08_v1.mp3",
+   "dur": 4.37,
+   "slot": 4.87,
+   "start": 102.68,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 4.87,
+     "src": 186.0,
+     "rate": 1.437
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En este taller repasamos cinco",
+   "s": 0.0,
+   "e": 3.78
+  },
+  {
+   "text": "rechazos reales del PAC. Son pruebas en un ambiente",
+   "s": 3.78,
+   "e": 7.1
+  },
+  {
+   "text": "sandbox, sin validez fiscal.",
+   "s": 7.1,
+   "e": 8.93
+  },
+  {
+   "text": "Primer rechazo: el nombre del receptor. El mensaje dice",
+   "s": 9.43,
+   "e": 12.82
+  },
+  {
+   "text": "que el campo Nombre del receptor debe pertenecer al",
+   "s": 12.82,
+   "e": 15.96
+  },
+  {
+   "text": "nombre asociado al RFC. Se corrige copiando el nombre",
+   "s": 15.96,
+   "e": 19.23
+  },
+  {
+   "text": "tal como viene en la Constancia de Situación Fiscal,",
+   "s": 19.23,
+   "e": 22.43
+  },
+  {
+   "text": "sin el régimen societario si así viene ahí.",
+   "s": 22.43,
+   "e": 25.08
+  },
+  {
+   "text": "Segundo rechazo: el código postal del receptor. El PAC",
+   "s": 25.58,
+   "e": 29.21
+  },
+  {
+   "text": "avisa que el domicilio fiscal del receptor debe estar",
+   "s": 29.21,
+   "e": 32.77
+  },
+  {
+   "text": "en la lista de RFC inscritos. Se corrige usando",
+   "s": 32.77,
+   "e": 35.92
+  },
+  {
+   "text": "el código postal de la Constancia de Situación Fiscal.",
+   "s": 35.92,
+   "e": 39.55
+  },
+  {
+   "text": "Tercer rechazo: la clave CFDI cuarenta mil ciento veintidós.",
+   "s": 40.05,
+   "e": 44.35
+  },
+  {
+   "text": "Cuando la exportación es cero dos, la factura exige",
+   "s": 44.35,
+   "e": 48.0
+  },
+  {
+   "text": "el Complemento de Comercio Exterior. Se corrige agregando ese",
+   "s": 48.0,
+   "e": 52.37
+  },
+  {
+   "text": "complemento.",
+   "s": 52.37,
+   "e": 53.23
+  },
+  {
+   "text": "Cuarto rechazo: la factura global. Aquí vemos tres errores.",
+   "s": 53.73,
+   "e": 57.55
+  },
+  {
+   "text": "Primero, falta el nodo de Información Global: hay que",
+   "s": 57.55,
+   "e": 60.97
+  },
+  {
+   "text": "llenar periodicidad, meses y año. Segundo, la periodicidad cero",
+   "s": 60.97,
+   "e": 65.05
+  },
+  {
+   "text": "cinco, bimestral, solo es para el régimen seiscientos veintiuno.",
+   "s": 65.05,
+   "e": 69.19
+  },
+  {
+   "text": "Y tercero, el año queda fuera de rango, así",
+   "s": 69.19,
+   "e": 71.97
+  },
+  {
+   "text": "que debe corresponder al periodo que se factura.",
+   "s": 71.97,
+   "e": 75.07
+  },
+  {
+   "text": "Quinto rechazo: la Carta Porte. El código postal de",
+   "s": 75.57,
+   "e": 79.06
+  },
+  {
+   "text": "una ubicación no está en el catálogo, o no",
+   "s": 79.06,
+   "e": 81.93
+  },
+  {
+   "text": "coincide con su estado y municipio. Se corrige usando",
+   "s": 81.93,
+   "e": 85.56
+  },
+  {
+   "text": "un código postal válido del catálogo que corresponda a",
+   "s": 85.56,
+   "e": 89.26
+  },
+  {
+   "text": "ese estado y municipio.",
+   "s": 89.26,
+   "e": 90.83
+  },
+  {
+   "text": "Como extra, dos errores del complemento de pago. El",
+   "s": 91.33,
+   "e": 94.79
+  },
+  {
+   "text": "importe pagado no puede ser mayor que el saldo",
+   "s": 94.79,
+   "e": 97.91
+  },
+  {
+   "text": "anterior, y la fecha del pago, con su hora,",
+   "s": 97.91,
+   "e": 100.82
+  },
+  {
+   "text": "no puede ser futura.",
+   "s": 100.82,
+   "e": 102.18
+  },
+  {
+   "text": "Antes de timbrar, revisa estos puntos. Esto fue SAR",
+   "s": 102.68,
+   "e": 106.33
+  },
+  {
+   "text": "Solutions.",
+   "s": 106.33,
+   "e": 107.05
+  }
+ ]
+}
