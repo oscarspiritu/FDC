@@ -1,0 +1,508 @@
+{
+ "id": "M08-L01",
+ "curso": "Nómina y CFDI de nómina",
+ "modulo": "Módulo 8",
+ "titulo": "Taller: la quincena",
+ "videoSeg": 189.23,
+ "segs": [
+  {
+   "texto": "Bienvenido a SAR Solutions. En este taller cerramos una quincena con dos empleados. En PA20, para el 99138, infotipo cero cero cero cero: la medida de rescisión del primero de diciembre de dos mil veintiséis, con motivo cero tres, Despido.",
+   "file": "M08-L01/audio/takes/01_v1.mp3",
+   "dur": 17.74,
+   "slot": 18.24,
+   "start": 0.0,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.24,
+     "src": 0.0,
+     "rate": 1.919
+    }
+   ],
+   "hl": [
+    {
+     "at": 7.1,
+     "dur": 3.4,
+     "rect": [
+      427,
+      138,
+      72,
+      30
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En PA03, área DL, el área está en Corrección. La pasamos a Libre para cálculo de nómina y grabamos.",
+   "file": "M08-L01/audio/takes/02_v1.mp3",
+   "dur": 8.86,
+   "slot": 9.36,
+   "start": 18.24,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.36,
+     "src": 35.0,
+     "rate": 2.671
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PC00_M32_CALC, la nómina productiva, con cálculo de SDI, aparece el primer error: se debe ejecutar la nómina en modo prueba para calcular el SDI. El SDI solo se calcula en simulación.",
+   "file": "M08-L01/audio/takes/03_v1.mp3",
+   "dur": 16.22,
+   "slot": 16.72,
+   "start": 27.6,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 16.72,
+     "src": 60.0,
+     "rate": 1.495
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PC00_M32_CALC_SIMU, para el 99138, con cálculo de SDI, segundo error: el área de nómina DL está bloqueada para actualización de datos maestros. Con el área libre para nómina no se pueden escribir datos maestros, como el infotipo cero trescientos setenta y dos.",
+   "file": "M08-L01/audio/takes/04_v1.mp3",
+   "dur": 22.3,
+   "slot": 22.8,
+   "start": 44.32,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 22.8,
+     "src": 85.0,
+     "rate": 2.193
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PA03 pasamos el área a Libre para corrección y corremos la simulación con SDI. Corre bien: uno correcto.",
+   "file": "M08-L01/audio/takes/05_v1.mp3",
+   "dur": 9.1,
+   "slot": 9.6,
+   "start": 67.12,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 9.6,
+     "src": 135.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Regresamos el área a Libre para cálculo de nómina y corremos PC00_M32_CALC, la productiva, con log. De los dos seleccionados, el 99137 sale correcto y el 99138 rechazado: no existen datos relevantes en el infotipo cero trescientos setenta y dos para el primero de noviembre de dos mil veintiséis.",
+   "file": "M08-L01/audio/takes/06_v1.mp3",
+   "dur": 21.65,
+   "slot": 22.15,
+   "start": 76.72,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 22.15,
+     "src": 195.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": [
+    {
+     "at": 9.04,
+     "dur": 3.4,
+     "rect": [
+      102,
+      237,
+      61,
+      32
+     ],
+     "zoom": true
+    }
+   ]
+  },
+  {
+   "texto": "En PA20, infotipo cero trescientos setenta y dos: el 99137 tiene un registro de alta desde el primero de noviembre, con quinientos y quinientos veinte con cincuenta y cinco. El 99138 solo tiene un registro de baja del primero de diciembre, en ceros.",
+   "file": "M08-L01/audio/takes/07_v1.mp3",
+   "dur": 17.81,
+   "slot": 18.31,
+   "start": 98.87,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 18.31,
+     "src": 335.0,
+     "rate": 1.912
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PA03 volvemos a corrección y en PA30 intentamos crear el infotipo cero trescientos setenta y dos: los importes y el tipo de cambio están protegidos. Este infotipo lo llena el cálculo de SDI, no se captura a mano.",
+   "file": "M08-L01/audio/takes/08_v1.mp3",
+   "dur": 14.62,
+   "slot": 15.12,
+   "start": 117.18,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 15.12,
+     "src": 370.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PA30 borramos el registro de baja, simulamos con SDI y revisamos en PA20: SAP vuelve a generar solo la baja.",
+   "file": "M08-L01/audio/takes/09_v1.mp3",
+   "dur": 10.7,
+   "slot": 11.2,
+   "start": 132.3,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 11.2,
+     "src": 455.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "En PA30 creamos el infotipo cero trescientos setenta y dos con periodo del primero al treinta de noviembre. Se graba desde el primero de noviembre, pero queda en ceros y como Cambio de salario.",
+   "file": "M08-L01/audio/takes/10_v1.mp3",
+   "dur": 11.81,
+   "slot": 12.31,
+   "start": 143.5,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.31,
+     "src": 535.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Con el área libre para nómina, la productiva rechaza de nuevo al 99138: no existe un registro de alta en el infotipo cero trescientos setenta y dos para el primero de noviembre.",
+   "file": "M08-L01/audio/takes/11_v1.mp3",
+   "dur": 12.38,
+   "slot": 12.88,
+   "start": 155.81,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 12.88,
+     "src": 605.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "El tipo de cambio no se puede cambiar a A, Alta. Se borran los dos registros de prueba.",
+   "file": "M08-L01/audio/takes/12_v1.mp3",
+   "dur": 6.29,
+   "slot": 6.79,
+   "start": 168.69,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 6.79,
+     "src": 690.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  },
+  {
+   "texto": "Corremos la simulación con retroactivo obligatorio desde el primero de noviembre. Corre, pero el SDI solo se genera si la simulación corresponde al periodo de la contratación. Esto fue SAR Solutions.",
+   "file": "M08-L01/audio/takes/13_v1.mp3",
+   "dur": 13.25,
+   "slot": 13.75,
+   "start": 175.48,
+   "pieces": [
+    {
+     "at": 0.0,
+     "dur": 13.75,
+     "src": 765.0,
+     "rate": 4.0
+    }
+   ],
+   "hl": []
+  }
+ ],
+ "caps": [
+  {
+   "text": "Bienvenido a SAR Solutions. En este taller cerramos una",
+   "s": 0.0,
+   "e": 4.15
+  },
+  {
+   "text": "quincena con dos empleados. En PA20, para el 99138,",
+   "s": 4.15,
+   "e": 8.0
+  },
+  {
+   "text": "infotipo cero cero cero cero: la medida de rescisión",
+   "s": 8.0,
+   "e": 11.93
+  },
+  {
+   "text": "del primero de diciembre de dos mil veintiséis, con",
+   "s": 11.93,
+   "e": 15.78
+  },
+  {
+   "text": "motivo cero tres, Despido.",
+   "s": 15.78,
+   "e": 17.74
+  },
+  {
+   "text": "En PA03, área DL, el área está en Corrección.",
+   "s": 18.24,
+   "e": 22.35
+  },
+  {
+   "text": "La pasamos a Libre para cálculo de nómina y",
+   "s": 22.35,
+   "e": 26.28
+  },
+  {
+   "text": "grabamos.",
+   "s": 26.28,
+   "e": 27.1
+  },
+  {
+   "text": "En PC00_M32_CALC, la nómina productiva, con cálculo de SDI,",
+   "s": 27.6,
+   "e": 32.83
+  },
+  {
+   "text": "aparece el primer error: se debe ejecutar la nómina",
+   "s": 32.83,
+   "e": 37.35
+  },
+  {
+   "text": "en modo prueba para calcular el SDI. El SDI",
+   "s": 37.35,
+   "e": 41.16
+  },
+  {
+   "text": "solo se calcula en simulación.",
+   "s": 41.16,
+   "e": 43.82
+  },
+  {
+   "text": "En PC00_M32_CALC_SIMU, para el 99138, con cálculo de SDI,",
+   "s": 44.32,
+   "e": 49.23
+  },
+  {
+   "text": "segundo error: el área de nómina DL está bloqueada",
+   "s": 49.23,
+   "e": 53.53
+  },
+  {
+   "text": "para actualización de datos maestros. Con el área libre",
+   "s": 53.53,
+   "e": 58.27
+  },
+  {
+   "text": "para nómina no se pueden escribir datos maestros, como",
+   "s": 58.27,
+   "e": 62.92
+  },
+  {
+   "text": "el infotipo cero trescientos setenta y dos.",
+   "s": 62.92,
+   "e": 66.62
+  },
+  {
+   "text": "En PA03 pasamos el área a Libre para corrección",
+   "s": 67.12,
+   "e": 71.19
+  },
+  {
+   "text": "y corremos la simulación con SDI. Corre bien: uno",
+   "s": 71.19,
+   "e": 75.44
+  },
+  {
+   "text": "correcto.",
+   "s": 75.44,
+   "e": 76.22
+  },
+  {
+   "text": "Regresamos el área a Libre para cálculo de nómina",
+   "s": 76.72,
+   "e": 80.37
+  },
+  {
+   "text": "y corremos PC00_M32_CALC, la productiva, con log. De los",
+   "s": 80.37,
+   "e": 84.53
+  },
+  {
+   "text": "dos seleccionados, el 99137 sale correcto y el 99138",
+   "s": 84.53,
+   "e": 88.4
+  },
+  {
+   "text": "rechazado: no existen datos relevantes en el infotipo cero",
+   "s": 88.4,
+   "e": 92.72
+  },
+  {
+   "text": "trescientos setenta y dos para el primero de noviembre",
+   "s": 92.72,
+   "e": 96.73
+  },
+  {
+   "text": "de dos mil veintiséis.",
+   "s": 96.73,
+   "e": 98.37
+  },
+  {
+   "text": "En PA20, infotipo cero trescientos setenta y dos: el",
+   "s": 98.87,
+   "e": 102.65
+  },
+  {
+   "text": "99137 tiene un registro de alta desde el primero",
+   "s": 102.65,
+   "e": 106.14
+  },
+  {
+   "text": "de noviembre, con quinientos y quinientos veinte con cincuenta",
+   "s": 106.14,
+   "e": 110.65
+  },
+  {
+   "text": "y cinco. El 99138 solo tiene un registro de",
+   "s": 110.65,
+   "e": 113.77
+  },
+  {
+   "text": "baja del primero de diciembre, en ceros.",
+   "s": 113.77,
+   "e": 116.68
+  },
+  {
+   "text": "En PA03 volvemos a corrección y en PA30 intentamos",
+   "s": 117.18,
+   "e": 120.64
+  },
+  {
+   "text": "crear el infotipo cero trescientos setenta y dos: los",
+   "s": 120.64,
+   "e": 124.32
+  },
+  {
+   "text": "importes y el tipo de cambio están protegidos. Este",
+   "s": 124.32,
+   "e": 127.85
+  },
+  {
+   "text": "infotipo lo llena el cálculo de SDI, no se",
+   "s": 127.85,
+   "e": 130.76
+  },
+  {
+   "text": "captura a mano.",
+   "s": 130.76,
+   "e": 131.8
+  },
+  {
+   "text": "En PA30 borramos el registro de baja, simulamos con",
+   "s": 132.3,
+   "e": 137.31
+  },
+  {
+   "text": "SDI y revisamos en PA20: SAP vuelve a generar",
+   "s": 137.31,
+   "e": 141.72
+  },
+  {
+   "text": "solo la baja.",
+   "s": 141.72,
+   "e": 143.0
+  },
+  {
+   "text": "En PA30 creamos el infotipo cero trescientos setenta y",
+   "s": 143.5,
+   "e": 146.86
+  },
+  {
+   "text": "dos con periodo del primero al treinta de noviembre.",
+   "s": 146.86,
+   "e": 150.09
+  },
+  {
+   "text": "Se graba desde el primero de noviembre, pero queda",
+   "s": 150.09,
+   "e": 153.2
+  },
+  {
+   "text": "en ceros y como Cambio de salario.",
+   "s": 153.2,
+   "e": 155.31
+  },
+  {
+   "text": "Con el área libre para nómina, la productiva rechaza",
+   "s": 155.81,
+   "e": 159.51
+  },
+  {
+   "text": "de nuevo al 99138: no existe un registro de",
+   "s": 159.51,
+   "e": 162.57
+  },
+  {
+   "text": "alta en el infotipo cero trescientos setenta y dos",
+   "s": 162.57,
+   "e": 166.13
+  },
+  {
+   "text": "para el primero de noviembre.",
+   "s": 166.13,
+   "e": 168.19
+  },
+  {
+   "text": "El tipo de cambio no se puede cambiar a",
+   "s": 168.69,
+   "e": 171.54
+  },
+  {
+   "text": "A, Alta. Se borran los dos registros de prueba.",
+   "s": 171.54,
+   "e": 174.98
+  },
+  {
+   "text": "Corremos la simulación con retroactivo obligatorio desde el primero",
+   "s": 175.48,
+   "e": 180.01
+  },
+  {
+   "text": "de noviembre. Corre, pero el SDI solo se genera",
+   "s": 180.01,
+   "e": 183.19
+  },
+  {
+   "text": "si la simulación corresponde al periodo de la contratación.",
+   "s": 183.19,
+   "e": 187.18
+  },
+  {
+   "text": "Esto fue SAR Solutions.",
+   "s": 187.18,
+   "e": 188.73
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+1
+00:00:03,600 --> 00:00:07,750
+Bienvenido a SAR Solutions. En este taller cerramos una
+
+2
+00:00:07,750 --> 00:00:11,600
+quincena con dos empleados. En PA20, para el 99138,
+
+3
+00:00:11,600 --> 00:00:15,530
+infotipo cero cero cero cero: la medida de rescisión
+
+4
+00:00:15,530 --> 00:00:19,380
+del primero de diciembre de dos mil veintiséis, con
+
+5
+00:00:19,380 --> 00:00:21,340
+motivo cero tres, Despido.
+
+6
+00:00:21,840 --> 00:00:25,950
+En PA03, área DL, el área está en Corrección.
+
+7
+00:00:25,950 --> 00:00:29,880
+La pasamos a Libre para cálculo de nómina y
+
+8
+00:00:29,880 --> 00:00:30,700
+grabamos.
+
+9
+00:00:31,200 --> 00:00:36,430
+En PC00_M32_CALC, la nómina productiva, con cálculo de SDI,
+
+10
+00:00:36,430 --> 00:00:40,950
+aparece el primer error: se debe ejecutar la nómina
+
+11
+00:00:40,950 --> 00:00:44,760
+en modo prueba para calcular el SDI. El SDI
+
+12
+00:00:44,760 --> 00:00:47,420
+solo se calcula en simulación.
+
+13
+00:00:47,920 --> 00:00:52,830
+En PC00_M32_CALC_SIMU, para el 99138, con cálculo de SDI,
+
+14
+00:00:52,830 --> 00:00:57,130
+segundo error: el área de nómina DL está bloqueada
+
+15
+00:00:57,130 --> 00:01:01,870
+para actualización de datos maestros. Con el área libre
+
+16
+00:01:01,870 --> 00:01:06,520
+para nómina no se pueden escribir datos maestros, como
+
+17
+00:01:06,520 --> 00:01:10,220
+el infotipo cero trescientos setenta y dos.
+
+18
+00:01:10,720 --> 00:01:14,790
+En PA03 pasamos el área a Libre para corrección
+
+19
+00:01:14,790 --> 00:01:19,040
+y corremos la simulación con SDI. Corre bien: uno
+
+20
+00:01:19,040 --> 00:01:19,820
+correcto.
+
+21
+00:01:20,320 --> 00:01:23,970
+Regresamos el área a Libre para cálculo de nómina
+
+22
+00:01:23,970 --> 00:01:28,130
+y corremos PC00_M32_CALC, la productiva, con log. De los
+
+23
+00:01:28,130 --> 00:01:32,000
+dos seleccionados, el 99137 sale correcto y el 99138
+
+24
+00:01:32,000 --> 00:01:36,320
+rechazado: no existen datos relevantes en el infotipo cero
+
+25
+00:01:36,320 --> 00:01:40,330
+trescientos setenta y dos para el primero de noviembre
+
+26
+00:01:40,330 --> 00:01:41,970
+de dos mil veintiséis.
+
+27
+00:01:42,470 --> 00:01:46,250
+En PA20, infotipo cero trescientos setenta y dos: el
+
+28
+00:01:46,250 --> 00:01:49,740
+99137 tiene un registro de alta desde el primero
+
+29
+00:01:49,740 --> 00:01:54,250
+de noviembre, con quinientos y quinientos veinte con cincuenta
+
+30
+00:01:54,250 --> 00:01:57,370
+y cinco. El 99138 solo tiene un registro de
+
+31
+00:01:57,370 --> 00:02:00,280
+baja del primero de diciembre, en ceros.
+
+32
+00:02:00,780 --> 00:02:04,240
+En PA03 volvemos a corrección y en PA30 intentamos
+
+33
+00:02:04,240 --> 00:02:07,920
+crear el infotipo cero trescientos setenta y dos: los
+
+34
+00:02:07,920 --> 00:02:11,450
+importes y el tipo de cambio están protegidos. Este
+
+35
+00:02:11,450 --> 00:02:14,360
+infotipo lo llena el cálculo de SDI, no se
+
+36
+00:02:14,360 --> 00:02:15,400
+captura a mano.
+
+37
+00:02:15,900 --> 00:02:20,910
+En PA30 borramos el registro de baja, simulamos con
+
+38
+00:02:20,910 --> 00:02:25,320
+SDI y revisamos en PA20: SAP vuelve a generar
+
+39
+00:02:25,320 --> 00:02:26,600
+solo la baja.
+
+40
+00:02:27,100 --> 00:02:30,460
+En PA30 creamos el infotipo cero trescientos setenta y
+
+41
+00:02:30,460 --> 00:02:33,690
+dos con periodo del primero al treinta de noviembre.
+
+42
+00:02:33,690 --> 00:02:36,800
+Se graba desde el primero de noviembre, pero queda
+
+43
+00:02:36,800 --> 00:02:38,910
+en ceros y como Cambio de salario.
+
+44
+00:02:39,410 --> 00:02:43,110
+Con el área libre para nómina, la productiva rechaza
+
+45
+00:02:43,110 --> 00:02:46,170
+de nuevo al 99138: no existe un registro de
+
+46
+00:02:46,170 --> 00:02:49,730
+alta en el infotipo cero trescientos setenta y dos
+
+47
+00:02:49,730 --> 00:02:51,790
+para el primero de noviembre.
+
+48
+00:02:52,290 --> 00:02:55,140
+El tipo de cambio no se puede cambiar a
+
+49
+00:02:55,140 --> 00:02:58,580
+A, Alta. Se borran los dos registros de prueba.
+
+50
+00:02:59,080 --> 00:03:03,610
+Corremos la simulación con retroactivo obligatorio desde el primero
+
+51
+00:03:03,610 --> 00:03:06,790
+de noviembre. Corre, pero el SDI solo se genera
+
+52
+00:03:06,790 --> 00:03:10,780
+si la simulación corresponde al periodo de la contratación.
+
+53
+00:03:10,780 --> 00:03:12,330
+Esto fue SAR Solutions.
+

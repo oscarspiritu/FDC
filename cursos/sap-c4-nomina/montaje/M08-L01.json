@@ -1,0 +1,105 @@
+{
+ "_nota": "Generado por sap_auto.py (OCR + tiempos de la guía)",
+ "segs": [
+  {
+   "srcStart": 0.0,
+   "srcEnd": 35.0,
+   "way": [],
+   "hl": [
+    [
+     "99138",
+     [
+      427,
+      138,
+      72,
+      30
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 35.0,
+   "srcEnd": 60.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 60.0,
+   "srcEnd": 85.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 85.0,
+   "srcEnd": 135.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 135.0,
+   "srcEnd": 195.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 195.0,
+   "srcEnd": 335.0,
+   "way": [],
+   "hl": [
+    [
+     "99137",
+     [
+      102,
+      237,
+      61,
+      32
+     ],
+     true
+    ]
+   ]
+  },
+  {
+   "srcStart": 335.0,
+   "srcEnd": 370.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 370.0,
+   "srcEnd": 455.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 455.0,
+   "srcEnd": 535.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 535.0,
+   "srcEnd": 605.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 605.0,
+   "srcEnd": 690.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 690.0,
+   "srcEnd": 765.0,
+   "way": [],
+   "hl": []
+  },
+  {
+   "srcStart": 765.0,
+   "srcEnd": 867.5,
+   "way": [],
+   "hl": []
+  }
+ ]
+}

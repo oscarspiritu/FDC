@@ -1,0 +1,156 @@
+1
+00:00:03,600 --> 00:00:11,240
+Bienvenido a SAR Solutions. En PC00_M32_CALC_SIMU capturamos DL, periodo
+
+2
+00:00:11,240 --> 00:00:16,640
+actual, empleado 99137, proceso de test, log y SDI,
+
+3
+00:00:16,640 --> 00:00:17,810
+y damos F8.
+
+4
+00:00:18,310 --> 00:00:23,420
+En el log: Personal con éxito, 99137, periodo veintiuno
+
+5
+00:00:23,420 --> 00:00:28,440
+de dos mil veintiséis, Tratamiento final, PRINT NP RT,
+
+6
+00:00:28,440 --> 00:00:29,090
+Salida.
+
+7
+00:00:29,590 --> 00:00:32,400
+La tabla RT trae los salarios diarios y el
+
+8
+00:00:32,400 --> 00:00:35,270
+SDI, el bruto, las cuotas del IMSS, la base
+
+9
+00:00:35,270 --> 00:00:38,410
+gravada de la barra cuatrocientos, el ISR de la
+
+10
+00:00:38,410 --> 00:00:42,430
+cuatrocientos cuarenta, el neto de la quinientos cincuenta y
+
+11
+00:00:42,430 --> 00:00:46,170
+la transferencia de la quinientos sesenta. Al final, los
+
+12
+00:00:46,170 --> 00:00:50,720
+conceptos cero cero ochenta, mil trescientos, mil cuatrocientos uno,
+
+13
+00:00:50,720 --> 00:00:54,390
+seis mil doscientos uno, nueve mil ciento veinte, nueve
+
+14
+00:00:54,390 --> 00:00:56,130
+mil ciento treinta y M415.
+
+15
+00:00:56,630 --> 00:00:58,980
+Esta parte es en el portal de pruebas. En
+
+16
+00:00:58,980 --> 00:01:02,190
+Historial de nóminas, damos Editar: el detalle del grupo
+
+17
+00:01:02,190 --> 00:01:05,160
+con la trabajadora de prueba, periodo del primero al
+
+18
+00:01:05,160 --> 00:01:07,570
+quince de noviembre de dos mil veintiséis.
+
+19
+00:01:08,070 --> 00:01:11,940
+Agregamos cinco percepciones, con las claves cero cero uno,
+
+20
+00:01:11,940 --> 00:01:15,680
+cero cuarenta y nueve, cero veintinueve, cero veintiuno y
+
+21
+00:01:15,680 --> 00:01:19,090
+cero diecinueve, esta última con el detalle de horas
+
+22
+00:01:19,090 --> 00:01:22,170
+dobles y triples, cada una con su monto gravado
+
+23
+00:01:22,170 --> 00:01:22,760
+y exento.
+
+24
+00:01:23,260 --> 00:01:28,170
+Agregamos cinco deducciones: cero cero dos, ISR; cero cero
+
+25
+00:01:28,170 --> 00:01:33,000
+uno, IMSS; cero diez, Infonavit; cero cero cuatro, seguro
+
+26
+00:01:33,000 --> 00:01:37,230
+de vivienda; y cero cero cuatro, la deducción seis
+
+27
+00:01:37,230 --> 00:01:38,840
+mil doscientos uno.
+
+28
+00:01:39,340 --> 00:01:41,800
+El detalle del grupo da un total calculado de
+
+29
+00:01:41,800 --> 00:01:44,430
+seis mil novecientos siete con cincuenta y tres.
+
+30
+00:01:44,930 --> 00:01:50,050
+Damos Guardar y revisar: percepciones, nueve mil trescientos; deducciones,
+
+31
+00:01:50,050 --> 00:01:53,380
+dos mil trescientos noventa y dos con cuarenta y
+
+32
+00:01:53,380 --> 00:01:56,980
+siete. Damos Generar grupo de nóminas y confirmamos.
+
+33
+00:01:57,480 --> 00:02:01,110
+El estatus pasa de En proceso, con Actualizar, a
+
+34
+00:02:01,110 --> 00:02:04,820
+Timbrado completo, folio uno, timbrado con éxito.
+
+35
+00:02:05,320 --> 00:02:08,990
+En Consultar, Nóminas, folio uno, el recibo de nómina
+
+36
+00:02:08,990 --> 00:02:13,220
+trae los datos del trabajador, percepciones y deducciones con
+
+37
+00:02:13,220 --> 00:02:16,200
+su clave, otro pago cero cero dos, total de
+
+38
+00:02:16,200 --> 00:02:20,010
+seis mil novecientos siete con cincuenta y tres, sellos
+
+39
+00:02:20,010 --> 00:02:22,500
+y código QR. Esto fue SAR Solutions.
+
